@@ -443,17 +443,17 @@
    "url": "https://shotgun.live/en/events/moji-riva-starr-peace-control-special-guest-sable"
   },
   {
-   "id": "19hz:4449979-teletech",
-   "source": "19hz",
+   "id": "dice:6ab17e0bf1fdd8000191620e",
+   "source": "19hz+dice",
    "title": "Teletech",
    "artists": [],
-   "venue": "Club Space",
+   "venue": "Club Space Miami",
    "venue_slug": "club-space",
    "date": "2026-11-27",
    "start": "2026-11-28T04:00:00+00:00",
    "end": "2026-11-28T19:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
    "price": "$20+",
    "genres": [
@@ -462,7 +462,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ab17e0bf1fdd8000191620e"
+   "url": "https://dice.fm/event/6ab17e0bf1fdd8000191620e",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/6ab17e0bf1fdd8000191620e"
+   ]
   },
   {
    "id": "19hz:4449979-omaks",
@@ -2615,20 +2619,8 @@
    "source": "19hz+edmtrain",
    "title": "unKommon Art Week 4 Day Pass",
    "artists": [
-    "Bedouin",
-    "WhoMadeWho",
-    "Nandu",
-    "Francis Mercier",
     "Guy Gerber",
-    "Monolink",
-    "Monobase",
-    "Riche",
-    "Damian Lazarus",
-    "Joezi",
-    "Sparrow",
-    "AVO",
-    "GUDFELLA",
-    "Notre Dame"
+    "Monolink"
    ],
    "venue": "Little River Studios",
    "venue_slug": null,
@@ -2649,7 +2641,7 @@
    "description": "",
    "url": "https://dice.fm/event/g53ag6-unkommon-art-week-2026-4-day-pass-2nd-dec-little-river-studios-miami-tickets",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/unkommon-art-week-bedouin-533698"
+    "https://edmtrain.com/miami-fl/unkommon-art-week-guy-gerber-533698"
    ]
   },
   {
@@ -3941,7 +3933,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$60.00",
+   "price": "$65.00",
    "genres": [
     "deep house",
     "disco",
@@ -9420,6 +9412,26 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/eelke-kleijn-536967"
    ]
+  },
+  {
+   "id": "shotgun:our-christmas-concert",
+   "source": "shotgun",
+   "title": "Our Christmas Concert",
+   "artists": [],
+   "venue": "Koubek Center",
+   "venue_slug": null,
+   "date": "2026-12-13",
+   "start": "2026-12-13T23:30:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$23.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/our-christmas-concert"
   },
   {
    "id": "shotgun:riot-sessions-dec-13",
