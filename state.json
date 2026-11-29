@@ -119,11 +119,6 @@
   "seq": 0,
   "modified": "2026-09-21T21:40:09+00:00"
  },
- "19hz-4453240-jolenenye@jolene.miami-calendars": {
-  "hash": "71e9b506b36581cf",
-  "seq": 0,
-  "modified": "2026-11-13T04:18:25+00:00"
- },
  "19hz-4455235-groovecruise@festivals.miami-calendars": {
   "hash": "69e47b2e093a721a",
   "seq": 0,
@@ -180,9 +175,9 @@
   "modified": "2026-11-25T04:18:03+00:00"
  },
  "deja-vu-ryoka@shotgun.live": {
-  "hash": "5b1ac6f9a931b3ad",
-  "seq": 2,
-  "modified": "2026-11-27T04:18:05+00:00"
+  "hash": "6d0778c31b663e6d",
+  "seq": 3,
+  "modified": "2026-11-29T04:17:59+00:00"
  },
  "dice-6a02cf0a5ca3ee0001e1d1dc@kemistry.miami-calendars": {
   "hash": "6ea67618b282a698",
@@ -408,6 +403,11 @@
   "hash": "e8ac8f885d89ad4a",
   "seq": 1,
   "modified": "2026-11-21T22:18:05+00:00"
+ },
+ "dice-6acea6ba0671d7000182aa7e@jolene.miami-calendars": {
+  "hash": "dd8443468222bace",
+  "seq": 0,
+  "modified": "2026-11-29T04:17:59+00:00"
  },
  "dice-6ada0ef330a6130001bb2b30@kemistry.miami-calendars": {
   "hash": "1cccb4b4195127cb",
@@ -1235,14 +1235,9 @@
   "modified": "2026-11-28T10:17:57+00:00"
  },
  "tablelist-515b312cd7dea586@zeyzey.miami-calendars": {
-  "hash": "073528fe942e06a5",
-  "seq": 1,
-  "modified": "2026-11-27T16:18:03+00:00"
- },
- "the-boombox-equinox-bookings-presents-arythmia@shotgun.live": {
-  "hash": "7af14fdf913838a1",
-  "seq": 1,
-  "modified": "2026-10-03T10:18:36+00:00"
+  "hash": "02d2d7f9b3840242",
+  "seq": 2,
+  "modified": "2026-11-29T04:17:59+00:00"
  },
  "the-countdown-miami-at-bayfront-park-2026@shotgun.live": {
   "hash": "a07b6f7c5d55c49a",

@@ -654,47 +654,8 @@
    ]
   },
   {
-   "id": "shotgun:the-boombox-equinox-bookings-presents-arythmia",
-   "source": "edmtrain+shotgun",
-   "title": "Arythmia : Presented By The Boombox & Equinox Bookings",
-   "artists": [
-    "arythma",
-    "Tongue Tied",
-    "Palomino Blond"
-   ],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-11-28",
-   "start": "2026-11-28T23:00:00+00:00",
-   "end": "2026-11-29T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [
-    "alternative",
-    "indie rock",
-    "rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "The Boombox & Equinox Bookings presents: Arythmia Palomino Blond Tongue Tied & Abstraktion All Ages 6pm-11pm Rain or Shine",
-   "url": "https://shotgun.live/en/events/the-boombox-equinox-bookings-presents-arythmia",
-   "tickets": "GA $20",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-10-02T20:00:00.000Z",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/arythma-tongue-tied-541986"
-   ]
-  },
-  {
    "id": "tablelist:515b312cd7dea586",
-   "source": "19hz+tablelist+venue",
+   "source": "19hz+tablelist",
    "title": "Josh Fawaz (Sunset Show)",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -707,7 +668,6 @@
    "ages": "18+",
    "price": "$23-51.70",
    "genres": [
-    "comedy",
     "hip-hop",
     "house",
     "uk garage"
@@ -717,7 +677,6 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/515b312cd7dea586",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/josh-fawaz-sunset-show-28-nov",
     "https://ra.co/events/2563133"
    ]
   },
@@ -799,50 +758,6 @@
    "url": "https://dice.fm/event/yoqbkv-black-party-underworld-ft-tom-stephan-28th-nov-eagle-wilton-manors-wilton-manors-tickets"
   },
   {
-   "id": "shotgun:palm-beach-jazz-night",
-   "source": "shotgun",
-   "title": "Palm Beach Jazz Night",
-   "artists": [],
-   "venue": "Kava Daddy",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": "2026-11-29T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "jazz"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/palm-beach-jazz-night"
-  },
-  {
-   "id": "shotgun:kava-jazz-night",
-   "source": "shotgun",
-   "title": "Kava Jazz Night",
-   "artists": [],
-   "venue": "Kava Point Kava Bar & Smoke Shop",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": "2026-11-29T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "jazz"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/kava-jazz-night"
-  },
-  {
    "id": "shotgun:violetas-x-pdf",
    "source": "19hz+shotgun",
    "title": "Paradisio: Violetas X Perreo Del Futuro",
@@ -855,7 +770,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$10.00",
+   "price": "$14.99",
    "genres": [
     "eurodance",
     "freestyle",
@@ -1127,7 +1042,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10",
    "genres": [
     "house"
    ],
@@ -1429,7 +1344,7 @@
   },
   {
    "id": "shotgun:deja-vu-ryoka",
-   "source": "19hz+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Déjà Vu X Ryoka",
    "artists": [
     "CHAOS!",
@@ -1468,7 +1383,8 @@
    },
    "created": "2026-11-11T17:01:30.000Z",
    "alt_urls": [
-    "https://shotgun.live/en/events/deja-vu-ryoka"
+    "https://shotgun.live/en/events/deja-vu-ryoka",
+    "https://edmtrain.com/miami-fl/arythma-tongue-tied-541986"
    ]
   },
   {
@@ -2244,7 +2160,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $40",
+   "price": "From $50",
    "genres": [
     "house",
     "tech house",
@@ -3194,6 +3110,31 @@
    "url": "https://www.faena.com/miami-beach/things-to-do/event-calendar/major-lazer-at-faena-miami-beach-miami-art-week-2026",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/faena-art-music-series-art-week-major-lazer-550755"
+   ]
+  },
+  {
+   "id": "edmtrain:556671",
+   "source": "edmtrain",
+   "title": "Midnight Drill: The Martinez Brothers",
+   "artists": [
+    "The Martinez Brothers"
+   ],
+   "venue": "Lot 11 Skatepark",
+   "venue_slug": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "301 NW 2nd Ave, Miami, FL 33128, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://drop.cobrand.com/d/TheMartinezBrothers/MiamiPopUp",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/midnight-drill-the-martinez-brothers-556671"
    ]
   },
   {
@@ -6765,7 +6706,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $40",
+   "price": "From $42",
    "genres": [
     "organic house",
     "progressive house"
@@ -11954,29 +11895,6 @@
    ]
   },
   {
-   "id": "shotgun:c3trlroom-18",
-   "source": "dice+shotgun",
-   "title": "New Years Eve",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": "2027-01-01T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/c3trlroom-18",
-   "alt_urls": [
-    "https://dice.fm/event/6acea6ba0671d7000182aa7e"
-   ]
-  },
-  {
    "id": "shotgun:nye-2027-gab-rhome",
    "source": "edmtrain+shotgun",
    "title": "Nye 2027 With Gab Rhome",
@@ -12270,24 +12188,31 @@
    ]
   },
   {
-   "id": "19hz:4453240-jolenenye",
-   "source": "19hz",
-   "title": "Jolene NYE",
+   "id": "dice:6acea6ba0671d7000182aa7e",
+   "source": "19hz+dice",
+   "title": "New Year's Eve",
    "artists": [],
-   "venue": "Jolene Downtown",
+   "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-12-31",
    "start": "2027-01-01T03:00:00+00:00",
    "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "$20.01",
-   "genres": [],
-   "genres_inferred": false,
+   "price": "From $30",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6acea6ba0671d7000182aa7e"
+   "url": "https://dice.fm/event/6acea6ba0671d7000182aa7e",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/6acea6ba0671d7000182aa7e"
+   ]
   },
   {
    "id": "shotgun:lost-lakes-new-years-celebration",

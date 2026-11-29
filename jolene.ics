@@ -311,17 +311,20 @@ STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
-UID:19hz-4453240-jolenenye@jolene.miami-calendars
-DTSTAMP:20261113T041825Z
-LAST-MODIFIED:20261113T041825Z
+UID:dice-6acea6ba0671d7000182aa7e@jolene.miami-calendars
+DTSTAMP:20261129T041759Z
+LAST-MODIFIED:20261129T041759Z
 SEQUENCE:0
 DTSTART:20270101T030000Z
 DTEND:20270101T090000Z
-SUMMARY:Jolene NYE
-LOCATION:Jolene Downtown
-DESCRIPTION:Ages: 21+\nhttps://dice.fm/event/6acea6ba0671d7000182aa7e
+SUMMARY:New Year's Eve
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nAges: 21+\nhttps://dice.fm/ev
+ ent/6acea6ba0671d7000182aa7e
 URL:https://dice.fm/event/6acea6ba0671d7000182aa7e
 STATUS:CONFIRMED
+CATEGORIES:house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b04d0492faee500018de7be@jolene.miami-calendars

@@ -8,32 +8,10 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:the-boombox-equinox-bookings-presents-arythmia@shotgun.live
-DTSTAMP:20261003T101836Z
-LAST-MODIFIED:20261003T101836Z
-SEQUENCE:1
-DTSTART:20261128T230000Z
-DTEND:20261129T040000Z
-SUMMARY:Arythmia : Presented By The Boombox & Equinox Bookings
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:The Boombox & Equinox Bookings presents: Arythmia Palomino Blon
- d Tongue Tied & Abstraktion All Ages 6pm-11pm Rain or Shine\nLineup: aryth
- ma\, Tongue Tied\, Palomino Blond\nTags: alternative\, indie rock\, rock\n
- Tickets: GA $20\nhttps://shotgun.live/en/events/the-boombox-equinox-bookin
- gs-presents-arythmia\nhttps://edmtrain.com/miami-fl/arythma-tongue-tied-54
- 1986
-URL:https://shotgun.live/en/events/the-boombox-equinox-bookings-presents-ar
- ythmia
-STATUS:CONFIRMED
-CATEGORIES:alternative,indie rock,rock
-GEO:25.7287781;-80.3169309
-END:VEVENT
-BEGIN:VEVENT
 UID:deja-vu-ryoka@shotgun.live
-DTSTAMP:20261127T041805Z
-LAST-MODIFIED:20261127T041805Z
-SEQUENCE:2
+DTSTAMP:20261129T041759Z
+LAST-MODIFIED:20261129T041759Z
+SEQUENCE:3
 DTSTART:20261129T040000Z
 DTEND:20261129T100000Z
 SUMMARY:Déjà Vu X Ryoka
@@ -46,7 +24,8 @@ DESCRIPTION:Something’s stirring in the deep end… DÉJÀ VU & RYOKA joi
  PICE CRIME ↳ MILES AMILLION ↳ MASTRAPA\nLineup: CHAOS!\, Mastrapa\, sp
  ice crime\, Gal4ga\, mango.\nTags: acid\, acid house\, breaks\, electro\, 
  house\, miami bass\nPresented by: DÉJÁ-VU\nTickets: FREE RSVP (21+) Free
- \nAges: 21+\nhttps://shotgun.live/en/events/deja-vu-ryoka
+ \nAges: 21+\nhttps://shotgun.live/en/events/deja-vu-ryoka\nhttps://edmtrai
+ n.com/miami-fl/arythma-tongue-tied-541986
 URL:https://shotgun.live/en/events/deja-vu-ryoka
 STATUS:CONFIRMED
 CATEGORIES:acid,acid house,breaks,electro,house,miami bass
