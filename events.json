@@ -25,12 +25,9 @@
   },
   {
    "id": "19hz:4450048-crazyhooddayftth",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Crazy Hood Day ft The Alchemist, DJ Craze",
-   "artists": [
-    "The Alchemist",
-    "Craze"
-   ],
+   "artists": [],
    "venue": "Lincoln's Beard Brewing & Cocktails",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -52,10 +49,7 @@
    "genres_inferred": false,
    "organizer": "Crazy Hood Productions",
    "description": "",
-   "url": "https://www.eventbrite.com/e/crazy-hood-day-2026-the-alchemist-dj-craze-more-tickets-2004166897140",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/the-alchemist-craze-550942"
-   ]
+   "url": "https://www.eventbrite.com/e/crazy-hood-day-2026-the-alchemist-dj-craze-more-tickets-2004166897140"
   },
   {
    "id": "tablelist:515b312cd7dea586",
@@ -110,13 +104,9 @@
   },
   {
    "id": "19hz:4450068-mejiasmrfulltime",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Mejias, Mr. Fulltime, Diego Silvestre",
-   "artists": [
-    "Mejias",
-    "Mr. Fulltime",
-    "Diego Silvestre"
-   ],
+   "artists": [],
    "venue": "Aire",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -133,10 +123,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/mejias-mr-fulltime-diego-silvestre",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/mejias-mr-fulltime-551444"
-   ]
+   "url": "https://shotgun.live/en/events/mejias-mr-fulltime-diego-silvestre"
   },
   {
    "id": "19hz:4450068-blackpartyunderw",
@@ -250,11 +237,9 @@
   },
   {
    "id": "19hz:4450068-simonvuarambon",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Simon Vuarambon",
-   "artists": [
-    "Simon Vuarambon"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -270,14 +255,11 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://dice.fm/event/k672eo-simon-vuarambon-28th-nov-upside-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/simon-vuarambon-548528"
-   ]
+   "url": "https://dice.fm/event/k672eo-simon-vuarambon-28th-nov-upside-miami-tickets"
   },
   {
    "id": "19hz:4450072-nightinberlin",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Night In Berlin",
    "artists": [],
    "venue": "777 Northeast 79th Street",
@@ -296,44 +278,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/berlin1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/night-in-berlin-555065"
-   ]
-  },
-  {
-   "id": "edmtrain:555945",
-   "source": "edmtrain",
-   "title": "Marco Ninni",
-   "artists": [
-    "Marco Ninni"
-   ],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-11-28",
-   "start": "2026-11-29T03:00:00+00:00",
-   "end": "2026-11-29T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "1 Lucky St, Davie, FL 33314, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.tixr.com/pr/edmtrain/205541",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/marco-ninni-555945"
-   ]
+   "url": "https://shotgun.live/en/events/berlin1"
   },
   {
    "id": "19hz:4450072-rawmainjessynimn",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Raw Main, Jessy Nimni",
-   "artists": [
-    "Raw Main",
-    "Christine Lucas"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -349,10 +300,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/mxy9bl-raw-main-all-day-i-dream-lost-mircale-28th-nov-do-not-sit-on-the-furniture-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/raw-main-christine-lucas-538080"
-   ]
+   "url": "https://dice.fm/event/mxy9bl-raw-main-all-day-i-dream-lost-mircale-28th-nov-do-not-sit-on-the-furniture-miami-beach-tickets"
   },
   {
    "id": "19hz:4450072-neuxempmaxstern",
@@ -400,12 +348,9 @@
   },
   {
    "id": "dice:6a6bc6a9f6f43900015dbfd4",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "Ryan Elliott & Danny Daze",
-   "artists": [
-    "Danny Daze",
-    "Ryan Elliott"
-   ],
+   "artists": [],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-11-28",
@@ -424,18 +369,14 @@
    "url": "https://dice.fm/event/6do6o7-ryan-elliot-danny-daze-28th-nov-jolene-sound-room-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/6do6o7-ryan-elliot-danny-daze-28th-nov-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/danny-daze-ryan-elliott-537621"
+    "https://dice.fm/event/6do6o7-ryan-elliot-danny-daze-28th-nov-jolene-sound-room-miami-miami-tickets"
    ]
   },
   {
    "id": "dice:6a60e813170f000001bd0743",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "SPACE WIZARD",
-   "artists": [
-    "Space Wizard",
-    "XaeboR"
-   ],
+   "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-11-28",
@@ -444,7 +385,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $20",
+   "price": "$13.22",
    "genres": [
     "bass music",
     "dubstep"
@@ -455,8 +396,7 @@
    "url": "https://dice.fm/event/xe3wmk-space-wizard-28th-nov-kemistry-fort-lauderdale-tickets",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/xe3wmk-space-wizard-28th-nov-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/space-wizard-xaebor-526433"
+    "https://dice.fm/event/xe3wmk-space-wizard-28th-nov-kemistry-fort-lauderdale-tickets"
    ]
   },
   {
@@ -484,13 +424,9 @@
   },
   {
    "id": "19hz:4450072-wonkywilla",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Wonkywilla",
-   "artists": [
-    "WonkyWilla",
-    "rSUN",
-    "SLOTH"
-   ],
+   "artists": [],
    "venue": "Midline",
    "venue_slug": "midline",
    "date": "2026-11-28",
@@ -507,19 +443,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.eventbrite.com/e/wonkywilla-midline-miami-tickets-1991488953068",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/wonkywilla-rsun-512230"
-   ]
+   "url": "https://www.eventbrite.com/e/wonkywilla-midline-miami-tickets-1991488953068"
   },
   {
    "id": "19hz:4450072-tchamiferno",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Tchami, Ferno",
-   "artists": [
-    "Tchami",
-    "Ferno"
-   ],
+   "artists": [],
    "venue": "Sable",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -535,19 +465,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/bbq3px-tchami-ferno-28th-nov-sable-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/tchami-ferno-545663"
-   ]
+   "url": "https://dice.fm/event/bbq3px-tchami-ferno-28th-nov-sable-miami-miami-tickets"
   },
   {
    "id": "tablelist:03aeb9a56506c2ac",
-   "source": "19hz+edmtrain+tablelist",
+   "source": "19hz+tablelist",
    "title": "Oscar G + Anastazja",
-   "artists": [
-    "Oscar G",
-    "Anastazja"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-11-28",
@@ -567,62 +491,44 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/03aeb9a56506c2ac",
    "alt_urls": [
-    "https://ra.co/events/2563135",
-    "https://edmtrain.com/miami-fl/oscar-g-anastazja-544932"
+    "https://ra.co/events/2563135"
    ]
   },
   {
-   "id": "dice:6a8f2332f7d5af0001278253",
-   "source": "19hz+dice+edmtrain",
-   "title": "Two & Half Cats",
-   "artists": [
-    "Miguelle & Tons",
-    "Arapu",
-    "Alezsandro",
-    "Nicole Gallamini",
-    "Rony Seikaly"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4450075-twoahalfcatsmigu",
+   "source": "19hz",
+   "title": "Two & a Half Cats: Miguelle & Tons",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-11-28",
    "start": "2026-11-29T04:00:00+00:00",
    "end": "2026-11-29T19:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $30",
+   "price": "$30+",
    "genres": [
     "house",
-    "reggaeton",
     "tech house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/py3ylk",
-   "cancelled": false,
-   "alt_urls": [
-    "https://link.dice.fm/celestialnov28",
-    "https://dice.fm/event/py3ylk",
-    "https://edmtrain.com/miami-fl/miguelle-and-tons-arapu-532615"
-   ]
+   "url": "https://dice.fm/event/py3ylk"
   },
   {
-   "id": "19hz:4450075-bagraiders",
-   "source": "19hz+edmtrain",
+   "id": "dice:6a8f45d3417eef0001651264",
+   "source": "19hz+dice",
    "title": "Bag Raiders",
-   "artists": [
-    "Bag Raiders",
-    "Katie Ox",
-    "Jovigibs"
-   ],
-   "venue": "Floyd",
+   "artists": [],
+   "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-11-28",
    "start": "2026-11-29T04:00:00+00:00",
    "end": "2026-11-29T10:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
    "price": "$10+",
    "genres": [
@@ -633,19 +539,16 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/53kwqd-bag-raiders-28th-nov-floyd-miami-miami-tickets",
+   "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/bag-raiders-katie-ox-532664"
+    "https://dice.fm/event/53kwqd-bag-raiders-28th-nov-floyd-miami-miami-tickets"
    ]
   },
   {
    "id": "19hz:4450075-dejavuxryokachao",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Deja Vu X Ryoka: Chaos, Gal4ga, Mango b2b Spice Crime, Miels Amillion, Mastrapa",
-   "artists": [
-    "Arythma",
-    "Tongue Tied",
-    "Palomino Blond"
-   ],
+   "artists": [],
    "venue": "The Boombox",
    "venue_slug": "boombox",
    "date": "2026-11-28",
@@ -665,18 +568,39 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/deja-vu-ryoka",
+   "url": "https://shotgun.live/en/events/deja-vu-ryoka"
+  },
+  {
+   "id": "dice:6abbe310b2412f00017024b3",
+   "source": "19hz+dice",
+   "title": "Ritmo Celestial",
+   "artists": [],
+   "venue": "The Ground Miami",
+   "venue_slug": "the-ground",
+   "date": "2026-11-28",
+   "start": "2026-11-29T04:00:00+00:00",
+   "end": "2026-11-29T12:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "21+",
+   "price": "",
+   "genres": [
+    "reggaeton"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6abbe310b2412f00017024b3",
+   "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/arythma-tongue-tied-541986"
+    "https://link.dice.fm/celestialnov28"
    ]
   },
   {
    "id": "19hz:4450078-soundtuarydeepdi",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Soundtuary: Deep Dish, Polocorp, Gawdat",
-   "artists": [
-    "Deep Dish"
-   ],
+   "artists": [],
    "venue": "Liv Nightclub",
    "venue_slug": null,
    "date": "2026-11-28",
@@ -693,10 +617,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261128/saturday/?ref=raco",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/soundtuary-deep-dish-544750"
-   ]
+   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261128/saturday/?ref=raco"
   },
   {
    "id": "19hz:4450078-onoma",
@@ -719,128 +640,6 @@
    "url": "https://music.mila-miami.com/"
   },
   {
-   "id": "edmtrain:533040",
-   "source": "edmtrain",
-   "title": "DJ Cruz",
-   "artists": [
-    "DJ Cruz"
-   ],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-SNM6NH?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dj-cruz-533040"
-   ]
-  },
-  {
-   "id": "edmtrain:546510",
-   "source": "edmtrain",
-   "title": "bLAck pARty, Tom Stephan",
-   "artists": [
-    "bLAck pARty",
-    "Tom Stephan"
-   ],
-   "venue": "Eagle Wilton Manors",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/yoqbkv?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/black-party-tom-stephan-546510"
-   ]
-  },
-  {
-   "id": "edmtrain:550270",
-   "source": "edmtrain",
-   "title": "Cato Anaya",
-   "artists": [
-    "Cato Anaya"
-   ],
-   "venue": "Lunasol",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "158 NW 24th St, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/miami-friendsgiving?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/cato-anaya-550270"
-   ]
-  },
-  {
-   "id": "edmtrain:539772",
-   "source": "edmtrain",
-   "title": "Urge Miami",
-   "artists": [],
-   "venue": "Miami (Multiple Venues)",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/1987540335647?aff=ebdimtedmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/urge-miami-539772"
-   ]
-  },
-  {
-   "id": "edmtrain:552058",
-   "source": "edmtrain",
-   "title": "Skihouse",
-   "artists": [],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/42728549",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/skihouse-552058"
-   ]
-  },
-  {
    "id": "shotgun:lunasol-pres-sunrise-lesson-7",
    "source": "shotgun",
    "title": "Lunasol Pres. Lesson 7",
@@ -853,7 +652,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$34.20",
+   "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",

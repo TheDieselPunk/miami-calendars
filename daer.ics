@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:edmtrain-555945@daer.miami-calendars
-DTSTAMP:20261129T101754Z
-LAST-MODIFIED:20261129T101754Z
-SEQUENCE:0
-DTSTART:20261129T030000Z
-DTEND:20261129T090000Z
-SUMMARY:Marco Ninni
-LOCATION:DAER Dayclub\, 1 Lucky St\, Davie\, FL 33314\, USA
-DESCRIPTION:Lineup: Marco Ninni\nTimes are an estimate from DAER (Hard Rock
-  Hollywood)'s usual hours - the listing has no start time yet. Check the l
- ink.\nhttps://www.tixr.com/pr/edmtrain/205541\nhttps://edmtrain.com/fort-l
- auderdale-fl/marco-ninni-555945
-URL:https://www.tixr.com/pr/edmtrain/205541
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:hardrock-205543@daer.miami-calendars
 DTSTAMP:20261121T221805Z
 LAST-MODIFIED:20261121T221805Z
