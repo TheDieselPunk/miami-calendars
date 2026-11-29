@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aaae809e78bd300017554b1@kemistry.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:1
-DTSTART:20261128T030000Z
-DTEND:20261128T090000Z
-SUMMARY:SPACE 92
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Tags: techno\nAges: 18+\nhttps://dice.fm/event/8e7g5w-space-92-
- 27th-nov-kemistry-fort-lauderdale-tickets
-URL:https://dice.fm/event/8e7g5w-space-92-27th-nov-kemistry-fort-lauderdale
- -tickets
-STATUS:CONFIRMED
-CATEGORIES:techno
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6a60e813170f000001bd0743@kemistry.miami-calendars
 DTSTAMP:20261117T101805Z
 LAST-MODIFIED:20261117T101805Z

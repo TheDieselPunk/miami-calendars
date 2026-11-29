@@ -1,602 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4449940-urgemiamifestiva",
-   "source": "19hz",
-   "title": "Urge Miami Festival 2026",
-   "artists": [],
-   "venue": "M2",
-   "venue_slug": "festivals",
-   "date": "2026-11-27",
-   "start": "2026-11-27T18:00:00+00:00",
-   "end": "2026-11-28T17:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$439",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/urge-miami-festival-2026-festival-passes-tickets-1987540335647"
-  },
-  {
-   "id": "19hz:4449964-backalleyftpagan",
-   "source": "19hz",
-   "title": "Back Alley ft Pagano",
-   "artists": [],
-   "venue": "Eagle",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T00:00:00+00:00",
-   "end": "2026-11-28T05:00:00+00:00",
-   "time_estimated": false,
-   "address": "Wilton Manors",
-   "ages": "21+",
-   "price": "$17.79",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/7d9m6p-back-alley-ft-pagano-27th-nov-eagle-wilton-manors-wilton-manors-tickets"
-  },
-  {
-   "id": "19hz:4449967-djshift",
-   "source": "19hz",
-   "title": "DJ Shift",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T01:00:00+00:00",
-   "end": "2026-11-28T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$23+",
-   "genres": [
-    "pop edm"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/E11EVEN/SHIFT-AT-NINE1NINE"
-  },
-  {
-   "id": "19hz:4449967-breaksyobebebrea",
-   "source": "19hz",
-   "title": "Breaks Yo! Bebe Breaks, Gucci Bass, Dwhite, DJ Hypnosis",
-   "artists": [],
-   "venue": "Tacos And Tattoos",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T01:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "Kendall",
-   "ages": "",
-   "price": "free w/rsvp",
-   "genres": [
-    "breaks"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.facebook.com/events/1703759531286363/"
-  },
-  {
-   "id": "19hz:4449972-gaebmewshajonroc",
-   "source": "19hz",
-   "title": "Gaeb, Mewsha, Jon Roc",
-   "artists": [],
-   "venue": "Aire",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T02:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $23",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/gaeb-mewsha-jon-roc"
-  },
-  {
-   "id": "19hz:4449972-sobeafterdarkbla",
-   "source": "19hz",
-   "title": "Sobe After Dark + Black Lace & Lingerie Edition: Mindgazm, 717, Ahyoka, Grace Jenn",
-   "artists": [],
-   "venue": "J'adore",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T02:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$25 - $75",
-   "genres": [
-    "deep house",
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Mr. Secret",
-   "description": "",
-   "url": "https://partiful.com/e/uTQyQqF6CUiAUmIr3cA0"
-  },
-  {
-   "id": "19hz:4449972-caminodelsoltrue",
-   "source": "19hz",
-   "title": "Camino Del Sol - True Vine, DJ Pack a Day",
-   "artists": [],
-   "venue": "Las Rosas",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T02:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "balearic",
-    "boogie",
-    "disco",
-    "funk",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2586269"
-  },
-  {
-   "id": "19hz:4449972-tompetersisraels",
-   "source": "19hz",
-   "title": "Tom Peters / Israel Sunshine",
-   "artists": [],
-   "venue": "Mad Radio",
-   "venue_slug": "mad-radio",
-   "date": "2026-11-27",
-   "start": "2026-11-28T02:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "25+",
-   "price": "free w/rsvp b4 midnight ladies / $22",
-   "genres": [
-    "deep house",
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami112726"
-  },
-  {
-   "id": "tablelist:1a812eb5de36eab4",
-   "source": "tablelist",
-   "title": "Reggaeton Rave",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-11-27",
-   "start": "2026-11-28T02:00:00+00:00",
-   "end": "2026-11-28T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/1a812eb5de36eab4"
-  },
-  {
-   "id": "19hz:4449976-clubperreoblackf",
-   "source": "19hz",
-   "title": "Club Perreo: Black Friday Special - Ale Acosta B2B Hazon, Lupreme, Trippie Hippie",
-   "artists": [],
-   "venue": "777 Northeast 79th Street",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $10-15",
-   "genres": [
-    "latin club",
-    "reggeaton"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/clubperreo-4"
-  },
-  {
-   "id": "19hz:4449976-quavo",
-   "source": "19hz",
-   "title": "Quavo",
-   "artists": [],
-   "venue": "Daer Nightclub",
-   "venue_slug": "daer",
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Hollywood",
-   "ages": "21+",
-   "price": "$37",
-   "genres": [
-    "hip-hop"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/quavo-daer-nightclub-206020"
-  },
-  {
-   "id": "19hz:4449976-sanderkleinenber",
-   "source": "19hz",
-   "title": "Sander Kleinenberg",
-   "artists": [],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$24.25",
-   "genres": [
-    "house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aabf7a1a39fdf0001005e00"
-  },
-  {
-   "id": "19hz:4449976-blackweekendpass",
-   "source": "19hz",
-   "title": "Black Weekend Pass Ft. Pagano | Tom Stephan",
-   "artists": [],
-   "venue": "Eagle",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "Wilton Manors",
-   "ages": "21+",
-   "price": "$441+",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/x9vxgm-black-weekend-pass-ft-pagano-tom-stephan-27th-nov-eagle-wilton-manors-wilton-manors-tickets"
-  },
-  {
-   "id": "19hz:4449976-lightleakrello",
-   "source": "19hz",
-   "title": "Lightleak, Rello",
-   "artists": [],
-   "venue": "Edge",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "Free w/RSVP b4 midnight / $18",
-   "genres": [
-    "deep house",
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Frqnc",
-   "description": "",
-   "url": "https://dice.fm/event/r32dwv-lightleak-rello-edge-27th-nov-edge-miami-miami-tickets"
-  },
-  {
-   "id": "dice:6aea70fe16528500017b9334",
-   "source": "19hz+dice",
-   "title": "Generous B Presents",
-   "artists": [],
-   "venue": "Jolene Sound Room Miami",
-   "venue_slug": "jolene",
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
-   "ages": "21+",
-   "price": "$20.01",
-   "genres": [
-    "disco",
-    "funk",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aea70fe16528500017b9334",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea70fe16528500017b9334"
-   ]
-  },
-  {
-   "id": "dice:6aaae809e78bd300017554b1",
-   "source": "19hz+dice",
-   "title": "SPACE 92",
-   "artists": [],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
-   "ages": "18+",
-   "price": "$19.84",
-   "genres": [
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/8e7g5w-space-92-27th-nov-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/8e7g5w-space-92-27th-nov-kemistry-fort-lauderdale-tickets"
-   ]
-  },
-  {
-   "id": "19hz:4449976-lemurianmanumat",
-   "source": "19hz",
-   "title": "Lemurian, Manumat",
-   "artists": [],
-   "venue": "Lion's Den at Fooqs",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 11pm",
-   "genres": [
-    "funky house",
-    "tech house",
-    "tribal house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.therumor.com/p/lemurian"
-  },
-  {
-   "id": "19hz:4449976-somewhereundergr",
-   "source": "19hz",
-   "title": "Somewhere Underground @ Nowhere",
-   "artists": [],
-   "venue": "Nowhere Ftl",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Fort Lauderdale",
-   "ages": "21+",
-   "price": "free w/rsvp b4 11pm / $12-23",
-   "genres": [
-    "edm",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Nowhere Ftl",
-   "description": "",
-   "url": "https://posh.vip/e/somewhere-underground-nowhere-2"
-  },
-  {
-   "id": "19hz:4449976-mojirivastarrpea",
-   "source": "19hz",
-   "title": "Moji, Riva Starr, Peace Control, Hakuna, Matt E Love",
-   "artists": [],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T03:00:00+00:00",
-   "end": "2026-11-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "Free w/RSVP b4 midnight / $15",
-   "genres": [
-    "deep house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/moji-riva-starr-peace-control-special-guest-sable"
-  },
-  {
-   "id": "dice:6ab17e0bf1fdd8000191620e",
-   "source": "19hz+dice",
-   "title": "Teletech",
-   "artists": [],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-11-27",
-   "start": "2026-11-28T04:00:00+00:00",
-   "end": "2026-11-28T19:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "$20+",
-   "genres": [
-    "hard techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ab17e0bf1fdd8000191620e",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6ab17e0bf1fdd8000191620e"
-   ]
-  },
-  {
-   "id": "19hz:4449979-omaks",
-   "source": "19hz",
-   "title": "Omaks",
-   "artists": [],
-   "venue": "Domicile",
-   "venue_slug": "domicile",
-   "date": "2026-11-27",
-   "start": "2026-11-28T04:00:00+00:00",
-   "end": "2026-11-28T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$19.55-21.85",
-   "genres": [
-    "hard bounce",
-    "hard dance",
-    "hard techno",
-    "hardcore"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2574009"
-  },
-  {
-   "id": "dice:6abe821acf1f4100010d2096",
-   "source": "19hz+dice",
-   "title": "INSULATE: George Smeddles",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-11-27",
-   "start": "2026-11-28T04:00:00+00:00",
-   "end": "2026-11-28T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "$15",
-   "genres": [
-    "deep house",
-    "jackin house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/q235ky-insulate-27th-nov-floyd-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/q235ky-insulate-27th-nov-floyd-miami-miami-tickets"
-   ]
-  },
-  {
-   "id": "dice:6abbe1d7214d4c0001006f40",
-   "source": "19hz+dice",
-   "title": "RUMBLE IN THE JUNGLE: Nikki Nair + Nanoos",
-   "artists": [],
-   "venue": "The Ground Miami",
-   "venue_slug": "the-ground",
-   "date": "2026-11-27",
-   "start": "2026-11-28T04:00:00+00:00",
-   "end": "2026-11-28T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "$10+",
-   "genres": [
-    "electro",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/wwnv3v-rumble-in-the-jungle-nikki-nair-nanoos-27th-nov-the-ground-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/wwnv3v-rumble-in-the-jungle-nikki-nair-nanoos-27th-nov-the-ground-miami-miami-tickets",
-    "https://link.dice.fm/rumblegroundnov"
-   ]
-  },
-  {
-   "id": "19hz:4449982-ajchristou",
-   "source": "19hz",
-   "title": "AJ Christou",
-   "artists": [],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-11-27",
-   "start": "2026-11-28T04:30:00+00:00",
-   "end": "2026-11-28T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "hardrock:205541",
-   "source": "edmtrain+venue",
-   "title": "Marco Ninni",
-   "artists": [
-    "Marco Ninni"
-   ],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-11-28",
-   "start": "2026-11-28T17:00:00+00:00",
-   "end": "2026-11-28T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/205541",
-   "generic_title": false,
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/marco-ninni-555945"
-   ]
-  },
-  {
    "id": "19hz:4450039-savethediscoturk",
    "source": "19hz",
    "title": "Save The Disco Turkey: Bertot, NicoB, Ivan b2b AG, NG:NE, More TBA",
@@ -705,15 +109,15 @@
    "url": "https://ra.co/events/2579299"
   },
   {
-   "id": "shotgun:mejias-mr-fulltime-diego-silvestre",
-   "source": "19hz+edmtrain+shotgun",
+   "id": "19hz:4450068-mejiasmrfulltime",
+   "source": "19hz+edmtrain",
    "title": "Mejias, Mr. Fulltime, Diego Silvestre",
    "artists": [
     "Mejias",
     "Mr. Fulltime",
     "Diego Silvestre"
    ],
-   "venue": "AIRE Miami",
+   "venue": "Aire",
    "venue_slug": null,
    "date": "2026-11-28",
    "start": "2026-11-29T02:00:00+00:00",
@@ -721,7 +125,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$22.70",
+   "price": "Free w/RSVP b4 midnight ladies / $23",
    "genres": [
     "funky house",
     "tech house"
@@ -731,7 +135,6 @@
    "description": "",
    "url": "https://shotgun.live/en/events/mejias-mr-fulltime-diego-silvestre",
    "alt_urls": [
-    "https://shotgun.live/en/events/mejias-mr-fulltime-diego-silvestre",
     "https://edmtrain.com/miami-fl/mejias-mr-fulltime-551444"
    ]
   },
@@ -758,8 +161,8 @@
    "url": "https://dice.fm/event/yoqbkv-black-party-underworld-ft-tom-stephan-28th-nov-eagle-wilton-manors-wilton-manors-tickets"
   },
   {
-   "id": "shotgun:violetas-x-pdf",
-   "source": "19hz+shotgun",
+   "id": "19hz:4450068-paradisiovioleta",
+   "source": "19hz",
    "title": "Paradisio: Violetas X Perreo Del Futuro",
    "artists": [],
    "venue": "Las Rosas",
@@ -770,7 +173,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$14.99",
+   "price": "free w/rsvp b4 10pm / $10-15+",
    "genres": [
     "eurodance",
     "freestyle",
@@ -781,43 +184,29 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/violetas-x-pdf",
-   "alt_urls": [
-    "https://shotgun.live/en/events/violetas-x-pdf"
-   ]
+   "url": "https://shotgun.live/en/events/violetas-x-pdf"
   },
   {
-   "id": "shotgun:madradiomiami112826",
-   "source": "19hz+shotgun",
-   "title": "Music On The Rocks: Sampol / Ale Sab",
+   "id": "19hz:4450068-musicontherockss",
+   "source": "19hz",
+   "title": "Music On The Rocks: Sampol / Leo Del Toro",
    "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-11-28",
    "start": "2026-11-29T02:00:00+00:00",
    "end": "2026-11-29T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "$21.80",
+   "price": "free w/rsvp b4 midnight ladies / $22",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami112826",
-   "tickets": "AFTER 10 PM / EARLY BIRD $20, FREE LADIES RSVP BEFORE 12 AM Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-11-05T19:39:41.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami112826"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami112826"
   },
   {
    "id": "19hz:4450068-cinema2010rave",
@@ -860,29 +249,6 @@
    "url": "https://ra.co/events/2538117"
   },
   {
-   "id": "shotgun:classic-rock-night",
-   "source": "shotgun",
-   "title": "Classic Rock Night",
-   "artists": [],
-   "venue": "Tribe Tea Kava Lounge",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": "2026-11-29T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.35",
-   "genres": [
-    "rock",
-    "indie rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/classic-rock-night"
-  },
-  {
    "id": "19hz:4450068-simonvuarambon",
    "source": "19hz+edmtrain",
    "title": "Simon Vuarambon",
@@ -910,25 +276,55 @@
    ]
   },
   {
-   "id": "hardrock:206021",
-   "source": "venue",
-   "title": "Trey Songz",
+   "id": "19hz:4450072-nightinberlin",
+   "source": "19hz+edmtrain",
+   "title": "Night In Berlin",
    "artists": [],
-   "venue": "DAER Nightclub",
+   "venue": "777 Northeast 79th Street",
+   "venue_slug": null,
+   "date": "2026-11-28",
+   "start": "2026-11-29T03:00:00+00:00",
+   "end": "2026-11-29T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp / $10-15+",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/berlin1",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/night-in-berlin-555065"
+   ]
+  },
+  {
+   "id": "edmtrain:555945",
+   "source": "edmtrain",
+   "title": "Marco Ninni",
+   "artists": [
+    "Marco Ninni"
+   ],
+   "venue": "DAER Dayclub",
    "venue_slug": "daer",
    "date": "2026-11-28",
    "start": "2026-11-29T03:00:00+00:00",
    "end": "2026-11-29T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "time_estimated": true,
+   "address": "1 Lucky St, Davie, FL 33314, USA",
    "ages": "",
    "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/206021",
-   "generic_title": false
+   "url": "https://www.tixr.com/pr/edmtrain/205541",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/marco-ninni-555945"
+   ]
   },
   {
    "id": "19hz:4450072-rawmainjessynimn",
@@ -979,30 +375,6 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6af1005080664100015bf551"
-  },
-  {
-   "id": "shotgun:saturday-edge-nov-28",
-   "source": "shotgun",
-   "title": "Saturday Night At Edge",
-   "artists": [],
-   "venue": "EDGE MIAMI",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": "2026-11-29T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [
-    "progressive house",
-    "afro",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/saturday-edge-nov-28"
   },
   {
    "id": "19hz:4450072-erenmarieposadme",
@@ -1072,7 +444,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $13",
+   "price": "From $20",
    "genres": [
     "bass music",
     "dubstep"
@@ -1111,34 +483,6 @@
    "url": "https://posh.vip/e/miami-friendsgiving"
   },
   {
-   "id": "shotgun:berlin1",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Night In Berlin",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-11-28",
-   "start": "2026-11-29T03:00:00+00:00",
-   "end": "2026-11-29T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$10.00",
-   "genres": [
-    "house",
-    "industrial techno",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/berlin1",
-   "alt_urls": [
-    "https://shotgun.live/en/events/berlin1",
-    "https://edmtrain.com/miami-fl/night-in-berlin-555065"
-   ]
-  },
-  {
    "id": "19hz:4450072-wonkywilla",
    "source": "19hz+edmtrain",
    "title": "Wonkywilla",
@@ -1167,30 +511,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/wonkywilla-rsun-512230"
    ]
-  },
-  {
-   "id": "shotgun:soulfire-sessions-unconditional-thanksgiving",
-   "source": "shotgun",
-   "title": "Soulfire Sessions : Unconditional Thanksgiving",
-   "artists": [],
-   "venue": "Paraiso Estereo",
-   "venue_slug": null,
-   "date": "2026-11-28",
-   "start": "2026-11-29T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$30.00",
-   "genres": [
-    "afro house",
-    "progressive house",
-    "indie dance"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/soulfire-sessions-unconditional-thanksgiving"
   },
   {
    "id": "19hz:4450072-tchamiferno",
@@ -1222,7 +542,7 @@
   },
   {
    "id": "tablelist:03aeb9a56506c2ac",
-   "source": "19hz+edmtrain+tablelist+venue",
+   "source": "19hz+edmtrain+tablelist",
    "title": "Oscar G + Anastazja",
    "artists": [
     "Oscar G",
@@ -1236,7 +556,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "free w/rsvp",
    "genres": [
     "breaks",
     "club music",
@@ -1247,7 +567,6 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/03aeb9a56506c2ac",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/oscar-g-anastazja-28-nov",
     "https://ra.co/events/2563135",
     "https://edmtrain.com/miami-fl/oscar-g-anastazja-544932"
    ]
@@ -1274,6 +593,7 @@
    "price": "From $30",
    "genres": [
     "house",
+    "reggaeton",
     "tech house"
    ],
    "genres_inferred": false,
@@ -1282,28 +602,29 @@
    "url": "https://dice.fm/event/py3ylk",
    "cancelled": false,
    "alt_urls": [
+    "https://link.dice.fm/celestialnov28",
     "https://dice.fm/event/py3ylk",
     "https://edmtrain.com/miami-fl/miguelle-and-tons-arapu-532615"
    ]
   },
   {
-   "id": "dice:6a8f45d3417eef0001651264",
-   "source": "19hz+dice+edmtrain",
+   "id": "19hz:4450075-bagraiders",
+   "source": "19hz+edmtrain",
    "title": "Bag Raiders",
    "artists": [
     "Bag Raiders",
     "Katie Ox",
     "Jovigibs"
    ],
-   "venue": "Floyd Miami",
+   "venue": "Floyd",
    "venue_slug": "floyd",
    "date": "2026-11-28",
    "start": "2026-11-29T04:00:00+00:00",
    "end": "2026-11-29T10:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10+",
    "genres": [
     "pop edm",
     "synthpop"
@@ -1312,105 +633,41 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/53kwqd-bag-raiders-28th-nov-floyd-miami-miami-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/53kwqd-bag-raiders-28th-nov-floyd-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/bag-raiders-katie-ox-532664"
    ]
   },
   {
-   "id": "shotgun:vicereality",
-   "source": "shotgun",
-   "title": "Vicereality",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-11-28",
-   "start": "2026-11-29T04:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$29.51",
-   "genres": [
-    "tech house",
-    "rock",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/vicereality"
-  },
-  {
-   "id": "shotgun:deja-vu-ryoka",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Déjà Vu X Ryoka",
+   "id": "19hz:4450075-dejavuxryokachao",
+   "source": "19hz+edmtrain",
+   "title": "Deja Vu X Ryoka: Chaos, Gal4ga, Mango b2b Spice Crime, Miels Amillion, Mastrapa",
    "artists": [
-    "CHAOS!",
-    "Mastrapa",
-    "spice crime",
-    "Gal4ga",
-    "mango."
+    "Arythma",
+    "Tongue Tied",
+    "Palomino Blond"
    ],
-   "venue": "The Boombox Miami",
+   "venue": "The Boombox",
    "venue_slug": "boombox",
    "date": "2026-11-28",
    "start": "2026-11-29T04:00:00+00:00",
    "end": "2026-11-29T10:00:00+00:00",
    "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "address": "",
    "ages": "21+",
-   "price": "Free",
+   "price": "free w/rsvp",
    "genres": [
     "acid",
-    "acid house",
     "breaks",
     "electro",
     "house",
     "miami bass"
    ],
    "genres_inferred": false,
-   "organizer": "DÉJÁ-VU",
-   "description": "Something’s stirring in the deep end… DÉJÀ VU & RYOKA join forces to take over the outside of The Boombox on Saturday, November 28th. Left-field rhythms from some of Miami’s finest, powered by Ryoka’s newly built sound system. LINE UP: ↳ CHAOS! ↳ GAL4GA ↳ MANGO B2B SPICE CRIME ↳ MILES AMILLION ↳ MASTRAPA",
-   "url": "https://shotgun.live/en/events/deja-vu-ryoka",
-   "tickets": "FREE RSVP (21+) Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-11T17:01:30.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/deja-vu-ryoka",
-    "https://edmtrain.com/miami-fl/arythma-tongue-tied-541986"
-   ]
-  },
-  {
-   "id": "dice:6abbe310b2412f00017024b3",
-   "source": "19hz+dice",
-   "title": "Ritmo Celestial",
-   "artists": [],
-   "venue": "The Ground Miami",
-   "venue_slug": "the-ground",
-   "date": "2026-11-28",
-   "start": "2026-11-29T04:00:00+00:00",
-   "end": "2026-11-29T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": " (sold out)",
-   "genres": [
-    "reggaeton"
-   ],
-   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6abbe310b2412f00017024b3",
-   "cancelled": false,
+   "url": "https://shotgun.live/en/events/deja-vu-ryoka",
    "alt_urls": [
-    "https://link.dice.fm/celestialnov28"
+    "https://edmtrain.com/miami-fl/arythma-tongue-tied-541986"
    ]
   },
   {
@@ -5128,7 +4385,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "From $15",
    "genres": [
     "deep house",
     "house"

@@ -8,42 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4449972-tompetersisraels@mad-radio.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:1
-DTSTART:20261128T020000Z
-DTEND:20261128T080000Z
-SUMMARY:Tom Peters / Israel Sunshine
-LOCATION:Mad Radio
-DESCRIPTION:Tags: deep house\, progressive house\, tech house\nAges: 25+\nh
- ttps://shotgun.live/en/events/madradiomiami112726
-URL:https://shotgun.live/en/events/madradiomiami112726
-STATUS:CONFIRMED
-CATEGORIES:deep house,progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:madradiomiami112826@shotgun.live
-DTSTAMP:20261120T101823Z
-LAST-MODIFIED:20261120T101823Z
-SEQUENCE:2
+UID:19hz-4450068-musicontherockss@mad-radio.miami-calendars
+DTSTAMP:20261129T101754Z
+LAST-MODIFIED:20261129T101754Z
+SEQUENCE:0
 DTSTART:20261129T020000Z
 DTEND:20261129T080000Z
-SUMMARY:Music On The Rocks: Sampol / Ale Sab
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
- ut. Whether you´re a party pro or just vibing\, this is the spot. Tune in
-  our slick radio show serving up the latest tracks. Save the date and cath
-  the urban-chic experience at Mad Radio Miami. See you on the dance floor!
-  Come early\, stay late\, and let the night unfold FREE ENTRY BEFORE 10 PM
-  / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"
- \nTags: house\nTickets: AFTER 10 PM / EARLY BIRD $20\, FREE LADIES RSVP BE
- FORE 12 AM Free\nAges: 25+\nhttps://shotgun.live/en/events/madradiomiami11
- 2826
+SUMMARY:Music On The Rocks: Sampol / Leo Del Toro
+LOCATION:Mad Radio
+DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
+ miami112826
 URL:https://shotgun.live/en/events/madradiomiami112826
 STATUS:CONFIRMED
 CATEGORIES:house
-GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami120226@shotgun.live
