@@ -8,36 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-515b312cd7dea586@zeyzey.miami-calendars
-DTSTAMP:20261129T041759Z
-LAST-MODIFIED:20261129T041759Z
-SEQUENCE:2
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
-SUMMARY:Josh Fawaz (Sunset Show)
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: hip-hop\, house\, uk garage\nAges: 18+\nhttps://buy.table
- list.com/e/515b312cd7dea586\nhttps://ra.co/events/2563133
-URL:https://buy.tablelist.com/e/515b312cd7dea586
-STATUS:CONFIRMED
-CATEGORIES:hip-hop,house,uk garage
-END:VEVENT
-BEGIN:VEVENT
-UID:tablelist-03aeb9a56506c2ac@zeyzey.miami-calendars
-DTSTAMP:20261129T161751Z
-LAST-MODIFIED:20261129T161751Z
-SEQUENCE:2
-DTSTART:20261129T030000Z
-DTEND:20261129T070000Z
-SUMMARY:Oscar G + Anastazja
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: breaks\, club music\, world club\nhttps://buy.tablelist.c
- om/e/03aeb9a56506c2ac\nhttps://ra.co/events/2563135
-URL:https://buy.tablelist.com/e/03aeb9a56506c2ac
-STATUS:CONFIRMED
-CATEGORIES:breaks,club music,world club
-END:VEVENT
-BEGIN:VEVENT
 UID:zeyzey-justin-nozuka-01-dec@zeyzey.miami-calendars
 DTSTAMP:20260921T200140Z
 LAST-MODIFIED:20260921T200140Z

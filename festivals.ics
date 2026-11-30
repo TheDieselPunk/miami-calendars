@@ -8,20 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:humans-alike-sundays-nov-29@shotgun.live
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:2
-DTSTART:20261130T010000Z
-DTEND:20261130T090000Z
-SUMMARY:Humans Alike Sundays
+UID:lucky-mondays-yojo-b-2-b-special-guest@shotgun.live
+DTSTAMP:20261130T101801Z
+LAST-MODIFIED:20261130T101801Z
+SEQUENCE:0
+DTSTART:20261201T010000Z
+DTEND:20261201T060000Z
+SUMMARY:Lucky Mondays: Yojo B2b Special Guest
 LOCATION:Miami
-DESCRIPTION:Tags: house\, tech house\nhttps://shotgun.live/en/events/humans
- -alike-sundays-nov-29\nhttps://edmtrain.com/miami-fl/humans-alike-sundays-
- 551445
-URL:https://shotgun.live/en/events/humans-alike-sundays-nov-29
+DESCRIPTION:Tags: house\, r&b\, miami bass\nhttps://shotgun.live/en/events/
+ lucky-mondays-yojo-b-2-b-special-guest
+URL:https://shotgun.live/en/events/lucky-mondays-yojo-b-2-b-special-guest
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:house,r&b,miami bass
 END:VEVENT
 BEGIN:VEVENT
 UID:scent-lab@shotgun.live
@@ -106,6 +105,22 @@ URL:https://dice.fm/event/783no6?pid=d6342b83
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:edmtrain-556759@festivals.miami-calendars
+DTSTAMP:20261130T101801Z
+LAST-MODIFIED:20261130T101801Z
+SEQUENCE:0
+DTSTART:20261203T200000Z
+DTEND:20261204T070000Z
+SUMMARY:204 | 002 | Art Basel: Special Guest\, maybe not\, Cado\, Hace
+LOCATION:Puroast Coffee\, 632 S Miami Ave\, Miami\, FL 33130\, USA
+DESCRIPTION:Lineup: Special Guest\, maybe not\, Cado\, Hace\nTimes are an e
+ stimate from Festivals & one-offs's usual hours - the listing has no start
+  time yet. Check the link.\nhttps://dice.fm/event/kxpa5q?pid=d6342b83\nhtt
+ ps://edmtrain.com/miami-fl/204-002-art-basel-special-guest-556759
+URL:https://dice.fm/event/kxpa5q?pid=d6342b83
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-551432@festivals.miami-calendars
 DTSTAMP:20261110T041823Z
 LAST-MODIFIED:20261110T041823Z
@@ -138,9 +153,9 @@ CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261128T041803Z
-LAST-MODIFIED:20261128T041803Z
-SEQUENCE:5
+DTSTAMP:20261130T101801Z
+LAST-MODIFIED:20261130T101801Z
+SEQUENCE:6
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -154,8 +169,8 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
  ickets: General Admission $30.84\, BLACK FRIDAY TICKETS LIMITED $24.67 (so
- ld out)\nhttps://shotgun.live/en/events/vice-city-world-art-basel-show-202
- 6
+ ld out)\, CYBER MONDAY TICKETS LIMITED $24.67\nhttps://shotgun.live/en/eve
+ nts/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop

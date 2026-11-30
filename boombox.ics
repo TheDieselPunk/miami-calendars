@@ -8,26 +8,10 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450075-dejavuxryokachao@boombox.miami-calendars
-DTSTAMP:20261129T161751Z
-LAST-MODIFIED:20261129T161751Z
-SEQUENCE:1
-DTSTART:20261129T040000Z
-DTEND:20261129T100000Z
-SUMMARY:Deja Vu X Ryoka: Chaos\, Gal4ga\, Mango b2b Spice Crime\, Miels Ami
- llion\, Mastrapa
-LOCATION:The Boombox
-DESCRIPTION:Tags: acid\, breaks\, electro\, house\, miami bass\nAges: 21+\n
- https://shotgun.live/en/events/deja-vu-ryoka
-URL:https://shotgun.live/en/events/deja-vu-ryoka
-STATUS:CONFIRMED
-CATEGORIES:acid,breaks,electro,house,miami bass
-END:VEVENT
-BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261128T041803Z
-LAST-MODIFIED:20261128T041803Z
-SEQUENCE:5
+DTSTAMP:20261130T101801Z
+LAST-MODIFIED:20261130T101801Z
+SEQUENCE:6
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -41,8 +25,8 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
  ickets: General Admission $30.84\, BLACK FRIDAY TICKETS LIMITED $24.67 (so
- ld out)\nhttps://shotgun.live/en/events/vice-city-world-art-basel-show-202
- 6
+ ld out)\, CYBER MONDAY TICKETS LIMITED $24.67\nhttps://shotgun.live/en/eve
+ nts/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop
@@ -88,9 +72,9 @@ GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:techno-enchanted-forest@shotgun.live
-DTSTAMP:20261130T041752Z
-LAST-MODIFIED:20261130T041752Z
-SEQUENCE:0
+DTSTAMP:20261130T101801Z
+LAST-MODIFIED:20261130T101801Z
+SEQUENCE:1
 DTSTART:20261213T040000Z
 DTEND:20261213T090000Z
 SUMMARY:Techno Enchanted Forest
@@ -99,8 +83,8 @@ LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
 DESCRIPTION:TECHNO ENCHANTED FOREST!! ❄️❄️❄️❄️❄️❄️
  ❄️❄️❄️❄️ MIAMIS BIGGEST WINTER FEST!! DJS ALL NIGHT!! + VE
  NDORS + ATTRACTIONS + SANTA PHOTO OP!! 🍦🍦🍦🍦🍦🍦🍦🍦
- 🍦🍦 18+ ONLY ID MANDATORY!!\nTickets: RSVP Free\, T1 $10\nhttps://sho
- tgun.live/en/events/techno-enchanted-forest
+ 🍦🍦 18+ ONLY ID MANDATORY!!\nTickets: RSVP Free (sold out)\, T1 $10\n
+ https://shotgun.live/en/events/techno-enchanted-forest
 URL:https://shotgun.live/en/events/techno-enchanted-forest
 STATUS:CONFIRMED
 GEO:25.7287781;-80.3169309
