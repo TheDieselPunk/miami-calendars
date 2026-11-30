@@ -278,4 +278,38 @@ URL:https://dice.fm/event/eo98bw-tynan-5th-feb-kemistry-fort-lauderdale-tic
 STATUS:CONFIRMED
 CATEGORIES:dubstep
 END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b078b4e78ca1a0001cb2a38@kemistry.miami-calendars
+DTSTAMP:20261130T221800Z
+LAST-MODIFIED:20261130T221800Z
+SEQUENCE:0
+DTSTART:20270313T030000Z
+DTEND:20270313T080000Z
+SUMMARY:SIDE QUEST
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Lineup: SIDEQUEST\nTags (guess): bass\, dubstep\nhttps://dice.f
+ m/event/6b078b4e78ca1a0001cb2a38\nhttps://edmtrain.com/fort-lauderdale-fl/
+ sidequest-556841
+URL:https://dice.fm/event/6b078b4e78ca1a0001cb2a38
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b078c303eb0c300010fc571@kemistry.miami-calendars
+DTSTAMP:20261130T221800Z
+LAST-MODIFIED:20261130T221800Z
+SEQUENCE:0
+DTSTART:20270314T030000Z
+DTEND:20270314T070000Z
+SUMMARY:SIDE QUEST
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Lineup: SIDEQUEST\nTags (guess): bass\, dubstep\nhttps://dice.f
+ m/event/6b078c303eb0c300010fc571\nhttps://edmtrain.com/fort-lauderdale-fl/
+ sidequest-556842
+URL:https://dice.fm/event/6b078c303eb0c300010fc571
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
 END:VCALENDAR

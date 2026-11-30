@@ -455,7 +455,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $27",
+   "price": "From $25",
    "genres": [
     "tech house",
     "techno"
@@ -1002,7 +1002,7 @@
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
    "ages": "",
-   "price": "",
+   "price": "$21.80",
    "genres": [
     "deep house",
     "house"
@@ -1011,7 +1011,7 @@
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami120226",
-   "tickets": "RSVP Free (sold out)",
+   "tickets": "RSVP Free (sold out), AFTER 9 PM $20",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -2263,7 +2263,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $17",
+   "price": "From $15",
    "genres": [
     "minimal",
     "tech house"
@@ -3238,7 +3238,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$15.00",
+   "price": "$20.00",
    "genres": [
     "electro house",
     "progressive house",
@@ -4757,30 +4757,6 @@
    "created": "2026-11-26T03:44:25.000Z"
   },
   {
-   "id": "shotgun:ghost-sound-showcase-miami-art-week",
-   "source": "shotgun",
-   "title": "Ghost Sound Showcase: Miami Art Week",
-   "artists": [],
-   "venue": "Miami, United States 🇺🇸",
-   "venue_slug": null,
-   "date": "2026-12-05",
-   "start": "2026-12-06T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "latin",
-    "indie",
-    "experimental"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/ghost-sound-showcase-miami-art-week"
-  },
-  {
    "id": "shotgun:raw-cuts-records-h-foundation",
    "source": "19hz+edmtrain+shotgun",
    "title": "Raw Cuts Records: H-Foundation",
@@ -5132,6 +5108,30 @@
     "https://shotgun.live/en/events/lunasol-pres-kimonos-2",
     "https://edmtrain.com/miami-fl/lunasol-pres-the-kimonos-553329"
    ]
+  },
+  {
+   "id": "shotgun:ghost-sound-showcase-miami-art-week",
+   "source": "shotgun",
+   "title": "Ghost Sound Showcase: Miami Art Week",
+   "artists": [],
+   "venue": "Miami, United States 🇺🇸",
+   "venue_slug": null,
+   "date": "2026-12-05",
+   "start": "2026-12-06T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "latin",
+    "indie",
+    "experimental"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/ghost-sound-showcase-miami-art-week"
   },
   {
    "id": "19hz:4450744-channeltres",
@@ -5785,7 +5785,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$42.80",
+   "price": "$21.40",
    "genres": [
     "house"
    ],
@@ -5796,6 +5796,27 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/21hr-art-basel-closing-party-sarah-tonin-and-keep-on-dancing-sarah-tonin-555979"
    ]
+  },
+  {
+   "id": "hardrock:216783",
+   "source": "venue",
+   "title": "Sunkiss Sunday: Fitness Class",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2026-12-06",
+   "start": "2026-12-06T16:30:00+00:00",
+   "end": "2026-12-06T23:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/216783",
+   "generic_title": false
   },
   {
    "id": "19hz:4450800-marcocarola",
@@ -5828,7 +5849,7 @@
   {
    "id": "hardrock:207849",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Sunkiss Sunday: Art Basel",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -5844,7 +5865,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207849",
-   "generic_title": true
+   "generic_title": false,
+   "also": [
+    "festivals"
+   ]
   },
   {
    "id": "shotgun:disco-domingo-vol-7",
@@ -8212,6 +8236,36 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/skihouse-s1ms-549547"
    ]
+  },
+  {
+   "id": "shotgun:erode-and-sinister-feeling-at-the-boombox-12-18",
+   "source": "shotgun",
+   "title": "Erode And Sinister Feeling At The Boombox 12/18",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-18",
+   "start": "2026-12-18T23:00:00+00:00",
+   "end": "2026-12-19T03:30:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "hardcore"
+   ],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Equinox booking Presents Erode Sinister Feeling Fallen God Exit Life No Truth Detriment $15 online / $20 day of 6 pm all ages",
+   "url": "https://shotgun.live/en/events/erode-and-sinister-feeling-at-the-boombox-12-18",
+   "tickets": "General Admission $15, Day of $20",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-11-30T16:42:58.000Z"
   },
   {
    "id": "zeyzey:i-love-r-b-party-18-dec",
@@ -14268,6 +14322,35 @@
    ]
   },
   {
+   "id": "dice:6b078b4e78ca1a0001cb2a38",
+   "source": "dice+edmtrain",
+   "title": "SIDE QUEST",
+   "artists": [
+    "SIDEQUEST"
+   ],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-03-12",
+   "start": "2027-03-13T03:00:00+00:00",
+   "end": "2027-03-13T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $562",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b078b4e78ca1a0001cb2a38",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/sidequest-556841"
+   ]
+  },
+  {
    "id": "shotgun:scattered-remnants-fl-debut",
    "source": "shotgun",
    "title": "Scattered Remnants Exclusive Fl Debut",
@@ -14289,6 +14372,35 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/scattered-remnants-fl-debut"
+  },
+  {
+   "id": "dice:6b078c303eb0c300010fc571",
+   "source": "dice+edmtrain",
+   "title": "SIDE QUEST",
+   "artists": [
+    "SIDEQUEST"
+   ],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-03-13",
+   "start": "2027-03-14T03:00:00+00:00",
+   "end": "2027-03-14T07:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $562",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b078c303eb0c300010fc571",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/sidequest-556842"
+   ]
   },
   {
    "id": "zeyzey:alex-sampson-14-mar",
