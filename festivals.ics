@@ -593,6 +593,21 @@ URL:https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:on-party-x-luna-sol-art-basel@shotgun.live
+DTSTAMP:20261130T161755Z
+LAST-MODIFIED:20261130T161755Z
+SEQUENCE:0
+DTSTART:20261207T100000Z
+DTEND:20261207T150000Z
+SUMMARY:Onparty X Luna Sol Art Basel
+LOCATION:Lunasol
+DESCRIPTION:Tags: afro house\, house\, deep house\nhttps://shotgun.live/en/
+ events/on-party-x-luna-sol-art-basel
+URL:https://shotgun.live/en/events/on-party-x-luna-sol-art-basel
+STATUS:CONFIRMED
+CATEGORIES:afro house,house,deep house
+END:VEVENT
+BEGIN:VEVENT
 UID:19hz-4451887-mrpauerfriends@festivals.miami-calendars
 DTSTAMP:20261017T161817Z
 LAST-MODIFIED:20261017T161817Z

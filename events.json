@@ -71,11 +71,9 @@
   },
   {
    "id": "19hz:4450144-sundancewmassane",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sundance w/ Massane",
-   "artists": [
-    "Massane"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-11-29",
@@ -91,10 +89,7 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://www.eventbrite.com/e/sundance-with-massane-tickets-2004801936560",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/massane-552949"
-   ]
+   "url": "https://www.eventbrite.com/e/sundance-with-massane-tickets-2004801936560"
   },
   {
    "id": "19hz:4450156-nutritious",
@@ -122,13 +117,9 @@
   },
   {
    "id": "19hz:4450159-sundayslazarocas",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sundays: Lazaro Casanova, Nicole Fiallo, Spyridon",
-   "artists": [
-    "Lazaro Casanova",
-    "Nicole Fiallo",
-    "Spyridon"
-   ],
+   "artists": [],
    "venue": "1-800-Lucky",
    "venue_slug": null,
    "date": "2026-11-29",
@@ -144,14 +135,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://ra.co/events/2570539",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-548238"
-   ]
+   "url": "https://ra.co/events/2570539"
   },
   {
    "id": "19hz:4450159-humansalikesunda",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Humans Alike Sundays",
    "artists": [],
    "venue": "111 Northeast 20th Street",
@@ -170,18 +158,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/humans-alike-sundays-nov-29",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/humans-alike-sundays-551445"
-   ]
+   "url": "https://shotgun.live/en/events/humans-alike-sundays-nov-29"
   },
   {
    "id": "19hz:4450159-yissel",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Yissel",
-   "artists": [
-    "Yissel"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-11-29",
@@ -198,27 +181,20 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://speakeasygo.com/event/EVE-29ZST3",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/yissel-533948"
-   ]
+   "url": "https://speakeasygo.com/event/EVE-29ZST3"
   },
   {
-   "id": "19hz:4450171-aledetuglieammoa",
-   "source": "19hz+edmtrain",
+   "id": "dice:6abe8450c57ae3000126d8c3",
+   "source": "19hz+dice",
    "title": "Ale De Tuglie + Ammo Avenue",
-   "artists": [
-    "Ale De Tuglie",
-    "Ammo Avenue",
-    "Alessandro de Tuglie"
-   ],
+   "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-11-29",
    "start": "2026-11-30T04:00:00+00:00",
    "end": "2026-11-30T10:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
    "price": "$10+",
    "genres": [
@@ -228,31 +204,9 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/3o82ql-ale-de-tuglie-ammo-avenue-29th-nov-floyd-miami-miami-tickets",
+   "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/ale-de-tuglie-ammo-avenue-549829"
-   ]
-  },
-  {
-   "id": "edmtrain:539773",
-   "source": "edmtrain",
-   "title": "Urge Miami",
-   "artists": [],
-   "venue": "Miami (Multiple Venues)",
-   "venue_slug": null,
-   "date": "2026-11-29",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/1987540335647?aff=ebdimtedmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/urge-miami-539773"
+    "https://dice.fm/event/3o82ql-ale-de-tuglie-ammo-avenue-29th-nov-floyd-miami-miami-tickets"
    ]
   },
   {
@@ -6432,6 +6386,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/psycho-bunny-art-week-closing-party-lucy-guo-553653"
    ]
+  },
+  {
+   "id": "shotgun:on-party-x-luna-sol-art-basel",
+   "source": "shotgun",
+   "title": "Onparty X Luna Sol Art Basel",
+   "artists": [],
+   "venue": "Lunasol",
+   "venue_slug": "festivals",
+   "date": "2026-12-07",
+   "start": "2026-12-07T10:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "afro house",
+    "house",
+    "deep house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/on-party-x-luna-sol-art-basel"
   },
   {
    "id": "19hz:4450927-damagedgoods",
@@ -13865,6 +13843,27 @@
    "description": "",
    "url": "https://tixr.com/e/214376",
    "generic_title": true
+  },
+  {
+   "id": "zeyzey:embrz-20-feb",
+   "source": "venue",
+   "title": "EMBRZ",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-02-20",
+   "start": "2027-02-21T01:00:00+00:00",
+   "end": "2027-02-21T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/embrz-20-feb",
+   "cancelled": false
   },
   {
    "id": "hardrock:214386",

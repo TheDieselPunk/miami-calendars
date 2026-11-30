@@ -798,6 +798,19 @@ URL:https://calendar.zeyzeymiami.com/shows/carlos-willengton-19-feb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-embrz-20-feb@zeyzey.miami-calendars
+DTSTAMP:20261130T161755Z
+LAST-MODIFIED:20261130T161755Z
+SEQUENCE:0
+DTSTART:20270221T010000Z
+DTEND:20270221T060000Z
+SUMMARY:EMBRZ
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/embrz-20-feb
+URL:https://calendar.zeyzeymiami.com/shows/embrz-20-feb
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-early-show-mamas-gun-26-feb@zeyzey.miami-calendars
 DTSTAMP:20261006T161825Z
 LAST-MODIFIED:20261006T161825Z
