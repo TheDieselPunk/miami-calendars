@@ -8215,6 +8215,34 @@
    "cancelled": false
   },
   {
+   "id": "shotgun:techno-enchanted-forest",
+   "source": "shotgun",
+   "title": "Techno Enchanted Forest",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-12",
+   "start": "2026-12-13T04:00:00+00:00",
+   "end": "2026-12-13T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "TECHNO ENCHANTED FOREST!! ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️ MIAMIS BIGGEST WINTER FEST!! DJS ALL NIGHT!! + VENDORS + ATTRACTIONS + SANTA PHOTO OP!! 🍦🍦🍦🍦🍦🍦🍦🍦🍦🍦 18+ ONLY ID MANDATORY!!",
+   "url": "https://shotgun.live/en/events/techno-enchanted-forest",
+   "tickets": "RSVP Free, T1 $10",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-11-30T03:06:12.000Z"
+  },
+  {
    "id": "19hz:4451422-sonnyfodera",
    "source": "19hz+edmtrain",
    "title": "Sonny Fodera",
@@ -12891,29 +12919,6 @@
    "cancelled": false
   },
   {
-   "id": "zeyzey:beta-free-entry-22-jan",
-   "source": "venue",
-   "title": "BETA (Free Entry)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-01-22",
-   "start": "2027-01-23T02:00:00+00:00",
-   "end": "2027-01-23T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan",
-   "cancelled": false
-  },
-  {
    "id": "hardrock:212397",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -13531,6 +13536,30 @@
     "https://app.opendate.io/e/dj-minx-dj-holographic-free-entry-january-30-2027-753835?default_theme=true",
     "https://edmtrain.com/miami-fl/dj-minx-dj-holographic-553298"
    ]
+  },
+  {
+   "id": "shotgun:the-midnight-masquerade",
+   "source": "shotgun",
+   "title": "The Midnight Masquerade",
+   "artists": [],
+   "venue": "Biscayne Park",
+   "venue_slug": "festivals",
+   "date": "2027-01-30",
+   "start": "2027-01-31T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$21.38",
+   "genres": [
+    "metal",
+    "dark wave",
+    "post-punk"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/the-midnight-masquerade"
   },
   {
    "id": "hardrock:212401",

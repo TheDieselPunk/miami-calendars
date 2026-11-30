@@ -765,6 +765,21 @@ URL:https://www.groovecruise.com/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-midnight-masquerade@shotgun.live
+DTSTAMP:20261130T041752Z
+LAST-MODIFIED:20261130T041752Z
+SEQUENCE:0
+DTSTART:20270131T020000Z
+DTEND:20270131T070000Z
+SUMMARY:The Midnight Masquerade
+LOCATION:Biscayne Park
+DESCRIPTION:Tags: metal\, dark wave\, post-punk\nhttps://shotgun.live/en/ev
+ ents/the-midnight-masquerade
+URL:https://shotgun.live/en/events/the-midnight-masquerade
+STATUS:CONFIRMED
+CATEGORIES:metal,dark wave,post-punk
+END:VEVENT
+BEGIN:VEVENT
 UID:cafe-grooves@shotgun.live
 DTSTAMP:20261125T041803Z
 LAST-MODIFIED:20261125T041803Z
