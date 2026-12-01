@@ -1,30 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4450176-jolenebaselpass2",
-   "source": "19hz",
-   "title": "Jolene Basel Pass 26",
-   "artists": [],
-   "venue": "Jolene Downtown",
-   "venue_slug": "jolene",
-   "date": "2026-11-30",
-   "start": "2026-11-30T05:00:00+00:00",
-   "end": "2026-11-30T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$70",
-   "genres": [
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ab44d3879b6750001a8fb66"
-  },
-  {
    "id": "19hz:4450204-rawafterhoursclo",
    "source": "19hz",
    "title": "Raw Afterhours & Closing Party + Isis Muretech, Ana Paula",
@@ -49,106 +25,33 @@
    "url": "https://www.eventbrite.com/e/raw-afterhours-closing-party-urge-miami-2026-festival-tickets-2004390159925"
   },
   {
-   "id": "19hz:4450264-sethtroxler",
-   "source": "19hz+edmtrain",
-   "title": "Seth Troxler",
-   "artists": [
-    "Seth Troxler",
-    "Danyelino",
-    "Sister System"
-   ],
-   "venue": "Jolene Downtown",
+   "id": "dice:6ab44b4b28d5d90001e98039",
+   "source": "19hz+dice",
+   "title": "Basel: Seth Troxler",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-11-30",
    "start": "2026-12-01T03:00:00+00:00",
    "end": "2026-12-01T11:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "$17.2",
+   "price": "$70",
    "genres": [
     "deep house",
-    "tech house"
+    "house",
+    "tech house",
+    "techno"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/mxyw2l-basel-seth-troxler-30th-nov-jolene-sound-room-miami-miami-tickets",
+   "url": "https://dice.fm/event/6ab44d3879b6750001a8fb66",
+   "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/seth-troxler-danyelino-551483"
-   ]
-  },
-  {
-   "id": "edmtrain:556953",
-   "source": "edmtrain",
-   "title": "yōjō",
-   "artists": [
-    "yōjō"
-   ],
-   "venue": "1-800-Lucky",
-   "venue_slug": null,
-   "date": "2026-11-30",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "143 NW 23rd St, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/lucky-mondays-yojo-b-2-b-special-guest?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/yojo-556953"
-   ]
-  },
-  {
-   "id": "edmtrain:533949",
-   "source": "edmtrain",
-   "title": "Emkay",
-   "artists": [
-    "Emkay"
-   ],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-11-30",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-269ESQ?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/emkay-533949"
-   ]
-  },
-  {
-   "id": "edmtrain:551014",
-   "source": "edmtrain",
-   "title": "Urge Miami",
-   "artists": [],
-   "venue": "Revenge Miami",
-   "venue_slug": null,
-   "date": "2026-11-30",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1532 Washington Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/2004390159925?aff=ebdimtedmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/urge-miami-551014"
+    "https://dice.fm/event/6ab44d3879b6750001a8fb66",
+    "https://dice.fm/event/mxyw2l-basel-seth-troxler-30th-nov-jolene-sound-room-miami-miami-tickets"
    ]
   },
   {
@@ -1481,7 +1384,7 @@
    "organizer": "Vice City World",
    "description": "18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE FEATURING BOOHAVINN, Baby Bartier, Percaso, Holottacheese, Siruntre, Dxrop, Whotfis2k & more! Thursday, December 3, Vice City World brings Miami’s underground rap scene together for one night during Art Basel week. Get your tickets now and use code 777 to save $5!",
    "url": "https://shotgun.live/en/events/vice-city-world-art-basel-show-2026",
-   "tickets": "General Admission $30.84, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
+   "tickets": "Tier 1 Tickets $30.84, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1851,7 +1754,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "$15.00",
    "genres": [
     "house",
     "tech house"
@@ -4613,6 +4516,29 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/me-n-u-552242"
    ]
+  },
+  {
+   "id": "shotgun:p-la-cangri-resident-dj-debut-at-empire-social-brickell",
+   "source": "shotgun",
+   "title": "P La Cangri: Resident Dj Debut At Empire Social Brickell",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-05",
+   "start": "2026-12-06T02:30:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "afro house",
+    "latin house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/p-la-cangri-resident-dj-debut-at-empire-social-brickell"
   },
   {
    "id": "shotgun:rap-vs-rock-night",
@@ -8520,7 +8446,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "Free",
    "genres": [
     "latin"
    ],
@@ -8530,6 +8456,7 @@
    "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3",
    "alt_urls": [
     "https://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec",
+    "https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec",
     "https://calendar.zeyzeymiami.com/shows/salsa-z-19-dec",
     "https://calendar.zeyzeymiami.com/shows/una-noche-en-nuyorico-19-dec"
    ]
@@ -13479,6 +13406,27 @@
    "url": "https://shotgun.live/en/events/cafe-grooves"
   },
   {
+   "id": "zeyzey:earlybirds-club-06-feb",
+   "source": "venue",
+   "title": "Earlybirds Club",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-02-06",
+   "start": "2027-02-06T23:00:00+00:00",
+   "end": "2027-02-07T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/earlybirds-club-06-feb",
+   "cancelled": false
+  },
+  {
    "id": "hardrock:214382",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -13964,7 +13912,9 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [],
+   "genres": [
+    "dance/electronic"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",

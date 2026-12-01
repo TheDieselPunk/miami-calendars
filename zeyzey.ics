@@ -270,15 +270,16 @@ CATEGORIES:r&b/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-c5fa97a9191d38d3@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261201T161756Z
+LAST-MODIFIED:20261201T161756Z
+SEQUENCE:1
 DTSTART:20261220T000000Z
 DTEND:20261220T060000Z
 SUMMARY:Daymé Arocena - La Última Rumba
 LOCATION:ZeyZey Miami
 DESCRIPTION:Tags: latin\nhttps://buy.tablelist.com/e/c5fa97a9191d38d3\nhttp
  s://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec\nh
+ ttps://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec\nh
  ttps://calendar.zeyzeymiami.com/shows/salsa-z-19-dec\nhttps://calendar.zey
  zeymiami.com/shows/una-noche-en-nuyorico-19-dec
 URL:https://buy.tablelist.com/e/c5fa97a9191d38d3
@@ -611,6 +612,19 @@ STATUS:CONFIRMED
 CATEGORIES:reggae
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-earlybirds-club-06-feb@zeyzey.miami-calendars
+DTSTAMP:20261201T161756Z
+LAST-MODIFIED:20261201T161756Z
+SEQUENCE:0
+DTSTART:20270206T230000Z
+DTEND:20270207T060000Z
+SUMMARY:Earlybirds Club
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/earlybirds-club-06-feb
+URL:https://calendar.zeyzeymiami.com/shows/earlybirds-club-06-feb
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-icee-red-06-feb@zeyzey.miami-calendars
 DTSTAMP:20261116T161811Z
 LAST-MODIFIED:20261116T161811Z
@@ -699,17 +713,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-embrz-20-feb@zeyzey.miami-calendars
-DTSTAMP:20261201T101807Z
-LAST-MODIFIED:20261201T101807Z
-SEQUENCE:1
+DTSTAMP:20261201T161756Z
+LAST-MODIFIED:20261201T161756Z
+SEQUENCE:2
 DTSTART:20270221T010000Z
 DTEND:20270221T060000Z
 SUMMARY:EMBRZ
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: EMBRZ\nhttps://calendar.zeyzeymiami.com/shows/embrz-20-
- feb\nhttps://edmtrain.com/miami-fl/embrz-557125
+DESCRIPTION:Lineup: EMBRZ\nTags: dance/electronic\nhttps://calendar.zeyzeym
+ iami.com/shows/embrz-20-feb\nhttps://edmtrain.com/miami-fl/embrz-557125
 URL:https://calendar.zeyzeymiami.com/shows/embrz-20-feb
 STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-early-show-mamas-gun-26-feb@zeyzey.miami-calendars

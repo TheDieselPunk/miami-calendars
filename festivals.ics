@@ -138,9 +138,9 @@ CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261201T101807Z
-LAST-MODIFIED:20261201T101807Z
-SEQUENCE:7
+DTSTAMP:20261201T161756Z
+LAST-MODIFIED:20261201T161756Z
+SEQUENCE:8
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -153,9 +153,9 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  k. Get your tickets now and use code 777 to save $5!\nLineup: BabyBartier
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
- ickets: General Admission $30.84\, BLACK FRIDAY TICKETS LIMITED $24.67 (so
- ld out)\, CYBER MONDAY TICKETS LIMITED $24.67 (sold out)\nhttps://shotgun.
- live/en/events/vice-city-world-art-basel-show-2026
+ ickets: Tier 1 Tickets $30.84\, BLACK FRIDAY TICKETS LIMITED $24.67 (sold 
+ out)\, CYBER MONDAY TICKETS LIMITED $24.67 (sold out)\nhttps://shotgun.liv
+ e/en/events/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop
@@ -503,6 +503,22 @@ URL:https://dice.fm/event/v3lvwd-iii-points-basel-michael-bibis-one-life-5t
  h-dec-hialeah-park-casino-hialeah-tickets
 STATUS:CONFIRMED
 CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:p-la-cangri-resident-dj-debut-at-empire-social-brickell@shotgun.live
+DTSTAMP:20261201T161756Z
+LAST-MODIFIED:20261201T161756Z
+SEQUENCE:0
+DTSTART:20261206T023000Z
+DTEND:20261206T073000Z
+SUMMARY:P La Cangri: Resident Dj Debut At Empire Social Brickell
+LOCATION:Miami
+DESCRIPTION:Tags: afro house\, latin house\nhttps://shotgun.live/en/events/
+ p-la-cangri-resident-dj-debut-at-empire-social-brickell
+URL:https://shotgun.live/en/events/p-la-cangri-resident-dj-debut-at-empire-
+ social-brickell
+STATUS:CONFIRMED
+CATEGORIES:afro house,latin house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aa82e05fcb1030001a9cd65@festivals.miami-calendars
