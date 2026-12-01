@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:lucky-mondays-yojo-b-2-b-special-guest@shotgun.live
-DTSTAMP:20261130T101801Z
-LAST-MODIFIED:20261130T101801Z
-SEQUENCE:0
-DTSTART:20261201T010000Z
-DTEND:20261201T060000Z
-SUMMARY:Lucky Mondays: Yojo B2b Special Guest
-LOCATION:Miami
-DESCRIPTION:Tags: house\, r&b\, miami bass\nhttps://shotgun.live/en/events/
- lucky-mondays-yojo-b-2-b-special-guest
-URL:https://shotgun.live/en/events/lucky-mondays-yojo-b-2-b-special-guest
-STATUS:CONFIRMED
-CATEGORIES:house,r&b,miami bass
-END:VEVENT
-BEGIN:VEVENT
 UID:scent-lab@shotgun.live
 DTSTAMP:20261125T221754Z
 LAST-MODIFIED:20261125T221754Z
@@ -68,18 +53,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:art-basel-shotgun-takeover-fooq-s-miami@shotgun.live
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:1
+DTSTAMP:20261201T101807Z
+LAST-MODIFIED:20261201T101807Z
+SEQUENCE:2
 DTSTART:20261203T020000Z
 DTEND:20261203T080000Z
 SUMMARY:Art Basel Shotgun Takeover @ Fooq's Miami
 LOCATION:Fooq's
 DESCRIPTION:Lineup: Sainte Vie\, Mashrik\, Jivan Calderone\, Philou\, Dubfi
- re\, Maher Daniel\nTags: deep house\, electronica\, house\, tech house\, t
- echno\nAges: 21+\nhttps://shotgun.live/en/events/art-basel-shotgun-takeove
- r-fooq-s-miami\nhttps://edmtrain.com/miami-fl/shotgun-takeover-sainte-vie-
- 550550
+ re\, Maher Daniel\, Arapu\nTags: deep house\, electronica\, house\, tech h
+ ouse\, techno\nAges: 21+\nhttps://shotgun.live/en/events/art-basel-shotgun
+ -takeover-fooq-s-miami\nhttps://edmtrain.com/miami-fl/art-basel-shotgun-ta
+ keover-sainte-vie-550550
 URL:https://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami
 STATUS:CONFIRMED
 CATEGORIES:deep house,electronica,house,tech house,techno
@@ -153,9 +138,9 @@ CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261130T101801Z
-LAST-MODIFIED:20261130T101801Z
-SEQUENCE:6
+DTSTAMP:20261201T101807Z
+LAST-MODIFIED:20261201T101807Z
+SEQUENCE:7
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -169,8 +154,8 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
  ickets: General Admission $30.84\, BLACK FRIDAY TICKETS LIMITED $24.67 (so
- ld out)\, CYBER MONDAY TICKETS LIMITED $24.67\nhttps://shotgun.live/en/eve
- nts/vice-city-world-art-basel-show-2026
+ ld out)\, CYBER MONDAY TICKETS LIMITED $24.67 (sold out)\nhttps://shotgun.
+ live/en/events/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop
@@ -606,18 +591,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:on-party-x-luna-sol-art-basel@shotgun.live
-DTSTAMP:20261130T161755Z
-LAST-MODIFIED:20261130T161755Z
-SEQUENCE:0
+DTSTAMP:20261201T101807Z
+LAST-MODIFIED:20261201T101807Z
+SEQUENCE:1
 DTSTART:20261207T100000Z
 DTEND:20261207T150000Z
 SUMMARY:Onparty X Luna Sol Art Basel
 LOCATION:Lunasol
-DESCRIPTION:Tags: afro house\, house\, deep house\nhttps://shotgun.live/en/
- events/on-party-x-luna-sol-art-basel
+DESCRIPTION:Tags: afro house\, deep house\, house\nhttps://shotgun.live/en/
+ events/on-party-x-luna-sol-art-basel\nhttps://edmtrain.com/miami-fl/onpart
+ y-x-luna-sol-art-basel-557032
 URL:https://shotgun.live/en/events/on-party-x-luna-sol-art-basel
 STATUS:CONFIRMED
-CATEGORIES:afro house,house,deep house
+CATEGORIES:afro house,deep house,house
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-6810917ebc7dfe84@festivals.miami-calendars

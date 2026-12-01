@@ -699,14 +699,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-embrz-20-feb@zeyzey.miami-calendars
-DTSTAMP:20261130T161755Z
-LAST-MODIFIED:20261130T161755Z
-SEQUENCE:0
+DTSTAMP:20261201T101807Z
+LAST-MODIFIED:20261201T101807Z
+SEQUENCE:1
 DTSTART:20270221T010000Z
 DTEND:20270221T060000Z
 SUMMARY:EMBRZ
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/embrz-20-feb
+DESCRIPTION:Lineup: EMBRZ\nhttps://calendar.zeyzeymiami.com/shows/embrz-20-
+ feb\nhttps://edmtrain.com/miami-fl/embrz-557125
 URL:https://calendar.zeyzeymiami.com/shows/embrz-20-feb
 STATUS:CONFIRMED
 END:VEVENT

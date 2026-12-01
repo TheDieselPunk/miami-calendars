@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450128-sunkisssundays@daer.miami-calendars
-DTSTAMP:20261130T101801Z
-LAST-MODIFIED:20261130T101801Z
-SEQUENCE:0
-DTSTART:20261129T170000Z
-DTEND:20261130T000000Z
-SUMMARY:Sunkiss Sundays
-LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Ages: 21+\nhttps://www.tixr.com/groups/daerdayclubsouthflorida/
- events/sunday-november-29th-daer-dayclub-205543
-URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-novem
- ber-29th-daer-dayclub-205543
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:hardrock-213223@daer.miami-calendars
 DTSTAMP:20261110T041823Z
 LAST-MODIFIED:20261110T041823Z
