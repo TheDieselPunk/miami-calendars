@@ -540,22 +540,38 @@ STATUS:CONFIRMED
 CATEGORIES:deep house,funky house,tech house
 END:VEVENT
 BEGIN:VEVENT
+UID:art-basel-pop-up@shotgun.live
+DTSTAMP:20261201T221758Z
+LAST-MODIFIED:20261201T221758Z
+SEQUENCE:0
+DTSTART:20261206T030000Z
+DTEND:20261206T080000Z
+SUMMARY:Art Basel Pop Up
+LOCATION:Over Under
+DESCRIPTION:Tags: reggaeton\, jersey club\, trap\nhttps://shotgun.live/en/e
+ vents/art-basel-pop-up
+URL:https://shotgun.live/en/events/art-basel-pop-up
+STATUS:CONFIRMED
+CATEGORIES:reggaeton,jersey club,trap
+END:VEVENT
+BEGIN:VEVENT
 UID:sarah-tonin@shotgun.live
-DTSTAMP:20261125T041803Z
-LAST-MODIFIED:20261125T041803Z
-SEQUENCE:1
+DTSTAMP:20261201T221758Z
+LAST-MODIFIED:20261201T221758Z
+SEQUENCE:2
 DTSTART:20261206T120000Z
-DTEND:20261206T170000Z
+DTEND:20261207T100000Z
 SUMMARY:21hr Art Basel Closing Party: Sarah Tonin & Keep On Dancing
 LOCATION:Miami
 DESCRIPTION:Lineup: Sarah Tonin\, Ohm Hourani\, Mr. K\, K-Alexi\, Aman Umbe
  r\, Max Sprauer\, André Baum\, Usherenko\, Ageless\, Mink\, m.O.N.R.O.E.
- \, Rimaye\, EZ Dee\, Dylan Schwartz\nTags: house\nhttps://shotgun.live/en/
- events/sarah-tonin\nhttps://edmtrain.com/miami-fl/21hr-art-basel-closing-p
- arty-sarah-tonin-and-keep-on-dancing-sarah-tonin-555979
+ \, Rimaye\, EZ Dee\, Dylan Schwartz\nTags: house\, progressive house\, tec
+ h house\nhttps://shotgun.live/en/events/sarah-tonin\nhttps://edmtrain.com/
+ miami-fl/21hr-art-basel-closing-party-sarah-tonin-and-keep-on-dancing-sara
+ h-tonin-555979\nhttps://ra.co/events/2591882
 URL:https://shotgun.live/en/events/sarah-tonin
 STATUS:CONFIRMED
-CATEGORIES:house
+CATEGORIES:house,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-207849@festivals.miami-calendars
