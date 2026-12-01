@@ -274,7 +274,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $17",
+   "price": "$70",
    "genres": [
     "deep house",
     "house",
@@ -290,6 +290,31 @@
     "https://dice.fm/event/6ab44d3879b6750001a8fb66",
     "https://dice.fm/event/mxyw2l-basel-seth-troxler-30th-nov-jolene-sound-room-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/seth-troxler-danyelino-551483"
+   ]
+  },
+  {
+   "id": "edmtrain:556953",
+   "source": "edmtrain",
+   "title": "yōjō",
+   "artists": [
+    "yōjō"
+   ],
+   "venue": "1-800-Lucky",
+   "venue_slug": null,
+   "date": "2026-11-30",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "143 NW 23rd St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/lucky-mondays-yojo-b-2-b-special-guest?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/yojo-556953"
    ]
   },
   {
@@ -702,32 +727,9 @@
    ]
   },
   {
-   "id": "zeyzey:justin-nozuka-second-show-02-dec",
-   "source": "venue",
-   "title": "Justin Nozuka (Second Show)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-02",
-   "start": "2026-12-03T00:00:00+00:00",
-   "end": "2026-12-03T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "folk"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/justin-nozuka-second-show-02-dec",
-   "cancelled": false
-  },
-  {
-   "id": "edmtrain:545267",
-   "source": "edmtrain",
-   "title": "SG Lewis, LP Giobbi, Arielle Free",
+   "id": "tablelist:25a4903517c8a55c",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "SG Lewis Presents Forever Days, Miami",
    "artists": [
     "SG Lewis",
     "LP Giobbi",
@@ -738,42 +740,28 @@
    "date": "2026-12-02",
    "start": "2026-12-03T00:00:00+00:00",
    "end": "2026-12-03T06:00:00+00:00",
-   "time_estimated": true,
-   "address": "353 NE 61st St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sg-lewis-lp-giobbi-545267"
-   ]
-  },
-  {
-   "id": "19hz:4450444-sglewisforeverda",
-   "source": "19hz",
-   "title": "Sg Lewis - Forever Days",
-   "artists": [],
-   "venue": "Zeyzey",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-02",
-   "start": "2026-12-03T00:00:00+00:00",
-   "end": "2026-12-03T06:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
-   "price": "$29-41",
+   "price": "Free",
    "genres": [
     "electronica",
+    "folk",
     "house",
     "r&b"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec"
+   "url": "https://buy.tablelist.com/e/25a4903517c8a55c",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/justin-nozuka-second-show-02-dec",
+    "https://calendar.zeyzeymiami.com/shows/rio-kosta-dj-set-free-entry-02-dec",
+    "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
+    "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
+    "https://edmtrain.com/miami-fl/sg-lewis-lp-giobbi-545267",
+    "https://edmtrain.com/miami-fl/rio-kosta-556136"
+   ]
   },
   {
    "id": "19hz:4450447-diplo",
@@ -884,29 +872,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/unkommon-art-week-guy-gerber-533698"
    ]
-  },
-  {
-   "id": "zeyzey:sg-lewis-02-dec",
-   "source": "venue",
-   "title": "SG Lewis Presents Forever Days, Miami",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-02",
-   "start": "2026-12-03T01:00:00+00:00",
-   "end": "2026-12-03T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
-   "cancelled": false
   },
   {
    "id": "shotgun:c3trlroom-17",
@@ -1045,34 +1010,6 @@
    "url": "https://dice.fm/event/kxp88p-tehmplo-dixon-jimi-jules-2nd-dec-sable-miami-miami-tickets"
   },
   {
-   "id": "zeyzey:rio-kosta-dj-set-free-entry-02-dec",
-   "source": "edmtrain+venue",
-   "title": "Rio Kosta DJ Set (Free Entry)",
-   "artists": [
-    "Rio Kosta"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-02",
-   "start": "2026-12-03T02:00:00+00:00",
-   "end": "2026-12-03T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/rio-kosta-dj-set-free-entry-02-dec",
-   "cancelled": false,
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/rio-kosta-556136"
-   ]
-  },
-  {
    "id": "19hz:4450456-deron",
    "source": "19hz+edmtrain",
    "title": "Deron",
@@ -1142,7 +1079,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $70",
+   "price": "From $80",
    "genres": [
     "house",
     "tech house",
@@ -1218,7 +1155,17 @@
    "id": "dice:6a9b238f5dc5920001747583",
    "source": "19hz+dice+edmtrain",
    "title": "Beltools (Space Basel 2026)",
-   "artists": [],
+   "artists": [
+    "Bakke",
+    "Alves",
+    "Halfpint",
+    "Danny Daze",
+    "KinAhau",
+    "DJ Gigola",
+    "DJ Tennis",
+    "Ben Sterling",
+    "Seth Troxler"
+   ],
    "venue": "Club Space Miami",
    "venue_slug": "club-space",
    "date": "2026-12-02",
@@ -1238,7 +1185,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-space-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/beltools-space-basel-2026-534719"
+    "https://edmtrain.com/miami-fl/beltools-space-basel-2026-bakke-534719"
    ]
   },
   {
@@ -1518,6 +1465,35 @@
    ]
   },
   {
+   "id": "edmtrain:556937",
+   "source": "edmtrain",
+   "title": "Huo Feng: Special Guest, LP Giobbi, Deer Jade, Miluhska, Juliet Mendoza",
+   "artists": [
+    "Special Guest",
+    "LP Giobbi",
+    "Deer Jade",
+    "Miluhska",
+    "Juliet Mendoza"
+   ],
+   "venue": "Toe Jam Backlot",
+   "venue_slug": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "150 NW 21st St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://listed.events/huofengmiamiartweek",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/huo-feng-special-guest-556937"
+   ]
+  },
+  {
    "id": "edmtrain:551477",
    "source": "edmtrain",
    "title": "III Points Basel Pass: Michael Bibi, Four Tet, Ben Sterling, KinAhau, Silvie Loto, Natalia Roth, Kaytranada, Yung Lean, Arca, Shygirl, B0YG1RL, LATIN MAFIA",
@@ -1783,9 +1759,9 @@
    "url": "https://shotgun.live/en/events/anemoia-grim-trigger-album-release-show"
   },
   {
-   "id": "zeyzey:through-the-wall-afters-with-rochelle-jordan-live-special-guests-03-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "Beatport Live: Rochelle Jordan (LIVE), salute, Todd Edwards, Hercules & Love Affair (DJ), CHRYSALIS",
+   "id": "tablelist:8d7994efb8c94350",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "Beatport Live: Rochelle Jordan (Live) + more",
    "artists": [
     "Rochelle Jordan",
     "Todd Edwards",
@@ -1796,7 +1772,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-03",
    "start": "2026-12-04T01:00:00+00:00",
-   "end": "2026-12-04T06:00:00+00:00",
+   "end": "2026-12-04T08:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -1808,33 +1784,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/through-the-wall-afters-with-rochelle-jordan-live-special-guests-03-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/8d7994efb8c94350",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/carla-s-home-a-listening-experience-by-carla-03-dec",
+    "https://calendar.zeyzeymiami.com/shows/through-the-wall-afters-with-rochelle-jordan-live-special-guests-03-dec",
     "https://ra.co/events/2570591",
     "https://edmtrain.com/miami-fl/beatport-live-rochelle-jordan-551109"
    ]
-  },
-  {
-   "id": "zeyzey:carla-s-home-a-listening-experience-by-carla-03-dec",
-   "source": "venue",
-   "title": "CARLA'S HOME - a listening experience by Carla",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-03",
-   "start": "2026-12-04T01:00:00+00:00",
-   "end": "2026-12-04T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/carla-s-home-a-listening-experience-by-carla-03-dec",
-   "cancelled": false
   },
   {
    "id": "shotgun:groove-society-inner-circle-art-week",
@@ -2263,7 +2219,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $15",
+   "price": "From $17",
    "genres": [
     "minimal",
     "tech house"
@@ -2552,6 +2508,31 @@
    "url": "https://app.hive.co/contests/contest/37359/spotlight/",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/hugel-540040"
+   ]
+  },
+  {
+   "id": "edmtrain:556971",
+   "source": "edmtrain",
+   "title": "Mason Collective",
+   "artists": [
+    "Mason Collective"
+   ],
+   "venue": "Beatrice Pizza Club",
+   "venue_slug": null,
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1905 Collins Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/art-basel-mason-collective-thebeatrice?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mason-collective-556971"
    ]
   },
   {
@@ -2885,38 +2866,6 @@
    ]
   },
   {
-   "id": "zeyzey:pnk-basel-04-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "PNK Basel",
-   "artists": [
-    "SLAMM",
-    "Mishell",
-    "Aka Vinnie"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-04",
-   "start": "2026-12-04T20:00:00+00:00",
-   "end": "2026-12-05T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$23+",
-   "genres": [
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/pnk-basel-04-dec",
-   "cancelled": false,
-   "alt_urls": [
-    "https://posh.vip/e/pnk-records-presentspnk-art-week",
-    "https://edmtrain.com/miami-fl/pnk-records-pnk-basel-slamm-548216"
-   ]
-  },
-  {
    "id": "19hz:4450624-denniscruzb2bfra",
    "source": "19hz+edmtrain",
    "title": "Dennis Cruz b2b Franky Rizardo",
@@ -2975,6 +2924,38 @@
    "url": "https://dice.fm/partner/tickets/event/2wqeoa-unkommon-events-framework-present-anotr-4th-dec-watson-island-park-miami-beach-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/unkommon-events-and-framework-present-anotr-527848"
+   ]
+  },
+  {
+   "id": "tablelist:e795bf1beaa02098",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "PNK Basel",
+   "artists": [
+    "SLAMM",
+    "Mishell",
+    "Aka Vinnie"
+   ],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-04",
+   "start": "2026-12-04T21:00:00+00:00",
+   "end": "2026-12-05T04:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$23+",
+   "genres": [
+    "minimal",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://buy.tablelist.com/e/e795bf1beaa02098",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/pnk-basel-04-dec",
+    "https://posh.vip/e/pnk-records-presentspnk-art-week",
+    "https://edmtrain.com/miami-fl/pnk-records-pnk-basel-slamm-548216"
    ]
   },
   {
@@ -3568,7 +3549,16 @@
    "source": "19hz+dice+edmtrain",
    "title": "Music On (Space Basel)",
    "artists": [
-    "Marco Carola"
+    "Marco Carola",
+    "Alessandro de Tuglie",
+    "East End Dubs",
+    "Frank Storm",
+    "Franky Rizardo",
+    "Ilario Alicante",
+    "Loco Dice",
+    "Mai Iachetti",
+    "Mason Collective",
+    "Paco Osuna"
    ],
    "venue": "Club Space Miami",
    "venue_slug": "club-space",
@@ -3589,7 +3579,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/6aa19424a8735500017d3f72",
-    "https://edmtrain.com/miami-fl/marco-carola-535868"
+    "https://edmtrain.com/miami-fl/marco-carola-alessandro-de-tuglie-535868"
    ]
   },
   {
@@ -3655,9 +3645,9 @@
    ]
   },
   {
-   "id": "zeyzey:a-trak-friends-04-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "A-Trak & Friends with Melé, BNYX, Natasha Diggs & more",
+   "id": "tablelist:24f4733e4441d7b0",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "A-Trak & Friends",
    "artists": [
     "A-Trak",
     "Melé",
@@ -3680,9 +3670,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/24f4733e4441d7b0",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec",
     "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec",
     "https://edmtrain.com/miami-fl/a-trak-mele-547644"
    ]
@@ -4096,32 +4086,6 @@
    ]
   },
   {
-   "id": "edmtrain:556622",
-   "source": "edmtrain",
-   "title": "Intriga x Boho House - Art Basel day party Vol. 6: Santelises, Goa '98",
-   "artists": [
-    "Santelises",
-    "Goa '98"
-   ],
-   "venue": "BOHO Wynwood",
-   "venue_slug": "festivals",
-   "date": "2026-12-05",
-   "start": "2026-12-05T20:00:00+00:00",
-   "end": "2026-12-06T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "85 NW 25th St, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/intriga-x-boho-house-art-basel-day-party-vol-6?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/intriga-x-boho-house-art-basel-day-party-vol-6-santelises-556622"
-   ]
-  },
-  {
    "id": "19hz:4450716-peggygou",
    "source": "19hz+edmtrain",
    "title": "Peggy Gou",
@@ -4242,15 +4206,15 @@
    "url": "https://ra.co/events/2556404"
   },
   {
-   "id": "zeyzey:soulection-friends-05-dec",
-   "source": "venue",
+   "id": "tablelist:34fbe5853ee01552",
+   "source": "tablelist+venue",
    "title": "Soulection & Friends",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-05",
    "start": "2026-12-05T20:00:00+00:00",
-   "end": "2026-12-06T06:00:00+00:00",
+   "end": "2026-12-06T02:30:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -4261,8 +4225,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/soulection-friends-05-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/34fbe5853ee01552",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/soulection-friends-05-dec"
+   ]
   },
   {
    "id": "19hz:4450716-soulectionjoekay",
@@ -4309,6 +4275,36 @@
    "organizer": "Achromatic",
    "description": "",
    "url": "https://shotgun.live/en/events/sangomia1205"
+  },
+  {
+   "id": "shotgun:intriga-x-boho-house-art-basel-day-party-vol-6",
+   "source": "edmtrain+shotgun",
+   "title": "Intriga X Boho House: Art Basel Day Party Vol. 6",
+   "artists": [
+    "Santelises",
+    "Goa '98"
+   ],
+   "venue": "BOHO House Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-05",
+   "start": "2026-12-05T21:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$24.99",
+   "genres": [
+    "afro house",
+    "indie dance",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/intriga-x-boho-house-art-basel-day-party-vol-6",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/intriga-x-boho-house-art-basel-day-party-vol-6-santelises-556622"
+   ]
   },
   {
    "id": "19hz:4450720-anotr",
@@ -4632,7 +4628,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [
     "indie rock",
     "indie",
@@ -4642,6 +4638,39 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/drumspleasefab"
+  },
+  {
+   "id": "tablelist:f5fd47877964180d",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "Sam Gellaitry + Darius",
+   "artists": [
+    "Sam Gellaitry",
+    "Darius"
+   ],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-05",
+   "start": "2026-12-06T01:00:00+00:00",
+   "end": "2026-12-06T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$34.50-68.95",
+   "genres": [
+    "disco",
+    "future beats",
+    "house",
+    "r&b"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://buy.tablelist.com/e/f5fd47877964180d",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/sam-gellaitry-darius-05-dec",
+    "https://ra.co/events/2570637",
+    "https://edmtrain.com/miami-fl/sam-gellaitry-darius-547645"
+   ]
   },
   {
    "id": "19hz:4450740-pangeaartweekfal",
@@ -4814,39 +4843,6 @@
    "url": "https://dice.fm/event/vvp7p7-me-n-art-basel-5th-dec-upside-miami-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/me-n-u-552242"
-   ]
-  },
-  {
-   "id": "zeyzey:sam-gellaitry-darius-05-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "Sam Gellaitry + Darius",
-   "artists": [
-    "Sam Gellaitry",
-    "Darius"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-05",
-   "start": "2026-12-06T02:00:00+00:00",
-   "end": "2026-12-06T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$34.50-68.95",
-   "genres": [
-    "disco",
-    "future beats",
-    "house",
-    "r&b"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/sam-gellaitry-darius-05-dec",
-   "cancelled": false,
-   "alt_urls": [
-    "https://ra.co/events/2570637",
-    "https://edmtrain.com/miami-fl/sam-gellaitry-darius-547645"
    ]
   },
   {
@@ -5232,7 +5228,8 @@
     "Pachanga Boys",
     "Magdalena",
     "Max Stern",
-    "Siegel"
+    "Siegel",
+    "Miluhska"
    ],
    "venue": "Club Space Miami",
    "venue_slug": "club-space",
@@ -5326,7 +5323,7 @@
   {
    "id": "dice:6ae8e7649ac9250001b75f9d",
    "source": "dice",
-   "title": "NTS Miami: Boyg1rl, Debit, Mechatok, New York + More (Ground Basel 2026)",
+   "title": "NTS Miami: B0YG1RL, Debit, Mechatok, NEW YORK + More (Ground Basel 2026)",
    "artists": [],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
@@ -6023,15 +6020,15 @@
    ]
   },
   {
-   "id": "zeyzey:shintaro-sakamoto-06-dec",
-   "source": "venue",
-   "title": "Shintaro Sakamoto",
+   "id": "tablelist:cf8357fd01f95e08",
+   "source": "tablelist+venue",
+   "title": "Shintaro Sakamoto + Rogê",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-06",
    "start": "2026-12-07T00:00:00+00:00",
-   "end": "2026-12-07T06:00:00+00:00",
+   "end": "2026-12-07T04:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -6042,8 +6039,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/shintaro-sakamoto-06-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/cf8357fd01f95e08",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/shintaro-sakamoto-06-dec"
+   ]
   },
   {
    "id": "shotgun:playlist-rewindd-disney-nickelodeon-throwback-miami",
@@ -6200,7 +6199,26 @@
    "id": "19hz:4450843-30hourspacebasel",
    "source": "19hz+edmtrain",
    "title": "30+ Hour Space Basel Closing Party",
-   "artists": [],
+   "artists": [
+    "Thunderpony",
+    "Silvie Loto",
+    "Mason Collective",
+    "Rampa",
+    "Carlita",
+    "Jamie Jones",
+    "ANOTR",
+    "Marco Carola",
+    "Michael Bibi",
+    "Ilario Alicante",
+    "Ben Sterling",
+    "Dennis Cruz",
+    "Arapu",
+    "Traumer",
+    "Dyed Soundorom",
+    "Shonky",
+    "Maher Daniel",
+    "Ricardo Villalobos"
+   ],
    "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-06",
@@ -6219,7 +6237,7 @@
    "description": "",
    "url": "https://dice.fm/event/6ace5f28c629dc00013339ff",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/space-basel-closing-party-544679"
+    "https://edmtrain.com/miami-fl/space-basel-closing-party-thunderpony-544679"
    ]
   },
   {
@@ -6311,9 +6329,11 @@
   {
    "id": "edmtrain:533428",
    "source": "edmtrain",
-   "title": "GOLFOS (PAWSA & Dennis Cruz)",
+   "title": "Club Space Presents: GOLFOS (PAWSA & Dennis Cruz), Arapu, Ms. Mada",
    "artists": [
-    "GOLFOS (PAWSA & Dennis Cruz)"
+    "GOLFOS (PAWSA & Dennis Cruz)",
+    "Arapu",
+    "Ms. Mada"
    ],
    "venue": "73 West Flagler Street",
    "venue_slug": null,
@@ -6330,7 +6350,7 @@
    "description": "",
    "url": "https://dice.fm/event/avklnq?pid=d6342b83",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/golfos-pawsa-and-dennis-cruz-533428"
+    "https://edmtrain.com/miami-fl/club-space-presents-golfos-pawsa-and-dennis-cruz-533428"
    ]
   },
   {
@@ -6554,6 +6574,29 @@
    ]
   },
   {
+   "id": "tablelist:6810917ebc7dfe84",
+   "source": "tablelist",
+   "title": "Festival of Light",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-10",
+   "start": "2026-12-11T00:30:00+00:00",
+   "end": "2026-12-11T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://buy.tablelist.com/e/6810917ebc7dfe84",
+   "also": [
+    "festivals"
+   ]
+  },
+  {
    "id": "19hz:4451215-gianniblu",
    "source": "19hz+edmtrain",
    "title": "Gianni Blu",
@@ -6719,15 +6762,15 @@
    "url": "https://shotgun.live/en/events/minotaur-booking-presents-sudden-infant-death-syndrome-ky"
   },
   {
-   "id": "zeyzey:los-amigos-invisibles-11-dec",
-   "source": "venue",
+   "id": "tablelist:8dbb14571c3aa4d2",
+   "source": "tablelist+venue",
    "title": "Los Amigos Invisibles",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-11",
    "start": "2026-12-12T01:00:00+00:00",
-   "end": "2026-12-12T08:00:00+00:00",
+   "end": "2026-12-12T05:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -6738,8 +6781,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/los-amigos-invisibles-11-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/8dbb14571c3aa4d2",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/los-amigos-invisibles-11-dec"
+   ]
   },
   {
    "id": "19hz:4451316-collision001mont",
@@ -7536,9 +7581,9 @@
    ]
   },
   {
-   "id": "zeyzey:takuya-nakamura-12-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "Takuya Nakamura + wev",
+   "id": "tablelist:0f2541b42b18747e",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "Takuya Nakamura",
    "artists": [
     "wev"
    ],
@@ -7546,7 +7591,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-12",
    "start": "2026-12-13T03:00:00+00:00",
-   "end": "2026-12-13T06:00:00+00:00",
+   "end": "2026-12-13T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -7558,9 +7603,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/takuya-nakamura-12-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/0f2541b42b18747e",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/takuya-nakamura-12-dec",
     "https://ra.co/events/2532918",
     "https://edmtrain.com/miami-fl/wev-536457",
     "https://edmtrain.com/miami-fl/takuya-nakamura-543820"
@@ -7930,15 +7975,15 @@
    "url": "https://shotgun.live/en/events/riot-sessions-dec-13"
   },
   {
-   "id": "zeyzey:ax-and-the-hatchetmen-the-late-checkout-tour-2026-13-dec",
-   "source": "venue",
-   "title": "Ax and the Hatchetmen — The Late Checkout Tour 2026",
+   "id": "tablelist:e3a9307b00fbc5e3",
+   "source": "tablelist+venue",
+   "title": "Ax And The Hatchetmen - The Late Checkout Tour 2026",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-13",
    "start": "2026-12-14T00:00:00+00:00",
-   "end": "2026-12-14T06:00:00+00:00",
+   "end": "2026-12-14T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -7949,8 +7994,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/ax-and-the-hatchetmen-the-late-checkout-tour-2026-13-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/e3a9307b00fbc5e3",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/ax-and-the-hatchetmen-the-late-checkout-tour-2026-13-dec"
+   ]
   },
   {
    "id": "19hz:4451503-mistergray",
@@ -8055,8 +8102,8 @@
    ]
   },
   {
-   "id": "zeyzey:yung-bleu-17-dec",
-   "source": "venue",
+   "id": "tablelist:73add4b58328add6",
+   "source": "tablelist+venue",
    "title": "Yung Bleu",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -8074,8 +8121,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/yung-bleu-17-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/73add4b58328add6",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/yung-bleu-17-dec"
+   ]
   },
   {
    "id": "19hz:4451887-mrpauerfriends",
@@ -8268,15 +8317,15 @@
    "created": "2026-11-30T16:42:58.000Z"
   },
   {
-   "id": "zeyzey:i-love-r-b-party-18-dec",
-   "source": "venue",
-   "title": "I Love R&B party",
+   "id": "tablelist:a810e1b3cc696cb0",
+   "source": "tablelist+venue",
+   "title": "I Love R&B Party",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-18",
    "start": "2026-12-19T01:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
+   "end": "2026-12-19T05:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -8287,8 +8336,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/i-love-r-b-party-18-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/a810e1b3cc696cb0",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/i-love-r-b-party-18-dec"
+   ]
   },
   {
    "id": "shotgun:the-hall-club-monkey-safari",
@@ -8666,6 +8717,35 @@
    ]
   },
   {
+   "id": "edmtrain:556922",
+   "source": "edmtrain",
+   "title": "Downtown Miami Holiday Pop-Up: 2AR, Ariza, Ellen, Aaron Raz, Jianism",
+   "artists": [
+    "2AR",
+    "Ariza",
+    "Ellen",
+    "Aaron Raz",
+    "Jianism"
+   ],
+   "venue": "SOS Sippin' On Saigon Vietnamese Coffee & Tea",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "215 N Miami Ave, Miami, FL 33128, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/downtown-miami-holiday-popup?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/downtown-miami-holiday-pop-up-2ar-556922"
+   ]
+  },
+  {
    "id": "hardrock:207853",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -8687,9 +8767,9 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:salsa-z-19-dec",
-   "source": "venue",
-   "title": "Salsa Z",
+   "id": "tablelist:c5fa97a9191d38d3",
+   "source": "tablelist+venue",
+   "title": "Daymé Arocena - La Última Rumba",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
@@ -8706,8 +8786,12 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/salsa-z-19-dec",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec",
+    "https://calendar.zeyzeymiami.com/shows/salsa-z-19-dec",
+    "https://calendar.zeyzeymiami.com/shows/una-noche-en-nuyorico-19-dec"
+   ]
   },
   {
    "id": "dice:6a6261171e9f6e0001fe74da",
@@ -8784,29 +8868,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/dosem-543813"
    ]
-  },
-  {
-   "id": "zeyzey:dayme-arocena-la-ultima-rumba-19-dec",
-   "source": "venue",
-   "title": "Daymé Arocena - La Última Rumba",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-19",
-   "start": "2026-12-20T02:00:00+00:00",
-   "end": "2026-12-20T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "latin"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec",
-   "cancelled": false
   },
   {
    "id": "hardrock:207838",
@@ -8976,29 +9037,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/furry-rave-556653"
    ]
-  },
-  {
-   "id": "zeyzey:una-noche-en-nuyorico-19-dec",
-   "source": "venue",
-   "title": "Una Noche En Nuyorico",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-19",
-   "start": "2026-12-20T03:00:00+00:00",
-   "end": "2026-12-20T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "latin"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/una-noche-en-nuyorico-19-dec",
-   "cancelled": false
   },
   {
    "id": "dice:6aea20f485f24b0001ab78a6",
@@ -9183,8 +9221,8 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:lukas-frank-11-oct",
-   "source": "edmtrain+venue",
+   "id": "tablelist:f6601f8b0a7abeb1",
+   "source": "edmtrain+tablelist+venue",
    "title": "Lukas & Frank",
    "artists": [
     "Lukas & Frank"
@@ -9193,7 +9231,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-20",
    "start": "2026-12-20T22:00:00+00:00",
-   "end": "2026-12-21T06:00:00+00:00",
+   "end": "2026-12-21T02:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -9202,9 +9240,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/lukas-frank-11-oct",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/f6601f8b0a7abeb1",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/lukas-frank-11-oct",
     "https://edmtrain.com/miami-fl/lukas-and-frank-542965"
    ]
   },
@@ -9724,9 +9762,9 @@
    "url": "https://shotgun.live/en/events/krampus-revenge-2"
   },
   {
-   "id": "zeyzey:danny-kravit-free-entry-26-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "Danny Krivit + Roy Davis Jr. (Free Entry)",
+   "id": "tablelist:8e209a3f1c0ffbeb",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "Danny Kravit",
    "artists": [
     "Danny Krivit",
     "Roy Davis Jr."
@@ -9735,7 +9773,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-26",
    "start": "2026-12-27T02:00:00+00:00",
-   "end": "2026-12-27T06:00:00+00:00",
+   "end": "2026-12-27T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -9748,9 +9786,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/danny-kravit-free-entry-26-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/8e209a3f1c0ffbeb",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/danny-kravit-free-entry-26-dec",
     "https://app.opendate.io/e/danny-krivit-roy-davis-jr-free-entry-december-26-2026-722229?default_theme=true",
     "https://edmtrain.com/miami-fl/danny-krivit-roy-davis-jr-550631"
    ]
@@ -10245,8 +10283,8 @@
    ]
   },
   {
-   "id": "zeyzey:chromeo-dj-set-30-dec",
-   "source": "19hz+edmtrain+venue",
+   "id": "tablelist:d3bdf83622dcd089",
+   "source": "19hz+edmtrain+tablelist+venue",
    "title": "Chromeo (DJ Set)",
    "artists": [
     "Chromeo"
@@ -10255,7 +10293,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-30",
    "start": "2026-12-31T01:00:00+00:00",
-   "end": "2026-12-31T06:00:00+00:00",
+   "end": "2026-12-31T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -10268,9 +10306,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/d3bdf83622dcd089",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec",
     "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec",
     "https://edmtrain.com/miami-fl/chromeo-549475"
    ]
@@ -10425,37 +10463,9 @@
    ]
   },
   {
-   "id": "zeyzey:feder-31-dec",
-   "source": "edmtrain+venue",
-   "title": "Feder",
-   "artists": [
-    "Feder"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00:00+00:00",
-   "end": "2027-01-01T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/feder-31-dec",
-   "cancelled": false,
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/feder-556137"
-   ]
-  },
-  {
-   "id": "zeyzey:new-years-eve-with-dabuell-dj-set-31-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "New Years Eve with Dabeull (DJ Set)",
+   "id": "tablelist:056afff492e2700b",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "New Years Eve with Dabeull",
    "artists": [
     "Dabeull"
    ],
@@ -10463,7 +10473,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-31",
    "start": "2027-01-01T01:00:00+00:00",
-   "end": "2027-01-01T06:00:00+00:00",
+   "end": "2027-01-01T08:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "21+",
@@ -10475,11 +10485,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/056afff492e2700b",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/feder-31-dec",
     "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
-    "https://edmtrain.com/miami-fl/dabeull-549476"
+    "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
+    "https://edmtrain.com/miami-fl/dabeull-549476",
+    "https://edmtrain.com/miami-fl/feder-556137"
    ]
   },
   {
@@ -11092,7 +11104,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $53",
+   "price": "From $50",
    "genres": [
     "bass music",
     "dubstep"

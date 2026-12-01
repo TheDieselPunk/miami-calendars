@@ -377,25 +377,6 @@ STATUS:CONFIRMED
 CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-556622@festivals.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Intriga x Boho House - Art Basel day party Vol. 6: Santelises\, Goa
-  '98
-LOCATION:BOHO Wynwood\, 85 NW 25th St\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: Santelises\, Goa '98\nTimes are an estimate from Festiv
- als & one-offs's usual hours - the listing has no start time yet. Check th
- e link.\nhttps://shotgun.live/events/intriga-x-boho-house-art-basel-day-pa
- rty-vol-6?utm_source=edmtrain\nhttps://edmtrain.com/miami-fl/intriga-x-boh
- o-house-art-basel-day-party-vol-6-santelises-556622
-URL:https://shotgun.live/events/intriga-x-boho-house-art-basel-day-party-vo
- l-6?utm_source=edmtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-552131@festivals.miami-calendars
 DTSTAMP:20261112T041831Z
 LAST-MODIFIED:20261112T041831Z
@@ -463,6 +444,24 @@ DESCRIPTION:Tags: afro house\, afrobeats\, amapiano\nPresented by: Vibehaus
 URL:https://ra.co/events/2556404
 STATUS:CONFIRMED
 CATEGORIES:afro house,afrobeats,amapiano
+END:VEVENT
+BEGIN:VEVENT
+UID:intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live
+DTSTAMP:20261201T041801Z
+LAST-MODIFIED:20261201T041801Z
+SEQUENCE:0
+DTSTART:20261205T210000Z
+DTEND:20261206T020000Z
+SUMMARY:Intriga X Boho House: Art Basel Day Party Vol. 6
+LOCATION:BOHO House Miami
+DESCRIPTION:Lineup: Santelises\, Goa '98\nTags: afro house\, indie dance\, 
+ tech house\nhttps://shotgun.live/en/events/intriga-x-boho-house-art-basel-
+ day-party-vol-6\nhttps://edmtrain.com/miami-fl/intriga-x-boho-house-art-ba
+ sel-day-party-vol-6-santelises-556622
+URL:https://shotgun.live/en/events/intriga-x-boho-house-art-basel-day-party
+ -vol-6
+STATUS:CONFIRMED
+CATEGORIES:afro house,indie dance,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450720-adriatiqueb2bclo@festivals.miami-calendars
@@ -619,6 +618,19 @@ DESCRIPTION:Tags: afro house\, house\, deep house\nhttps://shotgun.live/en/
 URL:https://shotgun.live/en/events/on-party-x-luna-sol-art-basel
 STATUS:CONFIRMED
 CATEGORIES:afro house,house,deep house
+END:VEVENT
+BEGIN:VEVENT
+UID:tablelist-6810917ebc7dfe84@festivals.miami-calendars
+DTSTAMP:20261201T041801Z
+LAST-MODIFIED:20261201T041801Z
+SEQUENCE:0
+DTSTART:20261211T003000Z
+DTEND:20261211T060000Z
+SUMMARY:Festival of Light
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://buy.tablelist.com/e/6810917ebc7dfe84
+URL:https://buy.tablelist.com/e/6810917ebc7dfe84
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4451887-mrpauerfriends@festivals.miami-calendars
