@@ -1,60 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4450204-rawafterhoursclo",
-   "source": "19hz",
-   "title": "Raw Afterhours & Closing Party + Isis Muretech, Ana Paula",
-   "artists": [],
-   "venue": "Revenge Miami",
-   "venue_slug": null,
-   "date": "2026-11-30",
-   "start": "2026-11-30T12:00:00+00:00",
-   "end": "2026-11-30T18:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$62+",
-   "genres": [
-    "big room",
-    "circuit house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Urge Miami",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/raw-afterhours-closing-party-urge-miami-2026-festival-tickets-2004390159925"
-  },
-  {
-   "id": "dice:6ab44b4b28d5d90001e98039",
-   "source": "19hz+dice",
-   "title": "Basel: Seth Troxler",
-   "artists": [],
-   "venue": "Jolene Sound Room Miami",
-   "venue_slug": "jolene",
-   "date": "2026-11-30",
-   "start": "2026-12-01T03:00:00+00:00",
-   "end": "2026-12-01T11:00:00+00:00",
-   "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
-   "ages": "21+",
-   "price": "$70",
-   "genres": [
-    "deep house",
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ab44d3879b6750001a8fb66",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6ab44d3879b6750001a8fb66",
-    "https://dice.fm/event/mxyw2l-basel-seth-troxler-30th-nov-jolene-sound-room-miami-miami-tickets"
-   ]
-  },
-  {
    "id": "zeyzey:justin-nozuka-01-dec",
    "source": "venue",
    "title": "Justin Nozuka",
@@ -1424,7 +1370,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$35.00",
+   "price": "$38.00",
    "genres": [
     "alternative",
     "rap",
@@ -1434,7 +1380,7 @@
    "organizer": "Vice City World",
    "description": "18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE FEATURING BOOHAVINN, Baby Bartier, Percaso, Holottacheese, Siruntre, Dxrop, Whotfis2k & more! Thursday, December 3, Vice City World brings Miami’s underground rap scene together for one night during Art Basel week. Get your tickets now and use code 777 to save $5!",
    "url": "https://shotgun.live/en/events/vice-city-world-art-basel-show-2026",
-   "tickets": "Tier 1 Tickets $30.84, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
+   "tickets": "Tier 2 Tickets $33.48, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
