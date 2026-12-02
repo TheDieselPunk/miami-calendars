@@ -9,17 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:dice-6a99cb73538ad500019a2ce3@club-space.miami-calendars
-DTSTAMP:20261119T041851Z
-LAST-MODIFIED:20261119T041851Z
-SEQUENCE:3
+DTSTAMP:20261202T161802Z
+LAST-MODIFIED:20261202T161802Z
+SEQUENCE:4
 DTSTART:20261202T040000Z
 DTEND:20261203T010000Z
 SUMMARY:Prophecy (Space Basel 2026)
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: MËSTIZA\nTags: house\, tech house\, techno\nAges: 21+
- \nhttps://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-spac
- e-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/mestiza-533360\nhttps
- ://edmtrain.com/miami-fl/peggy-gou-prospa-554370
+DESCRIPTION:Tags: house\, tech house\, techno\nAges: 21+\nhttps://dice.fm/e
+ vent/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-ticke
+ ts
 URL:https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-spa
  ce-miami-miami-tickets
 STATUS:CONFIRMED

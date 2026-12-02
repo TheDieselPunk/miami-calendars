@@ -48,11 +48,9 @@
   },
   {
    "id": "19hz:4450351-nine1ninemiamiar",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Nine1nine Miami Art Week Ft Le Twins",
-   "artists": [
-    "Le Twins"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-01",
@@ -69,10 +67,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-4T6QPB",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/nine1nine-miami-art-week-le-twins-552827"
-   ]
+   "url": "https://spkeasy.com/event/EVE-4T6QPB"
   },
   {
    "id": "19hz:4450356-aledetuglieambrx",
@@ -99,14 +94,9 @@
   },
   {
    "id": "dice:6ab442b0fb764f0001259171",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "Basel: Paco Osuna, Priku, Lousy Lover & Jonny From Space",
-   "artists": [
-    "Paco Osuna",
-    "Priku",
-    "Lousy Lover",
-    "Jonny From Space"
-   ],
+   "artists": [],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-12-01",
@@ -126,17 +116,14 @@
    "url": "https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/paco-osuna-priku-539603"
+    "https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets"
    ]
   },
   {
    "id": "dice:6a99cb73538ad500019a2ce3",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "Prophecy (Space Basel 2026)",
-   "artists": [
-    "MËSTIZA"
-   ],
+   "artists": [],
    "venue": "Club Space Miami",
    "venue_slug": "club-space",
    "date": "2026-12-01",
@@ -145,7 +132,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $50",
+   "price": "$40+",
    "genres": [
     "house",
     "tech house",
@@ -158,9 +145,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
-    "https://dice.fm/event/6a94a49f01e9ea000155b728",
-    "https://edmtrain.com/miami-fl/mestiza-533360",
-    "https://edmtrain.com/miami-fl/peggy-gou-prospa-554370"
+    "https://dice.fm/event/6a94a49f01e9ea000155b728"
    ]
   },
   {
@@ -182,58 +167,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:554778",
-   "source": "edmtrain",
-   "title": "UNSEEN AFTERPARTY: Luciano",
-   "artists": [
-    "Luciano"
-   ],
-   "venue": "Milā",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1636 Meridian Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com?id=co3xpsjaje4jnzzj0xj8owmy3ypd2xr2",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/unseen-afterparty-luciano-554778"
-   ]
-  },
-  {
-   "id": "edmtrain:551510",
-   "source": "edmtrain",
-   "title": "Late Groove Basel: Ale De Tuglie, Ambrxse, Alessandro de Tuglie",
-   "artists": [
-    "Ale De Tuglie",
-    "Ambrxse",
-    "Alessandro de Tuglie"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/g7oyrp?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/late-groove-basel-ale-de-tuglie-551510"
-   ]
   },
   {
    "id": "19hz:4450435-illegalraveflyer",
@@ -3933,7 +3866,7 @@
   {
    "id": "hardrock:207848",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Landis",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -3949,7 +3882,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207848",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4450704-amradioclub",
