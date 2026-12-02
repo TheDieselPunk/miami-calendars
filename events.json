@@ -120,19 +120,41 @@
    ]
   },
   {
-   "id": "dice:6a99cb73538ad500019a2ce3",
-   "source": "19hz+dice",
-   "title": "Prophecy (Space Basel 2026)",
+   "id": "19hz:4450363-prophecyprospa",
+   "source": "19hz",
+   "title": "Prophecy - Prospa",
    "artists": [],
-   "venue": "Club Space Miami",
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-01",
    "start": "2026-12-02T04:00:00+00:00",
    "end": "2026-12-03T01:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
    "price": "$40+",
+   "genres": [
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets"
+  },
+  {
+   "id": "19hz:4450363-spacebaselpass20",
+   "source": "19hz",
+   "title": "Space Basel Pass 2026",
+   "artists": [],
+   "venue": "Club Space",
+   "venue_slug": "club-space",
+   "date": "2026-12-01",
+   "start": "2026-12-02T04:00:00+00:00",
+   "end": "2026-12-02T12:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$400+",
    "genres": [
     "house",
     "tech house",
@@ -141,12 +163,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
-    "https://dice.fm/event/6a94a49f01e9ea000155b728"
-   ]
+   "url": "https://dice.fm/event/6a94a49f01e9ea000155b728"
   },
   {
    "id": "19hz:4450366-luciano",
@@ -696,6 +713,41 @@
    ]
   },
   {
+   "id": "dice:6aa05e5de8caab0001795dc7",
+   "source": "19hz+dice+edmtrain",
+   "title": "PRISMA Showcase (Floyd Basel 2026)",
+   "artists": [
+    "Demi Riquísimo",
+    "Make A Dance",
+    "Musclecars",
+    "Natasha Diggs"
+   ],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2026-12-02",
+   "start": "2026-12-03T03:00:00+00:00",
+   "end": "2026-12-03T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "21+",
+   "price": "From $20",
+   "genres": [
+    "deep house",
+    "funk",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
+    "https://link.dice.fm/prismashowcasebasel",
+    "https://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112"
+   ]
+  },
+  {
    "id": "shotgun:soundtuarymusicartbasel",
    "source": "19hz+shotgun",
    "title": "Soundtuary Music - Label Showcase @Lunasol",
@@ -790,41 +842,6 @@
    "alt_urls": [
     "https://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-space-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/beltools-space-basel-2026-bakke-534719"
-   ]
-  },
-  {
-   "id": "dice:6aa05e5de8caab0001795dc7",
-   "source": "19hz+dice+edmtrain",
-   "title": "PRISMA Showcase (Floyd Basel 2026)",
-   "artists": [
-    "Demi Riquísimo",
-    "Make A Dance",
-    "Musclecars",
-    "Natasha Diggs"
-   ],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-02",
-   "start": "2026-12-03T04:00:00+00:00",
-   "end": "2026-12-03T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "From $20",
-   "genres": [
-    "deep house",
-    "funk",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
-    "https://link.dice.fm/prismashowcasebasel",
-    "https://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112"
    ]
   },
   {
@@ -1838,7 +1855,7 @@
    "url": "https://shotgun.live/en/events/experience-incendia-art-basel",
    "alt_urls": [
     "https://shotgun.live/en/events/experience-incendia-art-basel",
-    "https://edmtrain.com/miami-fl/experience-incendia-blond-ish-547501"
+    "https://edmtrain.com/miami-fl/experience-incendia-547501"
    ]
   },
   {
@@ -2554,6 +2571,29 @@
    "url": "https://dice.fm/event/lqa83w-amazoul-basel-4th-dec-tomorrowland-miami-miami-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/aj-christou-joe-vanditti-549110"
+   ]
+  },
+  {
+   "id": "edmtrain:557812",
+   "source": "edmtrain",
+   "title": "Experience Incendia",
+   "artists": [],
+   "venue": "Virginia Key Beach Park",
+   "venue_slug": "festivals",
+   "date": "2026-12-04",
+   "start": "2026-12-04T20:00:00+00:00",
+   "end": "2026-12-05T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "4020 Virginia Beach Dr, Miami, FL 33149, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/experience-incendia-art-basel?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/experience-incendia-557812"
    ]
   },
   {
@@ -4093,6 +4133,29 @@
    "organizer": "Vibehauss",
    "description": "",
    "url": "https://ra.co/events/2556404"
+  },
+  {
+   "id": "edmtrain:557813",
+   "source": "edmtrain",
+   "title": "Experience Incendia",
+   "artists": [],
+   "venue": "Virginia Key Beach Park",
+   "venue_slug": "festivals",
+   "date": "2026-12-05",
+   "start": "2026-12-05T20:00:00+00:00",
+   "end": "2026-12-06T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "4020 Virginia Beach Dr, Miami, FL 33149, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/experience-incendia-art-basel?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/experience-incendia-557813"
+   ]
   },
   {
    "id": "tablelist:34fbe5853ee01552",
@@ -6068,7 +6131,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$30.00",
+   "price": "$14.99",
    "genres": [
     "house",
     "latin house",
@@ -7684,6 +7747,30 @@
     "https://dice.fm/event/6aecdfde59b33300013afd8c",
     "https://edmtrain.com/miami-fl/satoshi-tomiie-550561"
    ]
+  },
+  {
+   "id": "dice:6b0f5cae2e1d0e000133ccb9",
+   "source": "dice",
+   "title": "CARLO VIEUX: LIVE PERFORMANCE",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2026-12-12",
+   "start": "2026-12-13T03:00:00+00:00",
+   "end": "2026-12-13T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $66",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b0f5cae2e1d0e000133ccb9",
+   "cancelled": false
   },
   {
    "id": "tablelist:0f2541b42b18747e",
@@ -15288,6 +15375,27 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/john-splithoff-15-apr",
+   "cancelled": false
+  },
+  {
+   "id": "zeyzey:meldrop-15-apr",
+   "source": "venue",
+   "title": "Meldrop",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-04-15",
+   "start": "2027-04-15T23:00:00+00:00",
+   "end": "2027-04-16T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/meldrop-15-apr",
    "cancelled": false
   },
   {

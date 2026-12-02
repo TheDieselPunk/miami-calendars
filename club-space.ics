@@ -8,19 +8,33 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6a99cb73538ad500019a2ce3@club-space.miami-calendars
-DTSTAMP:20261202T161802Z
-LAST-MODIFIED:20261202T161802Z
-SEQUENCE:4
+UID:19hz-4450363-prophecyprospa@club-space.miami-calendars
+DTSTAMP:20261202T221802Z
+LAST-MODIFIED:20261202T221802Z
+SEQUENCE:0
 DTSTART:20261202T040000Z
 DTEND:20261203T010000Z
-SUMMARY:Prophecy (Space Basel 2026)
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags: house\, tech house\, techno\nAges: 21+\nhttps://dice.fm/e
- vent/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-ticke
- ts
+SUMMARY:Prophecy - Prospa
+LOCATION:Club Space
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/ryoxbw-prophecy-s
+ pace-basel-2026-1st-dec-club-space-miami-miami-tickets
 URL:https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-spa
  ce-miami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4450363-spacebaselpass20@club-space.miami-calendars
+DTSTAMP:20261202T221802Z
+LAST-MODIFIED:20261202T221802Z
+SEQUENCE:0
+DTSTART:20261202T040000Z
+DTEND:20261202T120000Z
+SUMMARY:Space Basel Pass 2026
+LOCATION:Club Space
+DESCRIPTION:Tags: house\, tech house\, techno\nAges: 21+\nhttps://dice.fm/e
+ vent/6a94a49f01e9ea000155b728
+URL:https://dice.fm/event/6a94a49f01e9ea000155b728
 STATUS:CONFIRMED
 CATEGORIES:house,tech house,techno
 END:VEVENT

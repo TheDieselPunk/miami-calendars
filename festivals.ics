@@ -223,9 +223,9 @@ CATEGORIES:hard techno,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:experience-incendia-art-basel@shotgun.live
-DTSTAMP:20261031T041809Z
-LAST-MODIFIED:20261031T041809Z
-SEQUENCE:3
+DTSTAMP:20261202T221802Z
+LAST-MODIFIED:20261202T221802Z
+SEQUENCE:4
 DTSTART:20261204T030000Z
 DTEND:20261204T110000Z
 SUMMARY:Experience Incendia: The Art Of Fire 2026
@@ -234,8 +234,8 @@ DESCRIPTION:Lineup: Blond:ish\, AYYBO\, Skream\, Yamagucci\, GUDFELLA\, Bon
  tan\, Calussa\, Fletch\, Apache\, Jay de Lys\, Bassel Darwish\, The Botani
  st\, Tiffy Vera\nTags: deep house\, disco\, house\, melodic house & techno
  \, progressive house\, tech house\nhttps://shotgun.live/en/events/experien
- ce-incendia-art-basel\nhttps://edmtrain.com/miami-fl/experience-incendia-b
- lond-ish-547501
+ ce-incendia-art-basel\nhttps://edmtrain.com/miami-fl/experience-incendia-5
+ 47501
 URL:https://shotgun.live/en/events/experience-incendia-art-basel
 STATUS:CONFIRMED
 CATEGORIES:deep house,disco,house,melodic house & techno,progressive house,
@@ -308,6 +308,24 @@ DESCRIPTION:Lineup: Subtronics\, A Hundred Drums\, Zen Selekta\, ALLEYCVT\,
  63360
 URL:https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihm
  BqtZRSA&utm_medium=rsvpCard&utm_campaign=null&utm_id=dropLikeThis
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-557812@festivals.miami-calendars
+DTSTAMP:20261202T221802Z
+LAST-MODIFIED:20261202T221802Z
+SEQUENCE:0
+DTSTART:20261204T200000Z
+DTEND:20261205T070000Z
+SUMMARY:Experience Incendia
+LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
+ 9\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://shotgun.live/
+ events/experience-incendia-art-basel?utm_source=edmtrain\nhttps://edmtrain
+ .com/miami-fl/experience-incendia-557812
+URL:https://shotgun.live/events/experience-incendia-art-basel?utm_source=ed
+ mtrain
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -429,6 +447,24 @@ DESCRIPTION:Tags: afro house\, afrobeats\, amapiano\nPresented by: Vibehaus
 URL:https://ra.co/events/2556404
 STATUS:CONFIRMED
 CATEGORIES:afro house,afrobeats,amapiano
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-557813@festivals.miami-calendars
+DTSTAMP:20261202T221802Z
+LAST-MODIFIED:20261202T221802Z
+SEQUENCE:0
+DTSTART:20261205T200000Z
+DTEND:20261206T070000Z
+SUMMARY:Experience Incendia
+LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
+ 9\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://shotgun.live/
+ events/experience-incendia-art-basel?utm_source=edmtrain\nhttps://edmtrain
+ .com/miami-fl/experience-incendia-557813
+URL:https://shotgun.live/events/experience-incendia-art-basel?utm_source=ed
+ mtrain
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live
