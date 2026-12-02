@@ -169,7 +169,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $25",
+   "price": "$25+",
    "genres": [
     "tech house",
     "techno"
@@ -829,7 +829,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$39.73",
+   "price": "$56.75",
    "genres": [
     "afro house",
     "dance",
@@ -1250,9 +1250,9 @@
   {
    "id": "edmtrain:556759",
    "source": "edmtrain",
-   "title": "204 | 002 | Art Basel: Special Guest, maybe not, Cado, Hace",
+   "title": "204 | 002 | Art Basel: Snooko, maybe not, Cado, Hace",
    "artists": [
-    "Special Guest",
+    "Snooko",
     "maybe not",
     "Cado",
     "Hace"
@@ -1272,7 +1272,7 @@
    "description": "",
    "url": "https://dice.fm/event/kxpa5q?pid=d6342b83",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/204-002-art-basel-special-guest-556759"
+    "https://edmtrain.com/miami-fl/204-002-art-basel-snooko-556759"
    ]
   },
   {
@@ -2447,6 +2447,31 @@
    "url": "https://www.etix.com/ticket/p/85800734",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/plus3-549114"
+   ]
+  },
+  {
+   "id": "edmtrain:557352",
+   "source": "edmtrain",
+   "title": "ART WEEK WITH BEFORE AFTER: Andy Martinez",
+   "artists": [
+    "Andy Martinez"
+   ],
+   "venue": "Upside",
+   "venue_slug": null,
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "59 NW 28th St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://partiful.com/e/8Z7yRIKLG1t7fyD6Npbs",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/art-week-with-before-after-andy-martinez-557352"
    ]
   },
   {
@@ -5741,6 +5766,35 @@
    ]
   },
   {
+   "id": "edmtrain:557535",
+   "source": "edmtrain",
+   "title": "DJ Nico, SATURNSARii, Grue5ome, TRIPPIE HIPPIE, 1-800-Lolita",
+   "artists": [
+    "DJ Nico",
+    "SATURNSARii",
+    "Grue5ome",
+    "TRIPPIE HIPPIE",
+    "1-800-Lolita"
+   ],
+   "venue": "Over Under",
+   "venue_slug": null,
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "151 E Flagler St, Miami, FL 33131, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/art-basel-pop-up?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-nico-saturnsarii-557535"
+   ]
+  },
+  {
    "id": "edmtrain:554854",
    "source": "edmtrain",
    "title": "Kike Roldan, Rohan Alyan",
@@ -6536,9 +6590,10 @@
   {
    "id": "edmtrain:552832",
    "source": "edmtrain",
-   "title": "NINE1NINE Miami Art Week: Loco Dice, The Kimonos",
+   "title": "NINE1NINE Miami Art Week: Loco Dice, DMTRI, The Kimonos",
    "artists": [
     "Loco Dice",
+    "DMTRI",
     "The Kimonos"
    ],
    "venue": "E11EVEN",
@@ -7056,6 +7111,30 @@
    ]
   },
   {
+   "id": "dice:6b0f5a9e2e1d0e0001322895",
+   "source": "dice",
+   "title": "MOKAI",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2026-12-11",
+   "start": "2026-12-12T03:00:00+00:00",
+   "end": "2026-12-12T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $13",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b0f5a9e2e1d0e0001322895",
+   "cancelled": false
+  },
+  {
    "id": "19hz:4451320-thepickle",
    "source": "19hz",
    "title": "The Pickle",
@@ -7140,9 +7219,17 @@
   },
   {
    "id": "dice:6aea02f973dd3500015ff82f",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Differ & Friends",
-   "artists": [],
+   "artists": [
+    "DIFFER",
+    "Nico Moon",
+    "Sergio Saffe",
+    "Conflectuado",
+    "Scimmie",
+    "Solkey",
+    "Valvee"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-11",
@@ -7160,7 +7247,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6aea02f973dd3500015ff82f",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/differ-nico-moon-557429"
+   ]
   },
   {
    "id": "edmtrain:547838",
@@ -7970,6 +8060,32 @@
    "url": "https://shotgun.live/events/yasumi-fiesta?utm_source=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/rhemmasfz-randy-derricott-dj-ranz-546672"
+   ]
+  },
+  {
+   "id": "edmtrain:557672",
+   "source": "edmtrain",
+   "title": "POLOVICH, Berner",
+   "artists": [
+    "POLOVICH",
+    "Berner"
+   ],
+   "venue": "The Trip",
+   "venue_slug": null,
+   "date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "28 NE 14th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/3koq3p?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/polovich-berner-557672"
    ]
   },
   {
@@ -13669,6 +13785,31 @@
    ]
   },
   {
+   "id": "edmtrain:557558",
+   "source": "edmtrain",
+   "title": "Moska",
+   "artists": [
+    "Moska"
+   ],
+   "venue": "Selva Miami",
+   "venue_slug": null,
+   "date": "2027-01-30",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "800 Brickell Ave, Miami, FL 33131, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/january-30th-selva?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/moska-557558"
+   ]
+  },
+  {
    "id": "hardrock:212392",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -14724,9 +14865,11 @@
   },
   {
    "id": "dice:6b0e297b66f0e30001d0e6c9",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Baauer",
-   "artists": [],
+   "artists": [
+    "Baauer"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2027-03-05",
@@ -14744,7 +14887,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b0e297b66f0e30001d0e6c9",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/baauer-557635"
+   ]
   },
   {
    "id": "zeyzey:shaheri-06-mar",
@@ -15267,9 +15413,11 @@
   },
   {
    "id": "dice:6b0e2a37a5003900014fc3fa",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "DJ_Dave",
-   "artists": [],
+   "artists": [
+    "DJ_Dave"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2027-05-01",
@@ -15287,7 +15435,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b0e2a37a5003900014fc3fa",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-dave-557636"
+   ]
   },
   {
    "id": "zeyzey:ye-dry-06-may",
