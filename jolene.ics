@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6ab442b0fb764f0001259171@jolene.miami-calendars
-DTSTAMP:20261202T161802Z
-LAST-MODIFIED:20261202T161802Z
-SEQUENCE:5
-DTSTART:20261202T030000Z
-DTEND:20261202T090000Z
-SUMMARY:Basel: Paco Osuna\, Priku\, Lousy Lover & Jonny From Space
-LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
- a 33131\, United States
-DESCRIPTION:Tags: tech house\, techno\nAges: 21+\nhttps://dice.fm/event/avk
- 8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets
-URL:https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room
- -miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:tech house,techno
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6ab443f8697fd600018d79bd@jolene.miami-calendars
 DTSTAMP:20261128T161811Z
 LAST-MODIFIED:20261128T161811Z

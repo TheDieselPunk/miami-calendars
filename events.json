@@ -1,174 +1,6 @@
 {
  "events": [
   {
-   "id": "zeyzey:justin-nozuka-01-dec",
-   "source": "venue",
-   "title": "Justin Nozuka",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-01",
-   "start": "2026-12-02T00:00:00+00:00",
-   "end": "2026-12-02T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "indie/alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/justin-nozuka-01-dec",
-   "cancelled": false
-  },
-  {
-   "id": "19hz:4450351-letwins",
-   "source": "19hz",
-   "title": "Le Twins",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": "2026-12-02T01:00:00+00:00",
-   "end": "2026-12-02T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $12-23",
-   "genres": [
-    "latin house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-4T6QPB"
-  },
-  {
-   "id": "19hz:4450351-nine1ninemiamiar",
-   "source": "19hz",
-   "title": "Nine1nine Miami Art Week Ft Le Twins",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": "2026-12-02T01:00:00+00:00",
-   "end": "2026-12-02T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "latin house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-4T6QPB"
-  },
-  {
-   "id": "19hz:4450356-aledetuglieambrx",
-   "source": "19hz",
-   "title": "Ale De Tuglie + Ambrxse",
-   "artists": [],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": "2026-12-02T02:00:00+00:00",
-   "end": "2026-12-02T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 11:30pm / $24",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/g7oyrp-late-groove-basel-ale-de-tuglie-ambrxse-1st-dec-sable-miami-miami-tickets"
-  },
-  {
-   "id": "dice:6ab442b0fb764f0001259171",
-   "source": "19hz+dice",
-   "title": "Basel: Paco Osuna, Priku, Lousy Lover & Jonny From Space",
-   "artists": [],
-   "venue": "Jolene Sound Room Miami",
-   "venue_slug": "jolene",
-   "date": "2026-12-01",
-   "start": "2026-12-02T03:00:00+00:00",
-   "end": "2026-12-02T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
-   "ages": "21+",
-   "price": "$25+",
-   "genres": [
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/avk8vx-basel-paco-osuna-1st-dec-jolene-sound-room-miami-miami-tickets"
-   ]
-  },
-  {
-   "id": "dice:6a99cb73538ad500019a2ce3",
-   "source": "19hz+dice",
-   "title": "Prophecy (Space Basel 2026)",
-   "artists": [],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-12-01",
-   "start": "2026-12-02T04:00:00+00:00",
-   "end": "2026-12-03T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "$40+",
-   "genres": [
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
-    "https://dice.fm/event/6a94a49f01e9ea000155b728"
-   ]
-  },
-  {
-   "id": "19hz:4450366-luciano",
-   "source": "19hz",
-   "title": "Luciano",
-   "artists": [],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-12-01",
-   "start": "2026-12-02T04:30:00+00:00",
-   "end": "2026-12-02T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/"
-  },
-  {
    "id": "19hz:4450435-illegalraveflyer",
    "source": "19hz",
    "title": "Illegal: Rave Flyers Of The 90s Launch - Romulo Del Castillo, DJ Db & Perna",
@@ -192,15 +24,11 @@
    "url": "https://ra.co/events/2589884"
   },
   {
-   "id": "shotgun:uncharted-realm-art-week-dec-02",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Uncharted Realm (Art Week Edition)",
-   "artists": [
-    "Millero",
-    "Eric Reyes",
-    "KOWSKI"
-   ],
-   "venue": "EDGE MIAMI",
+   "id": "19hz:4450435-unchartedrealmmi",
+   "source": "19hz",
+   "title": "Uncharted Realm: Millero, Eric Reyes b2b Kowski, Joxen b2b Chowda, Los De La Vega",
+   "artists": [],
+   "venue": "Edge",
    "venue_slug": null,
    "date": "2026-12-02",
    "start": "2026-12-02T22:00:00+00:00",
@@ -211,17 +39,12 @@
    "price": "",
    "genres": [
     "deep house",
-    "house",
     "tech house"
    ],
    "genres_inferred": false,
-   "organizer": "",
+   "organizer": "Before After",
    "description": "",
-   "url": "https://shotgun.live/en/events/uncharted-realm-art-week-dec-02",
-   "alt_urls": [
-    "https://therumor.com/p/781567?ref=uahkqnxe&og=v3",
-    "https://edmtrain.com/miami-fl/millero-eric-reyes-555610"
-   ]
+   "url": "https://therumor.com/p/781567?ref=uahkqnxe&og=v3"
   },
   {
    "id": "19hz:4450440-kybba",
@@ -296,7 +119,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "18+",
-   "price": "Free",
+   "price": "$29-41",
    "genres": [
     "electronica",
     "folk",
@@ -309,8 +132,6 @@
    "url": "https://buy.tablelist.com/e/25a4903517c8a55c",
    "alt_urls": [
     "https://calendar.zeyzeymiami.com/shows/justin-nozuka-second-show-02-dec",
-    "https://calendar.zeyzeymiami.com/shows/rio-kosta-dj-set-free-entry-02-dec",
-    "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
     "https://calendar.zeyzeymiami.com/shows/sg-lewis-02-dec",
     "https://edmtrain.com/miami-fl/sg-lewis-lp-giobbi-545267",
     "https://edmtrain.com/miami-fl/rio-kosta-556136"
@@ -427,50 +248,6 @@
    ]
   },
   {
-   "id": "shotgun:c3trlroom-17",
-   "source": "shotgun",
-   "title": "Art Basel: T-Puse (Ursul, Maccabi House), Oozzaa",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-02",
-   "start": "2026-12-03T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/c3trlroom-17"
-  },
-  {
-   "id": "shotgun:t-puse-miami-art-week",
-   "source": "shotgun",
-   "title": "T-Puse & More (Miami Art Week)",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-02",
-   "start": "2026-12-03T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "indie dance",
-    "afro house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/t-puse-miami-art-week"
-  },
-  {
    "id": "19hz:4450452-tpusemore",
    "source": "19hz",
    "title": "T-Puse & More",
@@ -493,9 +270,9 @@
    "url": "https://shotgun.live/en/events/t-puse-miami-art-week"
   },
   {
-   "id": "shotgun:art-basel-shotgun-takeover-fooq-s-miami",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Art Basel Shotgun Takeover @ Fooq's Miami",
+   "id": "19hz:4450452-artbaselshotgunt",
+   "source": "19hz+edmtrain",
+   "title": "Art Basel Shotgun Takeover: Sainte Vie, Philou, Mashrik b2b Jivan Calderone, Dubfire, Maher Daniel",
    "artists": [
     "Sainte Vie",
     "Mashrik",
@@ -513,10 +290,8 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$49.50",
+   "price": "$35 b4 10 / $50+",
    "genres": [
-    "deep house",
-    "electronica",
     "house",
     "tech house",
     "techno"
@@ -526,40 +301,8 @@
    "description": "",
    "url": "https://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami",
    "alt_urls": [
-    "https://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami",
     "https://edmtrain.com/miami-fl/art-basel-shotgun-takeover-sainte-vie-550550"
    ]
-  },
-  {
-   "id": "shotgun:madradiomiami120226",
-   "source": "shotgun",
-   "title": "Mad Basel / Un_Mute: Raphael Carrau / Francula / Pavlo",
-   "artists": [],
-   "venue": "Mad Radio Miami",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-02",
-   "start": "2026-12-03T02:00:00+00:00",
-   "end": "2026-12-03T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
-   "price": "$21.80",
-   "genres": [
-    "deep house",
-    "house"
-   ],
-   "genres_inferred": true,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami120226",
-   "tickets": "RSVP Free (sold out), AFTER 9 PM $20",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-11-26T03:38:36.000Z"
   },
   {
    "id": "19hz:4450452-tehmplodixonjimi",
@@ -672,44 +415,9 @@
    ]
   },
   {
-   "id": "dice:6aa05e5de8caab0001795dc7",
-   "source": "19hz+dice+edmtrain",
-   "title": "PRISMA Showcase (Floyd Basel 2026)",
-   "artists": [
-    "Demi Riquísimo",
-    "Make A Dance",
-    "Musclecars",
-    "Natasha Diggs"
-   ],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-02",
-   "start": "2026-12-03T03:00:00+00:00",
-   "end": "2026-12-03T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "From $20",
-   "genres": [
-    "deep house",
-    "funk",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
-    "https://link.dice.fm/prismashowcasebasel",
-    "https://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112"
-   ]
-  },
-  {
-   "id": "shotgun:soundtuarymusicartbasel",
-   "source": "19hz+shotgun",
-   "title": "Soundtuary Music - Label Showcase @Lunasol",
+   "id": "19hz:4450456-soundtuarymusicl",
+   "source": "19hz",
+   "title": "Soundtuary Music - Label Showcase",
    "artists": [],
    "venue": "Lunasol",
    "venue_slug": null,
@@ -719,20 +427,15 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$56.75",
+   "price": "$20-120",
    "genres": [
-    "afro house",
-    "dance",
     "house",
     "progressive house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/soundtuarymusicartbasel",
-   "alt_urls": [
-    "https://shotgun.live/en/events/soundtuarymusicartbasel"
-   ]
+   "url": "https://shotgun.live/en/events/soundtuarymusicartbasel"
   },
   {
    "id": "dice:6ab443f8697fd600018d79bd",
@@ -750,7 +453,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $17",
+   "price": "From $17 (sold out)",
    "genres": [
     "edm",
     "house",
@@ -801,6 +504,62 @@
    "alt_urls": [
     "https://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-space-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/beltools-space-basel-2026-bakke-534719"
+   ]
+  },
+  {
+   "id": "19hz:4450459-prismashowcasede",
+   "source": "19hz",
+   "title": "Prisma Showcase: Demi Riqufsimo, Make a Dance, musclecars, Lulah Francs, Natasha Diggs, Issac Carter",
+   "artists": [],
+   "venue": "Floyd",
+   "venue_slug": "floyd",
+   "date": "2026-12-02",
+   "start": "2026-12-03T04:00:00+00:00",
+   "end": "2026-12-03T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$20+",
+   "genres": [
+    "deep house",
+    "funk",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://link.dice.fm/prismashowcasebasel"
+  },
+  {
+   "id": "19hz:4450459-demiriquisimomak",
+   "source": "19hz+edmtrain",
+   "title": "Demi Riquisimo, Make a Dance, musclecars, Lulah Francs, Natasha Diggs, Issac Carter",
+   "artists": [
+    "Demi Riquísimo",
+    "Make A Dance",
+    "Musclecars",
+    "Natasha Diggs"
+   ],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2026-12-02",
+   "start": "2026-12-03T04:00:00+00:00",
+   "end": "2026-12-03T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$20+",
+   "genres": [
+    "deep house",
+    "funk",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112"
    ]
   },
   {
@@ -910,6 +669,33 @@
    "url": "https://shotgun.live/events/t-puse-miami-art-week?utm_source=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/t-puse-dmeyer-553933"
+   ]
+  },
+  {
+   "id": "edmtrain:555610",
+   "source": "edmtrain",
+   "title": "Millero, Eric Reyes, KOWSKI",
+   "artists": [
+    "Millero",
+    "Eric Reyes",
+    "KOWSKI"
+   ],
+   "venue": "Edge Miami",
+   "venue_slug": null,
+   "date": "2026-12-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://therumor.com/p/781567?ref=uahkqnxe&og=v3",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/millero-eric-reyes-555610"
    ]
   },
   {
@@ -1279,7 +1065,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$38.00",
+   "price": "$40.00",
    "genres": [
     "alternative",
     "rap",
@@ -1289,7 +1075,7 @@
    "organizer": "Vice City World",
    "description": "18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE FEATURING BOOHAVINN, Baby Bartier, Percaso, Holottacheese, Siruntre, Dxrop, Whotfis2k & more! Thursday, December 3, Vice City World brings Miami’s underground rap scene together for one night during Art Basel week. Get your tickets now and use code 777 to save $5!",
    "url": "https://shotgun.live/en/events/vice-city-world-art-basel-show-2026",
-   "tickets": "Tier 2 Tickets $33.48, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
+   "tickets": "BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out), DAY OF SHOW $35.24",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1866,7 +1652,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $52",
+   "price": "From $55",
    "genres": [
     "bass music",
     "dubstep",
@@ -5983,7 +5769,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$25.00",
+   "price": "$30.00",
    "genres": [
     "disco",
     "funk",

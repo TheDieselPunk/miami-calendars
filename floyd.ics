@@ -8,19 +8,35 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aa05e5de8caab0001795dc7@floyd.miami-calendars
-DTSTAMP:20261202T221802Z
-LAST-MODIFIED:20261202T221802Z
-SEQUENCE:4
-DTSTART:20261203T030000Z
+UID:19hz-4450459-prismashowcasede@floyd.miami-calendars
+DTSTAMP:20261203T101801Z
+LAST-MODIFIED:20261203T101801Z
+SEQUENCE:0
+DTSTART:20261203T040000Z
 DTEND:20261203T100000Z
-SUMMARY:PRISMA Showcase (Floyd Basel 2026)
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+SUMMARY:Prisma Showcase: Demi Riqufsimo\, Make a Dance\, musclecars\, Lulah
+  Francs\, Natasha Diggs\, Issac Carter
+LOCATION:Floyd
+DESCRIPTION:Tags: deep house\, funk\, house\nAges: 21+\nhttps://link.dice.f
+ m/prismashowcasebasel
+URL:https://link.dice.fm/prismashowcasebasel
+STATUS:CONFIRMED
+CATEGORIES:deep house,funk,house
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4450459-demiriquisimomak@floyd.miami-calendars
+DTSTAMP:20261203T101801Z
+LAST-MODIFIED:20261203T101801Z
+SEQUENCE:0
+DTSTART:20261203T040000Z
+DTEND:20261203T100000Z
+SUMMARY:Demi Riquisimo\, Make a Dance\, musclecars\, Lulah Francs\, Natasha
+  Diggs\, Issac Carter
+LOCATION:Floyd Miami
 DESCRIPTION:Lineup: Demi Riquísimo\, Make A Dance\, Musclecars\, Natasha D
  iggs\nTags: deep house\, funk\, house\nAges: 21+\nhttps://dice.fm/event/eo
  nl2y-prisma-showcase-floyd-basel-2026-2nd-dec-floyd-miami-miami-tickets\nh
- ttps://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112\nhttps://l
- ink.dice.fm/prismashowcasebasel
+ ttps://edmtrain.com/miami-fl/demi-riquisimo-make-a-dance-543112
 URL:https://dice.fm/event/eonl2y-prisma-showcase-floyd-basel-2026-2nd-dec-f
  loyd-miami-miami-tickets
 STATUS:CONFIRMED
