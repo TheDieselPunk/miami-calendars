@@ -60,22 +60,6 @@ URL:https://dice.fm/event/783no6?pid=d6342b83
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-556759@festivals.miami-calendars
-DTSTAMP:20261202T041803Z
-LAST-MODIFIED:20261202T041803Z
-SEQUENCE:1
-DTSTART:20261203T200000Z
-DTEND:20261204T070000Z
-SUMMARY:204 | 002 | Art Basel: Snooko\, maybe not\, Cado\, Hace
-LOCATION:Puroast Coffee\, 632 S Miami Ave\, Miami\, FL 33130\, USA
-DESCRIPTION:Lineup: Snooko\, maybe not\, Cado\, Hace\nTimes are an estimate
-  from Festivals & one-offs's usual hours - the listing has no start time y
- et. Check the link.\nhttps://dice.fm/event/kxpa5q?pid=d6342b83\nhttps://ed
- mtrain.com/miami-fl/204-002-art-basel-snooko-556759
-URL:https://dice.fm/event/kxpa5q?pid=d6342b83
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-551432@festivals.miami-calendars
 DTSTAMP:20261110T041823Z
 LAST-MODIFIED:20261110T041823Z
@@ -90,6 +74,24 @@ DESCRIPTION:Lineup: Alci\, Anthea\, Priku\, Josh Lee\nTimes are an estimate
  G\nhttps://edmtrain.com/miami-fl/dialed-records-art-basel-alci-551432
 URL:https://notapromoter.com/discover/x1fAERcOUtILOpMgFhpG
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4450528-204002artbasel@festivals.miami-calendars
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:0
+DTSTART:20261203T210000Z
+DTEND:20261204T020000Z
+SUMMARY:204 | 002 | Art Basel
+LOCATION:Puroast Coffee
+DESCRIPTION:Lineup: Snooko\, maybe not\, Cado\, Hace\nTags: house\nAges: 21
+ +\nhttps://dice.fm/event/kxpa5q-204-002-art-basel-3rd-dec-puroast-coffee-m
+ iami-tickets\nhttps://edmtrain.com/miami-fl/204-002-art-basel-snooko-55675
+ 9
+URL:https://dice.fm/event/kxpa5q-204-002-art-basel-3rd-dec-puroast-coffee-m
+ iami-tickets
+STATUS:CONFIRMED
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:art-basel-airfunk@shotgun.live
@@ -335,6 +337,25 @@ STATUS:CONFIRMED
 CATEGORIES:afro house,deep house,house,latin house,tech house
 END:VEVENT
 BEGIN:VEVENT
+UID:19hz-4450692-artbaselxrunnrav@festivals.miami-calendars
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:0
+DTSTART:20261205T140000Z
+DTEND:20261205T220000Z
+SUMMARY:Art Basel X Run N Rave X Paraiso Cafe X Something Chill X Jade Spac
+ e X Collabaret X Pickle
+LOCATION:Paraiso Market Cafe
+DESCRIPTION:Tags: tech house\nhttps://posh.vip/e/art-basel-x-run-n-rave-x-p
+ araiso-cafe-x-something-chill-x-jade-space-x-collabaret-1\nhttps://edmtrai
+ n.com/miami-fl/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-chill-x-j
+ ade-space-x-collabaret-x-pickle-556645
+URL:https://posh.vip/e/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-ch
+ ill-x-jade-space-x-collabaret-1
+STATUS:CONFIRMED
+CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
 UID:cafe-grooves-art-week@shotgun.live
 DTSTAMP:20261123T221757Z
 LAST-MODIFIED:20261123T221757Z
@@ -379,25 +400,6 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
  vo-flow-art-basel-3-day-experience?t=edmtrain\nhttps://edmtrain.com/miami-
  fl/art-basel-3-day-pool-party-552131
 URL:https://posh.vip/e/novo-flow-art-basel-3-day-experience?t=edmtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-556645@festivals.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Art Basel x Run N Rave x Paraiso Cafe x Something Chill x Jade Spac
- e x Collabaret x Pickle
-LOCATION:Paraiso Market Cafe\, 3131 NE 7th Ave\, Miami\, FL 33137\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://posh.vip/e/ar
- t-basel-x-run-n-rave-x-paraiso-cafe-x-something-chill-x-jade-space-x-colla
- baret-1?t=edmtrain\nhttps://edmtrain.com/miami-fl/art-basel-x-run-n-rave-x
- -paraiso-cafe-x-something-chill-x-jade-space-x-collabaret-x-pickle-556645
-URL:https://posh.vip/e/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-ch
- ill-x-jade-space-x-collabaret-1?t=edmtrain
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -454,21 +456,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:1
 DTSTART:20261205T210000Z
-DTEND:20261206T020000Z
+DTEND:20261206T030000Z
 SUMMARY:Intriga X Boho House: Art Basel Day Party Vol. 6
 LOCATION:BOHO House Miami
 DESCRIPTION:Lineup: Santelises\, Goa '98\nTags: afro house\, indie dance\, 
- tech house\nhttps://shotgun.live/en/events/intriga-x-boho-house-art-basel-
- day-party-vol-6\nhttps://edmtrain.com/miami-fl/intriga-x-boho-house-art-ba
- sel-day-party-vol-6-santelises-556622
+ progressive house\, tech house\nhttps://shotgun.live/en/events/intriga-x-b
+ oho-house-art-basel-day-party-vol-6\nhttps://edmtrain.com/miami-fl/intriga
+ -x-boho-house-art-basel-day-party-vol-6-santelises-556622
 URL:https://shotgun.live/en/events/intriga-x-boho-house-art-basel-day-party
  -vol-6
 STATUS:CONFIRMED
-CATEGORIES:afro house,indie dance,tech house
+CATEGORIES:afro house,indie dance,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450720-adriatiqueb2bclo@festivals.miami-calendars
@@ -597,14 +599,15 @@ CATEGORIES:house,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-207849@festivals.miami-calendars
-DTSTAMP:20261130T221800Z
-LAST-MODIFIED:20261130T221800Z
-SEQUENCE:0
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:1
 DTSTART:20261206T170000Z
 DTEND:20261206T230000Z
 SUMMARY:Sunkiss Sunday: Art Basel
 LOCATION:DAER Dayclub\, 1 Seminole Way\, Hollywood\, FL 33314
-DESCRIPTION:https://tixr.com/e/207849
+DESCRIPTION:Ages: 21+\nhttps://tixr.com/e/207849\nhttps://www.tixr.com/grou
+ ps/daerdayclubsouthflorida/events/sunday-december-6th-daer-dayclub-207849
 URL:https://tixr.com/e/207849
 STATUS:CONFIRMED
 END:VEVENT
@@ -645,19 +648,35 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:on-party-x-luna-sol-art-basel@shotgun.live
-DTSTAMP:20261201T101807Z
-LAST-MODIFIED:20261201T101807Z
-SEQUENCE:1
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:2
 DTSTART:20261207T100000Z
-DTEND:20261207T150000Z
+DTEND:20261207T190000Z
 SUMMARY:Onparty X Luna Sol Art Basel
 LOCATION:Lunasol
-DESCRIPTION:Tags: afro house\, deep house\, house\nhttps://shotgun.live/en/
- events/on-party-x-luna-sol-art-basel\nhttps://edmtrain.com/miami-fl/onpart
- y-x-luna-sol-art-basel-557032
+DESCRIPTION:Tags: afro house\, deep house\, house\, tech house\nhttps://sho
+ tgun.live/en/events/on-party-x-luna-sol-art-basel\nhttps://edmtrain.com/mi
+ ami-fl/onparty-x-luna-sol-art-basel-557032
 URL:https://shotgun.live/en/events/on-party-x-luna-sol-art-basel
 STATUS:CONFIRMED
-CATEGORIES:afro house,deep house,house
+CATEGORIES:afro house,deep house,house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4451128-artbaselrecovery@festivals.miami-calendars
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:0
+DTSTART:20261210T030000Z
+DTEND:20261210T100000Z
+SUMMARY:Art Basel Recovery: Opi\, Sdot\, Ippo\, Jessy Nimni\, Tiffany Romer
+ o\, Ad:Da
+LOCATION:Do Not Sit On The Furniture\, Miami Beach
+DESCRIPTION:Tags: progressive house\, tech house\nAges: 21+\nhttps://dice.f
+ m/event/6b06c422da2afa0001e90490
+URL:https://dice.fm/event/6b06c422da2afa0001e90490
+STATUS:CONFIRMED
+CATEGORIES:progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-6810917ebc7dfe84@festivals.miami-calendars

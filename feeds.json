@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 16,
+  "events": 17,
   "estimated_times": 0,
   "next": "2026-12-02",
   "sources": [
@@ -46,7 +46,7 @@
   "name": "Domicile",
   "file": "domicile.ics",
   "events": 6,
-  "estimated_times": 3,
+  "estimated_times": 2,
   "next": "2026-12-03",
   "sources": [
    "19hz",
@@ -99,7 +99,7 @@
   "slug": "zeyzey",
   "name": "ZeyZey Miami",
   "file": "zeyzey.ics",
-  "events": 58,
+  "events": 57,
   "estimated_times": 1,
   "next": "2026-12-02",
   "sources": [
@@ -170,8 +170,8 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 59,
-  "estimated_times": 27,
+  "events": 60,
+  "estimated_times": 25,
   "next": "2026-12-02",
   "sources": [
    "19hz",

@@ -9,9 +9,9 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:madradiomiami120326@shotgun.live
-DTSTAMP:20261127T041805Z
-LAST-MODIFIED:20261127T041805Z
-SEQUENCE:1
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:2
 DTSTART:20261204T020000Z
 DTEND:20261204T080000Z
 SUMMARY:Mad Basel: Radio Slave / Darelectric + Clandestina
@@ -21,12 +21,12 @@ DESCRIPTION:"FEMME FREQUENCY™ is MAD® cultural platform placing women at
  rging DJs\, the stories behind the music\, culture\, talent\, and communit
  y. A safe space to discover\, play\, and belong. See you on the dance floo
  r! Come early\, stay late\, and let the night unfold +25 YEARS OLD HAPPY H
- OUR 5 PM - 9 PM"\nTags (guess): deep house\, house\nTickets: RSVP Free (so
- ld out)\, AFTER 9 PM $20\, FREE LADIES RSVP BEFORE 12 AM Free\nhttps://sho
- tgun.live/en/events/madradiomiami120326
+ OUR 5 PM - 9 PM"\nTags: house\, techno\nTickets: RSVP Free (sold out)\, AF
+ TER 9 PM $20\, FREE LADIES RSVP BEFORE 12 AM Free\nAges: 21+\nhttps://shot
+ gun.live/en/events/madradiomiami120326
 URL:https://shotgun.live/en/events/madradiomiami120326
 STATUS:CONFIRMED
-CATEGORIES:deep house,house
+CATEGORIES:house,techno
 GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
@@ -54,9 +54,9 @@ GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami120526@shotgun.live
-DTSTAMP:20261127T041805Z
-LAST-MODIFIED:20261127T041805Z
-SEQUENCE:2
+DTSTAMP:20261203T221800Z
+LAST-MODIFIED:20261203T221800Z
+SEQUENCE:3
 DTSTART:20261206T020000Z
 DTEND:20261206T080000Z
 SUMMARY:Mad Basel: Floyd Lavine / Ay Papi + Clandestina
@@ -67,12 +67,12 @@ DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
   the urban-chic experience at Mad Radio Miami. See you on the dance floor!
   Come early\, stay late\, and let the night unfold FREE ENTRY BEFORE 10 PM
   / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"
- \nTags (guess): deep house\, house\nTickets: AFTER 9 PM / EARLY BIRD $20\,
-  FREE LADIES RSVP BEFORE 12 AM Free\nhttps://shotgun.live/en/events/madrad
- iomiami120526
+ \nTags: indie dance\, progressive house\nTickets: AFTER 9 PM / EARLY BIRD 
+ $20\, FREE LADIES RSVP BEFORE 12 AM Free\nAges: 21+\nhttps://shotgun.live/
+ en/events/madradiomiami120526
 URL:https://shotgun.live/en/events/madradiomiami120526
 STATUS:CONFIRMED
-CATEGORIES:deep house,house
+CATEGORIES:indie dance,progressive house
 GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
