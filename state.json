@@ -1,14 +1,4 @@
 {
- "19hz-4450363-prophecyprospa@club-space.miami-calendars": {
-  "hash": "1ee7f13653ff3074",
-  "seq": 0,
-  "modified": "2026-12-02T22:18:02+00:00"
- },
- "19hz-4450363-spacebaselpass20@club-space.miami-calendars": {
-  "hash": "b9df298f4bde8e02",
-  "seq": 0,
-  "modified": "2026-12-02T22:18:02+00:00"
- },
  "19hz-4450444-hugelbaselweek@festivals.miami-calendars": {
   "hash": "2a248c06c772248d",
   "seq": 0,
@@ -188,6 +178,11 @@
   "hash": "4c841a3e09fae11e",
   "seq": 0,
   "modified": "2026-10-31T04:18:09+00:00"
+ },
+ "dice-6a99cb73538ad500019a2ce3@club-space.miami-calendars": {
+  "hash": "3dba969e091b2167",
+  "seq": 0,
+  "modified": "2026-12-03T04:18:00+00:00"
  },
  "dice-6a9b238f5dc5920001747583@club-space.miami-calendars": {
   "hash": "fa1ff2d10cbbf7d1",
@@ -749,6 +744,11 @@
   "seq": 0,
   "modified": "2026-12-02T22:18:02+00:00"
  },
+ "edmtrain-557835@festivals.miami-calendars": {
+  "hash": "225cdee8e93e7bab",
+  "seq": 0,
+  "modified": "2026-12-03T04:18:00+00:00"
+ },
  "erode-and-sinister-feeling-at-the-boombox-12-18@shotgun.live": {
   "hash": "8f1bcc5db6ed50d8",
   "seq": 0,
@@ -815,9 +815,9 @@
   "modified": "2026-09-21T20:07:29+00:00"
  },
  "hardrock-207848@daer.miami-calendars": {
-  "hash": "bc98f80739b832c1",
-  "seq": 2,
-  "modified": "2026-12-02T16:18:02+00:00"
+  "hash": "1b98241910b9ace7",
+  "seq": 3,
+  "modified": "2026-12-03T04:18:00+00:00"
  },
  "hardrock-207849@daer.miami-calendars": {
   "hash": "5d056d8021c75e06",
@@ -1168,11 +1168,6 @@
   "hash": "9e993ea47e3f9195",
   "seq": 2,
   "modified": "2026-12-01T22:17:58+00:00"
- },
- "scent-lab@shotgun.live": {
-  "hash": "ce5d6c56d3cda57e",
-  "seq": 0,
-  "modified": "2026-11-25T22:17:54+00:00"
  },
  "tablelist-056afff492e2700b@zeyzey.miami-calendars": {
   "hash": "550dd466bdac7dbf",

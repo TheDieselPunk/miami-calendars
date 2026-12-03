@@ -120,41 +120,19 @@
    ]
   },
   {
-   "id": "19hz:4450363-prophecyprospa",
-   "source": "19hz",
-   "title": "Prophecy - Prospa",
+   "id": "dice:6a99cb73538ad500019a2ce3",
+   "source": "19hz+dice",
+   "title": "Prophecy (Space Basel 2026)",
    "artists": [],
-   "venue": "Club Space",
+   "venue": "Club Space Miami",
    "venue_slug": "club-space",
    "date": "2026-12-01",
    "start": "2026-12-02T04:00:00+00:00",
    "end": "2026-12-03T01:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
    "price": "$40+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets"
-  },
-  {
-   "id": "19hz:4450363-spacebaselpass20",
-   "source": "19hz",
-   "title": "Space Basel Pass 2026",
-   "artists": [],
-   "venue": "Club Space",
-   "venue_slug": "club-space",
-   "date": "2026-12-01",
-   "start": "2026-12-02T04:00:00+00:00",
-   "end": "2026-12-02T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$400+",
    "genres": [
     "house",
     "tech house",
@@ -163,7 +141,12 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6a94a49f01e9ea000155b728"
+   "url": "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/ryoxbw-prophecy-space-basel-2026-1st-dec-club-space-miami-miami-tickets",
+    "https://dice.fm/event/6a94a49f01e9ea000155b728"
+   ]
   },
   {
    "id": "19hz:4450366-luciano",
@@ -225,7 +208,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [
     "deep house",
     "house",
@@ -267,30 +250,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/kybba-552418"
    ]
-  },
-  {
-   "id": "shotgun:scent-lab",
-   "source": "shotgun",
-   "title": "Scent Lab",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-02",
-   "start": "2026-12-02T23:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "downtempo",
-    "deep house",
-    "ambient"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/scent-lab"
   },
   {
    "id": "19hz:4450444-hugelbaselweek",
@@ -554,7 +513,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$35.20",
+   "price": "$49.50",
    "genres": [
     "deep house",
     "electronica",
@@ -696,7 +655,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $80",
+   "price": "From $90",
    "genres": [
     "house",
     "tech house",
@@ -3905,9 +3864,11 @@
   },
   {
    "id": "hardrock:207848",
-   "source": "venue",
+   "source": "edmtrain+venue",
    "title": "Landis",
-   "artists": [],
+   "artists": [
+    "Landis"
+   ],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-05",
@@ -3922,7 +3883,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207848",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/landis-557920"
+   ]
   },
   {
    "id": "19hz:4450704-amradioclub",
@@ -4013,6 +3977,29 @@
    "organizer": "Coconut Groove",
    "description": "",
    "url": "https://ra.co/events/2588964"
+  },
+  {
+   "id": "edmtrain:557835",
+   "source": "edmtrain",
+   "title": "Chocolate House Art Basel",
+   "artists": [],
+   "venue": "ASTRA",
+   "venue_slug": "festivals",
+   "date": "2026-12-05",
+   "start": "2026-12-05T20:00:00+00:00",
+   "end": "2026-12-06T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "2121 NW 2nd Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/yy2xox?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/chocolate-house-art-basel-557835"
+   ]
   },
   {
    "id": "19hz:4450716-peggygou",
@@ -8273,6 +8260,33 @@
    "cancelled": false
   },
   {
+   "id": "edmtrain:557882",
+   "source": "edmtrain",
+   "title": "Lazaro Casanova, Nicole Fiallo, Doc Brown",
+   "artists": [
+    "Lazaro Casanova",
+    "Nicole Fiallo",
+    "Doc Brown"
+   ],
+   "venue": "1-800-Lucky",
+   "venue_slug": null,
+   "date": "2026-12-13",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "143 NW 23rd St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/aavvxq?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557882"
+   ]
+  },
+  {
    "id": "edmtrain:556615",
    "source": "edmtrain",
    "title": "The Kimonos",
@@ -10390,6 +10404,33 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/miami-fl/chico-rose-jeff-sorkowitz-556097"
+   ]
+  },
+  {
+   "id": "edmtrain:557883",
+   "source": "edmtrain",
+   "title": "Lazaro Casanova, Nicole Fiallo, TechMendzz",
+   "artists": [
+    "Lazaro Casanova",
+    "Nicole Fiallo",
+    "TechMendzz"
+   ],
+   "venue": "1-800-Lucky",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "143 NW 23rd St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/yyoo5r?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557883"
    ]
   },
   {
