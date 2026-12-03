@@ -9,18 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:dice-6a9b238f5dc5920001747583@club-space.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:3
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
+SEQUENCE:4
 DTSTART:20261203T040000Z
 DTEND:20261203T190000Z
 SUMMARY:Beltools (Space Basel 2026)
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Bakke\, Alves\, Halfpint\, Danny Daze\, KinAhau\, DJ Gi
- gola\, DJ Tennis\, Ben Sterling\, Seth Troxler\nTags: tech house\nAges: 21
- +\nhttps://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-spa
- ce-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/beltools-space-basel
- -2026-bakke-534719
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/k62qdq-belto
+ ols-space-basel-2026-2nd-dec-club-space-miami-miami-tickets
 URL:https://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-spa
  ce-miami-miami-tickets
 STATUS:CONFIRMED

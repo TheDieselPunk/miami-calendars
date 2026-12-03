@@ -9,9 +9,9 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261203T101801Z
-LAST-MODIFIED:20261203T101801Z
-SEQUENCE:10
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
+SEQUENCE:11
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -24,9 +24,9 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  k. Get your tickets now and use code 777 to save $5!\nLineup: BabyBartier
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
- ickets: BLACK FRIDAY TICKETS LIMITED $24.67 (sold out)\, CYBER MONDAY TICK
- ETS LIMITED $24.67 (sold out)\, DAY OF SHOW $35.24\nhttps://shotgun.live/e
- n/events/vice-city-world-art-basel-show-2026
+ ickets: DAY OF SHOW TICKETS $35.24\, BLACK FRIDAY TICKETS LIMITED $24.67 (
+ sold out)\, CYBER MONDAY TICKETS LIMITED $24.67 (sold out)\nhttps://shotgu
+ n.live/en/events/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop
@@ -134,27 +134,20 @@ CATEGORIES:hardcore
 GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
-UID:furry-rave@shotgun.live
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
+UID:edmtrain-556653@boombox.miami-calendars
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
 SEQUENCE:0
 DTSTART:20261220T030000Z
-DTEND:20261220T080000Z
+DTEND:20261220T090000Z
 SUMMARY:Furry Rave
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:🐾 MIAMI\, WE’RE THROWING A FURRY RAVE WITH CHUNGUS MIAMI X
-  CHUD IN MIAMI \;) TAG YOUR FAVORITE LOCAL DJS YOU WANNA SEE PLAY!! Expect
-  fursuits\, DJs\, a fursuit competition\, a ball pit (YES\, THE BALL PIT I
- S BACK) IFYK Bring your fursona\, bring your friends\, and come dance with
-  us :3 18+ RAVE PHYSICAL ID ONLY\nTags: gabber\, hyperpop\, techno\nPresen
- ted by: Talk Less Just Dance\nTickets: 18+ FIRST TIER $10\, 21+ FIRST TIER
-  $5.14\nhttps://shotgun.live/en/events/furry-rave\nhttps://edmtrain.com/mi
- ami-fl/furry-rave-556653
-URL:https://shotgun.live/en/events/furry-rave
+LOCATION:The Boombox Miami\, 4447 SW 75th Ave\, Miami\, FL 33155\, USA
+DESCRIPTION:Times are an estimate from The Boombox Miami's usual hours - th
+ e listing has no start time yet. Check the link.\nhttps://shotgun.live/eve
+ nts/furry-rave?utm_source=edmtrain\nhttps://edmtrain.com/miami-fl/furry-ra
+ ve-556653
+URL:https://shotgun.live/events/furry-rave?utm_source=edmtrain
 STATUS:CONFIRMED
-CATEGORIES:gabber,hyperpop,techno
-GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:afterlife-the-purgatory@shotgun.live

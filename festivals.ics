@@ -9,34 +9,32 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450444-hugelbaselweek@festivals.miami-calendars
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:0
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
+SEQUENCE:1
 DTSTART:20261203T000000Z
 DTEND:20261203T050000Z
 SUMMARY:Hugel | Basel Week
 LOCATION:Palm Tree Club
-DESCRIPTION:Lineup: HUGEL\nTags: big room house\, latin house\nPresented by
- : Palm Tree Club Miami\nAges: 21+\nhttps://posh.vip/e/hugel-basel-week-pre
- sented-by-palm-tree-club-miami\nhttps://edmtrain.com/miami-fl/hugel-549909
+DESCRIPTION:Tags: big room house\, latin house\nPresented by: Palm Tree Clu
+ b Miami\nAges: 21+\nhttps://posh.vip/e/hugel-basel-week-presented-by-palm-
+ tree-club-miami
 URL:https://posh.vip/e/hugel-basel-week-presented-by-palm-tree-club-miami
 STATUS:CONFIRMED
 CATEGORIES:big room house,latin house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450452-artbaselshotgunt@festivals.miami-calendars
-DTSTAMP:20261203T101801Z
-LAST-MODIFIED:20261203T101801Z
-SEQUENCE:0
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
+SEQUENCE:1
 DTSTART:20261203T020000Z
 DTEND:20261203T080000Z
 SUMMARY:Art Basel Shotgun Takeover: Sainte Vie\, Philou\, Mashrik b2b Jivan
   Calderone\, Dubfire\, Maher Daniel
 LOCATION:Fooq's
-DESCRIPTION:Lineup: Sainte Vie\, Mashrik\, Jivan Calderone\, Philou\, Dubfi
- re\, Maher Daniel\, Arapu\nTags: house\, tech house\, techno\nAges: 21+\nh
- ttps://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami\nhtt
- ps://edmtrain.com/miami-fl/art-basel-shotgun-takeover-sainte-vie-550550
+DESCRIPTION:Tags: house\, tech house\, techno\nAges: 21+\nhttps://shotgun.l
+ ive/en/events/art-basel-shotgun-takeover-fooq-s-miami
 URL:https://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami
 STATUS:CONFIRMED
 CATEGORIES:house,tech house,techno
@@ -110,9 +108,9 @@ CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:vice-city-world-art-basel-show-2026@shotgun.live
-DTSTAMP:20261203T101801Z
-LAST-MODIFIED:20261203T101801Z
-SEQUENCE:10
+DTSTAMP:20261203T161755Z
+LAST-MODIFIED:20261203T161755Z
+SEQUENCE:11
 DTSTART:20261203T220000Z
 DTEND:20261204T030000Z
 SUMMARY:Vice City World Art Basel Show 2026
@@ -125,9 +123,9 @@ DESCRIPTION:18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE
  k. Get your tickets now and use code 777 to save $5!\nLineup: BabyBartier
  \, Boohavinn\, Percaso\, holottacheese\, Sir Untre\, Unitus\, Dxrop\, whot
  fis2k\nTags: alternative\, rap\, hip hop\nPresented by: Vice City World\nT
- ickets: BLACK FRIDAY TICKETS LIMITED $24.67 (sold out)\, CYBER MONDAY TICK
- ETS LIMITED $24.67 (sold out)\, DAY OF SHOW $35.24\nhttps://shotgun.live/e
- n/events/vice-city-world-art-basel-show-2026
+ ickets: DAY OF SHOW TICKETS $35.24\, BLACK FRIDAY TICKETS LIMITED $24.67 (
+ sold out)\, CYBER MONDAY TICKETS LIMITED $24.67 (sold out)\nhttps://shotgu
+ n.live/en/events/vice-city-world-art-basel-show-2026
 URL:https://shotgun.live/en/events/vice-city-world-art-basel-show-2026
 STATUS:CONFIRMED
 CATEGORIES:alternative,rap,hip hop

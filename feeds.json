@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 17,
+  "events": 16,
   "estimated_times": 0,
   "next": "2026-12-02",
   "sources": [
@@ -87,7 +87,7 @@
   "name": "The Boombox Miami",
   "file": "boombox.ics",
   "events": 8,
-  "estimated_times": 0,
+  "estimated_times": 1,
   "next": "2026-12-03",
   "sources": [
    "edmtrain",
@@ -99,7 +99,7 @@
   "slug": "zeyzey",
   "name": "ZeyZey Miami",
   "file": "zeyzey.ics",
-  "events": 56,
+  "events": 58,
   "estimated_times": 1,
   "next": "2026-12-02",
   "sources": [
