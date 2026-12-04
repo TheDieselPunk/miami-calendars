@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6a9b238f5dc5920001747583@club-space.miami-calendars
-DTSTAMP:20261203T161755Z
-LAST-MODIFIED:20261203T161755Z
-SEQUENCE:4
-DTSTART:20261203T040000Z
-DTEND:20261203T190000Z
-SUMMARY:Beltools (Space Basel 2026)
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/k62qdq-belto
- ols-space-basel-2026-2nd-dec-club-space-miami-miami-tickets
-URL:https://dice.fm/event/k62qdq-beltools-space-basel-2026-2nd-dec-club-spa
- ce-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aa05356c1a81a000145fda3@club-space.miami-calendars
 DTSTAMP:20261128T161811Z
 LAST-MODIFIED:20261128T161811Z
@@ -210,19 +194,20 @@ CATEGORIES:hard techno,techno,trance
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea47528723ec0001205ac2@club-space.miami-calendars
-DTSTAMP:20261126T041810Z
-LAST-MODIFIED:20261126T041810Z
-SEQUENCE:1
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:2
 DTSTART:20261230T040000Z
 DTEND:20261230T170000Z
 SUMMARY:Polo & Pan
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Polo & Pan\nTags (guess): house\, techno\nhttps://dice.
- fm/event/6aea47528723ec0001205ac2\nhttps://edmtrain.com/miami-fl/polo-and-
- pan-556281
-URL:https://dice.fm/event/6aea47528723ec0001205ac2
+DESCRIPTION:Lineup: Polo & Pan\nTags: electro\, house\, synthpop\nAges: 21+
+ \nhttps://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-ti
+ ckets\nhttps://edmtrain.com/miami-fl/polo-and-pan-556281
+URL:https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-t
+ ickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:electro,house,synthpop
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea28be1652850001aa993f@club-space.miami-calendars

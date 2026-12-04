@@ -8,31 +8,14 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6ab443f8697fd600018d79bd@jolene.miami-calendars
-DTSTAMP:20261203T161755Z
-LAST-MODIFIED:20261203T161755Z
-SEQUENCE:6
-DTSTART:20261203T031500Z
-DTEND:20261203T110000Z
-SUMMARY:Basel: Benny Benassi (Italo Disco Set)
-LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
- a 33131\, United States
-DESCRIPTION:Tags: edm\, house\, tech house\nAges: 21+\nhttps://dice.fm/even
- t/6ab443f8697fd600018d79bd
-URL:https://dice.fm/event/6ab443f8697fd600018d79bd
-STATUS:CONFIRMED
-CATEGORIES:edm,house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6ab3a356f3be0b000115831c@jolene.miami-calendars
-DTSTAMP:20261110T041823Z
-LAST-MODIFIED:20261110T041823Z
-SEQUENCE:1
+UID:19hz-4450552-afterjamjamback@jolene.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
 DTSTART:20261204T030000Z
-DTEND:20261204T110000Z
-SUMMARY:Basel: AFTERJAM
-LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
- a 33131\, United States
+DTEND:20261204T090000Z
+SUMMARY:Afterjam: Jamback
+LOCATION:Jolene Downtown
 DESCRIPTION:Lineup: Jamback\, Boss Priester\, Rana Iravani\, Locky\nTags: m
  inimal\, tech house\nAges: 21+\nhttps://dice.fm/event/6ab3a356f3be0b000115
  831c\nhttps://edmtrain.com/miami-fl/basel-afterjam-jamback-543134
@@ -149,19 +132,19 @@ CATEGORIES:deep house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b0723fcc475220001953935@jolene.miami-calendars
-DTSTAMP:20261125T221754Z
-LAST-MODIFIED:20261125T221754Z
-SEQUENCE:0
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:1
 DTSTART:20261219T030000Z
 DTEND:20261219T090000Z
 SUMMARY:Generous B\, Baby Bass\, & Ben Roberts
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b0723f
- cc475220001953935
+DESCRIPTION:Tags: disco\, funk\, house\nAges: 21+\nhttps://dice.fm/event/6b
+ 0723fcc475220001953935
 URL:https://dice.fm/event/6b0723fcc475220001953935
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:disco,funk,house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af7733ee0351200015bffd9@jolene.miami-calendars
@@ -184,20 +167,20 @@ CATEGORIES:tech house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6afdfe1e2d0125000139cc10@jolene.miami-calendars
-DTSTAMP:20261119T101813Z
-LAST-MODIFIED:20261119T101813Z
-SEQUENCE:1
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:2
 DTSTART:20261221T030000Z
 DTEND:20261221T090000Z
 SUMMARY:Jimi Jules
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: Jimi Jules\, Max Stern\nTags (guess): house\, tech hous
- e\nhttps://dice.fm/event/6afdfe1e2d0125000139cc10\nhttps://edmtrain.com/mi
- ami-fl/jimi-jules-max-stern-554528
+DESCRIPTION:Lineup: Jimi Jules\, Max Stern\nTags: deep house\, minimal\, te
+ ch house\nAges: 21+\nhttps://dice.fm/event/6afdfe1e2d0125000139cc10\nhttps
+ ://edmtrain.com/miami-fl/jimi-jules-max-stern-554528
 URL:https://dice.fm/event/6afdfe1e2d0125000139cc10
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:deep house,minimal,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af7760bfd864c0001b6da48@jolene.miami-calendars

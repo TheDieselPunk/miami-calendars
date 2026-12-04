@@ -79,38 +79,80 @@ STATUS:CONFIRMED
 CATEGORIES:electro,eurodance,ghettotech,techno
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-554510@domicile.miami-calendars
-DTSTAMP:20261119T101813Z
-LAST-MODIFIED:20261119T101813Z
+UID:19hz-4451320-giohcecatotrypdo@domicile.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
 SEQUENCE:0
-DTSTART:20261213T030000Z
-DTEND:20261213T100000Z
-SUMMARY:Alex Stein
-LOCATION:Domicile Miami\, 2900 NW 7th Ave\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: Alex Stein\nTags (guess): techno\nTimes are an estimate
-  from Domicile's usual hours - the listing has no start time yet. Check th
- e link.\nhttps://dice.fm/event/bvl3ng?pid=d6342b83\nhttps://edmtrain.com/m
- iami-fl/alex-stein-554510
-URL:https://dice.fm/event/bvl3ng?pid=d6342b83
+DTSTART:20261212T030000Z
+DTEND:20261212T100000Z
+SUMMARY:Gioh Cecato\, Trypdo
+LOCATION:Domicile
+DESCRIPTION:Tags: techno\nAges: 18+\nhttps://dice.fm/event/6b07491d6497b500
+ 01a13640
+URL:https://dice.fm/event/6b07491d6497b50001a13640
 STATUS:CONFIRMED
 CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-556988@domicile.miami-calendars
-DTSTAMP:20261204T041756Z
-LAST-MODIFIED:20261204T041756Z
-SEQUENCE:1
+UID:19hz-4451416-alexstein@domicile.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261213T030000Z
+DTEND:20261213T100000Z
+SUMMARY:Alex Stein
+LOCATION:Domicile
+DESCRIPTION:Lineup: Alex Stein\nTags: techno\nPresented by: Altrd State\nAg
+ es: 18+\nhttps://dice.fm/event/6afda5e54510ba000182dc6d\nhttps://edmtrain.
+ com/miami-fl/alex-stein-554510
+URL:https://dice.fm/event/6afda5e54510ba000182dc6d
+STATUS:CONFIRMED
+CATEGORIES:techno
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4451992-happymorgue@domicile.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261219T030000Z
+DTEND:20261219T100000Z
+SUMMARY:Happy Morgue
+LOCATION:Domicile
+DESCRIPTION:Tags: edm\, rock\nAges: 18+\nhttps://dice.fm/event/6afdaa44388f
+ f00001e01666
+URL:https://dice.fm/event/6afdaa44388ff00001e01666
+STATUS:CONFIRMED
+CATEGORIES:edm,rock
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4452088-spreetektroidgrl@domicile.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
 DTSTART:20261220T030000Z
 DTEND:20261220T100000Z
-SUMMARY:Domicile Invites - SPREE: ANTICHRIS\, TEKTROIDgrl\, MANIA\, FEMMX\,
-  ZETTAFLARE
-LOCATION:Domicile Miami\, 2900 NW 7th Ave\, Miami\, FL 33127\, USA
+SUMMARY:Spree: Tektroidgrl\, Zettaflare\, Mania\, Femxx\, Antichris
+LOCATION:Domicile
 DESCRIPTION:Lineup: ANTICHRIS\, TEKTROIDgrl\, MANIA\, FEMMX\, ZETTAFLARE\nT
- ags (guess): techno\nTimes are an estimate from Domicile's usual hours - t
- he listing has no start time yet. Check the link.\nhttps://dice.fm/event/x
- 9evpe?pid=d6342b83\nhttps://edmtrain.com/miami-fl/domicile-invites-spree-a
- ntichris-556988
-URL:https://dice.fm/event/x9evpe?pid=d6342b83
+ ags: hard techno\, industrial\nAges: 18+\nhttps://dice.fm/event/6b0e0f5766
+ f0e30001998ad3\nhttps://edmtrain.com/miami-fl/domicile-invites-spree-antic
+ hris-556988
+URL:https://dice.fm/event/6b0e0f5766f0e30001998ad3
+STATUS:CONFIRMED
+CATEGORIES:hard techno,industrial
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4452828-static@domicile.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261227T200000Z
+DTEND:20261228T080000Z
+SUMMARY:Static
+LOCATION:Domicile
+DESCRIPTION:Tags (guess): techno\nAges: 18+\nhttps://dice.fm/event/6b064682
+ 71f0700001abeb18
+URL:https://dice.fm/event/6b06468271f0700001abeb18
 STATUS:CONFIRMED
 CATEGORIES:techno
 END:VEVENT

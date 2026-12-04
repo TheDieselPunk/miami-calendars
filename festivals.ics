@@ -8,38 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450444-hugelbaselweek@festivals.miami-calendars
-DTSTAMP:20261203T161755Z
-LAST-MODIFIED:20261203T161755Z
-SEQUENCE:1
-DTSTART:20261203T000000Z
-DTEND:20261203T050000Z
-SUMMARY:Hugel | Basel Week
-LOCATION:Palm Tree Club
-DESCRIPTION:Tags: big room house\, latin house\nPresented by: Palm Tree Clu
- b Miami\nAges: 21+\nhttps://posh.vip/e/hugel-basel-week-presented-by-palm-
- tree-club-miami
-URL:https://posh.vip/e/hugel-basel-week-presented-by-palm-tree-club-miami
-STATUS:CONFIRMED
-CATEGORIES:big room house,latin house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450452-artbaselshotgunt@festivals.miami-calendars
-DTSTAMP:20261203T161755Z
-LAST-MODIFIED:20261203T161755Z
-SEQUENCE:1
-DTSTART:20261203T020000Z
-DTEND:20261203T080000Z
-SUMMARY:Art Basel Shotgun Takeover: Sainte Vie\, Philou\, Mashrik b2b Jivan
-  Calderone\, Dubfire\, Maher Daniel
-LOCATION:Fooq's
-DESCRIPTION:Tags: house\, tech house\, techno\nAges: 21+\nhttps://shotgun.l
- ive/en/events/art-basel-shotgun-takeover-fooq-s-miami
-URL:https://shotgun.live/en/events/art-basel-shotgun-takeover-fooq-s-miami
-STATUS:CONFIRMED
-CATEGORIES:house,tech house,techno
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-551477@festivals.miami-calendars
 DTSTAMP:20261110T041823Z
 LAST-MODIFIED:20261110T041823Z
@@ -94,34 +62,19 @@ STATUS:CONFIRMED
 CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
-UID:art-basel-airfunk@shotgun.live
-DTSTAMP:20261031T041809Z
-LAST-MODIFIED:20261031T041809Z
-SEQUENCE:1
+UID:19hz-4450531-artbaselairfunkc@festivals.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
 DTSTART:20261203T220000Z
 DTEND:20261204T080000Z
-SUMMARY:Art Basel: Airfunk - Chez Damier & More
-LOCATION:Miami
-DESCRIPTION:Tags: deep house\nhttps://shotgun.live/en/events/art-basel-airf
- unk\nhttps://ra.co/events/2567820
-URL:https://shotgun.live/en/events/art-basel-airfunk
+SUMMARY:Art Basel: Airfunk - Chez Damier\, Maxime dB\, Adam Collins\, Shaun
+  Reeves\, Lou Flores\, Emma & Ferny\, Ari San
+LOCATION:Lion's Den at Fooqs
+DESCRIPTION:Tags: deep house\nhttps://ra.co/events/2567820
+URL:https://ra.co/events/2567820
 STATUS:CONFIRMED
 CATEGORIES:deep house
-END:VEVENT
-BEGIN:VEVENT
-UID:sangomia1205@shotgun.live
-DTSTAMP:20261028T221806Z
-LAST-MODIFIED:20261028T221806Z
-SEQUENCE:2
-DTSTART:20261204T020000Z
-DTEND:20261204T070000Z
-SUMMARY:Achromatic X Black Hause Presents: Sango
-LOCATION:Miami
-DESCRIPTION:Tags: hip hop\, baile funk\, house\nhttps://shotgun.live/en/eve
- nts/sangomia1205
-URL:https://shotgun.live/en/events/sangomia1205
-STATUS:CONFIRMED
-CATEGORIES:hip hop,baile funk,house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450552-wherearemykeysar@festivals.miami-calendars
@@ -187,22 +140,6 @@ URL:https://shotgun.live/en/events/experience-incendia-art-basel
 STATUS:CONFIRMED
 CATEGORIES:deep house,disco,house,melodic house & techno,progressive house,
  tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:guy-j-art-basel-edition-by-apex-x-the-hall@shotgun.live
-DTSTAMP:20260921T214009Z
-LAST-MODIFIED:20260921T214009Z
-SEQUENCE:0
-DTSTART:20261204T030000Z
-DTEND:20261204T080000Z
-SUMMARY:Guy J - Art Basel Edition By Apex X The Hall
-LOCATION:La Otra at Mad Wynwood
-DESCRIPTION:Tags: progressive house\, house\, melodic house & techno\nhttps
- ://shotgun.live/en/events/guy-j-art-basel-edition-by-apex-x-the-hall
-URL:https://shotgun.live/en/events/guy-j-art-basel-edition-by-apex-x-the-ha
- ll
-STATUS:CONFIRMED
-CATEGORIES:progressive house,house,melodic house & techno
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-552130@festivals.miami-calendars
@@ -665,6 +602,23 @@ LOCATION:ZeyZey Miami
 DESCRIPTION:https://buy.tablelist.com/e/6810917ebc7dfe84
 URL:https://buy.tablelist.com/e/6810917ebc7dfe84
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4451316-dashthecoutureni@festivals.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261212T020000Z
+DTEND:20261212T080000Z
+SUMMARY:Dash 'The Couture Night'
+LOCATION:Domus Brickell Park
+DESCRIPTION:Tags: club\, house\nPresented by: Dash Club\nAges: 21+\nhttps:/
+ /posh.vip/e/dash-the-couture-night?utm_source=mood&utm_medium=referral&utm
+ _campaign=web&utm_content=event_page
+URL:https://posh.vip/e/dash-the-couture-night?utm_source=mood&utm_medium=re
+ ferral&utm_campaign=web&utm_content=event_page
+STATUS:CONFIRMED
+CATEGORIES:club,house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4451887-mrpauerfriends@festivals.miami-calendars

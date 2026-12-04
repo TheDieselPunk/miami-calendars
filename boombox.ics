@@ -89,6 +89,21 @@ CATEGORIES:hardcore
 GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
+UID:19hz-4452088-pawsoutfurryrave@boombox.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261220T030000Z
+DTEND:20261220T080000Z
+SUMMARY:Paws Out: Furry Rave
+LOCATION:The Boombox
+DESCRIPTION:Tags: gabber\, hardstyle\, hyperpop\nAges: 18+\nhttps://shotgun
+ .live/en/events/furry-rave
+URL:https://shotgun.live/en/events/furry-rave
+STATUS:CONFIRMED
+CATEGORIES:gabber,hardstyle,hyperpop
+END:VEVENT
+BEGIN:VEVENT
 UID:afterlife-the-purgatory@shotgun.live
 DTSTAMP:20261119T041851Z
 LAST-MODIFIED:20261119T041851Z
