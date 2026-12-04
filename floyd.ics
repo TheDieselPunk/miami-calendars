@@ -224,15 +224,16 @@ CATEGORIES:minimal,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b119e00f8b6b70001511c0e@floyd.miami-calendars
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:0
+DTSTAMP:20261204T041756Z
+LAST-MODIFIED:20261204T041756Z
+SEQUENCE:1
 DTSTART:20270109T040000Z
 DTEND:20270109T100000Z
 SUMMARY:Traumer + Sweely
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b119e00f8b
- 6b70001511c0e
+DESCRIPTION:Lineup: Traumer\, Sweely\, Mai Iachetti\nTags (guess): house\, 
+ techno\nhttps://dice.fm/event/6b119e00f8b6b70001511c0e\nhttps://edmtrain.c
+ om/miami-fl/traumer-sweely-558184
 URL:https://dice.fm/event/6b119e00f8b6b70001511c0e
 STATUS:CONFIRMED
 CATEGORIES:house,techno

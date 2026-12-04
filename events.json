@@ -595,29 +595,6 @@
    ]
   },
   {
-   "id": "shotgun:industry-standard-art-week",
-   "source": "shotgun",
-   "title": "Industry Standard Art Week",
-   "artists": [],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-03T20:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/industry-standard-art-week"
-  },
-  {
    "id": "19hz:4450528-sango",
    "source": "19hz",
    "title": "Sango",
@@ -746,50 +723,6 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2597679"
-  },
-  {
-   "id": "shotgun:vice-city-world-art-basel-show-2026",
-   "source": "shotgun",
-   "title": "Vice City World Art Basel Show 2026",
-   "artists": [
-    "BabyBartier",
-    "Boohavinn",
-    "Percaso",
-    "holottacheese",
-    "Sir Untre",
-    "Unitus",
-    "Dxrop",
-    "whotfis2k"
-   ],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-03",
-   "start": "2026-12-03T22:00:00+00:00",
-   "end": "2026-12-04T03:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$40.00",
-   "genres": [
-    "alternative",
-    "rap",
-    "hip hop"
-   ],
-   "genres_inferred": false,
-   "organizer": "Vice City World",
-   "description": "18+ EVENT | PROMO CODE “777” FOR $5 OFF ART BASEL SHOWCASE FEATURING BOOHAVINN, Baby Bartier, Percaso, Holottacheese, Siruntre, Dxrop, Whotfis2k & more! Thursday, December 3, Vice City World brings Miami’s underground rap scene together for one night during Art Basel week. Get your tickets now and use code 777 to save $5!",
-   "url": "https://shotgun.live/en/events/vice-city-world-art-basel-show-2026",
-   "tickets": "DAY OF SHOW TICKETS $35.24, BLACK FRIDAY TICKETS LIMITED $24.67 (sold out), CYBER MONDAY TICKETS LIMITED $24.67 (sold out)",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-09T21:01:35.000Z",
-   "also": [
-    "festivals"
-   ]
   },
   {
    "id": "19hz:4450540-bastidsbbq",
@@ -1196,7 +1129,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$30.00",
    "genres": [
     "house",
     "tech house"
@@ -1275,7 +1208,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "",
-   "price": "From $70",
+   "price": "From $80",
    "genres": [
     "house",
     "techno"
@@ -1352,7 +1285,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $17",
+   "price": "$10+",
    "genres": [
     "minimal",
     "tech house"
@@ -1440,7 +1373,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$39.73",
+   "price": "$68.10",
    "genres": [
     "progressive house",
     "house",
@@ -2678,7 +2611,8 @@
    "title": "Patrice Baumel",
    "artists": [
     "Patrice Bäumel",
-    "Lucas Zárate"
+    "Lucas Zárate",
+    "Lumia"
    ],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
@@ -2738,7 +2672,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$30.00",
    "genres": [
     "house",
     "tech house"
@@ -3341,6 +3275,31 @@
    "url": "https://speakeasygo.com/event/EVE-514ZB4?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/blond-ish-sama-dc-553686"
+   ]
+  },
+  {
+   "id": "edmtrain:558203",
+   "source": "edmtrain",
+   "title": "STAYNS",
+   "artists": [
+    "STAYNS"
+   ],
+   "venue": "Nowhere FTL",
+   "venue_slug": null,
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "204 SW 2nd St, Fort Lauderdale, FL 33301, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/honey-cove-nowhere-ft-stayns-more?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/stayns-558203"
    ]
   },
   {
@@ -5449,10 +5408,11 @@
   {
    "id": "edmtrain:554854",
    "source": "edmtrain",
-   "title": "Kike Roldan, Rohan Alyan",
+   "title": "Kike Roldan, Atomyard, Penny Lane",
    "artists": [
     "Kike Roldan",
-    "Rohan Alyan"
+    "Atomyard",
+    "Penny Lane"
    ],
    "venue": "SipSip Calypso Rum Bar",
    "venue_slug": null,
@@ -5469,7 +5429,7 @@
    "description": "",
    "url": "https://ra.co/events/2588964",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/kike-roldan-rohan-alyan-554854"
+    "https://edmtrain.com/miami-fl/kike-roldan-atomyard-554854"
    ]
   },
   {
@@ -5969,7 +5929,7 @@
    "source": "shotgun",
    "title": "Hotel Dust",
    "artists": [],
-   "venue": "Churchill's Pub",
+   "venue": "Miami, United States 🇺🇸",
    "venue_slug": null,
    "date": "2026-12-06",
    "start": "2026-12-07T02:30:00+00:00",
@@ -6103,7 +6063,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $26",
+   "price": "From $33",
    "genres": [
     "bass music",
     "dubstep"
@@ -6295,6 +6255,31 @@
    "url": "https://posh.vip/e/coffeeandbeats-x-bigface-x-hoseki-x-vale-art-basel-closing-party?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/art-week-closing-party-bardo-557213"
+   ]
+  },
+  {
+   "id": "edmtrain:558179",
+   "source": "edmtrain",
+   "title": "Jerac",
+   "artists": [
+    "Jerac"
+   ],
+   "venue": "El Palenque Nightclub",
+   "venue_slug": null,
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1115 NW 22nd Ave, Miami, FL 33125, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/bvbv8x?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/jerac-558179"
    ]
   },
   {
@@ -6980,6 +6965,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/miami-fl/differ-nico-moon-557429"
+   ]
+  },
+  {
+   "id": "edmtrain:558175",
+   "source": "edmtrain",
+   "title": "Nick Stracener",
+   "artists": [
+    "Nick Stracener"
+   ],
+   "venue": "Eagle Wilton Manors",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/x9e9am?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/nick-stracener-558175"
    ]
   },
   {
@@ -7674,37 +7684,6 @@
    "description": "",
    "url": "https://dice.fm/event/6ac7e104051f140001741eed",
    "cancelled": false
-  },
-  {
-   "id": "shotgun:techno-enchanted-forest",
-   "source": "edmtrain+shotgun",
-   "title": "Techno Enchanted Forest",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-12",
-   "start": "2026-12-13T04:00:00+00:00",
-   "end": "2026-12-13T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$10.00",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "TECHNO ENCHANTED FOREST!! ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️ MIAMIS BIGGEST WINTER FEST!! DJS ALL NIGHT!! + VENDORS + ATTRACTIONS + SANTA PHOTO OP!! 🍦🍦🍦🍦🍦🍦🍦🍦🍦🍦 18+ ONLY ID MANDATORY!!",
-   "url": "https://shotgun.live/en/events/techno-enchanted-forest",
-   "tickets": "RSVP Free (sold out), T1 $10",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-30T03:06:12.000Z",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/techno-enchanted-forest-557089"
-   ]
   },
   {
    "id": "19hz:4451422-sonnyfodera",
@@ -8975,8 +8954,14 @@
   {
    "id": "edmtrain:556988",
    "source": "edmtrain",
-   "title": "Domicile Invites",
-   "artists": [],
+   "title": "Domicile Invites - SPREE: ANTICHRIS, TEKTROIDgrl, MANIA, FEMMX, ZETTAFLARE",
+   "artists": [
+    "ANTICHRIS",
+    "TEKTROIDgrl",
+    "MANIA",
+    "FEMMX",
+    "ZETTAFLARE"
+   ],
    "venue": "Domicile Miami",
    "venue_slug": "domicile",
    "date": "2026-12-19",
@@ -8994,7 +8979,7 @@
    "description": "",
    "url": "https://dice.fm/event/x9evpe?pid=d6342b83",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/domicile-invites-556988"
+    "https://edmtrain.com/miami-fl/domicile-invites-spree-antichris-556988"
    ]
   },
   {
@@ -9085,29 +9070,6 @@
    "url": "https://dice.fm/event/oe9kwy-cyclops-machaki-sportmode-19th-dec-studio-60-miami-miami-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/cyclops-machaki-534106"
-   ]
-  },
-  {
-   "id": "edmtrain:556653",
-   "source": "edmtrain",
-   "title": "Furry Rave",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-19",
-   "start": "2026-12-20T03:00:00+00:00",
-   "end": "2026-12-20T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/furry-rave?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/furry-rave-556653"
    ]
   },
   {
@@ -9713,6 +9675,31 @@
    "url": "https://spkeasy.com/event/EVE-W8Z2K0?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/am75-555532"
+   ]
+  },
+  {
+   "id": "edmtrain:558176",
+   "source": "edmtrain",
+   "title": "Joe Pacheco",
+   "artists": [
+    "Joe Pacheco"
+   ],
+   "venue": "Eagle Wilton Manors",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/ekoky2?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/joe-pacheco-558176"
    ]
   },
   {
@@ -11923,9 +11910,13 @@
   },
   {
    "id": "dice:6b119e00f8b6b70001511c0e",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Traumer + Sweely",
-   "artists": [],
+   "artists": [
+    "Traumer",
+    "Sweely",
+    "Mai Iachetti"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-08",
@@ -11943,7 +11934,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b119e00f8b6b70001511c0e",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/traumer-sweely-558184"
+   ]
   },
   {
    "id": "hardrock:212385",
