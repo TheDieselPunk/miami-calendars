@@ -1,1199 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4450512-themixlabadjcult",
-   "source": "19hz",
-   "title": "The Mix Lab: A DJ Culture Activation",
-   "artists": [],
-   "venue": "The Lab",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-03T17:00:00+00:00",
-   "end": "2026-12-04T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2591801"
-  },
-  {
-   "id": "edmtrain:551477",
-   "source": "edmtrain",
-   "title": "III Points Basel Pass: Michael Bibi, Four Tet, Ben Sterling, KinAhau, Silvie Loto, Natalia Roth, Kaytranada, Yung Lean, Arca, Shygirl, B0YG1RL, LATIN MAFIA",
-   "artists": [
-    "Michael Bibi",
-    "Four Tet",
-    "Ben Sterling",
-    "KinAhau",
-    "Silvie Loto",
-    "Natalia Roth",
-    "Kaytranada",
-    "Yung Lean",
-    "Arca",
-    "Shygirl",
-    "B0YG1RL",
-    "LATIN MAFIA"
-   ],
-   "venue": "Hialeah Park Casino",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-03T20:00:00+00:00",
-   "end": "2026-12-04T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "2200 E 4th Ave, Hialeah, FL 33013, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/783no6?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/iii-points-basel-pass-michael-bibi-551477"
-   ]
-  },
-  {
-   "id": "edmtrain:551432",
-   "source": "edmtrain",
-   "title": "Dialed Records Art Basel: Alci, Anthea, Priku, Josh Lee",
-   "artists": [
-    "Alci",
-    "Anthea",
-    "Priku",
-    "Josh Lee"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-03T20:00:00+00:00",
-   "end": "2026-12-04T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://notapromoter.com/discover/x1fAERcOUtILOpMgFhpG",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dialed-records-art-basel-alci-551432"
-   ]
-  },
-  {
-   "id": "19hz:4450528-sango",
-   "source": "19hz",
-   "title": "Sango",
-   "artists": [],
-   "venue": "1-800-Lucky",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-03T21:00:00+00:00",
-   "end": "2026-12-04T02:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 5 / $23+",
-   "genres": [
-    "hip-hop"
-   ],
-   "genres_inferred": false,
-   "organizer": "Achromatic",
-   "description": "",
-   "url": "https://shotgun.live/en/events/sangomia1205"
-  },
-  {
-   "id": "19hz:4450528-204002artbasel",
-   "source": "19hz+edmtrain",
-   "title": "204 | 002 | Art Basel",
-   "artists": [
-    "Snooko",
-    "maybe not",
-    "Cado",
-    "Hace"
-   ],
-   "venue": "Puroast Coffee",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-03T21:00:00+00:00",
-   "end": "2026-12-04T02:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$19+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/kxpa5q-204-002-art-basel-3rd-dec-puroast-coffee-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/204-002-art-basel-snooko-556759"
-   ]
-  },
-  {
-   "id": "19hz:4450528-bennybenassisuns",
-   "source": "19hz+edmtrain",
-   "title": "Benny Benassi Sunset at The Roof",
-   "artists": [
-    "Benny Benassi"
-   ],
-   "venue": "The Roof At The Moore",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-03T21:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$76.19-99.03",
-   "genres": [
-    "edm",
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/benny-benassi-sunset-at-the-roof-miami-art-week-tickets-2001645634977",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/benny-benassi-548509"
-   ]
-  },
-  {
-   "id": "19hz:4450531-artbaselairfunkc",
-   "source": "19hz",
-   "title": "Art Basel: Airfunk - Chez Damier, Maxime dB, Adam Collins, Shaun Reeves, Lou Flores, Emma & Ferny, Ari San",
-   "artists": [],
-   "venue": "Lion's Den at Fooqs",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-03T22:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "deep house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2567820"
-  },
-  {
-   "id": "19hz:4450531-tbagrecordsinsto",
-   "source": "19hz",
-   "title": "T Bag Records Instore Sessions: SHYDA, Alex Pastor, p00h, Taimur",
-   "artists": [],
-   "venue": "T Bag Records",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-03T22:00:00+00:00",
-   "end": "2026-12-04T02:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "deep house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2597679"
-  },
-  {
-   "id": "19hz:4450540-bastidsbbq",
-   "source": "19hz",
-   "title": "Bastid's BBQ",
-   "artists": [],
-   "venue": "Dante's Hifi",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T00:00:00+00:00",
-   "end": "2026-12-04T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2591840"
-  },
-  {
-   "id": "19hz:4450540-lostfoundstolenb",
-   "source": "19hz",
-   "title": "Lost & Found: Stolen Bronco b2b bonita, Walli.z, alovesopure",
-   "artists": [],
-   "venue": "T Bag Records",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T00:00:00+00:00",
-   "end": "2026-12-04T05:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "breaks",
-    "hip-hop",
-    "miami bass"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2597673"
-  },
-  {
-   "id": "19hz:4450543-francismercier",
-   "source": "19hz+edmtrain",
-   "title": "Francis Mercier",
-   "artists": [
-    "Francis Mercier"
-   ],
-   "venue": "Little River Studios",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T01:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$60-79",
-   "genres": [
-    "organic house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://feverup.com/m/778755?utm_source=affiliate&utm_medium=impact&utm_campaign=778755&utm_content=254533_EDM%20Train%20LLC&irclickid=ViYy00TDFxyZTlYzSlysfUd2UkrwRs0dV36fxU0&irgwc=1&afsrc=1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/soley-francis-mercier-540449"
-   ]
-  },
-  {
-   "id": "tablelist:8d7994efb8c94350",
-   "source": "19hz+edmtrain+tablelist+venue",
-   "title": "Beatport Live: Rochelle Jordan (Live) + more",
-   "artists": [
-    "Rochelle Jordan",
-    "Todd Edwards",
-    "Hercules & Love Affair",
-    "CHRYSALIS"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-03",
-   "start": "2026-12-04T01:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "free b4 9pm / $28.75-51.70",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/8d7994efb8c94350",
-   "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/carla-s-home-a-listening-experience-by-carla-03-dec",
-    "https://ra.co/events/2570591",
-    "https://edmtrain.com/miami-fl/beatport-live-rochelle-jordan-551109"
-   ]
-  },
-  {
-   "id": "19hz:4450548-floydlavinemelok",
-   "source": "19hz+edmtrain",
-   "title": "Floyd Lavine, Meloko, Markem, Andreatens and Abraham",
-   "artists": [
-    "Floyd Lavine",
-    "Meloko",
-    "Markem",
-    "ANDREATENS"
-   ],
-   "venue": "Aire",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T02:00:00+00:00",
-   "end": "2026-12-04T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 midnight ladies / $24",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/pgoa8p-aire-basel-floyd-lavine-x-meloko-more-3rd-dec-aire-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/floyd-lavine-meloko-552169"
-   ]
-  },
-  {
-   "id": "19hz:4450548-madbaselclandest",
-   "source": "19hz",
-   "title": "Mad Basel + Clandestina: Radio Slave / Darelectric / Max Kulchinsky / S.C.K",
-   "artists": [],
-   "venue": "Mad Radio",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-03",
-   "start": "2026-12-04T02:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 midnight ladies / $22",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami120326"
-  },
-  {
-   "id": "19hz:4450548-dialedrecsprikua",
-   "source": "19hz",
-   "title": "Dialed Recs: Priku / Alci / Josh Lee",
-   "artists": [],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T02:00:00+00:00",
-   "end": "2026-12-04T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "minimal",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://notapromoter.com/discover/x1fAERcOUtILOpMgFhpG"
-  },
-  {
-   "id": "19hz:4450552-wherearemykeysar",
-   "source": "19hz+edmtrain",
-   "title": "Where Are My Keys? Art Basel 2026",
-   "artists": [
-    "Ricardo Villalobos",
-    "Dyed Soundorom",
-    "Desyn",
-    "Shonky",
-    "Fumiya Tanaka",
-    "Make A Dance",
-    "Anthea",
-    "Danny Daze",
-    "Mike Servito",
-    "Raphael Carrau",
-    "Rimaye",
-    "Taimur",
-    "tINI",
-    "Brett Johnson",
-    "David Berrie",
-    "Dylan Payne",
-    "Franco Alexander",
-    "Hugo Martinez",
-    "Maher Daniel",
-    "Mystic Bill",
-    "Terence Tabeau",
-    "Tomás Station"
-   ],
-   "venue": "94th Aero Squadron",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T15:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$48+",
-   "genres": [
-    "electro",
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "Un_Mute, Pickle and ReSolute",
-   "description": "",
-   "url": "https://dice.fm/event/oe8a5y-where-are-my-keys-art-basel-2026-3rd-dec-94th-aero-squadron-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/where-are-my-keys-ricardo-villalobos-529001",
-    "https://edmtrain.com/miami-fl/where-are-my-keys-1morning-546403"
-   ]
-  },
-  {
-   "id": "19hz:4450552-nandub2bnicomora",
-   "source": "19hz+edmtrain",
-   "title": "Nandu b2b Nico Morano",
-   "artists": [
-    "Nandu",
-    "Nico Morano",
-    "Reydel"
-   ],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$24+",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/bbg3vk-do-not-sit-on-art-week-nandu-b2b-nico-morano-3rd-dec-do-not-sit-on-the-furniture-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/nandu-nico-morano-536848"
-   ]
-  },
-  {
-   "id": "19hz:4450552-baselweekopening",
-   "source": "19hz+edmtrain",
-   "title": "Basel Week Opening Party - Marron, Elli Acula, Elias Garcia, Junkfile",
-   "artists": [
-    "MARRØN",
-    "Elli Acula",
-    "Elias Garcia",
-    "Junkfile"
-   ],
-   "venue": "Domicile",
-   "venue_slug": "domicile",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$24+",
-   "genres": [
-    "hard techno",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "Agape",
-   "description": "",
-   "url": "https://dice.fm/event/532bql-domicile-x-gap-presents-basel-week-opening-party-marrn-elli-acula-elias-garciajunkfile-3rd-dec-domicile-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/marron-elli-acula-546506"
-   ],
-   "also": [
-    "festivals"
-   ]
-  },
-  {
-   "id": "19hz:4450552-manifestamalneme",
-   "source": "19hz",
-   "title": "Manifest - Amal Nemer",
-   "artists": [],
-   "venue": "Edge",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$17.62-26.43",
-   "genres": [
-    "latin house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/manifest-miami-art-week"
-  },
-  {
-   "id": "dice:6ac6b8aa8532130001c3c2df",
-   "source": "dice+edmtrain",
-   "title": "Factory Basel 2026 (Thursday Pass)",
-   "artists": [
-    "Diplo",
-    "Carlita",
-    "Tiga",
-    "Omar+",
-    "Malóne Morez",
-    "Adam Ten",
-    "Blond:ish",
-    "Marian",
-    "Discip",
-    "Yulia Niko",
-    "Kate Moon",
-    "Ben Sterling",
-    "DJ Tennis",
-    "Tiffy Vera",
-    "Clüb De Combat",
-    "AYYBO",
-    "Jimi Jules",
-    "Budino",
-    "Nicole Gallamini",
-    "Goldie",
-    "Photek",
-    "KinAhau",
-    "Salomé le Chat",
-    "Traumer",
-    "Ammo Avenue",
-    "Chinonegro",
-    "HoneyLuv",
-    "Julian Fijma",
-    "Malcolm Zeller"
-   ],
-   "venue": "Factory Town",
-   "venue_slug": "factory-town",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T11:00:00+00:00",
-   "time_estimated": false,
-   "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
-   "ages": "",
-   "price": "From $80",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ac6b8aa8532130001c3c2df",
-   "cancelled": false,
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/diplo-carlita-543876"
-   ]
-  },
-  {
-   "id": "shotgun:experience-incendia-art-basel",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Experience Incendia: The Art Of Fire 2026",
-   "artists": [
-    "Blond:ish",
-    "AYYBO",
-    "Skream",
-    "Yamagucci",
-    "GUDFELLA",
-    "Bontan",
-    "Calussa",
-    "Fletch",
-    "Apache",
-    "Jay de Lys",
-    "Bassel Darwish",
-    "The Botanist",
-    "Tiffy Vera"
-   ],
-   "venue": "Historic Virginia Key Beach Park",
-   "venue_slug": "festivals",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T11:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$85.00",
-   "genres": [
-    "deep house",
-    "disco",
-    "house",
-    "melodic house & techno",
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/experience-incendia-art-basel",
-   "alt_urls": [
-    "https://shotgun.live/en/events/experience-incendia-art-basel",
-    "https://edmtrain.com/miami-fl/experience-incendia-547501"
-   ]
-  },
-  {
-   "id": "19hz:4450552-afterjamjamback",
-   "source": "19hz+edmtrain",
-   "title": "Afterjam: Jamback",
-   "artists": [
-    "Jamback",
-    "Boss Priester",
-    "Rana Iravani",
-    "Locky"
-   ],
-   "venue": "Jolene Downtown",
-   "venue_slug": "jolene",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$10+",
-   "genres": [
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ab3a356f3be0b000115831c",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/basel-afterjam-jamback-543134"
-   ]
-  },
-  {
-   "id": "dice:6a02cf0a5ca3ee0001e1d1dc",
-   "source": "19hz+dice+edmtrain",
-   "title": "LEVEL UP : CYCLOPS COVE PRE-PARTY",
-   "artists": [
-    "LEVEL UP",
-    "Vicky B"
-   ],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
-   "ages": "18+",
-   "price": "From $55",
-   "genres": [
-    "bass music",
-    "dubstep",
-    "riddim"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/92k2p7-level-up-cyclops-cove-pre-party-3rd-dec-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/92k2p7-level-up-cyclops-cove-pre-party-3rd-dec-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/level-up-vicky-b-525244"
-   ]
-  },
-  {
-   "id": "19hz:4450552-guyj",
-   "source": "19hz+edmtrain",
-   "title": "Guy J",
-   "artists": [
-    "Guy J"
-   ],
-   "venue": "La Otra",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$36+",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Apex",
-   "description": "",
-   "url": "https://dice.fm/event/k65y3q-guy-j-art-basel-3rd-dec-la-otra-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/guy-j-529058"
-   ]
-  },
-  {
-   "id": "19hz:4450552-whomadewhoalexwa",
-   "source": "19hz+edmtrain",
-   "title": "Whomadewho, Alex Wann",
-   "artists": [
-    "WhoMadeWho",
-    "Alex Wann"
-   ],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:00:00+00:00",
-   "end": "2026-12-04T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$51.79",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/693798-sable-basel-whomadewho-hybrid-alex-wann-3rd-dec-sable-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/whomadewho-alex-wann-549929"
-   ]
-  },
-  {
-   "id": "19hz:4450554-djgigolasilencio",
-   "source": "19hz",
-   "title": "DJ Gigola - Silencio w/Alex Chapman, Zoe Gitter, Joanna Kuchta",
-   "artists": [],
-   "venue": "2901 Collins Ave",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T03:30:00+00:00",
-   "end": "2026-12-04T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2598128"
-  },
-  {
-   "id": "dice:6aa05356c1a81a000145fda3",
-   "source": "19hz+dice+edmtrain",
-   "title": "Paradise (Space Basel 2026)",
-   "artists": [
-    "Fleur Shore",
-    "Manda Moor",
-    "Toman",
-    "Jamie Jones",
-    "The Martinez Brothers",
-    "Miguelle & Tons",
-    "Josh Baker",
-    "Enzo Siragusa",
-    "Max Dean",
-    "Luke Dean",
-    "Joss Dean"
-   ],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:00:00+00:00",
-   "end": "2026-12-05T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "From $30",
-   "genres": [
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aa05356c1a81a000145fda3",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aa05356c1a81a000145fda3",
-    "https://link.dice.fm/rawcutsbasel",
-    "https://edmtrain.com/miami-fl/fleur-shore-manda-moor-535407"
-   ]
-  },
-  {
-   "id": "19hz:4450555-modernloveaffair",
-   "source": "19hz+edmtrain",
-   "title": "Modern Love Affair: Art Department, D Stone, Heidi Lawden, Kaz James, Sinopoli",
-   "artists": [
-    "Art Department",
-    "D Stone",
-    "Heidi Lawden",
-    "Palms Trax",
-    "Sinopoli"
-   ],
-   "venue": "Floyd",
-   "venue_slug": "floyd",
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:00:00+00:00",
-   "end": "2026-12-04T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$25+",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://link.dice.fm/modernloveaffairbasel",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/art-department-d-stone-551900"
-   ]
-  },
-  {
-   "id": "19hz:4450555-haaisalutebakkes",
-   "source": "19hz+edmtrain",
-   "title": "HAAi, salute, Bakke, Sister System, Erez.jpg, Shanty Mane, Erin Page",
-   "artists": [
-    "HAAi",
-    "Bakke",
-    "Sister System",
-    "EREZ.JPG",
-    "shanty mane",
-    "Erin Page"
-   ],
-   "venue": "The Ground",
-   "venue_slug": "the-ground",
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:00:00+00:00",
-   "end": "2026-12-04T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$36.02",
-   "genres": [
-    "deep house",
-    "techno",
-    "uk garage"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6dgpd2-raw-cuts-ground-basel-2026-3rd-dec-the-ground-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/haai-bakke-536948"
-   ]
-  },
-  {
-   "id": "19hz:4450558-prospa",
-   "source": "19hz+edmtrain",
-   "title": "Prospa",
-   "artists": [
-    "Prospa"
-   ],
-   "venue": "Liv Nightclub",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:30:00+00:00",
-   "end": "2026-12-04T09:30:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$92+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2567054",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/prospa-546735"
-   ]
-  },
-  {
-   "id": "19hz:4450558-adamten",
-   "source": "19hz+edmtrain",
-   "title": "Adam Ten",
-   "artists": [
-    "Adam Ten"
-   ],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:30:00+00:00",
-   "end": "2026-12-04T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/adam-ten-554780"
-   ]
-  },
-  {
-   "id": "19hz:4450558-grossomoddo",
-   "source": "19hz",
-   "title": "Grossomoddo",
-   "artists": [],
-   "venue": "Mynt",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:30:00+00:00",
-   "end": "2026-12-04T09:30:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$56+",
-   "genres": [
-    "afro house",
-    "latin house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-MICVOG"
-  },
-  {
-   "id": "19hz:4450558-volkoder",
-   "source": "19hz+edmtrain",
-   "title": "Volkoder",
-   "artists": [],
-   "venue": "Queen",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": "2026-12-04T04:30:00+00:00",
-   "end": "2026-12-04T08:30:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$30.31",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/2ol6n7-volkoder-3rd-dec-queen-miami-beach-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/volkoder-556039"
-   ]
-  },
-  {
-   "id": "edmtrain:540040",
-   "source": "edmtrain",
-   "title": "HUGEL",
-   "artists": [
-    "HUGEL"
-   ],
-   "venue": "17th St. & Collins Ave",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "17th St & Collins Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://app.hive.co/contests/contest/37359/spotlight/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/hugel-540040"
-   ]
-  },
-  {
-   "id": "edmtrain:555509",
-   "source": "edmtrain",
-   "title": "Groove Society x Inner Circle (Miami Art Week)",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/groove-society-x-inner-circle-miami-art-week?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-society-x-inner-circle-miami-art-week-555509"
-   ]
-  },
-  {
-   "id": "edmtrain:556971",
-   "source": "edmtrain",
-   "title": "Mason Collective",
-   "artists": [
-    "Mason Collective"
-   ],
-   "venue": "Beatrice Pizza Club",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1905 Collins Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/art-basel-mason-collective-thebeatrice?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/mason-collective-556971"
-   ]
-  },
-  {
-   "id": "edmtrain:551325",
-   "source": "edmtrain",
-   "title": "Amal Nemer, Ale De Tuglie, Bastian Bux, Lousy Lover, Alan Amorozzo, Madison Kendall",
-   "artists": [
-    "Amal Nemer",
-    "Ale De Tuglie",
-    "Bastian Bux",
-    "Lousy Lover",
-    "Alan Amorozzo",
-    "Madison Kendall"
-   ],
-   "venue": "Edge Miami",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/m2ba79?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/amal-nemer-ale-de-tuglie-551325"
-   ]
-  },
-  {
-   "id": "edmtrain:555143",
-   "source": "edmtrain",
-   "title": "GROSSOMODDO, Kimotion, Nautik",
-   "artists": [
-    "GROSSOMODDO",
-    "Kimotion",
-    "Nautik"
-   ],
-   "venue": "Mynt Lounge",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1921 Collins Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-MICVOG?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/grossomoddo-kimotion-555143"
-   ]
-  },
-  {
-   "id": "edmtrain:555337",
-   "source": "edmtrain",
-   "title": "Floyd Lavine, Nico Moon, Enmichao",
-   "artists": [
-    "Floyd Lavine",
-    "Nico Moon",
-    "Enmichao"
-   ],
-   "venue": "The Trip",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "28 NE 14th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://fever.pxf.io/c/254533/1928078/16345?prodsku=851975&u=https%3A%2F%2Ffeverup.com%2Fm%2F851975&intsrc=APIG_15532",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/floyd-lavine-nico-moon-555337"
-   ]
-  },
-  {
-   "id": "edmtrain:549114",
-   "source": "edmtrain",
-   "title": "Plus3",
-   "artists": [
-    "Plus3"
-   ],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/85800734",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/plus3-549114"
-   ]
-  },
-  {
-   "id": "edmtrain:557352",
-   "source": "edmtrain",
-   "title": "ART WEEK WITH BEFORE AFTER: Andy Martinez",
-   "artists": [
-    "Andy Martinez"
-   ],
-   "venue": "Upside",
-   "venue_slug": null,
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "59 NW 28th St, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://partiful.com/e/8Z7yRIKLG1t7fyD6Npbs",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/art-week-with-before-after-andy-martinez-557352"
-   ]
-  },
-  {
    "id": "19hz:4450572-floydlavinenicom",
    "source": "19hz",
    "title": "Floyd Lavine, Nico Moon, Enmichao",
@@ -1238,11 +45,9 @@
   },
   {
    "id": "19hz:4450620-hugel",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Hugel",
-   "artists": [
-    "HUGEL"
-   ],
+   "artists": [],
    "venue": "National Hotel",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1259,123 +64,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/92nkk6-hugel-presents-make-the-girls-dance-on-the-beach-4th-dec-national-hotel-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/hugel-541436"
-   ]
-  },
-  {
-   "id": "edmtrain:552130",
-   "source": "edmtrain",
-   "title": "Art basel 3 Day Pool Party",
-   "artists": [],
-   "venue": "Novotel Miami Brickell",
-   "venue_slug": "festivals",
-   "date": "2026-12-04",
-   "start": "2026-12-04T20:00:00+00:00",
-   "end": "2026-12-05T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "1500 SW 1st Ave, Miami, FL 33129, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/novo-flow-art-basel-3-day-experience?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/art-basel-3-day-pool-party-552130"
-   ]
-  },
-  {
-   "id": "edmtrain:463360",
-   "source": "edmtrain",
-   "title": "Cyclops Cove: Subtronics, A Hundred Drums b2b Zen Selekta, ALLEYCVT b2b LEVEL UP, AVELLO, Blossom, blurrd vzn, Costa, Daggz, Doctor P b2b FuntCase, Don Jamal, Galatic Effect, Gardella, Getter, Hedex, HOL! b2b INFEKT, HVDES, Izzy Vadim, Kompany, Lizzy Jane, Lucas Lavenz, Lumasi, Osyris, MLOTIK, Mocha, Modal Nodes, Nimda b2b PROSECUTE, PEEKABOO, Ravenscoon, REAPER, RL Grime, RZRKT b2b Vastive, Seeing Dubble, Seven Lions, sfam, SHOSH, SISTO, Slang Dogs, Smoakland, Steller, Subtronics b2b Crankdat, sumthin sumthin, Taiki Nulight, TroyBoi, TYNAN, Vicky B, Uyhara, Warlord, Witching Hour (VAMPA & JEANIE), Z3LLA",
-   "artists": [
-    "Subtronics",
-    "A Hundred Drums",
-    "Zen Selekta",
-    "ALLEYCVT",
-    "LEVEL UP",
-    "AVELLO",
-    "Blossom",
-    "blurrd vzn",
-    "Costa",
-    "Daggz",
-    "Doctor P",
-    "FuntCase",
-    "Don Jamal",
-    "Galatic Effect",
-    "Gardella",
-    "Getter",
-    "Hedex",
-    "HOL!",
-    "INFEKT",
-    "HVDES",
-    "Izzy Vadim",
-    "Kompany",
-    "Lizzy Jane",
-    "Lucas Lavenz",
-    "Lumasi",
-    "Osyris",
-    "MLOTIK",
-    "Mocha",
-    "Modal Nodes",
-    "Nimda",
-    "PROSECUTE",
-    "PEEKABOO",
-    "Ravenscoon",
-    "REAPER",
-    "RL Grime",
-    "RZRKT",
-    "Vastive",
-    "Seeing Dubble",
-    "Seven Lions",
-    "sfam",
-    "SHOSH",
-    "SISTO",
-    "Slang Dogs",
-    "Smoakland",
-    "Steller",
-    "Subtronics",
-    "Crankdat",
-    "sumthin sumthin",
-    "Taiki Nulight",
-    "TroyBoi",
-    "TYNAN",
-    "Vicky B",
-    "Uyhara",
-    "Warlord",
-    "Witching Hour (VAMPA & JEANIE)",
-    "Z3LLA"
-   ],
-   "venue": "Sunset Cove Amphitheater",
-   "venue_slug": "festivals",
-   "date": "2026-12-04",
-   "start": "2026-12-04T20:00:00+00:00",
-   "end": "2026-12-05T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "20405 Amphitheater Cir, Boca Raton, FL 33498, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihmBqtZRSA&utm_medium=rsvpCard&utm_campaign=null&utm_id=dropLikeThis",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/cyclops-cove-463360"
-   ]
+   "url": "https://dice.fm/event/92nkk6-hugel-presents-make-the-girls-dance-on-the-beach-4th-dec-national-hotel-miami-tickets"
   },
   {
    "id": "19hz:4450620-amazoulbaselajch",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Amazoul Basel: AJ Christou, Cat & Maomi, Hyde Ofc, Joe Vanditti, Supernova",
-   "artists": [
-    "AJ Christou",
-    "Joe Vanditti",
-    "Cat & Maomi"
-   ],
+   "artists": [],
    "venue": "Tomorrowland",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1391,10 +86,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/lqa83w-amazoul-basel-4th-dec-tomorrowland-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/aj-christou-joe-vanditti-549110"
-   ]
+   "url": "https://dice.fm/event/lqa83w-amazoul-basel-4th-dec-tomorrowland-miami-miami-tickets"
   },
   {
    "id": "19hz:4450620-djtonyzuccaro",
@@ -1419,36 +111,10 @@
    "url": "https://www.facebook.com/events/1131069898948783/"
   },
   {
-   "id": "edmtrain:557812",
-   "source": "edmtrain",
-   "title": "Experience Incendia",
-   "artists": [],
-   "venue": "Virginia Key Beach Park",
-   "venue_slug": "festivals",
-   "date": "2026-12-04",
-   "start": "2026-12-04T20:00:00+00:00",
-   "end": "2026-12-05T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "4020 Virginia Beach Dr, Miami, FL 33149, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/experience-incendia-art-basel?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/experience-incendia-557812"
-   ]
-  },
-  {
    "id": "19hz:4450624-denniscruzb2bfra",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Dennis Cruz b2b Franky Rizardo",
-   "artists": [
-    "Dennis Cruz",
-    "Franky Rizardo"
-   ],
+   "artists": [],
    "venue": "Casa Neos Beach Club",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1465,23 +131,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/art-week",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dennis-cruz-franky-rizardo-550283"
-   ]
+   "url": "https://music.casa-neos.com/art-week"
   },
   {
    "id": "19hz:4450624-anotr",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Anotr",
-   "artists": [
-    "ANOTR",
-    "Adriatique",
-    "Miguelle & Tons",
-    "ISAbella",
-    "Rampa",
-    "Cloonee"
-   ],
+   "artists": [],
    "venue": "Watson Island Park",
    "venue_slug": "festivals",
    "date": "2026-12-04",
@@ -1497,20 +153,13 @@
    "genres_inferred": false,
    "organizer": "Unkommon Events & Framework",
    "description": "",
-   "url": "https://dice.fm/partner/tickets/event/2wqeoa-unkommon-events-framework-present-anotr-4th-dec-watson-island-park-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/unkommon-events-and-framework-present-anotr-527848"
-   ]
+   "url": "https://dice.fm/partner/tickets/event/2wqeoa-unkommon-events-framework-present-anotr-4th-dec-watson-island-park-miami-beach-tickets"
   },
   {
    "id": "tablelist:e795bf1beaa02098",
-   "source": "19hz+edmtrain+tablelist+venue",
+   "source": "19hz+tablelist",
    "title": "PNK Basel",
-   "artists": [
-    "SLAMM",
-    "Mishell",
-    "Aka Vinnie"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-04",
@@ -1529,9 +178,7 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/e795bf1beaa02098",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/pnk-basel-04-dec",
-    "https://posh.vip/e/pnk-records-presentspnk-art-week",
-    "https://edmtrain.com/miami-fl/pnk-records-pnk-basel-slamm-548216"
+    "https://posh.vip/e/pnk-records-presentspnk-art-week"
    ]
   },
   {
@@ -1560,11 +207,9 @@
   },
   {
    "id": "19hz:4450632-monolinkhybrid",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Monolink (Hybrid)",
-   "artists": [
-    "Monolink"
-   ],
+   "artists": [],
    "venue": "Bagatelle",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1581,18 +226,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://bagatelle.com/events/miami-art-week-monolink-hybrid-dec-4",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/monolink-550498"
-   ]
+   "url": "https://bagatelle.com/events/miami-art-week-monolink-hybrid-dec-4"
   },
   {
    "id": "19hz:4450639-andrepowerslinku",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Andre Power's Link Up: Art Week Edition",
-   "artists": [
-    "Andre Power"
-   ],
+   "artists": [],
    "venue": "1-800-Lucky",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1614,10 +254,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/kxpbqp-andre-powers-link-up-art-week-edition-4th-dec-1-800-lucky-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/andre-power-553917"
-   ]
+   "url": "https://dice.fm/event/kxpbqp-andre-powers-link-up-art-week-edition-4th-dec-1-800-lucky-miami-tickets"
   },
   {
    "id": "19hz:4450639-hvmza305mandyere",
@@ -1644,39 +281,10 @@
    "url": "https://posh.vip/e/hvmza-miami-art-week"
   },
   {
-   "id": "shotgun:artschool-dropout-extraveganza",
-   "source": "shotgun",
-   "title": "Artschool Dropout Extraveganza",
-   "artists": [],
-   "venue": "Hollywood, United States 🇺🇸",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": "2026-12-05T01:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$10.00",
-   "genres": [
-    "rap",
-    "hip hop",
-    "r&b"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/artschool-dropout-extraveganza"
-  },
-  {
    "id": "19hz:4450639-bedouin",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Bedouin",
-   "artists": [
-    "Bedouin",
-    "WhoMadeWho",
-    "Nandu",
-    "Notre Dame"
-   ],
+   "artists": [],
    "venue": "Little River Studios",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1694,10 +302,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/oe8nb5-bedouin-presents-saga-miami-art-week-2026-4th-dec-little-river-studios-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/bedouin-whomadewho-527107"
-   ]
+   "url": "https://dice.fm/event/oe8nb5-bedouin-presents-saga-miami-art-week-2026-4th-dec-little-river-studios-miami-tickets"
   },
   {
    "id": "19hz:4450639-sensationalbasel",
@@ -1726,35 +331,6 @@
    "url": "https://ra.co/events/2597690"
   },
   {
-   "id": "shotgun:hvmza-miami-art-week",
-   "source": "edmtrain+shotgun",
-   "title": "Hvmza (Miami Art Week)",
-   "artists": [
-    "HVMZA"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": "2026-12-05T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "afro house",
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/hvmza-miami-art-week",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/hvmza-544647"
-   ]
-  },
-  {
    "id": "19hz:4450644-tierrabombabende",
    "source": "19hz",
    "title": "Tierra Bomba: Bender, Manumat",
@@ -1778,41 +354,48 @@
    "url": "https://ra.co/events/2596265"
   },
   {
-   "id": "shotgun:madradiomiami120426",
-   "source": "19hz+edmtrain+shotgun",
+   "id": "19hz:4450644-madbaseltoytonic",
+   "source": "19hz",
    "title": "Mad Basel / Toy Tonics: Cody Currie & Jovigibs + Clandestina",
-   "artists": [
-    "Cody Currie"
-   ],
-   "venue": "Mad Radio Miami",
+   "artists": [],
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-04",
    "start": "2026-12-05T02:00:00+00:00",
    "end": "2026-12-05T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "21+",
-   "price": "$21.80",
+   "price": "free w/rsvp b4 midnight ladies / $22",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami120426",
-   "tickets": "AFTER 9 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-11-05T19:45:24.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami120426",
-    "https://shotgun.live/en/events/madradiomiami120426",
-    "https://edmtrain.com/miami-fl/cody-currie-554828"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami120426"
+  },
+  {
+   "id": "19hz:4450644-toytonicsjamkapo",
+   "source": "19hz",
+   "title": "Toy Tonics Jam: Kapote & Sam Rufillo / Leo Del Toro",
+   "artists": [],
+   "venue": "Mad Radio",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-04",
+   "start": "2026-12-05T02:00:00+00:00",
+   "end": "2026-12-05T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "25+",
+   "price": "free w/rsvp b4 midnight ladies / $22",
+   "genres": [
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami120426"
   },
   {
    "id": "19hz:4450644-sablebaselgorgon",
@@ -1838,11 +421,9 @@
   },
   {
    "id": "19hz:4450644-kimonos",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Kimonos",
-   "artists": [
-    "KIMONOS"
-   ],
+   "artists": [],
    "venue": "Sexy Fish",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1858,18 +439,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.sevenrooms.com/experiences/sexyfishmiamimiami/dinner-party-kimonos-high-top-seating-5983038832754688",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/art-of-the-sea-kimonos-554291"
-   ]
+   "url": "https://www.sevenrooms.com/experiences/sexyfishmiamimiami/dinner-party-kimonos-high-top-seating-5983038832754688"
   },
   {
    "id": "19hz:4450644-kylewalker",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Kyle Walker",
-   "artists": [
-    "Kyle Walker"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -1885,79 +461,20 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://dice.fm/event/dlgxge-kyle-walker-art-basel-4th-dec-upside-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/kyle-walker-552241"
-   ]
+   "url": "https://dice.fm/event/dlgxge-kyle-walker-art-basel-4th-dec-upside-miami-tickets"
   },
   {
-   "id": "shotgun:subculture-blood-rave",
-   "source": "shotgun",
-   "title": "Subculture Blood Rave",
+   "id": "19hz:4450648-crankdatcyclopsc",
+   "source": "19hz",
+   "title": "Crankdat - Cyclops Cove Afterparty Afterdark",
    "artists": [],
-   "venue": "West Palm Beach",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": "2026-12-05T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$15.00",
-   "genres": [
-    "ebm",
-    "psychedelic rock",
-    "dark wave"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/subculture-blood-rave"
-  },
-  {
-   "id": "shotgun:bloom-m2-5",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Sander Van Doorn",
-   "artists": [
-    "Sander Van Doorn"
-   ],
-   "venue": "Club M2 Miami",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": "2026-12-05T03:00:00+00:00",
-   "end": "2026-12-05T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$20.00",
-   "genres": [
-    "electro house",
-    "progressive house",
-    "trance"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/bloom-m2-5",
-   "alt_urls": [
-    "https://ra.co/events/2581222",
-    "https://edmtrain.com/miami-fl/sander-van-doorn-551944"
-   ]
-  },
-  {
-   "id": "hardrock:213223",
-   "source": "19hz+edmtrain+venue",
-   "title": "Crankdat - Cyclops Cove Afterparty",
-   "artists": [
-    "Crankdat"
-   ],
-   "venue": "DAER Dayclub Afterdark",
+   "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-04",
    "start": "2026-12-05T03:00:00+00:00",
    "end": "2026-12-05T09:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
    "price": "$55+",
    "genres": [
@@ -1966,43 +483,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/213223",
-   "generic_title": false,
-   "alt_urls": [
-    "https://tixr.com/e/213223",
-    "https://edmtrain.com/fort-lauderdale-fl/cyclops-cove-afterparty-crankdat-549357"
-   ]
-  },
-  {
-   "id": "hardrock:213245",
-   "source": "venue",
-   "title": "Dual Ticket - Cyclops Cove Afterparty",
-   "artists": [],
-   "venue": "DAER South Florida",
-   "venue_slug": "daer",
-   "date": "2026-12-04",
-   "start": "2026-12-05T03:00:00+00:00",
-   "end": "2026-12-05T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/213245",
-   "generic_title": false
+   "url": "https://tixr.com/e/213223"
   },
   {
    "id": "19hz:4450648-patricebaumel",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Patrice Baumel",
-   "artists": [
-    "Patrice Bäumel",
-    "Lucas Zárate",
-    "Lumia"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2020,10 +507,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aa80170c9750400019b720c",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/patrice-baumel-lucas-zarate-536849"
-   ]
+   "url": "https://dice.fm/event/6aa80170c9750400019b720c"
   },
   {
    "id": "19hz:4450648-paoloferrara",
@@ -2049,35 +533,10 @@
    "url": "https://dice.fm/event/6ae9d3f4bf8a2d0001de69ec"
   },
   {
-   "id": "shotgun:lee-foss-art-week-miami",
-   "source": "shotgun",
-   "title": "Lee Foss, Vito (Uk), Andrea Quintero & More (Art Week Miami)",
-   "artists": [],
-   "venue": "EDGE MIAMI",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": "2026-12-05T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$30.00",
-   "genres": [
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/lee-foss-art-week-miami"
-  },
-  {
    "id": "19hz:4450648-dannyverde",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Danny Verde",
-   "artists": [
-    "Danny Verde"
-   ],
+   "artists": [],
    "venue": "Eagle",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2093,21 +552,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/v359pv-manifest-ft-danny-verde-4th-dec-eagle-wilton-manors-wilton-manors-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/danny-verde-555952"
-   ]
+   "url": "https://dice.fm/event/v359pv-manifest-ft-danny-verde-4th-dec-eagle-wilton-manors-wilton-manors-tickets"
   },
   {
    "id": "19hz:4450648-leefossvitoandre",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Lee Foss, Vito, Andrea Quintero",
-   "artists": [
-    "Lee Foss",
-    "Vito",
-    "Andrea Quintero",
-    "IZQ"
-   ],
+   "artists": [],
    "venue": "Edge",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2124,21 +575,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/lee-foss-art-week-miami",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lee-foss-vito-uk-542873"
-   ]
+   "url": "https://shotgun.live/en/events/lee-foss-art-week-miami"
   },
   {
    "id": "dice:6ac6bc67f132910001aa91b9",
-   "source": "dice+edmtrain",
+   "source": "dice",
    "title": "Factory Basel 2026 (Friday Pass)",
-   "artists": [
-    "Solomun",
-    "Chris Lake",
-    "Chloé Caillet",
-    "Rafael"
-   ],
+   "artists": [],
    "venue": "Factory Town",
    "venue_slug": "factory-town",
    "date": "2026-12-04",
@@ -2147,7 +590,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "",
-   "price": "From $125",
+   "price": "",
    "genres": [
     "house",
     "techno"
@@ -2156,21 +599,13 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6ac6bc67f132910001aa91b9",
-   "cancelled": false,
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/solomun-chris-lake-544374"
-   ]
+   "cancelled": false
   },
   {
    "id": "dice:6ab44533af1ad900014f7295",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "Basel: SlapFunk",
-   "artists": [
-    "D'Julz",
-    "Isaac Carter",
-    "Tomás Station",
-    "Ms. Mada"
-   ],
+   "artists": [],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-12-04",
@@ -2179,7 +614,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $15",
+   "price": "$10+",
    "genres": [
     "deep house",
     "house"
@@ -2191,21 +626,14 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/6ab44533af1ad900014f7295",
-    "https://dice.fm/event/53k2wd-basel-slapfunk-4th-dec-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/djulz-isaac-carter-550560"
+    "https://dice.fm/event/53k2wd-basel-slapfunk-4th-dec-jolene-sound-room-miami-miami-tickets"
    ]
   },
   {
    "id": "dice:6af2f69141e87c00011c30d5",
-   "source": "19hz+dice+edmtrain",
+   "source": "19hz+dice",
    "title": "INFEKT: CYCLOPS COVE AFTER-PARTY",
-   "artists": [
-    "INFEKT",
-    "PROSECUTE",
-    "A Hundred Drums",
-    "AFTRNOONDLITE",
-    "Crimsxn"
-   ],
+   "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-12-04",
@@ -2214,7 +642,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $33",
+   "price": "$33+",
    "genres": [
     "dubstep"
    ],
@@ -2224,50 +652,61 @@
    "url": "https://dice.fm/event/3kq5kv-infekt-cyclops-cove-after-party-4th-dec-kemistry-fort-lauderdale-tickets",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/3kq5kv-infekt-cyclops-cove-after-party-4th-dec-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/infekt-prosecute-552096"
+    "https://dice.fm/event/3kq5kv-infekt-cyclops-cove-after-party-4th-dec-kemistry-fort-lauderdale-tickets"
    ]
   },
   {
-   "id": "shotgun:lunasol-pres-tortuga",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "⁠Sparrow Presents Tortuga At Lunasol Miami Art Basel",
-   "artists": [
-    "Arymé",
-    "Sparrow"
-   ],
+   "id": "19hz:4450648-tortugashowcasea",
+   "source": "19hz",
+   "title": "Tortuga Showcase: Aryme, Bensy, Sparrow",
+   "artists": [],
    "venue": "Lunasol",
-   "venue_slug": "festivals",
+   "venue_slug": null,
    "date": "2026-12-04",
    "start": "2026-12-05T03:00:00+00:00",
    "end": "2026-12-05T08:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$34.20",
+   "price": "$34 b4 12 / $46",
    "genres": [
     "afro house",
-    "deep house",
-    "house",
-    "latin house",
-    "tech house"
+    "latin house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/lunasol-pres-tortuga",
-   "alt_urls": [
-    "https://shotgun.live/en/events/lunasol-pres-tortuga",
-    "https://edmtrain.com/miami-fl/lunasol-pres-aryme-549071"
-   ]
+   "url": "https://shotgun.live/en/events/lunasol-pres-tortuga"
+  },
+  {
+   "id": "19hz:4450648-sandervandoorn",
+   "source": "19hz",
+   "title": "Sander Van Doorn",
+   "artists": [],
+   "venue": "M2",
+   "venue_slug": null,
+   "date": "2026-12-04",
+   "start": "2026-12-05T03:00:00+00:00",
+   "end": "2026-12-05T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$15",
+   "genres": [
+    "electro house",
+    "progressive house",
+    "trance"
+   ],
+   "genres_inferred": false,
+   "organizer": "Pitchpark Events",
+   "description": "",
+   "url": "https://ra.co/events/2581222"
   },
   {
    "id": "19hz:4450648-vanjee",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Vanjee",
-   "artists": [
-    "Vanjee"
-   ],
+   "artists": [],
    "venue": "Selva",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2283,22 +722,13 @@
    "genres_inferred": false,
    "organizer": "Selva",
    "description": "",
-   "url": "https://posh.vip/e/-selva-5",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/vanjee-554164"
-   ]
+   "url": "https://posh.vip/e/-selva-5"
   },
   {
    "id": "19hz:4450648-hyperperreobasel",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Hyperperreo Basel: Floridacore - DJ Gay-Z, Mila Killa, V1Fro, Hautecore, DJ Sabi, Tech-Papi B2B Changeling",
-   "artists": [
-    "DJ Gay-Z",
-    "Mila Killa",
-    "v1fro",
-    "DJ Hautecore",
-    "DJ SABI"
-   ],
+   "artists": [],
    "venue": "Supernatural Haus",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2321,81 +751,35 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://events.supernatural305.com/e/hyper-perreo-basel-floridacore",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/hyperperreo-basel-floridacore-dj-gay-z-556766"
-   ]
+   "url": "https://events.supernatural305.com/e/hyper-perreo-basel-floridacore"
   },
   {
-   "id": "dice:6aa19424a8735500017d3f72",
-   "source": "19hz+dice+edmtrain",
-   "title": "Music On (Space Basel)",
-   "artists": [
-    "Marco Carola",
-    "Alessandro de Tuglie",
-    "East End Dubs",
-    "Frank Storm",
-    "Franky Rizardo",
-    "Ilario Alicante",
-    "Loco Dice",
-    "Mai Iachetti",
-    "Mason Collective",
-    "Paco Osuna"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4450651-marcocarolamusic",
+   "source": "19hz",
+   "title": "Marco Carola - Music On",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-04",
    "start": "2026-12-05T04:00:00+00:00",
    "end": "2026-12-06T01:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $40",
+   "price": "$40+",
    "genres": [
     "techno"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aa19424a8735500017d3f72",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aa19424a8735500017d3f72",
-    "https://edmtrain.com/miami-fl/marco-carola-alessandro-de-tuglie-535868"
-   ]
-  },
-  {
-   "id": "hardrock:207833",
-   "source": "venue",
-   "title": "Pusha T",
-   "artists": [],
-   "venue": "DAER Nightclub",
-   "venue_slug": "daer",
-   "date": "2026-12-04",
-   "start": "2026-12-05T04:00:00+00:00",
-   "end": "2026-12-05T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207833",
-   "generic_title": false
+   "url": "https://dice.fm/event/6aa19424a8735500017d3f72"
   },
   {
    "id": "dice:6aa05ff479036d0001a67b91",
-   "source": "19hz+dice+edmtrain",
-   "title": "Ciao Melódie! (Floyd Basel 2026)",
-   "artists": [
-    "Natalia Roth",
-    "Danyelino",
-    "Dyed Soundorom",
-    "Enzo Siragusa",
-    "Marlie"
-   ],
+   "source": "19hz+dice",
+   "title": "Ciao Melódie!: Dyed Soundorom b2b Enzo Siragusa (Floyd Basel 2026)",
+   "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-04",
@@ -2404,7 +788,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $20",
+   "price": "$20",
    "genres": [
     "house"
    ],
@@ -2414,21 +798,14 @@
    "url": "https://dice.fm/event/avkodx-ciao-dany-x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/avkodx-ciao-dany-x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/ciao-melodie-floyd-basel-2026-natalia-roth-535519"
+    "https://dice.fm/event/avkodx-ciao-dany-x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets"
    ]
   },
   {
    "id": "dice:6ae8e7149ac9250001d6d2bc",
-   "source": "dice+edmtrain",
-   "title": "Shygirl presents Club Shy (Ground Basel 2026)",
-   "artists": [
-    "Shygirl",
-    "Daniela Lalita",
-    "LSDXOXO",
-    "Rick Farin",
-    "Robyn Sin Love"
-   ],
+   "source": "dice",
+   "title": "Shygirl presents Club Shy: LSDXOXO, Lola Leon (DJ Set) + More (Ground Basel 2026)",
+   "artists": [],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2026-12-04",
@@ -2437,7 +814,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "From $30",
+   "price": "",
    "genres": [
     "house",
     "techno"
@@ -2446,20 +823,13 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6ae8e7149ac9250001d6d2bc",
-   "cancelled": false,
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/club-shy-shygirl-549446"
-   ]
+   "cancelled": false
   },
   {
    "id": "tablelist:24f4733e4441d7b0",
-   "source": "19hz+edmtrain+tablelist+venue",
+   "source": "19hz+tablelist",
    "title": "A-Trak & Friends",
-   "artists": [
-    "A-Trak",
-    "Melé",
-    "Natasha Diggs"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-04",
@@ -2479,18 +849,14 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/24f4733e4441d7b0",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec",
-    "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec",
-    "https://edmtrain.com/miami-fl/a-trak-mele-547644"
+    "https://calendar.zeyzeymiami.com/shows/a-trak-friends-04-dec"
    ]
   },
   {
    "id": "19hz:4450654-honeydijon",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Honey Dijon",
-   "artists": [
-    "Honey Dijon"
-   ],
+   "artists": [],
    "venue": "Casa Neos",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2507,18 +873,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/art-week",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/honey-dijon-550285"
-   ]
+   "url": "https://music.casa-neos.com/art-week"
   },
   {
    "id": "19hz:4450654-pawsa",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Pawsa",
-   "artists": [
-    "PAWSA"
-   ],
+   "artists": [],
    "venue": "Liv Nightclub",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2534,18 +895,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.ticketweb.com/event/id/15050803",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/pawsa-547012"
-   ]
+   "url": "https://www.ticketweb.com/event/id/15050803"
   },
   {
    "id": "19hz:4450654-jimijules",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Jimi Jules",
-   "artists": [
-    "Jimi Jules"
-   ],
+   "artists": [],
    "venue": "Mila Lounge",
    "venue_slug": null,
    "date": "2026-12-04",
@@ -2563,10 +919,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.mila-miami.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/jimi-jules-554781"
-   ]
+   "url": "https://music.mila-miami.com/"
   },
   {
    "id": "19hz:4450654-blondish",
@@ -2591,183 +944,6 @@
    "organizer": "",
    "description": "",
    "url": "https://spkeasy.com/event/EVE-514ZB4"
-  },
-  {
-   "id": "edmtrain:546404",
-   "source": "edmtrain",
-   "title": "Where Are My Keys",
-   "artists": [],
-   "venue": "1395 NW 57th Ave",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1395 NW 57th Ave, Miami, FL 33126, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2513593",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/where-are-my-keys-546404"
-   ]
-  },
-  {
-   "id": "edmtrain:552830",
-   "source": "edmtrain",
-   "title": "NINE1NINE Miami Art Week",
-   "artists": [],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-CTHUZD?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/nine1nine-miami-art-week-552830"
-   ]
-  },
-  {
-   "id": "edmtrain:553686",
-   "source": "edmtrain",
-   "title": "Blond:ish, Sama, Ziv, DJ Keidy",
-   "artists": [
-    "Blond:ish",
-    "Sama",
-    "Ziv",
-    "DJ Keidy"
-   ],
-   "venue": "Mynt Lounge",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1921 Collins Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-514ZB4?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/blond-ish-sama-dc-553686"
-   ]
-  },
-  {
-   "id": "edmtrain:558203",
-   "source": "edmtrain",
-   "title": "STAYNS",
-   "artists": [
-    "STAYNS"
-   ],
-   "venue": "Nowhere FTL",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "204 SW 2nd St, Fort Lauderdale, FL 33301, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/honey-cove-nowhere-ft-stayns-more?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/stayns-558203"
-   ]
-  },
-  {
-   "id": "edmtrain:549930",
-   "source": "edmtrain",
-   "title": "Gorgon City, Dombresky (Disco Dom Set)",
-   "artists": [
-    "Gorgon City",
-    "Dombresky (Disco Dom Set)"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/783o66?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/gorgon-city-dombresky-disco-dom-set-549930"
-   ]
-  },
-  {
-   "id": "edmtrain:554587",
-   "source": "edmtrain",
-   "title": "Baron, Ian Kaizen",
-   "artists": [
-    "Baron",
-    "Ian Kaizen"
-   ],
-   "venue": "The Trip",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "28 NE 14th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/r32neq?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/baron-fr-ian-kaizen-554587"
-   ]
-  },
-  {
-   "id": "edmtrain:552937",
-   "source": "edmtrain",
-   "title": "Skihouse: Blinkr, CharlieWonder",
-   "artists": [
-    "Blinkr",
-    "CharlieWonder"
-   ],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-04",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/77542533",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/skihouse-blinkr-552937"
-   ]
   },
   {
    "id": "19hz:4450663-alteregonoreques",
@@ -2833,30 +1009,6 @@
    "organizer": "",
    "description": "",
    "url": "https://feverup.com/m/851847?utm_source=affiliate&utm_medium=impact&utm_campaign=851847&utm_content=254533_EDM%20Train%20LLC&irclickid=UUk1bFXu5xyZUgsxioys91IXUkrUbXwxRV701E0&irgwc=1&afsrc=1"
-  },
-  {
-   "id": "shotgun:lunasol-pres-sunrise-academy-8",
-   "source": "shotgun",
-   "title": "Lunasol Pres. Lesson 8",
-   "artists": [],
-   "venue": "Lunasol",
-   "venue_slug": null,
-   "date": "2026-12-05",
-   "start": "2026-12-05T12:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$34.20",
-   "genres": [
-    "tech house",
-    "afro house",
-    "electronica"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/lunasol-pres-sunrise-academy-8"
   },
   {
    "id": "19hz:4450692-artbaselxrunnrav",
@@ -2988,7 +1140,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$45.40",
+   "price": "$56.75",
    "genres": [
     "house"
    ],
@@ -3723,7 +1875,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$23.54",
+   "price": "$27.50",
    "genres": [
     "alternative",
     "dark electro",
@@ -3996,9 +2148,9 @@
    "url": "https://ra.co/events/2591814"
   },
   {
-   "id": "hardrock:207834",
-   "source": "19hz+edmtrain+venue",
-   "title": "RL Grime - Cyclops Cove After Party",
+   "id": "edmtrain:549358",
+   "source": "edmtrain",
+   "title": "Cyclops Cove After Party: RL Grime",
    "artists": [
     "RL Grime"
    ],
@@ -4007,8 +2159,52 @@
    "date": "2026-12-05",
    "start": "2026-12-06T03:00:00+00:00",
    "end": "2026-12-06T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "1 Lucky St, Davie, FL 33314, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.tixr.com/pr/edmtrain/207834",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/cyclops-cove-after-party-rl-grime-549358"
+   ]
+  },
+  {
+   "id": "hardrock:207834",
+   "source": "venue",
+   "title": "RL Grime w/ Special Guest COSTA - Cyclops Cove After Party",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2026-12-05",
+   "start": "2026-12-06T03:00:00+00:00",
+   "end": "2026-12-06T09:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/207834",
+   "generic_title": false
+  },
+  {
+   "id": "19hz:4450744-rlgrimecyclopsco",
+   "source": "19hz",
+   "title": "RL Grime - Cyclops Cove After Party",
+   "artists": [],
+   "venue": "Daer Nightclub",
+   "venue_slug": "daer",
+   "date": "2026-12-05",
+   "start": "2026-12-06T03:00:00+00:00",
+   "end": "2026-12-06T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "Hollywood",
    "ages": "21+",
    "price": "$30",
    "genres": [
@@ -4018,12 +2214,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/207834",
-   "generic_title": false,
-   "alt_urls": [
-    "https://www.tixr.com/groups/daernightclubsouthflorida/events/rl-grime-cyclops-cove-after-party-daer-nightclub-207834",
-    "https://edmtrain.com/fort-lauderdale-fl/cyclops-cove-after-party-rl-grime-549358"
-   ]
+   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/rl-grime-cyclops-cove-after-party-daer-nightclub-207834"
   },
   {
    "id": "19hz:4450744-hhunter",
@@ -4226,8 +2417,8 @@
    "source": "19hz+shotgun",
    "title": "Ghost Sound Showcase: Miami Art Week",
    "artists": [],
-   "venue": "Miami, United States 🇺🇸",
-   "venue_slug": null,
+   "venue": "Miami",
+   "venue_slug": "festivals",
    "date": "2026-12-05",
    "start": "2026-12-06T03:00:00+00:00",
    "end": "2026-12-06T09:00:00+00:00",
@@ -4438,7 +2629,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $35",
+   "price": "From $42",
    "genres": [
     "tech house"
    ],
@@ -5022,9 +3213,12 @@
   },
   {
    "id": "19hz:4450804-bardopaperwaterg",
-   "source": "19hz",
+   "source": "19hz+edmtrain",
    "title": "Bardo, Paperwater, Gavin Blac, West, Mari",
-   "artists": [],
+   "artists": [
+    "Bardo",
+    "Paperwater"
+   ],
    "venue": "Bigface",
    "venue_slug": null,
    "date": "2026-12-06",
@@ -5042,7 +3236,10 @@
    "genres_inferred": false,
    "organizer": "Coffeeandbeats, Bigface, Hoseki, Vale",
    "description": "",
-   "url": "https://posh.vip/e/coffeeandbeats-x-bigface-x-hoseki-x-vale-art-basel-closing-party"
+   "url": "https://posh.vip/e/coffeeandbeats-x-bigface-x-hoseki-x-vale-art-basel-closing-party",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/bardo-paperwater-557213"
+   ]
   },
   {
    "id": "shotgun:disco-domingo-vol-7",
@@ -5179,7 +3376,9 @@
    "artists": [
     "GOLFOS (PAWSA & Dennis Cruz)",
     "Arapu",
-    "Ms. Mada"
+    "Ms. Mada",
+    "PAWSA",
+    "Dennis Cruz"
    ],
    "venue": "73 West Flagler Street",
    "venue_slug": null,
@@ -5294,6 +3493,30 @@
    ]
   },
   {
+   "id": "shotgun:hotel-dust-2",
+   "source": "shotgun",
+   "title": "Hotel Dust",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-06",
+   "start": "2026-12-07T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$14.99",
+   "genres": [
+    "club",
+    "techno",
+    "trip hop"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/hotel-dust-2"
+  },
+  {
    "id": "shotgun:playlist-rewindd-disney-nickelodeon-throwback-miami",
    "source": "shotgun",
    "title": "Playlist Rewindd: Disney + Nickelodeon Throwback (Miami)",
@@ -5312,26 +3535,6 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/playlist-rewindd-disney-nickelodeon-throwback-miami"
-  },
-  {
-   "id": "shotgun:hotel-dust",
-   "source": "shotgun",
-   "title": "Hotel Dust",
-   "artists": [],
-   "venue": "Miami, United States 🇺🇸",
-   "venue_slug": null,
-   "date": "2026-12-06",
-   "start": "2026-12-07T02:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/hotel-dust"
   },
   {
    "id": "19hz:4450840-domicileinvitess",
@@ -5621,32 +3824,6 @@
    ]
   },
   {
-   "id": "edmtrain:557213",
-   "source": "edmtrain",
-   "title": "ART WEEK CLOSING PARTY: Bardo, Paperwater",
-   "artists": [
-    "Bardo",
-    "Paperwater"
-   ],
-   "venue": "40 Northeast 40th Street",
-   "venue_slug": null,
-   "date": "2026-12-06",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "40 NE 40th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/coffeeandbeats-x-bigface-x-hoseki-x-vale-art-basel-closing-party?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/art-week-closing-party-bardo-557213"
-   ]
-  },
-  {
    "id": "edmtrain:558179",
    "source": "edmtrain",
    "title": "Jerac",
@@ -5847,6 +4024,31 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b06c422da2afa0001e90490"
+  },
+  {
+   "id": "edmtrain:558428",
+   "source": "edmtrain",
+   "title": "Stephan Jolk",
+   "artists": [
+    "Stephan Jolk"
+   ],
+   "venue": "Queen Miami Beach",
+   "venue_slug": null,
+   "date": "2026-12-09",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "550 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/78donv?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/stephan-jolk-558428"
+   ]
   },
   {
    "id": "tablelist:6810917ebc7dfe84",
@@ -6131,6 +4333,39 @@
    "organizer": "Dash Club",
    "description": "",
    "url": "https://posh.vip/e/dash-the-couture-night?utm_source=mood&utm_medium=referral&utm_campaign=web&utm_content=event_page"
+  },
+  {
+   "id": "shotgun:aftercitojuliantatebday",
+   "source": "edmtrain+shotgun",
+   "title": "Aftercito Julian Tate Bday",
+   "artists": [
+    "JDEN",
+    "Good JuJu",
+    "Laredo",
+    "Txhldem",
+    "SASHYME"
+   ],
+   "venue": "Lion's Den",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": "2026-12-12T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$6.14",
+   "genres": [
+    "miami bass",
+    "tech house",
+    "uk garage"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/aftercitojuliantatebday",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/aftercito-julian-tate-bday-jden-558385"
+   ]
   },
   {
    "id": "19hz:4451316-collision001mont",
@@ -7616,6 +5851,29 @@
    ]
   },
   {
+   "id": "zeyzey:la-vida-boheme-set-acustico-16-dec",
+   "source": "venue",
+   "title": "La Vida Bohème (Set Acústico)",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-16",
+   "start": "2026-12-17T00:00:00+00:00",
+   "end": "2026-12-17T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "indie/alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/la-vida-boheme-set-acustico-16-dec",
+   "cancelled": false
+  },
+  {
    "id": "tablelist:73add4b58328add6",
    "source": "tablelist+venue",
    "title": "Yung Bleu",
@@ -9093,6 +7351,33 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/black-chiney-sound-free-entry-24-dec",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:558344",
+   "source": "edmtrain",
+   "title": "Omer Tayar",
+   "artists": [
+    "Omer Tayar"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/dlkvg6?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/omer-tayar-558344"
+   ]
   },
   {
    "id": "shotgun:ella-dar-mori-inaya-mish",
@@ -10894,7 +9179,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "",
-   "price": "",
+   "price": " (sold out)",
    "genres": [
     "house",
     "techno"
@@ -10963,6 +9248,31 @@
    "url": "https://dice.fm/event/w83mev?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/nico-morano-556284"
+   ]
+  },
+  {
+   "id": "edmtrain:558350",
+   "source": "edmtrain",
+   "title": "Barker",
+   "artists": [
+    "Barker"
+   ],
+   "venue": "Eagle Wilton Manors",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/vv38ed?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/barker-558350"
    ]
   },
   {
@@ -12193,6 +10503,29 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/stun-x-cfm-khold-1-17-27-the-creation"
+  },
+  {
+   "id": "zeyzey:haitian-vinyl-night-17-jan",
+   "source": "venue",
+   "title": "Haitian Vinyl Night",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-17",
+   "start": "2027-01-18T01:30:00+00:00",
+   "end": "2027-01-18T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/haitian-vinyl-night-17-jan",
+   "cancelled": false
   },
   {
    "id": "19hz:4455235-groovecruise",
@@ -13719,6 +12052,32 @@
    ]
   },
   {
+   "id": "zeyzey:electric-feels-indie-rock-electronic-dance-party-12-feb",
+   "source": "edmtrain+venue",
+   "title": "Electric Feels: Indie Rock + Electronic Dance Party",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-02-12",
+   "start": "2027-02-13T02:00:00+00:00",
+   "end": "2027-02-13T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "dance/electronic"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/electric-feels-indie-rock-electronic-dance-party-12-feb",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/electric-feels-indie-rock-electronic-dance-party-558482"
+   ]
+  },
+  {
    "id": "hardrock:214383",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -14521,7 +12880,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $562",
+   "price": "From $33",
    "genres": [
     "bass",
     "dubstep"
@@ -14573,7 +12932,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $562",
+   "price": "From $33",
    "genres": [
     "bass",
     "dubstep"
@@ -14987,7 +13346,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"

@@ -8,36 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450555-haaisalutebakkes@the-ground.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:0
-DTSTART:20261204T040000Z
-DTEND:20261204T120000Z
-SUMMARY:HAAi\, salute\, Bakke\, Sister System\, Erez.jpg\, Shanty Mane\, Er
- in Page
-LOCATION:The Ground
-DESCRIPTION:Lineup: HAAi\, Bakke\, Sister System\, EREZ.JPG\, shanty mane\,
-  Erin Page\nTags: deep house\, techno\, uk garage\nAges: 21+\nhttps://dice
- .fm/event/6dgpd2-raw-cuts-ground-basel-2026-3rd-dec-the-ground-miami-miami
- -tickets\nhttps://edmtrain.com/miami-fl/haai-bakke-536948
-URL:https://dice.fm/event/6dgpd2-raw-cuts-ground-basel-2026-3rd-dec-the-gro
- und-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:deep house,techno,uk garage
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6ae8e7149ac9250001d6d2bc@the-ground.miami-calendars
-DTSTAMP:20261201T101807Z
-LAST-MODIFIED:20261201T101807Z
-SEQUENCE:2
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:3
 DTSTART:20261205T040000Z
 DTEND:20261205T100000Z
-SUMMARY:Shygirl presents Club Shy (Ground Basel 2026)
+SUMMARY:Shygirl presents Club Shy: LSDXOXO\, Lola Leon (DJ Set) + More (Gro
+ und Basel 2026)
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Shygirl\, Daniela Lalita\, LSDXOXO\, Rick Farin\, Robyn
-  Sin Love\nTags (guess): house\, techno\nhttps://dice.fm/event/6ae8e7149ac
- 9250001d6d2bc\nhttps://edmtrain.com/miami-fl/club-shy-shygirl-549446
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6ae8e7149ac
+ 9250001d6d2bc
 URL:https://dice.fm/event/6ae8e7149ac9250001d6d2bc
 STATUS:CONFIRMED
 CATEGORIES:house,techno

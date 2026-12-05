@@ -8,43 +8,34 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450548-madbaselclandest@mad-radio.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
+UID:19hz-4450644-madbaseltoytonic@mad-radio.miami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
 SEQUENCE:0
-DTSTART:20261204T020000Z
-DTEND:20261204T080000Z
-SUMMARY:Mad Basel + Clandestina: Radio Slave / Darelectric / Max Kulchinsky
-  / S.C.K
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\, techno\nAges: 21+\nhttps://shotgun.live/en/events
- /madradiomiami120326
-URL:https://shotgun.live/en/events/madradiomiami120326
-STATUS:CONFIRMED
-CATEGORIES:house,techno
-END:VEVENT
-BEGIN:VEVENT
-UID:madradiomiami120426@shotgun.live
-DTSTAMP:20261201T221758Z
-LAST-MODIFIED:20261201T221758Z
-SEQUENCE:41
 DTSTART:20261205T020000Z
 DTEND:20261205T080000Z
 SUMMARY:Mad Basel / Toy Tonics: Cody Currie & Jovigibs + Clandestina
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
- ut. Whether you´re a party pro or just vibing\, this is the spot. Tune in
-  our slick radio show serving up the latest tracks. Save the date and cath
-  the urban-chic experience at Mad Radio Miami. See you on the dance floor!
-  Come early\, stay late\, and let the night unfold FREE ENTRY LADIES UNTIL
-  MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"\nLineup: Cody Currie\nTags
- : house\nTickets: AFTER 9 PM $20\, FREE LADIES RSVP BEFORE 12 AM Free\nAge
- s: 21+\nhttps://shotgun.live/en/events/madradiomiami120426\nhttps://edmtra
- in.com/miami-fl/cody-currie-554828
+LOCATION:Mad Radio
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://shotgun.live/en/events/madradio
+ miami120426
 URL:https://shotgun.live/en/events/madradiomiami120426
 STATUS:CONFIRMED
 CATEGORIES:house
-GEO:25.8462027;-80.1851332
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4450644-toytonicsjamkapo@mad-radio.miami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:0
+DTSTART:20261205T020000Z
+DTEND:20261205T080000Z
+SUMMARY:Toy Tonics Jam: Kapote & Sam Rufillo / Leo Del Toro
+LOCATION:Mad Radio
+DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
+ miami120426
+URL:https://shotgun.live/en/events/madradiomiami120426
+STATUS:CONFIRMED
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami120526@shotgun.live

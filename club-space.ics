@@ -8,37 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aa05356c1a81a000145fda3@club-space.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:5
-DTSTART:20261204T040000Z
-DTEND:20261205T010000Z
-SUMMARY:Paradise (Space Basel 2026)
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Fleur Shore\, Manda Moor\, Toman\, Jamie Jones\, The Ma
- rtinez Brothers\, Miguelle & Tons\, Josh Baker\, Enzo Siragusa\, Max Dean
- \, Luke Dean\, Joss Dean\nTags: house\, tech house\, techno\nAges: 21+\nht
- tps://dice.fm/event/6aa05356c1a81a000145fda3\nhttps://edmtrain.com/miami-f
- l/fleur-shore-manda-moor-535407\nhttps://link.dice.fm/rawcutsbasel
-URL:https://dice.fm/event/6aa05356c1a81a000145fda3
-STATUS:CONFIRMED
-CATEGORIES:house,tech house,techno
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6aa19424a8735500017d3f72@club-space.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:3
+UID:19hz-4450651-marcocarolamusic@club-space.miami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:0
 DTSTART:20261205T040000Z
 DTEND:20261206T010000Z
-SUMMARY:Music On (Space Basel)
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Marco Carola\, Alessandro de Tuglie\, East End Dubs\, F
- rank Storm\, Franky Rizardo\, Ilario Alicante\, Loco Dice\, Mai Iachetti\,
-  Mason Collective\, Paco Osuna\nTags: techno\nAges: 21+\nhttps://dice.fm/e
- vent/6aa19424a8735500017d3f72\nhttps://edmtrain.com/miami-fl/marco-carola-
- alessandro-de-tuglie-535868
+SUMMARY:Marco Carola - Music On
+LOCATION:Club Space
+DESCRIPTION:Tags: techno\nAges: 21+\nhttps://dice.fm/event/6aa19424a8735500
+ 017d3f72
 URL:https://dice.fm/event/6aa19424a8735500017d3f72
 STATUS:CONFIRMED
 CATEGORIES:techno

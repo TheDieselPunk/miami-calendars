@@ -1,58 +1,33 @@
 {
- "19hz-4450528-204002artbasel@festivals.miami-calendars": {
-  "hash": "d51e7ece74524715",
-  "seq": 0,
-  "modified": "2026-12-03T22:18:00+00:00"
- },
- "19hz-4450531-artbaselairfunkc@festivals.miami-calendars": {
-  "hash": "14ca535c1081f1de",
-  "seq": 0,
-  "modified": "2026-12-04T10:17:52+00:00"
- },
- "19hz-4450548-madbaselclandest@mad-radio.miami-calendars": {
-  "hash": "546fadfceaa22dbd",
-  "seq": 0,
-  "modified": "2026-12-04T10:17:52+00:00"
- },
- "19hz-4450552-afterjamjamback@jolene.miami-calendars": {
-  "hash": "ab9623c84a1d8495",
-  "seq": 0,
-  "modified": "2026-12-04T10:17:52+00:00"
- },
- "19hz-4450552-baselweekopening@domicile.miami-calendars": {
-  "hash": "00493b98cc35f6c6",
-  "seq": 0,
-  "modified": "2026-10-30T04:18:27+00:00"
- },
- "19hz-4450552-baselweekopening@festivals.miami-calendars": {
-  "hash": "00493b98cc35f6c6",
-  "seq": 0,
-  "modified": "2026-10-30T04:18:27+00:00"
- },
- "19hz-4450552-wherearemykeysar@festivals.miami-calendars": {
-  "hash": "8fe4769d1447e23a",
-  "seq": 2,
-  "modified": "2026-11-24T04:18:01+00:00"
- },
- "19hz-4450555-haaisalutebakkes@the-ground.miami-calendars": {
-  "hash": "d6eab289d96672c4",
-  "seq": 0,
-  "modified": "2026-12-04T10:17:52+00:00"
- },
- "19hz-4450555-modernloveaffair@floyd.miami-calendars": {
-  "hash": "b671e6732b418aec",
-  "seq": 0,
-  "modified": "2026-12-04T10:17:52+00:00"
- },
  "19hz-4450624-anotr@festivals.miami-calendars": {
-  "hash": "afe04d88ef007783",
-  "seq": 3,
-  "modified": "2026-10-21T04:18:30+00:00"
+  "hash": "ef6b0450cae9beea",
+  "seq": 4,
+  "modified": "2026-12-05T22:17:57+00:00"
+ },
+ "19hz-4450644-madbaseltoytonic@mad-radio.miami-calendars": {
+  "hash": "25823f4b0c790c6c",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
+ },
+ "19hz-4450644-toytonicsjamkapo@mad-radio.miami-calendars": {
+  "hash": "29f6ca19355d7951",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
+ },
+ "19hz-4450648-crankdatcyclopsc@daer.miami-calendars": {
+  "hash": "ef59209272895b6d",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "19hz-4450648-paoloferrara@domicile.miami-calendars": {
   "hash": "39ea335a2729a267",
   "seq": 0,
   "modified": "2026-11-13T10:18:29+00:00"
+ },
+ "19hz-4450651-marcocarolamusic@club-space.miami-calendars": {
+  "hash": "fe0ac952bd4bcd48",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "19hz-4450692-artbaselxrunnrav@festivals.miami-calendars": {
   "hash": "23239b891af942ab",
@@ -93,6 +68,11 @@
   "hash": "c67c898414f954bc",
   "seq": 0,
   "modified": "2026-10-31T04:18:09+00:00"
+ },
+ "19hz-4450744-rlgrimecyclopsco@daer.miami-calendars": {
+  "hash": "78b5ce0c98797573",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "19hz-4450840-domicileinvitess@domicile.miami-calendars": {
   "hash": "a3357ef9a23c07ef",
@@ -199,11 +179,6 @@
   "seq": 0,
   "modified": "2026-11-25T04:18:03+00:00"
  },
- "dice-6a02cf0a5ca3ee0001e1d1dc@kemistry.miami-calendars": {
-  "hash": "6ea67618b282a698",
-  "seq": 1,
-  "modified": "2026-11-28T16:18:11+00:00"
- },
  "dice-6a17a579b4fd860001a0bd2e@kemistry.miami-calendars": {
   "hash": "c7d0f5ed1e173c37",
   "seq": 2,
@@ -234,15 +209,10 @@
   "seq": 0,
   "modified": "2026-10-31T04:18:09+00:00"
  },
- "dice-6aa05356c1a81a000145fda3@club-space.miami-calendars": {
-  "hash": "d101da4278079031",
-  "seq": 5,
-  "modified": "2026-11-28T16:18:11+00:00"
- },
  "dice-6aa05ff479036d0001a67b91@floyd.miami-calendars": {
-  "hash": "0597a9324a5ae525",
-  "seq": 1,
-  "modified": "2026-10-06T04:18:39+00:00"
+  "hash": "8b3889a115ca65d3",
+  "seq": 2,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6aa064da79036d0001631490@floyd.miami-calendars": {
   "hash": "ed692c5f356b5808",
@@ -253,11 +223,6 @@
   "hash": "afc5f8aaa02a5997",
   "seq": 1,
   "modified": "2026-11-06T04:18:43+00:00"
- },
- "dice-6aa19424a8735500017d3f72@club-space.miami-calendars": {
-  "hash": "0552cf9988c33655",
-  "seq": 3,
-  "modified": "2026-12-01T04:18:01+00:00"
  },
  "dice-6aa82e05fcb1030001a9cd65@factory-town.miami-calendars": {
   "hash": "7097a2bf5153daf9",
@@ -270,9 +235,9 @@
   "modified": "2026-11-28T16:18:11+00:00"
  },
  "dice-6ab44533af1ad900014f7295@jolene.miami-calendars": {
-  "hash": "8e9a59f70f77dd84",
-  "seq": 4,
-  "modified": "2026-11-13T10:18:29+00:00"
+  "hash": "803d5fceaf921592",
+  "seq": 5,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6ab446f49e8bcf0001f96b29@jolene.miami-calendars": {
   "hash": "356d2e85835b3ade",
@@ -299,15 +264,10 @@
   "seq": 0,
   "modified": "2026-11-13T10:18:29+00:00"
  },
- "dice-6ac6b8aa8532130001c3c2df@factory-town.miami-calendars": {
-  "hash": "da1ceb2e237c00de",
-  "seq": 2,
-  "modified": "2026-10-21T04:18:30+00:00"
- },
  "dice-6ac6bc67f132910001aa91b9@factory-town.miami-calendars": {
-  "hash": "cb4dbcf9bb2a296b",
-  "seq": 1,
-  "modified": "2026-10-13T04:18:23+00:00"
+  "hash": "870a48a8b21952a1",
+  "seq": 2,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6ac7e104051f140001741eed@floyd.miami-calendars": {
   "hash": "e5739f8d04cedd51",
@@ -365,9 +325,9 @@
   "modified": "2026-11-05T16:18:02+00:00"
  },
  "dice-6ae8e7149ac9250001d6d2bc@the-ground.miami-calendars": {
-  "hash": "7d82257514f55a3c",
-  "seq": 2,
-  "modified": "2026-12-01T10:18:07+00:00"
+  "hash": "c97a7b3de276f537",
+  "seq": 3,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6ae8e7649ac9250001b75f9d@the-ground.miami-calendars": {
   "hash": "31333228056e9ef1",
@@ -480,9 +440,9 @@
   "modified": "2026-11-13T10:18:29+00:00"
  },
  "dice-6af2f69141e87c00011c30d5@kemistry.miami-calendars": {
-  "hash": "15dbd35c1a5d0c13",
-  "seq": 1,
-  "modified": "2026-11-21T16:18:03+00:00"
+  "hash": "cc4b22bbaeea8d35",
+  "seq": 2,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6af2fa5348bd3f00015b723a@kemistry.miami-calendars": {
   "hash": "f633d81af53ea052",
@@ -629,11 +589,6 @@
   "seq": 2,
   "modified": "2026-09-22T00:50:09+00:00"
  },
- "edmtrain-463360@festivals.miami-calendars": {
-  "hash": "2729ead14c8cd46c",
-  "seq": 3,
-  "modified": "2026-10-19T22:18:21+00:00"
- },
  "edmtrain-463361@festivals.miami-calendars": {
   "hash": "c6a2975321a4a293",
   "seq": 2,
@@ -689,20 +644,10 @@
   "seq": 2,
   "modified": "2026-09-22T00:50:09+00:00"
  },
- "edmtrain-551432@festivals.miami-calendars": {
-  "hash": "b00a64e1ce87e8af",
+ "edmtrain-549358@daer.miami-calendars": {
+  "hash": "55d5f9de5c2de9b2",
   "seq": 0,
-  "modified": "2026-11-10T04:18:23+00:00"
- },
- "edmtrain-551477@festivals.miami-calendars": {
-  "hash": "9dc481466c4b5fdc",
-  "seq": 0,
-  "modified": "2026-11-10T04:18:23+00:00"
- },
- "edmtrain-552130@festivals.miami-calendars": {
-  "hash": "e5b10c27fc201267",
-  "seq": 0,
-  "modified": "2026-11-12T04:18:31+00:00"
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "edmtrain-552131@festivals.miami-calendars": {
   "hash": "4b421fff24b1917a",
@@ -729,11 +674,6 @@
   "seq": 0,
   "modified": "2026-11-21T04:18:09+00:00"
  },
- "edmtrain-557812@festivals.miami-calendars": {
-  "hash": "f0578aebce54bc83",
-  "seq": 0,
-  "modified": "2026-12-02T22:18:02+00:00"
- },
  "edmtrain-557813@festivals.miami-calendars": {
   "hash": "06ff84c278212644",
   "seq": 0,
@@ -749,25 +689,20 @@
   "seq": 0,
   "modified": "2026-11-30T22:18:00+00:00"
  },
- "experience-incendia-art-basel@shotgun.live": {
-  "hash": "591445d457aee6e6",
-  "seq": 4,
-  "modified": "2026-12-02T22:18:02+00:00"
- },
  "february-your-arms-are-my-cocoon-sadnees-at-boombox-12-12@shotgun.live": {
   "hash": "8e41d6a74b2d3de4",
   "seq": 0,
   "modified": "2026-11-10T22:18:24+00:00"
  },
- "hardrock-207833@daer.miami-calendars": {
-  "hash": "5ea4562f498947de",
-  "seq": 3,
-  "modified": "2026-12-03T22:18:00+00:00"
+ "ghost-sound-showcase-miami-art-week@shotgun.live": {
+  "hash": "378a4d65aa0b434f",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "hardrock-207834@daer.miami-calendars": {
-  "hash": "7496679a88c89d7e",
-  "seq": 2,
-  "modified": "2026-11-10T04:18:23+00:00"
+  "hash": "7a584c55ea3b9e6d",
+  "seq": 3,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "hardrock-207835@daer.miami-calendars": {
   "hash": "d3e007075ca331b2",
@@ -959,16 +894,6 @@
   "seq": 2,
   "modified": "2026-11-19T10:18:13+00:00"
  },
- "hardrock-213223@daer.miami-calendars": {
-  "hash": "8dbdb7f1a7fd6590",
-  "seq": 2,
-  "modified": "2026-11-10T04:18:23+00:00"
- },
- "hardrock-213245@daer.miami-calendars": {
-  "hash": "030100387c8fd721",
-  "seq": 0,
-  "modified": "2026-11-02T22:17:57+00:00"
- },
  "hardrock-213342@daer.miami-calendars": {
   "hash": "6a35b635dd964282",
   "seq": 0,
@@ -1069,6 +994,11 @@
   "seq": 0,
   "modified": "2026-11-30T22:18:00+00:00"
  },
+ "hotel-dust-2@shotgun.live": {
+  "hash": "c5ac459d84ee365d",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
+ },
  "intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live": {
   "hash": "8cc6108c99ced72a",
   "seq": 1,
@@ -1078,16 +1008,6 @@
   "hash": "40481a7138b36317",
   "seq": 1,
   "modified": "2026-11-07T16:18:49+00:00"
- },
- "lunasol-pres-tortuga@shotgun.live": {
-  "hash": "472a51dfc48b32dd",
-  "seq": 0,
-  "modified": "2026-11-18T04:18:24+00:00"
- },
- "madradiomiami120426@shotgun.live": {
-  "hash": "e5876c98695f0681",
-  "seq": 41,
-  "modified": "2026-12-01T22:17:58+00:00"
  },
  "madradiomiami120526@shotgun.live": {
   "hash": "d89990f95138c8f0",
@@ -1150,9 +1070,9 @@
   "modified": "2026-12-01T04:18:01+00:00"
  },
  "tablelist-24f4733e4441d7b0@zeyzey.miami-calendars": {
-  "hash": "fe9eda582b87d288",
-  "seq": 0,
-  "modified": "2026-12-01T04:18:01+00:00"
+  "hash": "e944c7781743e4fc",
+  "seq": 1,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "tablelist-34fbe5853ee01552@zeyzey.miami-calendars": {
   "hash": "f721eb2dad70aa31",
@@ -1173,11 +1093,6 @@
   "hash": "d9df7fa2f7bce932",
   "seq": 0,
   "modified": "2026-12-01T04:18:01+00:00"
- },
- "tablelist-8d7994efb8c94350@zeyzey.miami-calendars": {
-  "hash": "ef7187406d4494e4",
-  "seq": 1,
-  "modified": "2026-12-04T10:17:52+00:00"
  },
  "tablelist-8dbb14571c3aa4d2@zeyzey.miami-calendars": {
   "hash": "6219e3c0cf7e33a6",
@@ -1215,9 +1130,9 @@
   "modified": "2026-12-01T04:18:01+00:00"
  },
  "tablelist-e795bf1beaa02098@zeyzey.miami-calendars": {
-  "hash": "77324d0f7cf03571",
-  "seq": 0,
-  "modified": "2026-12-01T04:18:01+00:00"
+  "hash": "79dfe80f7bc1a152",
+  "seq": 1,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "tablelist-f5fd47877964180d@zeyzey.miami-calendars": {
   "hash": "f94b390fd9e61a5b",
@@ -1314,10 +1229,20 @@
   "seq": 1,
   "modified": "2026-11-27T16:18:03+00:00"
  },
+ "zeyzey-electric-feels-indie-rock-electronic-dance-party-12-feb@zeyzey.miami-calendars": {
+  "hash": "83fc21f9b86f10ec",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
+ },
  "zeyzey-embrz-20-feb@zeyzey.miami-calendars": {
   "hash": "def42c488bd91661",
   "seq": 3,
   "modified": "2026-12-03T22:18:00+00:00"
+ },
+ "zeyzey-haitian-vinyl-night-17-jan@zeyzey.miami-calendars": {
+  "hash": "18d5e07e938754a1",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "zeyzey-icee-red-06-feb@zeyzey.miami-calendars": {
   "hash": "a2c286295b98ac31",
@@ -1343,6 +1268,11 @@
   "hash": "702890118a6e07f4",
   "seq": 0,
   "modified": "2026-11-19T16:18:17+00:00"
+ },
+ "zeyzey-la-vida-boheme-set-acustico-16-dec@zeyzey.miami-calendars": {
+  "hash": "ee91e310cbe0c040",
+  "seq": 0,
+  "modified": "2026-12-05T22:17:57+00:00"
  },
  "zeyzey-lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan@zeyzey.miami-calendars": {
   "hash": "e8ba5325d0700636",

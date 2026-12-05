@@ -8,36 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450555-modernloveaffair@floyd.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:0
-DTSTART:20261204T040000Z
-DTEND:20261204T100000Z
-SUMMARY:Modern Love Affair: Art Department\, D Stone\, Heidi Lawden\, Kaz J
- ames\, Sinopoli
-LOCATION:Floyd
-DESCRIPTION:Lineup: Art Department\, D Stone\, Heidi Lawden\, Palms Trax\, 
- Sinopoli\nTags: progressive house\, tech house\nAges: 21+\nhttps://link.di
- ce.fm/modernloveaffairbasel\nhttps://edmtrain.com/miami-fl/art-department-
- d-stone-551900
-URL:https://link.dice.fm/modernloveaffairbasel
-STATUS:CONFIRMED
-CATEGORIES:progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aa05ff479036d0001a67b91@floyd.miami-calendars
-DTSTAMP:20261006T041839Z
-LAST-MODIFIED:20261006T041839Z
-SEQUENCE:1
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:2
 DTSTART:20261205T040000Z
 DTEND:20261205T100000Z
-SUMMARY:Ciao Melódie! (Floyd Basel 2026)
+SUMMARY:Ciao Melódie!: Dyed Soundorom b2b Enzo Siragusa (Floyd Basel 2026)
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Natalia Roth\, Danyelino\, Dyed Soundorom\, Enzo Siragu
- sa\, Marlie\nTags: house\nAges: 21+\nhttps://dice.fm/event/avkodx-ciao-dan
- y-x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets\nhttps://edm
- train.com/miami-fl/ciao-melodie-floyd-basel-2026-natalia-roth-535519
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/avkodx-ciao-dany-
+ x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets
 URL:https://dice.fm/event/avkodx-ciao-dany-x-meldie-floyd-basel-2026-4th-de
  c-floyd-miami-miami-tickets
 STATUS:CONFIRMED

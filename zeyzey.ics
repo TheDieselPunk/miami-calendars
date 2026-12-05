@@ -8,54 +8,32 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-8d7994efb8c94350@zeyzey.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:1
-DTSTART:20261204T010000Z
-DTEND:20261204T080000Z
-SUMMARY:Beatport Live: Rochelle Jordan (Live) + more
-LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Rochelle Jordan\, Todd Edwards\, Hercules & Love Affair
- \, CHRYSALIS\nTags: house\nAges: 18+\nhttps://buy.tablelist.com/e/8d7994ef
- b8c94350\nhttps://calendar.zeyzeymiami.com/shows/carla-s-home-a-listening-
- experience-by-carla-03-dec\nhttps://edmtrain.com/miami-fl/beatport-live-ro
- chelle-jordan-551109\nhttps://ra.co/events/2570591
-URL:https://buy.tablelist.com/e/8d7994efb8c94350
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-e795bf1beaa02098@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:1
 DTSTART:20261204T210000Z
 DTEND:20261205T040000Z
 SUMMARY:PNK Basel
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: SLAMM\, Mishell\, Aka Vinnie\nTags: minimal\, tech hous
- e\nAges: 21+\nhttps://buy.tablelist.com/e/e795bf1beaa02098\nhttps://calend
- ar.zeyzeymiami.com/shows/pnk-basel-04-dec\nhttps://edmtrain.com/miami-fl/p
- nk-records-pnk-basel-slamm-548216\nhttps://posh.vip/e/pnk-records-presents
- pnk-art-week
+DESCRIPTION:Tags: minimal\, tech house\nAges: 21+\nhttps://buy.tablelist.co
+ m/e/e795bf1beaa02098\nhttps://posh.vip/e/pnk-records-presentspnk-art-week
 URL:https://buy.tablelist.com/e/e795bf1beaa02098
 STATUS:CONFIRMED
 CATEGORIES:minimal,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-24f4733e4441d7b0@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:1
 DTSTART:20261205T040000Z
 DTEND:20261205T080000Z
 SUMMARY:A-Trak & Friends
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: A-Trak\, Melé\, Natasha Diggs\nTags: beats\, funk\, ho
- use\nAges: 21+\nhttps://buy.tablelist.com/e/24f4733e4441d7b0\nhttps://cale
- ndar.zeyzeymiami.com/shows/a-trak-friends-04-dec\nhttps://edmtrain.com/mia
- mi-fl/a-trak-mele-547644
+DESCRIPTION:Tags: beats\, funk\, house\nAges: 21+\nhttps://buy.tablelist.co
+ m/e/24f4733e4441d7b0\nhttps://calendar.zeyzeymiami.com/shows/a-trak-friend
+ s-04-dec
 URL:https://buy.tablelist.com/e/24f4733e4441d7b0
 STATUS:CONFIRMED
 CATEGORIES:beats,funk,house
@@ -198,6 +176,22 @@ DESCRIPTION:Tags: indie/alternative\nhttps://buy.tablelist.com/e/e3a9307b00
  fbc5e3\nhttps://calendar.zeyzeymiami.com/shows/ax-and-the-hatchetmen-the-l
  ate-checkout-tour-2026-13-dec
 URL:https://buy.tablelist.com/e/e3a9307b00fbc5e3
+STATUS:CONFIRMED
+CATEGORIES:indie/alternative
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-la-vida-boheme-set-acustico-16-dec@zeyzey.miami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:0
+DTSTART:20261217T000000Z
+DTEND:20261217T060000Z
+SUMMARY:La Vida Bohème (Set Acústico)
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: indie/alternative\nhttps://calendar.zeyzeymiami.com/shows
+ /la-vida-boheme-set-acustico-16-dec
+URL:https://calendar.zeyzeymiami.com/shows/la-vida-boheme-set-acustico-16-d
+ ec
 STATUS:CONFIRMED
 CATEGORIES:indie/alternative
 END:VEVENT
@@ -467,6 +461,21 @@ STATUS:CONFIRMED
 CATEGORIES:melodic techno,progressive house
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-haitian-vinyl-night-17-jan@zeyzey.miami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:0
+DTSTART:20270118T013000Z
+DTEND:20270118T060000Z
+SUMMARY:Haitian Vinyl Night
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: latin\nhttps://calendar.zeyzeymiami.com/shows/haitian-vin
+ yl-night-17-jan
+URL:https://calendar.zeyzeymiami.com/shows/haitian-vinyl-night-17-jan
+STATUS:CONFIRMED
+CATEGORIES:latin
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-the-unofficial-end-cruise-party-21-jan@zeyzey.miami-calendars
 DTSTAMP:20260921T200140Z
 LAST-MODIFIED:20260921T200140Z
@@ -629,6 +638,24 @@ LOCATION:ZeyZey Miami
 DESCRIPTION:https://calendar.zeyzeymiami.com/shows/arc-de-soleil-07-feb
 URL:https://calendar.zeyzeymiami.com/shows/arc-de-soleil-07-feb
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-electric-feels-indie-rock-electronic-dance-party-12-feb@zeyzey.m
+ iami-calendars
+DTSTAMP:20261205T221757Z
+LAST-MODIFIED:20261205T221757Z
+SEQUENCE:0
+DTSTART:20270213T020000Z
+DTEND:20270213T080000Z
+SUMMARY:Electric Feels: Indie Rock + Electronic Dance Party
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ electric-feels-indie-rock-electronic-dance-party-12-feb\nhttps://edmtrain.
+ com/miami-fl/electric-feels-indie-rock-electronic-dance-party-558482
+URL:https://calendar.zeyzeymiami.com/shows/electric-feels-indie-rock-electr
+ onic-dance-party-12-feb
+STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-el-david-aguilar-13-feb@zeyzey.miami-calendars
