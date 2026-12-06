@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aa05ff479036d0001a67b91@floyd.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:2
-DTSTART:20261205T040000Z
-DTEND:20261205T100000Z
-SUMMARY:Ciao Melódie!: Dyed Soundorom b2b Enzo Siragusa (Floyd Basel 2026)
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/avkodx-ciao-dany-
- x-meldie-floyd-basel-2026-4th-dec-floyd-miami-miami-tickets
-URL:https://dice.fm/event/avkodx-ciao-dany-x-meldie-floyd-basel-2026-4th-de
- c-floyd-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450747-obskurthesystem@floyd.miami-calendars
 DTSTAMP:20261206T041742Z
 LAST-MODIFIED:20261206T041742Z

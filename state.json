@@ -1,29 +1,4 @@
 {
- "19hz-4450624-anotr@festivals.miami-calendars": {
-  "hash": "ef6b0450cae9beea",
-  "seq": 4,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "19hz-4450644-madbaseltoytonic@mad-radio.miami-calendars": {
-  "hash": "25823f4b0c790c6c",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "19hz-4450644-toytonicsjamkapo@mad-radio.miami-calendars": {
-  "hash": "29f6ca19355d7951",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "19hz-4450648-crankdatcyclopsc@daer.miami-calendars": {
-  "hash": "ef59209272895b6d",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "19hz-4450648-paoloferrara@domicile.miami-calendars": {
-  "hash": "39ea335a2729a267",
-  "seq": 0,
-  "modified": "2026-11-13T10:18:29+00:00"
- },
  "19hz-4450692-artbaselxrunnrav@festivals.miami-calendars": {
   "hash": "23239b891af942ab",
   "seq": 0,
@@ -64,10 +39,30 @@
   "seq": 2,
   "modified": "2026-10-24T04:18:20+00:00"
  },
+ "19hz-4450740-madbaselfloydlav@mad-radio.miami-calendars": {
+  "hash": "05a4f1acad7e520f",
+  "seq": 0,
+  "modified": "2026-12-06T10:17:40+00:00"
+ },
+ "19hz-4450740-magnate@daer.miami-calendars": {
+  "hash": "3bfed1ff9e23e99d",
+  "seq": 0,
+  "modified": "2026-12-06T10:17:40+00:00"
+ },
+ "19hz-4450744-baselfrancismerc@jolene.miami-calendars": {
+  "hash": "84df410a4ba94528",
+  "seq": 0,
+  "modified": "2026-12-06T10:17:40+00:00"
+ },
  "19hz-4450744-channeltres@midline.miami-calendars": {
   "hash": "954f062a5ed7439e",
   "seq": 1,
   "modified": "2026-11-24T04:18:01+00:00"
+ },
+ "19hz-4450744-ghostsoundshowca@festivals.miami-calendars": {
+  "hash": "8b9467acc1fb06e7",
+  "seq": 0,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "19hz-4450744-hhunter@domicile.miami-calendars": {
   "hash": "c67c898414f954bc",
@@ -75,9 +70,9 @@
   "modified": "2026-10-31T04:18:09+00:00"
  },
  "19hz-4450744-rlgrimecyclopsco@daer.miami-calendars": {
-  "hash": "78b5ce0c98797573",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
+  "hash": "dab09d80501515d7",
+  "seq": 1,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "19hz-4450747-ntsmiamib0yg1rld@the-ground.miami-calendars": {
   "hash": "7340950cd6b0a539",
@@ -164,6 +159,11 @@
   "seq": 0,
   "modified": "2026-09-21T21:40:09+00:00"
  },
+ "19hz-4458808-barelyaliveprese@midline.miami-calendars": {
+  "hash": "49e9143ba670ed62",
+  "seq": 0,
+  "modified": "2026-12-06T10:17:40+00:00"
+ },
  "19hz-4459384-effinpresentshea@midline.miami-calendars": {
   "hash": "d1cde7782386972e",
   "seq": 0,
@@ -175,14 +175,9 @@
   "modified": "2026-10-23T22:18:16+00:00"
  },
  "afterlife-the-purgatory@shotgun.live": {
-  "hash": "8a73ca2b79c036b2",
-  "seq": 0,
-  "modified": "2026-11-19T04:18:51+00:00"
- },
- "art-basel-pop-up@shotgun.live": {
-  "hash": "b931732155de1e8d",
-  "seq": 0,
-  "modified": "2026-12-01T22:17:58+00:00"
+  "hash": "389ee5d10b82acc0",
+  "seq": 1,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "cafe-grooves@shotgun.live": {
   "hash": "71b3ab287fe32bd9",
@@ -219,20 +214,10 @@
   "seq": 0,
   "modified": "2026-10-31T04:18:09+00:00"
  },
- "dice-6aa05ff479036d0001a67b91@floyd.miami-calendars": {
-  "hash": "8b3889a115ca65d3",
-  "seq": 2,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
  "dice-6aa064da79036d0001631490@floyd.miami-calendars": {
   "hash": "ed692c5f356b5808",
   "seq": 1,
   "modified": "2026-10-17T16:18:17+00:00"
- },
- "dice-6aa19424a8735500017d3f72@club-space.miami-calendars": {
-  "hash": "df7139929aa84a78",
-  "seq": 0,
-  "modified": "2026-12-06T04:17:42+00:00"
  },
  "dice-6aa82e05fcb1030001a9cd65@factory-town.miami-calendars": {
   "hash": "7097a2bf5153daf9",
@@ -243,16 +228,6 @@
   "hash": "7097a2bf5153daf9",
   "seq": 3,
   "modified": "2026-11-28T16:18:11+00:00"
- },
- "dice-6ab44533af1ad900014f7295@jolene.miami-calendars": {
-  "hash": "803d5fceaf921592",
-  "seq": 5,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "dice-6ab446f49e8bcf0001f96b29@jolene.miami-calendars": {
-  "hash": "356d2e85835b3ade",
-  "seq": 6,
-  "modified": "2026-11-17T04:18:07+00:00"
  },
  "dice-6ab448eab6c65c00012abd8a@jolene.miami-calendars": {
   "hash": "10f658def9686f1e",
@@ -273,11 +248,6 @@
   "hash": "86f8de9906c9d600",
   "seq": 0,
   "modified": "2026-11-13T10:18:29+00:00"
- },
- "dice-6ac6bc67f132910001aa91b9@factory-town.miami-calendars": {
-  "hash": "870a48a8b21952a1",
-  "seq": 2,
-  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6ac7e104051f140001741eed@floyd.miami-calendars": {
   "hash": "e5739f8d04cedd51",
@@ -333,11 +303,6 @@
   "hash": "39685af8fc2161e8",
   "seq": 1,
   "modified": "2026-11-05T16:18:02+00:00"
- },
- "dice-6ae8e7149ac9250001d6d2bc@the-ground.miami-calendars": {
-  "hash": "c97a7b3de276f537",
-  "seq": 3,
-  "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6aea02f973dd3500015ff82f@floyd.miami-calendars": {
   "hash": "e07b4f789d3ff871",
@@ -444,11 +409,6 @@
   "seq": 1,
   "modified": "2026-11-13T10:18:29+00:00"
  },
- "dice-6af2f69141e87c00011c30d5@kemistry.miami-calendars": {
-  "hash": "cc4b22bbaeea8d35",
-  "seq": 2,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
  "dice-6af2fa5348bd3f00015b723a@kemistry.miami-calendars": {
   "hash": "7629434d95a603c1",
   "seq": 2,
@@ -505,9 +465,9 @@
   "modified": "2026-11-21T16:18:03+00:00"
  },
  "dice-6afc8ddf969e980001653623@factory-town.miami-calendars": {
-  "hash": "ea1ed8714925db71",
-  "seq": 1,
-  "modified": "2026-11-18T04:18:24+00:00"
+  "hash": "91f4a9c79a60c27f",
+  "seq": 2,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "dice-6afdfe1e2d0125000139cc10@jolene.miami-calendars": {
   "hash": "5bfa625c11bac8db",
@@ -520,9 +480,9 @@
   "modified": "2026-11-25T04:18:03+00:00"
  },
  "dice-6b04d0492faee500018de7be@jolene.miami-calendars": {
-  "hash": "453800a26d1042bf",
-  "seq": 0,
-  "modified": "2026-11-24T04:18:01+00:00"
+  "hash": "b5775e1df5966a87",
+  "seq": 1,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "dice-6b05dbbafd16af00015acf39@club-space.miami-calendars": {
   "hash": "413175034b0c8adb",
@@ -545,9 +505,9 @@
   "modified": "2026-11-30T22:18:00+00:00"
  },
  "dice-6b09dd7cffd0de0001cd6619@club-space.miami-calendars": {
-  "hash": "81ed27f4b8607ccd",
-  "seq": 1,
-  "modified": "2026-11-28T04:18:03+00:00"
+  "hash": "65ec011f3e60e4e5",
+  "seq": 2,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "dice-6b0e297b66f0e30001d0e6c9@the-ground.miami-calendars": {
   "hash": "6b1964eb37eeec90",
@@ -649,11 +609,6 @@
   "seq": 2,
   "modified": "2026-09-22T00:50:09+00:00"
  },
- "edmtrain-549358@daer.miami-calendars": {
-  "hash": "55d5f9de5c2de9b2",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
  "edmtrain-552131@festivals.miami-calendars": {
   "hash": "4b421fff24b1917a",
   "seq": 0,
@@ -668,11 +623,6 @@
   "hash": "6039869f352f0451",
   "seq": 0,
   "modified": "2026-11-14T04:18:23+00:00"
- },
- "edmtrain-554620@midline.miami-calendars": {
-  "hash": "0fb1ab65c723c842",
-  "seq": 0,
-  "modified": "2026-11-20T10:18:23+00:00"
  },
  "edmtrain-555218@zeyzey.miami-calendars": {
   "hash": "dc0fe50ca6740dd6",
@@ -698,16 +648,6 @@
   "hash": "8e41d6a74b2d3de4",
   "seq": 0,
   "modified": "2026-11-10T22:18:24+00:00"
- },
- "ghost-sound-showcase-miami-art-week@shotgun.live": {
-  "hash": "378a4d65aa0b434f",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
- "hardrock-207834@daer.miami-calendars": {
-  "hash": "7a584c55ea3b9e6d",
-  "seq": 3,
-  "modified": "2026-12-05T22:17:57+00:00"
  },
  "hardrock-207835@daer.miami-calendars": {
   "hash": "d3e007075ca331b2",
@@ -780,9 +720,9 @@
   "modified": "2026-09-21T20:07:29+00:00"
  },
  "hardrock-207892@daer.miami-calendars": {
-  "hash": "081da7f2913ccb27",
-  "seq": 3,
-  "modified": "2026-11-20T10:18:23+00:00"
+  "hash": "06961e60bf2b2549",
+  "seq": 4,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "hardrock-207897@daer.miami-calendars": {
   "hash": "ee2652d033165bc1",
@@ -813,11 +753,6 @@
   "hash": "beef1068d3c2e243",
   "seq": 0,
   "modified": "2026-10-12T22:18:10+00:00"
- },
- "hardrock-212140@daer.miami-calendars": {
-  "hash": "70ce86b975b777e1",
-  "seq": 1,
-  "modified": "2026-10-31T04:18:09+00:00"
  },
  "hardrock-212385@daer.miami-calendars": {
   "hash": "6d9154646184b0ab",
@@ -890,9 +825,9 @@
   "modified": "2026-10-26T22:18:12+00:00"
  },
  "hardrock-212401@daer.miami-calendars": {
-  "hash": "55bc66d47a126b92",
-  "seq": 2,
-  "modified": "2026-11-19T10:18:13+00:00"
+  "hash": "5fa2f3bfcd9be15d",
+  "seq": 3,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "hardrock-213342@daer.miami-calendars": {
   "hash": "6a35b635dd964282",
@@ -1004,11 +939,6 @@
   "seq": 1,
   "modified": "2026-11-07T16:18:49+00:00"
  },
- "madradiomiami120526@shotgun.live": {
-  "hash": "d89990f95138c8f0",
-  "seq": 3,
-  "modified": "2026-12-03T22:18:00+00:00"
- },
  "madradiomiami120926@shotgun.live": {
   "hash": "5a6f8d62961f5da9",
   "seq": 1,
@@ -1039,11 +969,6 @@
   "seq": 2,
   "modified": "2026-12-03T22:18:00+00:00"
  },
- "p-la-cangri-resident-dj-debut-at-empire-social-brickell@shotgun.live": {
-  "hash": "af8d4236e2e93345",
-  "seq": 0,
-  "modified": "2026-12-01T16:17:56+00:00"
- },
  "paloma-morphy-miami@shotgun.live": {
   "hash": "2171347b9765ad53",
   "seq": 3,
@@ -1063,11 +988,6 @@
   "hash": "e19e1d6207b3e199",
   "seq": 0,
   "modified": "2026-12-01T04:18:01+00:00"
- },
- "tablelist-24f4733e4441d7b0@zeyzey.miami-calendars": {
-  "hash": "e944c7781743e4fc",
-  "seq": 1,
-  "modified": "2026-12-05T22:17:57+00:00"
  },
  "tablelist-34fbe5853ee01552@zeyzey.miami-calendars": {
   "hash": "ffd19d74931a8a1d",
@@ -1124,15 +1044,10 @@
   "seq": 0,
   "modified": "2026-12-01T04:18:01+00:00"
  },
- "tablelist-e795bf1beaa02098@zeyzey.miami-calendars": {
-  "hash": "79dfe80f7bc1a152",
-  "seq": 1,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
  "tablelist-f5fd47877964180d@zeyzey.miami-calendars": {
-  "hash": "f94b390fd9e61a5b",
-  "seq": 0,
-  "modified": "2026-12-01T04:18:01+00:00"
+  "hash": "a1b5d90b1a01f732",
+  "seq": 1,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "tablelist-f6601f8b0a7abeb1@zeyzey.miami-calendars": {
   "hash": "e85dd77663f10c32",
@@ -1140,9 +1055,9 @@
   "modified": "2026-12-01T04:18:01+00:00"
  },
  "the-countdown-miami-at-bayfront-park-2026@shotgun.live": {
-  "hash": "a07b6f7c5d55c49a",
-  "seq": 1,
-  "modified": "2026-11-18T04:18:24+00:00"
+  "hash": "4a6157ba21fc65a9",
+  "seq": 2,
+  "modified": "2026-12-06T10:17:40+00:00"
  },
  "the-hall-club-monkey-safari@shotgun.live": {
   "hash": "920f7ac2ac095151",

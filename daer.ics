@@ -8,20 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450648-crankdatcyclopsc@daer.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
-DTSTART:20261205T030000Z
-DTEND:20261205T090000Z
-SUMMARY:Crankdat - Cyclops Cove Afterparty Afterdark
-LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Tags: trap\nAges: 21+\nhttps://tixr.com/e/213223
-URL:https://tixr.com/e/213223
-STATUS:CONFIRMED
-CATEGORIES:trap
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450704-landis@daer.miami-calendars
 DTSTAMP:20261206T041742Z
 LAST-MODIFIED:20261206T041742Z
@@ -40,60 +26,33 @@ STATUS:CONFIRMED
 CATEGORIES:bass house,tech house
 END:VEVENT
 BEGIN:VEVENT
-UID:hardrock-212140@daer.miami-calendars
-DTSTAMP:20261031T041809Z
-LAST-MODIFIED:20261031T041809Z
-SEQUENCE:1
+UID:19hz-4450740-magnate@daer.miami-calendars
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:0
 DTSTART:20261206T020000Z
 DTEND:20261206T090000Z
 SUMMARY:Magnate
-LOCATION:DAER Dayclub Afterdark\, 1 Seminole Way\, Hollywood\, FL 33314
-DESCRIPTION:Ages: 21+\nhttps://tixr.com/e/212140\nhttps://www.tixr.com/grou
- ps/daerdayclubsouthflorida/events/magnate-daer-dayclub-afterdark-212140
-URL:https://tixr.com/e/212140
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-549358@daer.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
-DTSTART:20261206T030000Z
-DTEND:20261206T090000Z
-SUMMARY:Cyclops Cove After Party: RL Grime
-LOCATION:DAER Nightclub\, 1 Lucky St\, Davie\, FL 33314\, USA
-DESCRIPTION:Lineup: RL Grime\nTimes are an estimate from DAER (Hard Rock Ho
- llywood)'s usual hours - the listing has no start time yet. Check the link
- .\nhttps://www.tixr.com/pr/edmtrain/207834\nhttps://edmtrain.com/fort-laud
- erdale-fl/cyclops-cove-after-party-rl-grime-549358
-URL:https://www.tixr.com/pr/edmtrain/207834
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:hardrock-207834@daer.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:3
-DTSTART:20261206T030000Z
-DTEND:20261206T090000Z
-SUMMARY:RL Grime w/ Special Guest COSTA - Cyclops Cove After Party
-LOCATION:DAER Nightclub\, 1 Seminole Way\, Hollywood\, FL 33314
-DESCRIPTION:https://tixr.com/e/207834
-URL:https://tixr.com/e/207834
+LOCATION:Daer Dayclub\, Hollywood
+DESCRIPTION:Ages: 21+\nhttps://www.tixr.com/groups/daerdayclubsouthflorida/
+ events/magnate-daer-dayclub-afterdark-212140
+URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/magnate-daer
+ -dayclub-afterdark-212140
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450744-rlgrimecyclopsco@daer.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:1
 DTSTART:20261206T030000Z
 DTEND:20261206T090000Z
 SUMMARY:RL Grime - Cyclops Cove After Party
 LOCATION:Daer Nightclub\, Hollywood
-DESCRIPTION:Tags: hip-hop\, trap\nAges: 21+\nhttps://www.tixr.com/groups/da
- ernightclubsouthflorida/events/rl-grime-cyclops-cove-after-party-daer-nigh
- tclub-207834
+DESCRIPTION:Lineup: RL Grime\nTags: hip-hop\, trap\nAges: 21+\nhttps://www.
+ tixr.com/groups/daernightclubsouthflorida/events/rl-grime-cyclops-cove-aft
+ er-party-daer-nightclub-207834\nhttps://edmtrain.com/fort-lauderdale-fl/cy
+ clops-cove-after-party-rl-grime-549358
 URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/rl-grime-c
  yclops-cove-after-party-daer-nightclub-207834
 STATUS:CONFIRMED
@@ -327,17 +286,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-207892@daer.miami-calendars
-DTSTAMP:20261120T101823Z
-LAST-MODIFIED:20261120T101823Z
-SEQUENCE:3
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:4
 DTSTART:20270101T020000Z
 DTEND:20270101T090000Z
 SUMMARY:deadmau5 - New Year's Eve
 LOCATION:DAER Nightclub\, 1 Seminole Way\, Hollywood\, FL 33314
-DESCRIPTION:Lineup: deadmau5\nhttps://tixr.com/e/207892\nhttps://edmtrain.c
- om/fort-lauderdale-fl/deadmau5-554293
+DESCRIPTION:Lineup: deadmau5\nTags: electro house\, progressive house\, tec
+ h house\nAges: 21+\nhttps://tixr.com/e/207892\nhttps://edmtrain.com/fort-l
+ auderdale-fl/deadmau5-554293\nhttps://www.tixr.com/groups/daernightclubsou
+ thflorida/events/deadmau5-new-year-s-eve-daer-nightclub-207892
 URL:https://tixr.com/e/207892
 STATUS:CONFIRMED
+CATEGORIES:electro house,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-208377@daer.miami-calendars
@@ -588,17 +550,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-212401@daer.miami-calendars
-DTSTAMP:20261119T101813Z
-LAST-MODIFIED:20261119T101813Z
-SEQUENCE:2
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:3
 DTSTART:20270131T030000Z
 DTEND:20270131T090000Z
 SUMMARY:Malaa
 LOCATION:DAER Nightclub\, 1 Seminole Way\, Hollywood\, FL 33314
-DESCRIPTION:Lineup: Malaa\nhttps://tixr.com/e/212401\nhttps://edmtrain.com/
- fort-lauderdale-fl/malaa-554508
+DESCRIPTION:Lineup: Malaa\nTags: future house\, g-house\, tech house\nAges:
+  21+\nhttps://tixr.com/e/212401\nhttps://edmtrain.com/fort-lauderdale-fl/m
+ alaa-554508\nhttps://www.tixr.com/groups/daernightclubsouthflorida/events/
+ malaa-daer-nightclub-212401
 URL:https://tixr.com/e/212401
 STATUS:CONFIRMED
+CATEGORIES:future house,g-house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-212392@daer.miami-calendars

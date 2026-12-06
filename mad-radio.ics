@@ -8,57 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450644-madbaseltoytonic@mad-radio.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
+UID:19hz-4450740-madbaselfloydlav@mad-radio.miami-calendars
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
 SEQUENCE:0
-DTSTART:20261205T020000Z
-DTEND:20261205T080000Z
-SUMMARY:Mad Basel / Toy Tonics: Cody Currie & Jovigibs + Clandestina
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\nAges: 21+\nhttps://shotgun.live/en/events/madradio
- miami120426
-URL:https://shotgun.live/en/events/madradiomiami120426
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450644-toytonicsjamkapo@mad-radio.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
-DTSTART:20261205T020000Z
-DTEND:20261205T080000Z
-SUMMARY:Toy Tonics Jam: Kapote & Sam Rufillo / Leo Del Toro
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
- miami120426
-URL:https://shotgun.live/en/events/madradiomiami120426
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:madradiomiami120526@shotgun.live
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:3
 DTSTART:20261206T020000Z
 DTEND:20261206T080000Z
 SUMMARY:Mad Basel: Floyd Lavine / Ay Papi + Clandestina
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
- ut. Whether you´re a party pro or just vibing\, this is the spot. Tune in
-  our slick radio show serving up the latest tracks. Save the date and cath
-  the urban-chic experience at Mad Radio Miami. See you on the dance floor!
-  Come early\, stay late\, and let the night unfold FREE ENTRY BEFORE 10 PM
-  / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"
- \nTags: indie dance\, progressive house\nTickets: AFTER 9 PM / EARLY BIRD 
- $20\, FREE LADIES RSVP BEFORE 12 AM Free\nAges: 21+\nhttps://shotgun.live/
- en/events/madradiomiami120526
+LOCATION:Mad Radio
+DESCRIPTION:Tags: indie dance\, progressive house\nAges: 21+\nhttps://shotg
+ un.live/en/events/madradiomiami120526
 URL:https://shotgun.live/en/events/madradiomiami120526
 STATUS:CONFIRMED
 CATEGORIES:indie dance,progressive house
-GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami120926@shotgun.live

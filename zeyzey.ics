@@ -8,37 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-e795bf1beaa02098@zeyzey.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:1
-DTSTART:20261204T210000Z
-DTEND:20261205T040000Z
-SUMMARY:PNK Basel
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: minimal\, tech house\nAges: 21+\nhttps://buy.tablelist.co
- m/e/e795bf1beaa02098\nhttps://posh.vip/e/pnk-records-presentspnk-art-week
-URL:https://buy.tablelist.com/e/e795bf1beaa02098
-STATUS:CONFIRMED
-CATEGORIES:minimal,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:tablelist-24f4733e4441d7b0@zeyzey.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:1
-DTSTART:20261205T040000Z
-DTEND:20261205T080000Z
-SUMMARY:A-Trak & Friends
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: beats\, funk\, house\nAges: 21+\nhttps://buy.tablelist.co
- m/e/24f4733e4441d7b0\nhttps://calendar.zeyzeymiami.com/shows/a-trak-friend
- s-04-dec
-URL:https://buy.tablelist.com/e/24f4733e4441d7b0
-STATUS:CONFIRMED
-CATEGORIES:beats,funk,house
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-34fbe5853ee01552@zeyzey.miami-calendars
 DTSTAMP:20261206T041742Z
 LAST-MODIFIED:20261206T041742Z
@@ -85,18 +54,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-f5fd47877964180d@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:1
 DTSTART:20261206T010000Z
 DTEND:20261206T080000Z
 SUMMARY:Sam Gellaitry + Darius
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: Sam Gellaitry\, Darius\nTags: disco\, future beats\, ho
  use\, r&b\nAges: 21+\nhttps://buy.tablelist.com/e/f5fd47877964180d\nhttps:
- //calendar.zeyzeymiami.com/shows/sam-gellaitry-darius-05-dec\nhttps://edmt
- rain.com/miami-fl/sam-gellaitry-darius-547645\nhttps://ra.co/events/257063
- 7
+ //edmtrain.com/miami-fl/sam-gellaitry-darius-547645\nhttps://ra.co/events/
+ 2570637
 URL:https://buy.tablelist.com/e/f5fd47877964180d
 STATUS:CONFIRMED
 CATEGORIES:disco,future beats,house,r&b

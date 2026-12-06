@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450624-anotr@festivals.miami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:4
-DTSTART:20261204T210000Z
-DTEND:20261205T020000Z
-SUMMARY:Anotr
-LOCATION:Watson Island Park\, Miami Beach
-DESCRIPTION:Tags: tech house\nPresented by: Unkommon Events & Framework\nAg
- es: 21+\nhttps://dice.fm/partner/tickets/event/2wqeoa-unkommon-events-fram
- ework-present-anotr-4th-dec-watson-island-park-miami-beach-tickets
-URL:https://dice.fm/partner/tickets/event/2wqeoa-unkommon-events-framework-
- present-anotr-4th-dec-watson-island-park-miami-beach-tickets
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450692-artbaselxrunnrav@festivals.miami-calendars
 DTSTAMP:20261203T221800Z
 LAST-MODIFIED:20261203T221800Z
@@ -199,22 +182,6 @@ STATUS:CONFIRMED
 CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
-UID:p-la-cangri-resident-dj-debut-at-empire-social-brickell@shotgun.live
-DTSTAMP:20261201T161756Z
-LAST-MODIFIED:20261201T161756Z
-SEQUENCE:0
-DTSTART:20261206T023000Z
-DTEND:20261206T073000Z
-SUMMARY:P La Cangri: Resident Dj Debut At Empire Social Brickell
-LOCATION:Miami
-DESCRIPTION:Tags: afro house\, latin house\nhttps://shotgun.live/en/events/
- p-la-cangri-resident-dj-debut-at-empire-social-brickell
-URL:https://shotgun.live/en/events/p-la-cangri-resident-dj-debut-at-empire-
- social-brickell
-STATUS:CONFIRMED
-CATEGORIES:afro house,latin house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aa82e05fcb1030001a9cd65@festivals.miami-calendars
 DTSTAMP:20261128T161811Z
 LAST-MODIFIED:20261128T161811Z
@@ -234,34 +201,19 @@ STATUS:CONFIRMED
 CATEGORIES:deep house,funky house,tech house
 END:VEVENT
 BEGIN:VEVENT
-UID:ghost-sound-showcase-miami-art-week@shotgun.live
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
+UID:19hz-4450744-ghostsoundshowca@festivals.miami-calendars
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
 SEQUENCE:0
 DTSTART:20261206T030000Z
 DTEND:20261206T090000Z
-SUMMARY:Ghost Sound Showcase: Miami Art Week
-LOCATION:Miami
-DESCRIPTION:Tags: experimental\, house\, indie\, indie dance\, latin\nAges:
-  18+\nhttps://shotgun.live/en/events/ghost-sound-showcase-miami-art-week
+SUMMARY:Ghost Sound Showcase: Caleb Calloway\, V1Fro\, Fux\, Maux
+LOCATION:TBA
+DESCRIPTION:Tags: house\, indie dance\nAges: 18+\nhttps://shotgun.live/en/e
+ vents/ghost-sound-showcase-miami-art-week
 URL:https://shotgun.live/en/events/ghost-sound-showcase-miami-art-week
 STATUS:CONFIRMED
-CATEGORIES:experimental,house,indie,indie dance,latin
-END:VEVENT
-BEGIN:VEVENT
-UID:art-basel-pop-up@shotgun.live
-DTSTAMP:20261201T221758Z
-LAST-MODIFIED:20261201T221758Z
-SEQUENCE:0
-DTSTART:20261206T030000Z
-DTEND:20261206T080000Z
-SUMMARY:Art Basel Pop Up
-LOCATION:Over Under
-DESCRIPTION:Tags: reggaeton\, jersey club\, trap\nhttps://shotgun.live/en/e
- vents/art-basel-pop-up
-URL:https://shotgun.live/en/events/art-basel-pop-up
-STATUS:CONFIRMED
-CATEGORIES:reggaeton,jersey club,trap
+CATEGORIES:house,indie dance
 END:VEVENT
 BEGIN:VEVENT
 UID:sarah-tonin@shotgun.live
@@ -473,20 +425,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:the-countdown-miami-at-bayfront-park-2026@shotgun.live
-DTSTAMP:20261118T041824Z
-LAST-MODIFIED:20261118T041824Z
-SEQUENCE:1
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:2
 DTSTART:20261231T220000Z
-DTEND:20270101T030000Z
+DTEND:20270101T070000Z
 SUMMARY:The Countdown Miami At Bayfront Park
 LOCATION:Bayfront Park
-DESCRIPTION:Lineup: AFROJACK\, Sean Paul\nTags: hip hop\, r&b\, reggae\nhtt
- ps://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-2026\nhtt
- ps://edmtrain.com/miami-fl/the-countdown-miami-afrojack-553958
+DESCRIPTION:Lineup: AFROJACK\, Sean Paul\nTags: edm\, hip hop\, hip-hop\, h
+ ouse\, latin\, pop\, r&b\, reggae\nAges: All ages\nhttps://shotgun.live/en
+ /events/the-countdown-miami-at-bayfront-park-2026\nhttps://edmtrain.com/mi
+ ami-fl/the-countdown-miami-afrojack-553958
 URL:https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-202
  6
 STATUS:CONFIRMED
-CATEGORIES:hip hop,r&b,reggae
+CATEGORIES:edm,hip hop,hip-hop,house,latin,pop,r&b,reggae
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-523792@festivals.miami-calendars

@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aa19424a8735500017d3f72@club-space.miami-calendars
-DTSTAMP:20261206T041742Z
-LAST-MODIFIED:20261206T041742Z
-SEQUENCE:0
-DTSTART:20261205T040000Z
-DTEND:20261206T010000Z
-SUMMARY:Music On (Space Basel)
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags: techno\nAges: 21+\nhttps://dice.fm/event/6aa19424a8735500
- 017d3f72
-URL:https://dice.fm/event/6aa19424a8735500017d3f72
-STATUS:CONFIRMED
-CATEGORIES:techno
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6ace5fff2f9e660001e2b288@club-space.miami-calendars
 DTSTAMP:20261201T041801Z
 LAST-MODIFIED:20261201T041801Z
@@ -222,19 +207,19 @@ CATEGORIES:deep house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b09dd7cffd0de0001cd6619@club-space.miami-calendars
-DTSTAMP:20261128T041803Z
-LAST-MODIFIED:20261128T041803Z
-SEQUENCE:1
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:2
 DTSTART:20270109T040000Z
 DTEND:20270109T170000Z
 SUMMARY:Jeff Mills + Marcel Dettmann + Danny Daze
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Jeff Mills\, Marcel Dettmann\, Danny Daze\nTags (guess)
- : house\, techno\nhttps://dice.fm/event/6b09dd7cffd0de0001cd6619\nhttps://
- edmtrain.com/miami-fl/jeff-mills-marcel-dettmann-556527
+DESCRIPTION:Lineup: Jeff Mills\, Marcel Dettmann\, Danny Daze\nTags: electr
+ o\, techno\nAges: 21+\nhttps://dice.fm/event/6b09dd7cffd0de0001cd6619\nhtt
+ ps://edmtrain.com/miami-fl/jeff-mills-marcel-dettmann-556527
 URL:https://dice.fm/event/6b09dd7cffd0de0001cd6619
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:electro,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ae0b22eeeeae40001c1bdce@club-space.miami-calendars
