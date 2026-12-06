@@ -9,17 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450744-channeltres@midline.miami-calendars
-DTSTAMP:20261124T041801Z
-LAST-MODIFIED:20261124T041801Z
-SEQUENCE:1
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:2
 DTSTART:20261206T030000Z
 DTEND:20261206T080000Z
 SUMMARY:Channel Tres
 LOCATION:Midline
-DESCRIPTION:Lineup: Channel Tres (DJ Set)\, Zainab (fka Zeemuffin)\nTags: d
- isco\, funk\, house\nAges: 18+\nhttps://wl.eventim.us/event/channel-tres-m
- idline-miami/709665?afflky=Midline\nhttps://edmtrain.com/miami-fl/channel-
- tres-zainab-fka-zeemuffin-548595
+DESCRIPTION:Tags: disco\, funk\, house\nAges: 18+\nhttps://wl.eventim.us/ev
+ ent/channel-tres-midline-miami/709665?afflky=Midline
 URL:https://wl.eventim.us/event/channel-tres-midline-miami/709665?afflky=Mi
  dline
 STATUS:CONFIRMED

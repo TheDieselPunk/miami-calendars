@@ -9,17 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450704-landis@daer.miami-calendars
-DTSTAMP:20261206T041742Z
-LAST-MODIFIED:20261206T041742Z
-SEQUENCE:0
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:1
 DTSTART:20261205T170000Z
 DTEND:20261206T000000Z
 SUMMARY:Landis
 LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Lineup: Landis\nTags: bass house\, tech house\nAges: 21+\nhttps
- ://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-5t
- h-daer-dayclub-207848\nhttps://edmtrain.com/fort-lauderdale-fl/landis-5579
- 20
+DESCRIPTION:Tags: bass house\, tech house\nAges: 21+\nhttps://www.tixr.com/
+ groups/daerdayclubsouthflorida/events/saturday-december-5th-daer-dayclub-2
+ 07848
 URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-dec
  ember-5th-daer-dayclub-207848
 STATUS:CONFIRMED
@@ -42,17 +41,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450744-rlgrimecyclopsco@daer.miami-calendars
-DTSTAMP:20261206T101740Z
-LAST-MODIFIED:20261206T101740Z
-SEQUENCE:1
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:2
 DTSTART:20261206T030000Z
 DTEND:20261206T090000Z
 SUMMARY:RL Grime - Cyclops Cove After Party
 LOCATION:Daer Nightclub\, Hollywood
-DESCRIPTION:Lineup: RL Grime\nTags: hip-hop\, trap\nAges: 21+\nhttps://www.
- tixr.com/groups/daernightclubsouthflorida/events/rl-grime-cyclops-cove-aft
- er-party-daer-nightclub-207834\nhttps://edmtrain.com/fort-lauderdale-fl/cy
- clops-cove-after-party-rl-grime-549358
+DESCRIPTION:Tags: hip-hop\, trap\nAges: 21+\nhttps://www.tixr.com/groups/da
+ ernightclubsouthflorida/events/rl-grime-cyclops-cove-after-party-daer-nigh
+ tclub-207834
 URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/rl-grime-c
  yclops-cove-after-party-daer-nightclub-207834
 STATUS:CONFIRMED

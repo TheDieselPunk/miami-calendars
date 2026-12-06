@@ -8,18 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450747-obskurthesystem@floyd.miami-calendars
-DTSTAMP:20261206T041742Z
-LAST-MODIFIED:20261206T041742Z
+UID:dice-6aa06694dcd56d0001733719@floyd.miami-calendars
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
 SEQUENCE:0
 DTSTART:20261206T040000Z
 DTEND:20261206T100000Z
-SUMMARY:Obskur - The System
-LOCATION:Floyd Miami
-DESCRIPTION:Lineup: Obskür\, Julian Fijma\, Mai Iachetti\nTags: tech house
- \nAges: 21+\nhttps://dice.fm/event/l8ml6p-obskr-presents-the-system-floyd-
- basel-2026-5th-dec-floyd-miami-miami-tickets\nhttps://edmtrain.com/miami-f
- l/obskur-julian-fijma-535431
+SUMMARY:Obskür Presents: The System (Floyd Basel 2026)
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/l8ml6p-obskr
+ -presents-the-system-floyd-basel-2026-5th-dec-floyd-miami-miami-tickets
 URL:https://dice.fm/event/l8ml6p-obskr-presents-the-system-floyd-basel-2026
  -5th-dec-floyd-miami-miami-tickets
 STATUS:CONFIRMED

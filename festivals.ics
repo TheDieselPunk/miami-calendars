@@ -9,18 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450692-artbaselxrunnrav@festivals.miami-calendars
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:0
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:1
 DTSTART:20261205T140000Z
 DTEND:20261205T220000Z
 SUMMARY:Art Basel X Run N Rave X Paraiso Cafe X Something Chill X Jade Spac
  e X Collabaret X Pickle
 LOCATION:Paraiso Market Cafe
 DESCRIPTION:Tags: tech house\nhttps://posh.vip/e/art-basel-x-run-n-rave-x-p
- araiso-cafe-x-something-chill-x-jade-space-x-collabaret-1\nhttps://edmtrai
- n.com/miami-fl/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-chill-x-j
- ade-space-x-collabaret-x-pickle-556645
+ araiso-cafe-x-something-chill-x-jade-space-x-collabaret-1
 URL:https://posh.vip/e/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-ch
  ill-x-jade-space-x-collabaret-1
 STATUS:CONFIRMED
@@ -28,69 +26,18 @@ CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450708-cafegroovesartba@festivals.miami-calendars
-DTSTAMP:20261206T041742Z
-LAST-MODIFIED:20261206T041742Z
-SEQUENCE:0
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:1
 DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
 SUMMARY:Cafe Grooves // Art Basel
 LOCATION:Lunasol
 DESCRIPTION:Tags: house\nhttps://shotgun.live/en/events/cafe-grooves-art-we
- ek\nhttps://edmtrain.com/miami-fl/cafe-grooves-art-basel-546085
+ ek
 URL:https://shotgun.live/en/events/cafe-grooves-art-week
 STATUS:CONFIRMED
 CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-557835@festivals.miami-calendars
-DTSTAMP:20261203T041800Z
-LAST-MODIFIED:20261203T041800Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Chocolate House Art Basel
-LOCATION:ASTRA\, 2121 NW 2nd Ave\, Miami\, FL 33127\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://dice.fm/event
- /yy2xox?pid=d6342b83\nhttps://edmtrain.com/miami-fl/chocolate-house-art-ba
- sel-557835
-URL:https://dice.fm/event/yy2xox?pid=d6342b83
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-552131@festivals.miami-calendars
-DTSTAMP:20261112T041831Z
-LAST-MODIFIED:20261112T041831Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Art basel 3 Day Pool Party
-LOCATION:Novotel Miami Brickell\, 1500 SW 1st Ave\, Miami\, FL 33129\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://posh.vip/e/no
- vo-flow-art-basel-3-day-experience?t=edmtrain\nhttps://edmtrain.com/miami-
- fl/art-basel-3-day-pool-party-552131
-URL:https://posh.vip/e/novo-flow-art-basel-3-day-experience?t=edmtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-463361@festivals.miami-calendars
-DTSTAMP:20260922T005009Z
-LAST-MODIFIED:20260922T005009Z
-SEQUENCE:2
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Cyclops Cove
-LOCATION:Sunset Cove Amphitheater\, 20405 Amphitheater Cir\, Boca Raton\, F
- L 33498\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://laylo.com/sub
- tronics/cyclopscove4?utm_source=2d65QY9eqctgGASihmBqtZRSA&utm_medium=rsvpC
- ard&utm_campaign=null&utm_id=dropLikeThis\nhttps://edmtrain.com/fort-laude
- rdale-fl/cyclops-cove-463361
-URL:https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihm
- BqtZRSA&utm_medium=rsvpCard&utm_campaign=null&utm_id=dropLikeThis
-STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450716-afrobaseldaypart@festivals.miami-calendars
@@ -108,37 +55,18 @@ STATUS:CONFIRMED
 CATEGORIES:afro house,afrobeats,amapiano
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-557813@festivals.miami-calendars
-DTSTAMP:20261202T221802Z
-LAST-MODIFIED:20261202T221802Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T070000Z
-SUMMARY:Experience Incendia
-LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
- 9\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://shotgun.live/
- events/experience-incendia-art-basel?utm_source=edmtrain\nhttps://edmtrain
- .com/miami-fl/experience-incendia-557813
-URL:https://shotgun.live/events/experience-incendia-art-basel?utm_source=ed
- mtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450720-adriatiqueb2bclo@festivals.miami-calendars
-DTSTAMP:20261025T041811Z
-LAST-MODIFIED:20261025T041811Z
-SEQUENCE:0
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:1
 DTSTART:20261205T210000Z
 DTEND:20261206T040000Z
 SUMMARY:Adriatique B2B Cloonee
 LOCATION:Watson Island Park\, Miami Beach
-DESCRIPTION:Lineup: Cloonee\, Adriatique\nTags: progressive house\, tech ho
- use\nPresented by: Framework\, unKommon\nAges: 21+\nhttps://dice.fm/event/
- pywx7k-framework-unkommon-events-present-adriatique-b2b-cloonee-5th-dec-wa
- tson-island-park-miami-beach-tickets\nhttps://edmtrain.com/miami-fl/cloone
- e-adriatique-546337
+DESCRIPTION:Tags: progressive house\, tech house\nPresented by: Framework\,
+  unKommon\nAges: 21+\nhttps://dice.fm/event/pywx7k-framework-unkommon-even
+ ts-present-adriatique-b2b-cloonee-5th-dec-watson-island-park-miami-beach-t
+ ickets
 URL:https://dice.fm/event/pywx7k-framework-unkommon-events-present-adriatiq
  ue-b2b-cloonee-5th-dec-watson-island-park-miami-beach-tickets
 STATUS:CONFIRMED
@@ -146,17 +74,16 @@ CATEGORIES:progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450723-adamportopenair@festivals.miami-calendars
-DTSTAMP:20261126T041810Z
-LAST-MODIFIED:20261126T041810Z
-SEQUENCE:1
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:2
 DTSTART:20261205T220000Z
 DTEND:20261206T050000Z
 SUMMARY:Adam Port - Open Air
 LOCATION:73 West Flagler Street
-DESCRIPTION:Lineup: Adam Port\, GOLFOS (PAWSA & Dennis Cruz)\nTags: tech ho
- use\nAges: 18+\nhttps://dice.fm/event/2wnav6-club-space-presents-adam-port
- -open-air-5th-dec-73-west-flagler-street-miami-tickets\nhttps://edmtrain.c
- om/miami-fl/adam-port-golfos-pawsa-and-dennis-cruz-548680
+DESCRIPTION:Tags: tech house\nAges: 18+\nhttps://dice.fm/event/2wnav6-club-
+ space-presents-adam-port-open-air-5th-dec-73-west-flagler-street-miami-tic
+ kets
 URL:https://dice.fm/event/2wnav6-club-space-presents-adam-port-open-air-5th
  -dec-73-west-flagler-street-miami-tickets
 STATUS:CONFIRMED
@@ -164,18 +91,16 @@ CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450723-michaelbibi@festivals.miami-calendars
-DTSTAMP:20261024T041820Z
-LAST-MODIFIED:20261024T041820Z
-SEQUENCE:2
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:3
 DTSTART:20261205T220000Z
 DTEND:20261206T060000Z
 SUMMARY:Michael Bibi
 LOCATION:Hialeah Park Casino
-DESCRIPTION:Lineup: Michael Bibi\, Four Tet\, Ben Sterling\, Silvie Loto\, 
- KinAhau\, Natalia Roth\nTags: tech house\nAges: 21+\nhttps://dice.fm/event
- /v3lvwd-iii-points-basel-michael-bibis-one-life-5th-dec-hialeah-park-casin
- o-hialeah-tickets\nhttps://edmtrain.com/miami-fl/michael-bibi-four-tet-547
- 413
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/v3lvwd-iii-p
+ oints-basel-michael-bibis-one-life-5th-dec-hialeah-park-casino-hialeah-tic
+ kets
 URL:https://dice.fm/event/v3lvwd-iii-points-basel-michael-bibis-one-life-5t
  h-dec-hialeah-park-casino-hialeah-tickets
 STATUS:CONFIRMED
@@ -183,19 +108,15 @@ CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aa82e05fcb1030001a9cd65@festivals.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:3
+DTSTAMP:20261206T161738Z
+LAST-MODIFIED:20261206T161738Z
+SEQUENCE:4
 DTSTART:20261206T030000Z
 DTEND:20261206T120000Z
 SUMMARY:Circoloco Miami (Factory Basel 2026)
 LOCATION:Factory Town\, 4800 NW 37th Ave\, Miami\, FL 33142\, USA
-DESCRIPTION:Lineup: Aline Umber\, Beltran\, Carlita\, Chloé Caillet\, Dixo
- n\, Jamback\, Jimi Jules\, Luke Dean\, Make A Dance\, Max Dean\, Miguelle 
- & Tons\, Omar+\, Palms Trax\, PAWSA\, Prospa\, Rampa\, Rony Seikaly\, Seth
-  Troxler\nTags: deep house\, funky house\, tech house\nAges: 18+\nhttps://
- dice.fm/event/6aa82e05fcb1030001a9cd65\nhttps://edmtrain.com/miami-fl/alin
- e-umber-beltran-536726
+DESCRIPTION:Tags: deep house\, funky house\, tech house\nAges: 18+\nhttps:/
+ /dice.fm/event/6aa82e05fcb1030001a9cd65
 URL:https://dice.fm/event/6aa82e05fcb1030001a9cd65
 STATUS:CONFIRMED
 CATEGORIES:deep house,funky house,tech house
