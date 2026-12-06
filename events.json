@@ -960,17 +960,17 @@
    ]
   },
   {
-   "id": "19hz:4450744-baselfrancismerc",
-   "source": "19hz",
+   "id": "dice:6ab446f49e8bcf0001f96b29",
+   "source": "19hz+dice",
    "title": "Basel: Francis Mercier",
    "artists": [],
-   "venue": "Jolene Downtown",
+   "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-12-05",
    "start": "2026-12-06T03:00:00+00:00",
-   "end": "2026-12-06T09:00:00+00:00",
+   "end": "2026-12-06T11:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
    "price": "$20+",
    "genres": [
@@ -980,7 +980,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ab446f49e8bcf0001f96b29"
+   "url": "https://dice.fm/event/6ab446f49e8bcf0001f96b29",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/6ab446f49e8bcf0001f96b29"
+   ]
   },
   {
    "id": "19hz:4450744-kimonos",
@@ -1123,19 +1127,19 @@
    "url": "https://ra.co/events/2586298"
   },
   {
-   "id": "dice:6ace5fff2f9e660001e2b288",
-   "source": "19hz+dice",
-   "title": "Solomun (Space Basel 2026)",
+   "id": "19hz:4450747-solomunpachangab",
+   "source": "19hz",
+   "title": "Solomun, Pachanga Boys, Magdalena, Miluhski, Max Stern, Siegel",
    "artists": [],
-   "venue": "Club Space Miami",
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-05",
    "start": "2026-12-06T04:00:00+00:00",
-   "end": "2026-12-06T23:00:00+00:00",
+   "end": "2026-12-06T18:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $60",
+   "price": "$60+",
    "genres": [
     "house",
     "techno"
@@ -1143,11 +1147,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ace5fff2f9e660001e2b288",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6ace5fff2f9e660001e2b288"
-   ]
+   "url": "https://dice.fm/event/6ace5fff2f9e660001e2b288"
   },
   {
    "id": "dice:6aa06694dcd56d0001733719",
@@ -1721,7 +1721,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$14.99",
+   "price": "$20.00",
    "genres": [
     "club",
     "techno",
@@ -4943,7 +4943,7 @@
    "start": "2026-12-20T01:00:00+00:00",
    "end": "2026-12-20T07:00:00+00:00",
    "time_estimated": false,
-   "address": "San Francisco",
+   "address": "Lake Worth",
    "ages": "21+",
    "price": "$10",
    "genres": [
