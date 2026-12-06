@@ -24,15 +24,20 @@
   "seq": 0,
   "modified": "2026-11-13T10:18:29+00:00"
  },
- "19hz-4450651-marcocarolamusic@club-space.miami-calendars": {
-  "hash": "fe0ac952bd4bcd48",
-  "seq": 0,
-  "modified": "2026-12-05T22:17:57+00:00"
- },
  "19hz-4450692-artbaselxrunnrav@festivals.miami-calendars": {
   "hash": "23239b891af942ab",
   "seq": 0,
   "modified": "2026-12-03T22:18:00+00:00"
+ },
+ "19hz-4450704-landis@daer.miami-calendars": {
+  "hash": "e71667d91d67cbf7",
+  "seq": 0,
+  "modified": "2026-12-06T04:17:42+00:00"
+ },
+ "19hz-4450708-cafegroovesartba@festivals.miami-calendars": {
+  "hash": "3e0ac95e4c225119",
+  "seq": 0,
+  "modified": "2026-12-06T04:17:42+00:00"
  },
  "19hz-4450716-afrobaseldaypart@festivals.miami-calendars": {
   "hash": "4aa3ffee1ed5a2c9",
@@ -73,6 +78,16 @@
   "hash": "78b5ce0c98797573",
   "seq": 0,
   "modified": "2026-12-05T22:17:57+00:00"
+ },
+ "19hz-4450747-ntsmiamib0yg1rld@the-ground.miami-calendars": {
+  "hash": "7340950cd6b0a539",
+  "seq": 0,
+  "modified": "2026-12-06T04:17:42+00:00"
+ },
+ "19hz-4450747-obskurthesystem@floyd.miami-calendars": {
+  "hash": "95f1c855a05f03d2",
+  "seq": 0,
+  "modified": "2026-12-06T04:17:42+00:00"
  },
  "19hz-4450840-domicileinvitess@domicile.miami-calendars": {
   "hash": "a3357ef9a23c07ef",
@@ -169,11 +184,6 @@
   "seq": 0,
   "modified": "2026-12-01T22:17:58+00:00"
  },
- "cafe-grooves-art-week@shotgun.live": {
-  "hash": "b14a821236c434e3",
-  "seq": 2,
-  "modified": "2026-11-23T22:17:57+00:00"
- },
  "cafe-grooves@shotgun.live": {
   "hash": "71b3ab287fe32bd9",
   "seq": 0,
@@ -219,10 +229,10 @@
   "seq": 1,
   "modified": "2026-10-17T16:18:17+00:00"
  },
- "dice-6aa06694dcd56d0001733719@floyd.miami-calendars": {
-  "hash": "afc5f8aaa02a5997",
-  "seq": 1,
-  "modified": "2026-11-06T04:18:43+00:00"
+ "dice-6aa19424a8735500017d3f72@club-space.miami-calendars": {
+  "hash": "df7139929aa84a78",
+  "seq": 0,
+  "modified": "2026-12-06T04:17:42+00:00"
  },
  "dice-6aa82e05fcb1030001a9cd65@factory-town.miami-calendars": {
   "hash": "7097a2bf5153daf9",
@@ -328,11 +338,6 @@
   "hash": "c97a7b3de276f537",
   "seq": 3,
   "modified": "2026-12-05T22:17:57+00:00"
- },
- "dice-6ae8e7649ac9250001b75f9d@the-ground.miami-calendars": {
-  "hash": "31333228056e9ef1",
-  "seq": 4,
-  "modified": "2026-12-03T22:18:00+00:00"
  },
  "dice-6aea02f973dd3500015ff82f@floyd.miami-calendars": {
   "hash": "e07b4f789d3ff871",
@@ -445,9 +450,9 @@
   "modified": "2026-12-05T22:17:57+00:00"
  },
  "dice-6af2fa5348bd3f00015b723a@kemistry.miami-calendars": {
-  "hash": "f633d81af53ea052",
-  "seq": 1,
-  "modified": "2026-11-21T16:18:03+00:00"
+  "hash": "7629434d95a603c1",
+  "seq": 2,
+  "modified": "2026-12-06T04:17:42+00:00"
  },
  "dice-6af2fd6c961e290001bf9087@kemistry.miami-calendars": {
   "hash": "187bb03b328c657e",
@@ -734,11 +739,6 @@
   "seq": 1,
   "modified": "2026-09-21T20:07:29+00:00"
  },
- "hardrock-207848@daer.miami-calendars": {
-  "hash": "b07eb8fba0bf183a",
-  "seq": 4,
-  "modified": "2026-12-03T22:18:00+00:00"
- },
  "hardrock-207849@daer.miami-calendars": {
   "hash": "0095ba9087d4ae78",
   "seq": 3,
@@ -999,11 +999,6 @@
   "seq": 0,
   "modified": "2026-12-05T22:17:57+00:00"
  },
- "intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live": {
-  "hash": "8cc6108c99ced72a",
-  "seq": 1,
-  "modified": "2026-12-03T22:18:00+00:00"
- },
  "lorraine-wazoo-and-more-the-boombox-12-8@shotgun.live": {
   "hash": "40481a7138b36317",
   "seq": 1,
@@ -1075,9 +1070,9 @@
   "modified": "2026-12-05T22:17:57+00:00"
  },
  "tablelist-34fbe5853ee01552@zeyzey.miami-calendars": {
-  "hash": "f721eb2dad70aa31",
-  "seq": 0,
-  "modified": "2026-12-01T04:18:01+00:00"
+  "hash": "ffd19d74931a8a1d",
+  "seq": 1,
+  "modified": "2026-12-06T04:17:42+00:00"
  },
  "tablelist-6810917ebc7dfe84@festivals.miami-calendars": {
   "hash": "da064cd9385dac0a",

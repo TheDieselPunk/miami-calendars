@@ -44,13 +44,13 @@ STATUS:CONFIRMED
 CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
-UID:cafe-grooves-art-week@shotgun.live
-DTSTAMP:20261123T221757Z
-LAST-MODIFIED:20261123T221757Z
-SEQUENCE:2
-DTSTART:20261205T190000Z
+UID:19hz-4450708-cafegroovesartba@festivals.miami-calendars
+DTSTAMP:20261206T041742Z
+LAST-MODIFIED:20261206T041742Z
+SEQUENCE:0
+DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
-SUMMARY:Café Grooves // Art Basel
+SUMMARY:Cafe Grooves // Art Basel
 LOCATION:Lunasol
 DESCRIPTION:Tags: house\nhttps://shotgun.live/en/events/cafe-grooves-art-we
  ek\nhttps://edmtrain.com/miami-fl/cafe-grooves-art-basel-546085
@@ -141,24 +141,6 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
 URL:https://shotgun.live/events/experience-incendia-art-basel?utm_source=ed
  mtrain
 STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:intriga-x-boho-house-art-basel-day-party-vol-6@shotgun.live
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:1
-DTSTART:20261205T210000Z
-DTEND:20261206T030000Z
-SUMMARY:Intriga X Boho House: Art Basel Day Party Vol. 6
-LOCATION:BOHO House Miami
-DESCRIPTION:Lineup: Santelises\, Goa '98\nTags: afro house\, indie dance\, 
- progressive house\, tech house\nhttps://shotgun.live/en/events/intriga-x-b
- oho-house-art-basel-day-party-vol-6\nhttps://edmtrain.com/miami-fl/intriga
- -x-boho-house-art-basel-day-party-vol-6-santelises-556622
-URL:https://shotgun.live/en/events/intriga-x-boho-house-art-basel-day-party
- -vol-6
-STATUS:CONFIRMED
-CATEGORIES:afro house,indie dance,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4450720-adriatiqueb2bclo@festivals.miami-calendars
