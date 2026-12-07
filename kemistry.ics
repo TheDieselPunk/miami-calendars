@@ -8,19 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6af2fd6c961e290001bf9087@kemistry.miami-calendars
-DTSTAMP:20261121T161803Z
-LAST-MODIFIED:20261121T161803Z
-SEQUENCE:1
+UID:19hz-4450840-smoakland@kemistry.miami-calendars
+DTSTAMP:20261207T161740Z
+LAST-MODIFIED:20261207T161740Z
+SEQUENCE:0
 DTSTART:20261207T030000Z
 DTEND:20261207T090000Z
-SUMMARY:SMOAKLAND: CYCLOPS COVE AFTER-PARTY
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Lineup: Smoakland\, Gardella\, Blossom\, Rekka Wubz\, Psyoptic
- \nTags: bass music\, dubstep\nAges: 18+\nhttps://dice.fm/event/qnxg5o-smoa
- kland-cyclops-cove-after-party-6th-dec-kemistry-fort-lauderdale-tickets\nh
- ttps://edmtrain.com/fort-lauderdale-fl/smoakland-gardella-552098
+SUMMARY:Smoakland
+LOCATION:Kemistry\, Fort Lauderdale
+DESCRIPTION:Tags: bass music\, dubstep\nPresented by: Insomniac\nAges: 18+
+ \nhttps://dice.fm/event/qnxg5o-smoakland-cyclops-cove-after-party-6th-dec-
+ kemistry-fort-lauderdale-tickets
 URL:https://dice.fm/event/qnxg5o-smoakland-cyclops-cove-after-party-6th-dec
  -kemistry-fort-lauderdale-tickets
 STATUS:CONFIRMED

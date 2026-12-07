@@ -9,19 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450843-30hourspacebasel@club-space.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:1
+DTSTAMP:20261207T161740Z
+LAST-MODIFIED:20261207T161740Z
+SEQUENCE:2
 DTSTART:20261207T040000Z
 DTEND:20261207T170000Z
 SUMMARY:30+ Hour Space Basel Closing Party
 LOCATION:Club Space
-DESCRIPTION:Lineup: Thunderpony\, Silvie Loto\, Mason Collective\, Rampa\, 
- Carlita\, Jamie Jones\, ANOTR\, Marco Carola\, Michael Bibi\, Ilario Alica
- nte\, Ben Sterling\, Dennis Cruz\, Arapu\, Traumer\, Dyed Soundorom\, Shon
- ky\, Maher Daniel\, Ricardo Villalobos\nTags (guess): house\, techno\nAges
- : 21+\nhttps://dice.fm/event/6ace5f28c629dc00013339ff\nhttps://edmtrain.co
- m/miami-fl/space-basel-closing-party-thunderpony-544679
+DESCRIPTION:Tags (guess): house\, techno\nAges: 21+\nhttps://dice.fm/event/
+ 6ace5f28c629dc00013339ff
 URL:https://dice.fm/event/6ace5f28c629dc00013339ff
 STATUS:CONFIRMED
 CATEGORIES:house,techno

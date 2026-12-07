@@ -9,57 +9,18 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450780-21hrartbaselclos@festivals.miami-calendars
-DTSTAMP:20261207T101740Z
-LAST-MODIFIED:20261207T101740Z
-SEQUENCE:0
+DTSTAMP:20261207T161740Z
+LAST-MODIFIED:20261207T161740Z
+SEQUENCE:1
 DTSTART:20261206T120000Z
 DTEND:20261207T100000Z
 SUMMARY:21hr Art Basel Closing Party: Sarah Tonin & Keep On Dancing
 LOCATION:Fooq's
-DESCRIPTION:Lineup: Sarah Tonin\, Ohm Hourani\, Mr. K\, K-Alexi\, Aman Umbe
- r\, Max Sprauer\, André Baum\, Usherenko\, Ageless\, Mink\, m.O.N.R.O.E.
- \, Rimaye\, EZ Dee\, Dylan Schwartz\nTags: progressive house\, tech house
- \nPresented by: Sarahtonin305\nhttps://ra.co/events/2591882\nhttps://edmtr
- ain.com/miami-fl/21hr-art-basel-closing-party-sarah-tonin-and-keep-on-danc
- ing-sarah-tonin-555979
+DESCRIPTION:Tags: progressive house\, tech house\nPresented by: Sarahtonin3
+ 05\nhttps://ra.co/events/2591882
 URL:https://ra.co/events/2591882
 STATUS:CONFIRMED
 CATEGORIES:progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-552132@festivals.miami-calendars
-DTSTAMP:20261112T041831Z
-LAST-MODIFIED:20261112T041831Z
-SEQUENCE:0
-DTSTART:20261206T200000Z
-DTEND:20261207T070000Z
-SUMMARY:Art basel 3 Day Pool Party
-LOCATION:Novotel Miami Brickell\, 1500 SW 1st Ave\, Miami\, FL 33129\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://posh.vip/e/no
- vo-flow-art-basel-3-day-experience?t=edmtrain\nhttps://edmtrain.com/miami-
- fl/art-basel-3-day-pool-party-552132
-URL:https://posh.vip/e/novo-flow-art-basel-3-day-experience?t=edmtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-463362@festivals.miami-calendars
-DTSTAMP:20260922T005009Z
-LAST-MODIFIED:20260922T005009Z
-SEQUENCE:2
-DTSTART:20261206T200000Z
-DTEND:20261207T070000Z
-SUMMARY:Cyclops Cove
-LOCATION:Sunset Cove Amphitheater\, 20405 Amphitheater Cir\, Boca Raton\, F
- L 33498\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://laylo.com/sub
- tronics/cyclopscove4?utm_source=2d65QY9eqctgGASihmBqtZRSA&utm_medium=rsvpC
- ard&utm_campaign=null&utm_id=dropLikeThis\nhttps://edmtrain.com/fort-laude
- rdale-fl/cyclops-cove-463362
-URL:https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihm
- BqtZRSA&utm_medium=rsvpCard&utm_campaign=null&utm_id=dropLikeThis
-STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:on-party-x-luna-sol-art-basel@shotgun.live
