@@ -130,7 +130,7 @@
   "slug": "daer",
   "name": "DAER (Hard Rock Hollywood)",
   "file": "daer.ics",
-  "events": 58,
+  "events": 57,
   "estimated_times": 0,
   "next": "2026-12-05",
   "sources": [
@@ -171,7 +171,7 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 39,
+  "events": 38,
   "estimated_times": 16,
   "next": "2026-12-05",
   "sources": [
@@ -179,8 +179,7 @@
    "dice",
    "edmtrain",
    "shotgun",
-   "tablelist",
-   "venue"
+   "tablelist"
   ],
   "hours_note": "Anything not at a club: parks, amphitheaters, convention halls, pop-ups, plus festival-branded nights wherever they are."
  }
