@@ -8,152 +8,23 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450692-artbaselxrunnrav@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:1
-DTSTART:20261205T140000Z
-DTEND:20261205T220000Z
-SUMMARY:Art Basel X Run N Rave X Paraiso Cafe X Something Chill X Jade Spac
- e X Collabaret X Pickle
-LOCATION:Paraiso Market Cafe
-DESCRIPTION:Tags: tech house\nhttps://posh.vip/e/art-basel-x-run-n-rave-x-p
- araiso-cafe-x-something-chill-x-jade-space-x-collabaret-1
-URL:https://posh.vip/e/art-basel-x-run-n-rave-x-paraiso-cafe-x-something-ch
- ill-x-jade-space-x-collabaret-1
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450708-cafegroovesartba@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:1
-DTSTART:20261205T180000Z
-DTEND:20261205T230000Z
-SUMMARY:Cafe Grooves // Art Basel
-LOCATION:Lunasol
-DESCRIPTION:Tags: house\nhttps://shotgun.live/en/events/cafe-grooves-art-we
- ek
-URL:https://shotgun.live/en/events/cafe-grooves-art-week
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450716-afrobaseldaypart@festivals.miami-calendars
-DTSTAMP:20261025T041811Z
-LAST-MODIFIED:20261025T041811Z
+UID:19hz-4450780-21hrartbaselclos@festivals.miami-calendars
+DTSTAMP:20261207T101740Z
+LAST-MODIFIED:20261207T101740Z
 SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T010000Z
-SUMMARY:Afrobasel Day Party
-LOCATION:TBA
-DESCRIPTION:Tags: afro house\, afrobeats\, amapiano\nPresented by: Vibehaus
- s\nAges: 18+\nhttps://ra.co/events/2556404
-URL:https://ra.co/events/2556404
-STATUS:CONFIRMED
-CATEGORIES:afro house,afrobeats,amapiano
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450720-adriatiqueb2bclo@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:1
-DTSTART:20261205T210000Z
-DTEND:20261206T040000Z
-SUMMARY:Adriatique B2B Cloonee
-LOCATION:Watson Island Park\, Miami Beach
-DESCRIPTION:Tags: progressive house\, tech house\nPresented by: Framework\,
-  unKommon\nAges: 21+\nhttps://dice.fm/event/pywx7k-framework-unkommon-even
- ts-present-adriatique-b2b-cloonee-5th-dec-watson-island-park-miami-beach-t
- ickets
-URL:https://dice.fm/event/pywx7k-framework-unkommon-events-present-adriatiq
- ue-b2b-cloonee-5th-dec-watson-island-park-miami-beach-tickets
-STATUS:CONFIRMED
-CATEGORIES:progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450723-adamportopenair@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:2
-DTSTART:20261205T220000Z
-DTEND:20261206T050000Z
-SUMMARY:Adam Port - Open Air
-LOCATION:73 West Flagler Street
-DESCRIPTION:Tags: tech house\nAges: 18+\nhttps://dice.fm/event/2wnav6-club-
- space-presents-adam-port-open-air-5th-dec-73-west-flagler-street-miami-tic
- kets
-URL:https://dice.fm/event/2wnav6-club-space-presents-adam-port-open-air-5th
- -dec-73-west-flagler-street-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450723-michaelbibi@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:3
-DTSTART:20261205T220000Z
-DTEND:20261206T060000Z
-SUMMARY:Michael Bibi
-LOCATION:Hialeah Park Casino
-DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/v3lvwd-iii-p
- oints-basel-michael-bibis-one-life-5th-dec-hialeah-park-casino-hialeah-tic
- kets
-URL:https://dice.fm/event/v3lvwd-iii-points-basel-michael-bibis-one-life-5t
- h-dec-hialeah-park-casino-hialeah-tickets
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6aa82e05fcb1030001a9cd65@festivals.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:4
-DTSTART:20261206T030000Z
-DTEND:20261206T120000Z
-SUMMARY:Circoloco Miami (Factory Basel 2026)
-LOCATION:Factory Town\, 4800 NW 37th Ave\, Miami\, FL 33142\, USA
-DESCRIPTION:Tags: deep house\, funky house\, tech house\nAges: 18+\nhttps:/
- /dice.fm/event/6aa82e05fcb1030001a9cd65
-URL:https://dice.fm/event/6aa82e05fcb1030001a9cd65
-STATUS:CONFIRMED
-CATEGORIES:deep house,funky house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450744-ghostsoundshowca@festivals.miami-calendars
-DTSTAMP:20261206T101740Z
-LAST-MODIFIED:20261206T101740Z
-SEQUENCE:0
-DTSTART:20261206T030000Z
-DTEND:20261206T090000Z
-SUMMARY:Ghost Sound Showcase: Caleb Calloway\, V1Fro\, Fux\, Maux
-LOCATION:TBA
-DESCRIPTION:Tags: house\, indie dance\nAges: 18+\nhttps://shotgun.live/en/e
- vents/ghost-sound-showcase-miami-art-week
-URL:https://shotgun.live/en/events/ghost-sound-showcase-miami-art-week
-STATUS:CONFIRMED
-CATEGORIES:house,indie dance
-END:VEVENT
-BEGIN:VEVENT
-UID:sarah-tonin@shotgun.live
-DTSTAMP:20261201T221758Z
-LAST-MODIFIED:20261201T221758Z
-SEQUENCE:2
 DTSTART:20261206T120000Z
 DTEND:20261207T100000Z
 SUMMARY:21hr Art Basel Closing Party: Sarah Tonin & Keep On Dancing
-LOCATION:Miami
+LOCATION:Fooq's
 DESCRIPTION:Lineup: Sarah Tonin\, Ohm Hourani\, Mr. K\, K-Alexi\, Aman Umbe
  r\, Max Sprauer\, André Baum\, Usherenko\, Ageless\, Mink\, m.O.N.R.O.E.
- \, Rimaye\, EZ Dee\, Dylan Schwartz\nTags: house\, progressive house\, tec
- h house\nhttps://shotgun.live/en/events/sarah-tonin\nhttps://edmtrain.com/
- miami-fl/21hr-art-basel-closing-party-sarah-tonin-and-keep-on-dancing-sara
- h-tonin-555979\nhttps://ra.co/events/2591882
-URL:https://shotgun.live/en/events/sarah-tonin
+ \, Rimaye\, EZ Dee\, Dylan Schwartz\nTags: progressive house\, tech house
+ \nPresented by: Sarahtonin305\nhttps://ra.co/events/2591882\nhttps://edmtr
+ ain.com/miami-fl/21hr-art-basel-closing-party-sarah-tonin-and-keep-on-danc
+ ing-sarah-tonin-555979
+URL:https://ra.co/events/2591882
 STATUS:CONFIRMED
-CATEGORIES:house,progressive house,tech house
+CATEGORIES:progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-552132@festivals.miami-calendars
@@ -189,21 +60,6 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
 URL:https://laylo.com/subtronics/cyclopscove4?utm_source=2d65QY9eqctgGASihm
  BqtZRSA&utm_medium=rsvpCard&utm_campaign=null&utm_id=dropLikeThis
 STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:hotel-dust-2@shotgun.live
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
-DTSTART:20261207T010000Z
-DTEND:20261207T060000Z
-SUMMARY:Hotel Dust
-LOCATION:Miami
-DESCRIPTION:Tags: club\, techno\, trip hop\nhttps://shotgun.live/en/events/
- hotel-dust-2
-URL:https://shotgun.live/en/events/hotel-dust-2
-STATUS:CONFIRMED
-CATEGORIES:club,techno,trip hop
 END:VEVENT
 BEGIN:VEVENT
 UID:on-party-x-luna-sol-art-basel@shotgun.live

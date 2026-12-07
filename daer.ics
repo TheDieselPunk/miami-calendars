@@ -8,55 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450704-landis@daer.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:1
-DTSTART:20261205T170000Z
-DTEND:20261206T000000Z
-SUMMARY:Landis
-LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Tags: bass house\, tech house\nAges: 21+\nhttps://www.tixr.com/
- groups/daerdayclubsouthflorida/events/saturday-december-5th-daer-dayclub-2
- 07848
-URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-dec
- ember-5th-daer-dayclub-207848
-STATUS:CONFIRMED
-CATEGORIES:bass house,tech house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450740-magnate@daer.miami-calendars
-DTSTAMP:20261206T101740Z
-LAST-MODIFIED:20261206T101740Z
-SEQUENCE:0
-DTSTART:20261206T020000Z
-DTEND:20261206T090000Z
-SUMMARY:Magnate
-LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Ages: 21+\nhttps://www.tixr.com/groups/daerdayclubsouthflorida/
- events/magnate-daer-dayclub-afterdark-212140
-URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/magnate-daer
- -dayclub-afterdark-212140
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450744-rlgrimecyclopsco@daer.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:2
-DTSTART:20261206T030000Z
-DTEND:20261206T090000Z
-SUMMARY:RL Grime - Cyclops Cove After Party
-LOCATION:Daer Nightclub\, Hollywood
-DESCRIPTION:Tags: hip-hop\, trap\nAges: 21+\nhttps://www.tixr.com/groups/da
- ernightclubsouthflorida/events/rl-grime-cyclops-cove-after-party-daer-nigh
- tclub-207834
-URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/rl-grime-c
- yclops-cove-after-party-daer-nightclub-207834
-STATUS:CONFIRMED
-CATEGORIES:hip-hop,trap
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450800-sunkisssunday@daer.miami-calendars
 DTSTAMP:20261207T041740Z
 LAST-MODIFIED:20261207T041740Z

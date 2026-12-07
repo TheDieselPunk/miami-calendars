@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450740-madbaselfloydlav@mad-radio.miami-calendars
-DTSTAMP:20261206T101740Z
-LAST-MODIFIED:20261206T101740Z
-SEQUENCE:0
-DTSTART:20261206T020000Z
-DTEND:20261206T080000Z
-SUMMARY:Mad Basel: Floyd Lavine / Ay Papi + Clandestina
-LOCATION:Mad Radio
-DESCRIPTION:Tags: indie dance\, progressive house\nAges: 21+\nhttps://shotg
- un.live/en/events/madradiomiami120526
-URL:https://shotgun.live/en/events/madradiomiami120526
-STATUS:CONFIRMED
-CATEGORIES:indie dance,progressive house
-END:VEVENT
-BEGIN:VEVENT
 UID:madradiomiami120926@shotgun.live
 DTSTAMP:20261204T101752Z
 LAST-MODIFIED:20261204T101752Z

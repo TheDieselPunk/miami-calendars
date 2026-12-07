@@ -8,49 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-34fbe5853ee01552@zeyzey.miami-calendars
-DTSTAMP:20261206T041742Z
-LAST-MODIFIED:20261206T041742Z
-SEQUENCE:1
-DTSTART:20261205T200000Z
-DTEND:20261206T023000Z
-SUMMARY:Soulection & Friends
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://buy.tablelist.com/e/34fbe5853ee01552
-URL:https://buy.tablelist.com/e/34fbe5853ee01552
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4450716-soulectionjoekay@zeyzey.miami-calendars
-DTSTAMP:20261030T041827Z
-LAST-MODIFIED:20261030T041827Z
-SEQUENCE:0
-DTSTART:20261205T200000Z
-DTEND:20261206T060000Z
-SUMMARY:Soulection - Joe Kay
-LOCATION:Zeyzey
-DESCRIPTION:Tags: future beats\, hip-hop\, world club\nAges: 21+\nhttps://c
- alendar.zeyzeymiami.com/shows/soulection-friends-05-dec
-URL:https://calendar.zeyzeymiami.com/shows/soulection-friends-05-dec
-STATUS:CONFIRMED
-CATEGORIES:future beats,hip-hop,world club
-END:VEVENT
-BEGIN:VEVENT
-UID:tablelist-f5fd47877964180d@zeyzey.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:2
-DTSTART:20261206T010000Z
-DTEND:20261206T080000Z
-SUMMARY:Sam Gellaitry + Darius
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: disco\, future beats\, house\, r&b\nAges: 21+\nhttps://bu
- y.tablelist.com/e/f5fd47877964180d\nhttps://ra.co/events/2570637
-URL:https://buy.tablelist.com/e/f5fd47877964180d
-STATUS:CONFIRMED
-CATEGORIES:disco,future beats,house,r&b
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-cf8357fd01f95e08@zeyzey.miami-calendars
 DTSTAMP:20261207T041740Z
 LAST-MODIFIED:20261207T041740Z

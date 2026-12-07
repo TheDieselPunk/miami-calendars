@@ -8,40 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6af4f399f0373b00013f8c8f@kemistry.miami-calendars
-DTSTAMP:20261117T101805Z
-LAST-MODIFIED:20261117T101805Z
-SEQUENCE:0
-DTSTART:20261206T000000Z
-DTEND:20261206T040000Z
-SUMMARY:ONYX
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6af4f399f03
- 73b00013f8c8f
-URL:https://dice.fm/event/6af4f399f0373b00013f8c8f
-STATUS:CONFIRMED
-CATEGORIES:bass,dubstep
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6af2fa5348bd3f00015b723a@kemistry.miami-calendars
-DTSTAMP:20261206T161738Z
-LAST-MODIFIED:20261206T161738Z
-SEQUENCE:3
-DTSTART:20261206T040000Z
-DTEND:20261206T090000Z
-SUMMARY:FUNTCASE: CYCLOPS COVE AFTER-PARTY
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Tags: dubstep\, riddim\, trap\nAges: 18+\nhttps://dice.fm/event
- /aabdaq-funtcase-cyclops-cove-after-party-5th-dec-kemistry-fort-lauderdale
- -tickets
-URL:https://dice.fm/event/aabdaq-funtcase-cyclops-cove-after-party-5th-dec-
- kemistry-fort-lauderdale-tickets
-STATUS:CONFIRMED
-CATEGORIES:dubstep,riddim,trap
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6af2fd6c961e290001bf9087@kemistry.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z
