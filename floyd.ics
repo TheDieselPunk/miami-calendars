@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450843-knightclubmcrtmi@floyd.miami-calendars
-DTSTAMP:20261207T161740Z
-LAST-MODIFIED:20261207T161740Z
-SEQUENCE:1
-DTSTART:20261207T040000Z
-DTEND:20261207T100000Z
-SUMMARY:Knight Club: MCR-T\, Mija\, Cole Knight\, Berrakka
-LOCATION:Floyd Miami
-DESCRIPTION:Tags: electro\, eurodance\, ghettotech\, techno\nAges: 21+\nhtt
- ps://dice.fm/event/q2drry-knight-club-mcr-t-mija-floyd-basel-2026-6th-dec-
- floyd-miami-miami-tickets
-URL:https://dice.fm/event/q2drry-knight-club-mcr-t-mija-floyd-basel-2026-6t
- h-dec-floyd-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:electro,eurodance,ghettotech,techno
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aea02f973dd3500015ff82f@floyd.miami-calendars
 DTSTAMP:20261202T041803Z
 LAST-MODIFIED:20261202T041803Z

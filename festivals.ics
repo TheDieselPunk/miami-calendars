@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4450780-21hrartbaselclos@festivals.miami-calendars
-DTSTAMP:20261207T161740Z
-LAST-MODIFIED:20261207T161740Z
-SEQUENCE:1
-DTSTART:20261206T120000Z
-DTEND:20261207T100000Z
-SUMMARY:21hr Art Basel Closing Party: Sarah Tonin & Keep On Dancing
-LOCATION:Fooq's
-DESCRIPTION:Tags: progressive house\, tech house\nPresented by: Sarahtonin3
- 05\nhttps://ra.co/events/2591882
-URL:https://ra.co/events/2591882
-STATUS:CONFIRMED
-CATEGORIES:progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4450867-onpartyxlunasola@festivals.miami-calendars
 DTSTAMP:20261207T221743Z
 LAST-MODIFIED:20261207T221743Z
@@ -240,6 +225,22 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
   the listing has no start time yet. Check the link.\nhttps://www.groovecru
  ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-2027-458945
 URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-558872@festivals.miami-calendars
+DTSTAMP:20261208T101746Z
+LAST-MODIFIED:20261208T101746Z
+SEQUENCE:0
+DTSTART:20270123T200000Z
+DTEND:20270124T070000Z
+SUMMARY:Animato
+LOCATION:Miami MX Park\, 16665 Krome Ave\, Miami\, FL 33178\, USA
+DESCRIPTION:Lineup: Animato\nTimes are an estimate from Festivals & one-off
+ s's usual hours - the listing has no start time yet. Check the link.\nhttp
+ s://www.eventbrite.com/e/2005670252717?aff=ebdimtedmtrain\nhttps://edmtrai
+ n.com/miami-fl/animato-558872
+URL:https://www.eventbrite.com/e/2005670252717?aff=ebdimtedmtrain
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
