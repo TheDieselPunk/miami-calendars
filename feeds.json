@@ -17,7 +17,7 @@
   "slug": "the-ground",
   "name": "The Ground at Space",
   "file": "the-ground.ics",
-  "events": 9,
+  "events": 13,
   "estimated_times": 0,
   "next": "2026-12-12",
   "sources": [
@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 12,
+  "events": 13,
   "estimated_times": 0,
   "next": "2026-12-11",
   "sources": [
@@ -86,7 +86,7 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 7,
+  "events": 8,
   "estimated_times": 0,
   "next": "2026-12-08",
   "sources": [
@@ -100,11 +100,12 @@
   "slug": "zeyzey",
   "name": "ZeyZey Miami",
   "file": "zeyzey.ics",
-  "events": 53,
-  "estimated_times": 0,
+  "events": 55,
+  "estimated_times": 1,
   "next": "2026-12-10",
   "sources": [
    "19hz",
+   "dice",
    "edmtrain",
    "shotgun",
    "tablelist",

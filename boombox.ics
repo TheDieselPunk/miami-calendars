@@ -72,6 +72,25 @@ STATUS:CONFIRMED
 GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
+UID:g-ear-box-001@shotgun.live
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20261213T043000Z
+DTEND:20261213T100000Z
+SUMMARY:Gearbox 001
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:A journey into live electronic music Acts TBA Doors 11:30pm Fir
+ st Performance: 12am 21+: Free Entry 18+: $10 Entry PHYSICAL IDs ONLY\, NO
+  PHOTOS OF IDs WILL BE ACCEPTED\nTags: electronica\, techno\, acid techno
+ \nTickets: RSVP Free\nhttps://shotgun.live/en/events/g-ear-box-001
+URL:https://shotgun.live/en/events/g-ear-box-001
+STATUS:CONFIRMED
+CATEGORIES:electronica,techno,acid techno
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
 UID:noche-mala@shotgun.live
 DTSTAMP:20261207T221743Z
 LAST-MODIFIED:20261207T221743Z

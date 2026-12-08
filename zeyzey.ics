@@ -100,17 +100,19 @@ STATUS:CONFIRMED
 CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
-UID:tablelist-a810e1b3cc696cb0@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
+UID:dice-6b1806d4f7fe8600010b65be@zeyzey.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
 SEQUENCE:0
-DTSTART:20261219T010000Z
-DTEND:20261219T050000Z
-SUMMARY:I Love R&B Party
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: r&b/soul\nhttps://buy.tablelist.com/e/a810e1b3cc696cb0\nh
- ttps://calendar.zeyzeymiami.com/shows/i-love-r-b-party-18-dec
-URL:https://buy.tablelist.com/e/a810e1b3cc696cb0
+DTSTART:20261219T030000Z
+DTEND:20261219T070000Z
+SUMMARY:DND & Friends: Miami
+LOCATION:ZeyZey\, 353 Northeast 61st Street\, Miami\, Florida 33137\, Unite
+ d States
+DESCRIPTION:Tags: r&b/soul\nhttps://dice.fm/event/6b1806d4f7fe8600010b65be
+ \nhttps://buy.tablelist.com/e/a810e1b3cc696cb0\nhttps://calendar.zeyzeymia
+ mi.com/shows/i-love-r-b-party-18-dec
+URL:https://dice.fm/event/6b1806d4f7fe8600010b65be
 STATUS:CONFIRMED
 CATEGORIES:r&b/soul
 END:VEVENT
@@ -685,6 +687,22 @@ STATUS:CONFIRMED
 CATEGORIES:rock
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-passion-pit-09-mar@zeyzey.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20270310T000000Z
+DTEND:20270310T060000Z
+SUMMARY:Passion Pit - Spring Tour 2027
+LOCATION:ZeyZey Miami
+DESCRIPTION:Lineup: Passion Pit\nTags: pop\nhttps://calendar.zeyzeymiami.co
+ m/shows/passion-pit-09-mar\nhttps://edmtrain.com/miami-fl/passion-pit-5591
+ 53
+URL:https://calendar.zeyzeymiami.com/shows/passion-pit-09-mar
+STATUS:CONFIRMED
+CATEGORIES:pop
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-alex-sampson-14-mar@zeyzey.miami-calendars
 DTSTAMP:20261019T161824Z
 LAST-MODIFIED:20261019T161824Z
@@ -727,6 +745,23 @@ URL:https://calendar.zeyzeymiami.com/shows/the-growlers-city-club-live-08-a
  pr
 STATUS:CONFIRMED
 CATEGORIES:indie/alternative
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559216@zeyzey.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20270410T020000Z
+DTEND:20270410T070000Z
+SUMMARY:Lynnic\, ItsArius
+LOCATION:ZeyZey Miami\, 353 NE 61st St\, Miami\, FL 33137\, USA
+DESCRIPTION:Lineup: Lynnic\, ItsArius\nTimes are an estimate from ZeyZey Mi
+ ami's usual hours - the listing has no start time yet. Check the link.\nht
+ tps://lynnicitsarius.com/?utm_source=ig&utm_medium=social&utm_content=link
+ _in_bio\nhttps://edmtrain.com/miami-fl/lynnic-itsarius-559216
+URL:https://lynnicitsarius.com/?utm_source=ig&utm_medium=social&utm_content
+ =link_in_bio
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-john-splithoff-15-apr@zeyzey.miami-calendars
