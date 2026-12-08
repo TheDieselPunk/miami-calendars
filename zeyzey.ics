@@ -411,6 +411,21 @@ STATUS:CONFIRMED
 CATEGORIES:punk
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-disco-domingo-volume-8-24-jan@zeyzey.miami-calendars
+DTSTAMP:20261208T161743Z
+LAST-MODIFIED:20261208T161743Z
+SEQUENCE:0
+DTSTART:20270124T170000Z
+DTEND:20270125T060000Z
+SUMMARY:Disco Domingo\, Volume 8
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ disco-domingo-volume-8-24-jan
+URL:https://calendar.zeyzeymiami.com/shows/disco-domingo-volume-8-24-jan
+STATUS:CONFIRMED
+CATEGORIES:dance/electronic
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-alkaloides-free-entry-28-jan@zeyzey.miami-calendars
 DTSTAMP:20261110T221824Z
 LAST-MODIFIED:20261110T221824Z
@@ -745,16 +760,18 @@ CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-fruit-bats-29-apr@zeyzey.miami-calendars
-DTSTAMP:20261207T161740Z
-LAST-MODIFIED:20261207T161740Z
-SEQUENCE:0
+DTSTAMP:20261208T161743Z
+LAST-MODIFIED:20261208T161743Z
+SEQUENCE:1
 DTSTART:20270429T230000Z
 DTEND:20270430T050000Z
 SUMMARY:Fruit Bats
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/fruit-bats-29-apr
+DESCRIPTION:Tags: pop\nhttps://calendar.zeyzeymiami.com/shows/fruit-bats-29
+ -apr
 URL:https://calendar.zeyzeymiami.com/shows/fruit-bats-29-apr
 STATUS:CONFIRMED
+CATEGORIES:pop
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-ye-dry-06-may@zeyzey.miami-calendars

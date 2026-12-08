@@ -9,16 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4450867-onpartyxlunasola@festivals.miami-calendars
-DTSTAMP:20261207T221743Z
-LAST-MODIFIED:20261207T221743Z
-SEQUENCE:0
+DTSTAMP:20261208T161743Z
+LAST-MODIFIED:20261208T161743Z
+SEQUENCE:1
 DTSTART:20261207T100000Z
 DTEND:20261207T190000Z
 SUMMARY:Onparty X Luna Sol Art Basel
 LOCATION:Lunasol
 DESCRIPTION:Tags: afro house\, tech house\nhttps://shotgun.live/en/events/o
- n-party-x-luna-sol-art-basel\nhttps://edmtrain.com/miami-fl/onparty-x-luna
- -sol-art-basel-557032
+ n-party-x-luna-sol-art-basel
 URL:https://shotgun.live/en/events/on-party-x-luna-sol-art-basel
 STATUS:CONFIRMED
 CATEGORIES:afro house,tech house
