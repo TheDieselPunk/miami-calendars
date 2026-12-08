@@ -3252,6 +3252,33 @@
    ]
   },
   {
+   "id": "edmtrain:558769",
+   "source": "edmtrain",
+   "title": "Andy Martinez, Late London, Hakuna",
+   "artists": [
+    "Andy Martinez",
+    "Late London",
+    "Hakuna"
+   ],
+   "venue": "1-800-Lucky",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "143 NW 23rd St, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/mellow-records-showcase-1800lucky-1?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/andy-martinez-late-london-558769"
+   ]
+  },
+  {
    "id": "edmtrain:552388",
    "source": "edmtrain",
    "title": "Monkey Safari, Polk, Kamcoco",
@@ -5873,6 +5900,30 @@
    "url": "https://www.tixr.com/groups/dreamlandnye/events/dreamland-new-years-festival-170476"
   },
   {
+   "id": "shotgun:subculture-capricorn-solar-return-show",
+   "source": "shotgun",
+   "title": "Subculture Capricorn Solar Return Show",
+   "artists": [],
+   "venue": "Respectable Street",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": "2027-01-02T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$15.00",
+   "genres": [
+    "punk",
+    "post-punk",
+    "hard rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/subculture-capricorn-solar-return-show"
+  },
+  {
    "id": "19hz:4453332-fahlbergericlutt",
    "source": "19hz+edmtrain",
    "title": "Fahlberg, Eric Luttrell",
@@ -7154,30 +7205,6 @@
     "https://app.opendate.io/e/romain-garcia-january-16-2027-794190?default_theme=true",
     "https://edmtrain.com/miami-fl/romain-garcia-551111"
    ]
-  },
-  {
-   "id": "shotgun:nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty",
-   "source": "shotgun",
-   "title": "Nights In Necropolis Presents: Grave Rave W/ K3y P4rty",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2027-01-16",
-   "start": "2027-01-17T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.25",
-   "genres": [
-    "acid techno",
-    "gabber",
-    "dark psytrance"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty"
   },
   {
    "id": "19hz:4454772-docbrownunlearnr",
