@@ -553,6 +553,26 @@
    ]
   },
   {
+   "id": "shotgun:bloom-m2-8",
+   "source": "shotgun",
+   "title": "Bloom",
+   "artists": [],
+   "venue": "Club M2 Miami",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": "2026-12-12T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/bloom-m2-8"
+  },
+  {
    "id": "hardrock:207835",
    "source": "venue",
    "title": "Snoop Dogg",
@@ -817,7 +837,7 @@
   {
    "id": "dice:6aea02f973dd3500015ff82f",
    "source": "dice+edmtrain",
-   "title": "Differ & Friends",
+   "title": "Differ & Friends: Sergio Saffe, Differ b2b Nico Moon & More",
    "artists": [
     "DIFFER",
     "Nico Moon",
@@ -1141,30 +1161,6 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/asylum-booking-at-churchill-s-pub"
-  },
-  {
-   "id": "shotgun:buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl",
-   "source": "shotgun",
-   "title": "Buko Boys Floating Around Tour At Lincoln's Beard Miami, Fl",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": null,
-   "date": "2026-12-12",
-   "start": "2026-12-13T00:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$18.00",
-   "genres": [
-    "pop rock",
-    "indie rock",
-    "alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl"
   },
   {
    "id": "shotgun:minotaur-booking-presents-sids-ky-w-shinkaza-more",
@@ -2224,6 +2220,37 @@
    "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-14"
   },
   {
+   "id": "shotgun:madradiomiami121626",
+   "source": "shotgun",
+   "title": "Divina / Samiheadd / Adam At The Door / Videoboy & Giacomo",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-16",
+   "start": "2026-12-17T02:00:00+00:00",
+   "end": "2026-12-17T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami121626",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:40:06.000Z"
+  },
+  {
    "id": "tablelist:73add4b58328add6",
    "source": "tablelist+venue",
    "title": "Yung Bleu",
@@ -2355,6 +2382,37 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/trailer-as-33-tour"
+  },
+  {
+   "id": "shotgun:madradiomiami121726",
+   "source": "shotgun",
+   "title": "Femme Frequency / Soirée X Frameless: Derrik Muñoz /Anabelen",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-17",
+   "start": "2026-12-18T02:00:00+00:00",
+   "end": "2026-12-18T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami121726",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:43:05.000Z"
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
@@ -2561,6 +2619,37 @@
     "longitude": -80.3169309
    },
    "created": "2026-11-30T16:42:58.000Z"
+  },
+  {
+   "id": "shotgun:madradiomiami121826",
+   "source": "shotgun",
+   "title": "Hedonism X Ro Bd: Chddr X Ricardito / Gadi Mitrani / Curva P",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-18",
+   "start": "2026-12-19T02:00:00+00:00",
+   "end": "2026-12-19T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami121826",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:45:28.000Z"
   },
   {
    "id": "shotgun:the-hall-club-monkey-safari",
@@ -3123,6 +3212,30 @@
    ]
   },
   {
+   "id": "shotgun:buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl",
+   "source": "shotgun",
+   "title": "Buko Boys Floating Around Tour At Churchills Miami, Fl",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": "2026-12-20T00:30:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$18.00",
+   "genres": [
+    "pop rock",
+    "indie rock",
+    "alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl"
+  },
+  {
    "id": "dice:6a6261171e9f6e0001fe74da",
    "source": "dice",
    "title": "CANDYLAND : 30 YEAR ANNIVERSARY",
@@ -3169,6 +3282,37 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2582223"
+  },
+  {
+   "id": "shotgun:madradiomiami121926",
+   "source": "shotgun",
+   "title": "Blkmarket Music + T Bag Records / Wax'n Dance 2nd Anniv",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-19",
+   "start": "2026-12-20T02:00:00+00:00",
+   "end": "2026-12-20T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami121926",
+   "tickets": "AFTER 10 PM / EARLY BIRD $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:48:00.000Z"
   },
   {
    "id": "19hz:4452084-dosem",
@@ -3587,7 +3731,7 @@
   {
    "id": "hardrock:207855",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Ryan Castro",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -3603,7 +3747,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207855",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "tablelist:f6601f8b0a7abeb1",
@@ -3831,6 +3975,37 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/black-chiney-sound-free-entry-24-dec",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami122326",
+   "source": "shotgun",
+   "title": "Israel Sunshine",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-23",
+   "start": "2026-12-24T02:00:00+00:00",
+   "end": "2026-12-24T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami122326",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:49:31.000Z"
   },
   {
    "id": "edmtrain:558344",
@@ -4229,6 +4404,37 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/krampus-revenge-2"
+  },
+  {
+   "id": "shotgun:madradiomiami122626",
+   "source": "shotgun",
+   "title": "Dj Ray",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-26",
+   "start": "2026-12-27T02:00:00+00:00",
+   "end": "2026-12-27T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami122626",
+   "tickets": "AFTER 10 PM / EARLY BIRD $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:52:01.000Z"
   },
   {
    "id": "19hz:4452756-guymantzur",
@@ -4980,6 +5186,37 @@
     "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec",
     "https://edmtrain.com/miami-fl/chromeo-549475"
    ]
+  },
+  {
+   "id": "shotgun:madradiomiami123026",
+   "source": "shotgun",
+   "title": "Cristobal On",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-30",
+   "start": "2026-12-31T02:00:00+00:00",
+   "end": "2026-12-31T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami123026",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-09T19:53:41.000Z"
   },
   {
    "id": "dice:6af76f74fd864c00010f921a",
@@ -6160,6 +6397,30 @@
    ]
   },
   {
+   "id": "dice:6b198970771ba700012eb4ba",
+   "source": "dice",
+   "title": "LAVACITY",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-01",
+   "start": "2027-01-02T04:00:00+00:00",
+   "end": "2027-01-02T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198970771ba700012eb4ba",
+   "cancelled": false
+  },
+  {
    "id": "19hz:4453342-steveaoki",
    "source": "19hz+edmtrain",
    "title": "Steve Aoki",
@@ -6692,6 +6953,30 @@
    "created": "2026-11-18T23:47:28.000Z"
   },
   {
+   "id": "dice:6b198a6a565de20001b57199",
+   "source": "dice",
+   "title": "TBA",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-02",
+   "start": "2027-01-03T04:00:00+00:00",
+   "end": "2027-01-03T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198a6a565de20001b57199",
+   "cancelled": false
+  },
+  {
    "id": "edmtrain:546412",
    "source": "edmtrain",
    "title": "Loud Luxury, Ty Sunderland, Anne Louise",
@@ -6863,6 +7148,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b198b1a81640000013ab37d",
+   "source": "dice",
+   "title": "Ruze",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-03",
+   "start": "2027-01-04T04:00:00+00:00",
+   "end": "2027-01-04T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198b1a81640000013ab37d",
    "cancelled": false
   },
   {
@@ -7217,6 +7526,30 @@
    ]
   },
   {
+   "id": "dice:6b19bda215c45600019a39dc",
+   "source": "dice",
+   "title": "Objects Don't Dance",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-09",
+   "start": "2027-01-10T04:00:00+00:00",
+   "end": "2027-01-10T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b19bda215c45600019a39dc",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b18556dd76dec0001cddf30",
    "source": "dice",
    "title": "Ritmo Celestial",
@@ -7306,6 +7639,30 @@
    "description": "",
    "url": "https://tixr.com/e/212386",
    "generic_title": true
+  },
+  {
+   "id": "dice:6b198cdc1fac9800011c6c6c",
+   "source": "dice",
+   "title": "Mood Child: Manda Moor & Sirus Hood",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-10",
+   "start": "2027-01-11T04:00:00+00:00",
+   "end": "2027-01-11T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198cdc1fac9800011c6c6c",
+   "cancelled": false
   },
   {
    "id": "shotgun:minotaur-booking-tx-dungeon-siege-pre-dungeon-fest-show",
@@ -7429,6 +7786,30 @@
     "https://dice.fm/event/pgo638-layz-15th-jan-kemistry-fort-lauderdale-tickets",
     "https://edmtrain.com/fort-lauderdale-fl/layz-553353"
    ]
+  },
+  {
+   "id": "dice:6b198dc192d0600001221ac3",
+   "source": "dice",
+   "title": "Easttown",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-15",
+   "start": "2027-01-16T04:00:00+00:00",
+   "end": "2027-01-16T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $15",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198dc192d0600001221ac3",
+   "cancelled": false
   },
   {
    "id": "dice:6b181c2c9c4b8200017d513a",
@@ -7724,6 +8105,30 @@
    ]
   },
   {
+   "id": "dice:6b198eae3fe2af000119ee4d",
+   "source": "dice",
+   "title": "Hydrosol: SHYBOI & Pure Immanence",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-16",
+   "start": "2027-01-17T04:00:00+00:00",
+   "end": "2027-01-17T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b198eae3fe2af000119ee4d",
+   "cancelled": false
+  },
+  {
    "id": "19hz:4454782-twofriends",
    "source": "19hz+edmtrain",
    "title": "Two Friends",
@@ -7842,6 +8247,29 @@
    "cancelled": false
   },
   {
+   "id": "edmtrain:559704",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2027-01-20",
+   "start": "2027-01-20T20:00:00+00:00",
+   "end": "2027-01-21T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559704"
+   ]
+  },
+  {
    "id": "19hz:4455235-groovecruise",
    "source": "19hz+edmtrain",
    "title": "Groove Cruise",
@@ -7863,7 +8291,8 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2027-458943"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458943",
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559705"
    ]
   },
   {
@@ -7918,7 +8347,7 @@
   {
    "id": "edmtrain:458944",
    "source": "edmtrain",
-   "title": "Groove Cruise Miami 2027",
+   "title": "Groove Cruise Miami",
    "artists": [],
    "venue": "Miami",
    "venue_slug": "festivals",
@@ -7935,7 +8364,30 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2027-458944"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458944"
+   ]
+  },
+  {
+   "id": "edmtrain:559706",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2027-01-22",
+   "start": "2027-01-22T20:00:00+00:00",
+   "end": "2027-01-23T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559706"
    ]
   },
   {
@@ -8118,7 +8570,7 @@
   {
    "id": "edmtrain:458945",
    "source": "edmtrain",
-   "title": "Groove Cruise Miami 2027",
+   "title": "Groove Cruise Miami",
    "artists": [],
    "venue": "Miami",
    "venue_slug": "festivals",
@@ -8135,7 +8587,30 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2027-458945"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458945"
+   ]
+  },
+  {
+   "id": "edmtrain:559707",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2027-01-23",
+   "start": "2027-01-23T20:00:00+00:00",
+   "end": "2027-01-24T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559707"
    ]
   },
   {
@@ -8318,6 +8793,30 @@
    ]
   },
   {
+   "id": "dice:6b1993918ab33e000187248d",
+   "source": "dice",
+   "title": "TBA",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-23",
+   "start": "2027-01-24T04:00:00+00:00",
+   "end": "2027-01-24T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1993918ab33e000187248d",
+   "cancelled": false
+  },
+  {
    "id": "19hz:4455454-laytongiordanijo",
    "source": "19hz+edmtrain",
    "title": "Layton Giordani, Joa",
@@ -8392,7 +8891,7 @@
   {
    "id": "edmtrain:458946",
    "source": "edmtrain",
-   "title": "Groove Cruise Miami 2027",
+   "title": "Groove Cruise Miami",
    "artists": [],
    "venue": "Miami",
    "venue_slug": "festivals",
@@ -8409,8 +8908,55 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2027-458946"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458946"
    ]
+  },
+  {
+   "id": "edmtrain:559708",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2027-01-24",
+   "start": "2027-01-24T20:00:00+00:00",
+   "end": "2027-01-25T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559708"
+   ]
+  },
+  {
+   "id": "dice:6b1994cb899a460001d13524",
+   "source": "dice",
+   "title": "RTA Sounds: Marian + Mellizos",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-24",
+   "start": "2027-01-25T04:00:00+00:00",
+   "end": "2027-01-25T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $15",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1994cb899a460001d13524",
+   "cancelled": false
   },
   {
    "id": "edmtrain:559340",
@@ -8440,7 +8986,7 @@
   {
    "id": "edmtrain:458947",
    "source": "edmtrain",
-   "title": "Groove Cruise Miami 2027",
+   "title": "Groove Cruise Miami",
    "artists": [],
    "venue": "Miami",
    "venue_slug": "festivals",
@@ -8457,7 +9003,7 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2027-458947"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458947"
    ]
   },
   {
@@ -9060,6 +9606,30 @@
    ]
   },
   {
+   "id": "dice:6b1811b23a5c0600012b3ff9",
+   "source": "dice",
+   "title": "Club Ratss: Gabss",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-30",
+   "start": "2027-01-31T04:00:00+00:00",
+   "end": "2027-01-31T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1811b23a5c0600012b3ff9",
+   "cancelled": false
+  },
+  {
    "id": "edmtrain:557136",
    "source": "edmtrain",
    "title": "EDSea",
@@ -9177,6 +9747,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/puzzle-31-jan",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b1816d88bfcab0001f106bd",
+   "source": "dice",
+   "title": "TBA",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-01-31",
+   "start": "2027-02-01T04:00:00+00:00",
+   "end": "2027-02-01T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1816d88bfcab0001f106bd",
    "cancelled": false
   },
   {
@@ -9604,6 +10198,30 @@
    "generic_title": true
   },
   {
+   "id": "dice:6b197b05a3e65000017596d3",
+   "source": "dice",
+   "title": "DANNY AVILA",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-02-12",
+   "start": "2027-02-13T03:00:00+00:00",
+   "end": "2027-02-13T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b197b05a3e65000017596d3",
+   "cancelled": false
+  },
+  {
    "id": "hardrock:214374",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -9843,6 +10461,32 @@
    "generic_title": true
   },
   {
+   "id": "edmtrain:559650",
+   "source": "edmtrain",
+   "title": "AHEE, Stylust",
+   "artists": [
+    "AHEE",
+    "Stylust"
+   ],
+   "venue": "Midline Miami",
+   "venue_slug": "midline",
+   "date": "2027-02-19",
+   "start": "2027-02-20T03:00:00+00:00",
+   "end": "2027-02-20T08:00:00+00:00",
+   "time_estimated": true,
+   "address": "2221 NW Miami Ct, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://laylo.com/ahee/m/bNCx1C?utm_source=ig&utm_medium=social&utm_content=link_in_bio&utm_id=97760_v0_s00_e0_tv3",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ahee-stylust-559650"
+   ]
+  },
+  {
    "id": "zeyzey:carlos-willengton-19-feb",
    "source": "venue",
    "title": "Carlos Willengton",
@@ -9861,6 +10505,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/carlos-willengton-19-feb",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b18884552e02e00015ce0aa",
+   "source": "dice",
+   "title": "SPF INFINI MIAMI: TDJ, CULT MEMBER & MORE",
+   "artists": [],
+   "venue": "The Ground Miami",
+   "venue_slug": "the-ground",
+   "date": "2027-02-19",
+   "start": "2027-02-20T04:00:00+00:00",
+   "end": "2027-02-20T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b18884552e02e00015ce0aa",
    "cancelled": false
   },
   {
@@ -9968,6 +10636,31 @@
    ]
   },
   {
+   "id": "edmtrain:559715",
+   "source": "edmtrain",
+   "title": "BEAUZ",
+   "artists": [
+    "BEAUZ"
+   ],
+   "venue": "Midline Miami",
+   "venue_slug": "midline",
+   "date": "2027-02-20",
+   "start": "2027-02-21T03:00:00+00:00",
+   "end": "2027-02-21T08:00:00+00:00",
+   "time_estimated": true,
+   "address": "2221 NW Miami Ct, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://wl.eventim.us/event/beauz-midline-miami/713719?afflky=Midline",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/beauz-559715"
+   ]
+  },
+  {
    "id": "hardrock:214378",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -9987,6 +10680,37 @@
    "description": "",
    "url": "https://tixr.com/e/214378",
    "generic_title": true
+  },
+  {
+   "id": "shotgun:chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21",
+   "source": "shotgun",
+   "title": "Chamber, Rosasharin, Dream Fatigue @ The Boombox 2/21",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-02-21",
+   "start": "2027-02-21T23:00:00+00:00",
+   "end": "2027-02-22T03:30:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "hardcore",
+    "metalcore"
+   ],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Equinox Booking Presents Chamber Rosasharin Dream Fatigue $15 early bird $20 online $25 day of 6 pm doors",
+   "url": "https://shotgun.live/en/events/chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21",
+   "tickets": "Early Bird $15",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-09T17:00:32.000Z"
   },
   {
    "id": "19hz:4458234-discofuturojungl",
@@ -10428,6 +11152,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/passion-pit-559153"
    ]
+  },
+  {
+   "id": "shotgun:bulldozer-live-at-churchill-s-pub",
+   "source": "shotgun",
+   "title": "Bulldozer Live At Churchill's Pub",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2027-03-12",
+   "start": "2027-03-13T00:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$24.97",
+   "genres": [
+    "black metal",
+    "thrash metal",
+    "death metal"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/bulldozer-live-at-churchill-s-pub"
   },
   {
    "id": "19hz:4460046-vnvnation",

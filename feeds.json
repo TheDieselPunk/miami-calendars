@@ -17,7 +17,7 @@
   "slug": "the-ground",
   "name": "The Ground at Space",
   "file": "the-ground.ics",
-  "events": 13,
+  "events": 14,
   "estimated_times": 0,
   "next": "2026-12-12",
   "sources": [
@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 13,
+  "events": 24,
   "estimated_times": 0,
   "next": "2026-12-11",
   "sources": [
@@ -72,7 +72,7 @@
   "slug": "kemistry",
   "name": "Kemistry (Fort Lauderdale)",
   "file": "kemistry.ics",
-  "events": 14,
+  "events": 15,
   "estimated_times": 0,
   "next": "2026-12-11",
   "sources": [
@@ -86,7 +86,7 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 7,
+  "events": 8,
   "estimated_times": 0,
   "next": "2026-12-11",
   "sources": [
@@ -117,7 +117,7 @@
   "slug": "mad-radio",
   "name": "Mad Radio Miami",
   "file": "mad-radio.ics",
-  "events": 4,
+  "events": 11,
   "estimated_times": 0,
   "next": "2026-12-09",
   "sources": [
@@ -159,8 +159,8 @@
   "slug": "midline",
   "name": "Midline",
   "file": "midline.ics",
-  "events": 6,
-  "estimated_times": 0,
+  "events": 8,
+  "estimated_times": 2,
   "next": "2026-12-19",
   "sources": [
    "19hz",
@@ -172,8 +172,8 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 26,
-  "estimated_times": 15,
+  "events": 30,
+  "estimated_times": 19,
   "next": "2026-12-09",
   "sources": [
    "19hz",

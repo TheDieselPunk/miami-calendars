@@ -55,9 +55,9 @@
   "modified": "2026-09-21T21:40:09+00:00"
  },
  "19hz-4455235-groovecruise@festivals.miami-calendars": {
-  "hash": "69e47b2e093a721a",
-  "seq": 0,
-  "modified": "2026-11-01T04:17:56+00:00"
+  "hash": "48ec58d3abe2d3c7",
+  "seq": 1,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "19hz-4456024-heyz@midline.miami-calendars": {
   "hash": "8cb6a865fc9b5f5b",
@@ -88,6 +88,11 @@
   "hash": "71b3ab287fe32bd9",
   "seq": 0,
   "modified": "2026-11-25T04:18:03+00:00"
+ },
+ "chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21@shotgun.live": {
+  "hash": "2f584664ed0115a1",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "dice-6a17a579b4fd860001a0bd2e@kemistry.miami-calendars": {
   "hash": "c7d0f5ed1e173c37",
@@ -180,9 +185,9 @@
   "modified": "2026-11-05T16:18:02+00:00"
  },
  "dice-6aea02f973dd3500015ff82f@floyd.miami-calendars": {
-  "hash": "e07b4f789d3ff871",
-  "seq": 1,
-  "modified": "2026-12-02T04:18:03+00:00"
+  "hash": "437456c6af89e43b",
+  "seq": 2,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "dice-6aea031485f24b0001343ecc@floyd.miami-calendars": {
   "hash": "778c2362925467f1",
@@ -414,6 +419,16 @@
   "seq": 1,
   "modified": "2026-12-09T10:17:51+00:00"
  },
+ "dice-6b1811b23a5c0600012b3ff9@floyd.miami-calendars": {
+  "hash": "1bf30e0b75179737",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b1816d88bfcab0001f106bd@floyd.miami-calendars": {
+  "hash": "41534084729ebdfc",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
  "dice-6b181c2c9c4b8200017d513a@the-ground.miami-calendars": {
   "hash": "2125f1dfa807ff3a",
   "seq": 0,
@@ -434,25 +449,80 @@
   "seq": 0,
   "modified": "2026-12-08T22:18:03+00:00"
  },
+ "dice-6b18884552e02e00015ce0aa@the-ground.miami-calendars": {
+  "hash": "b9141b1c2a91c77a",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b197b05a3e65000017596d3@kemistry.miami-calendars": {
+  "hash": "f8544bd2a0b9d3d3",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198970771ba700012eb4ba@floyd.miami-calendars": {
+  "hash": "7e5b1cb16777c593",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198a6a565de20001b57199@floyd.miami-calendars": {
+  "hash": "f034b51362fef85a",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198b1a81640000013ab37d@floyd.miami-calendars": {
+  "hash": "055fd0b3ad142c2c",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198cdc1fac9800011c6c6c@floyd.miami-calendars": {
+  "hash": "598b18e5356e8df5",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198dc192d0600001221ac3@floyd.miami-calendars": {
+  "hash": "eb9e8ff1c97414e4",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b198eae3fe2af000119ee4d@floyd.miami-calendars": {
+  "hash": "f11d7f7c9abc2726",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b1993918ab33e000187248d@floyd.miami-calendars": {
+  "hash": "23bc32dbffff38f9",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b1994cb899a460001d13524@floyd.miami-calendars": {
+  "hash": "b1e4b24ae36481c4",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "dice-6b19bda215c45600019a39dc@floyd.miami-calendars": {
+  "hash": "0eeeca7f442e81ad",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
  "edmtrain-458944@festivals.miami-calendars": {
-  "hash": "52f5b7eb786ce532",
-  "seq": 2,
-  "modified": "2026-09-22T00:50:09+00:00"
+  "hash": "22cd7995d2ac0084",
+  "seq": 3,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "edmtrain-458945@festivals.miami-calendars": {
-  "hash": "add1f9517b0fc6db",
-  "seq": 2,
-  "modified": "2026-09-22T00:50:09+00:00"
+  "hash": "18d8500da57bdf5a",
+  "seq": 3,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "edmtrain-458946@festivals.miami-calendars": {
-  "hash": "fe62d83f7ac962e7",
-  "seq": 2,
-  "modified": "2026-09-22T00:50:09+00:00"
+  "hash": "88d1976c61634f51",
+  "seq": 3,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "edmtrain-458947@festivals.miami-calendars": {
-  "hash": "40c96ee8bc115dbc",
-  "seq": 2,
-  "modified": "2026-09-22T00:50:09+00:00"
+  "hash": "dc552b1f8b51de49",
+  "seq": 3,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "edmtrain-492062@festivals.miami-calendars": {
   "hash": "1986feba6e84dda7",
@@ -513,6 +583,36 @@
   "hash": "ca96f432126b01d7",
   "seq": 0,
   "modified": "2026-12-08T22:18:03+00:00"
+ },
+ "edmtrain-559650@midline.miami-calendars": {
+  "hash": "55cae2f3f906216a",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "edmtrain-559704@festivals.miami-calendars": {
+  "hash": "4f576362313323f4",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "edmtrain-559706@festivals.miami-calendars": {
+  "hash": "742abd82873802b4",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "edmtrain-559707@festivals.miami-calendars": {
+  "hash": "aa1c00b6182e7fbd",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "edmtrain-559708@festivals.miami-calendars": {
+  "hash": "b0ce45b8a7a110a8",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "edmtrain-559715@midline.miami-calendars": {
+  "hash": "cdb65d080ae0c780",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "erode-and-sinister-feeling-at-the-boombox-12-18@shotgun.live": {
   "hash": "8f1bcc5db6ed50d8",
@@ -575,9 +675,9 @@
   "modified": "2026-09-21T20:07:29+00:00"
  },
  "hardrock-207855@daer.miami-calendars": {
-  "hash": "daf28c4333affdd4",
-  "seq": 1,
-  "modified": "2026-09-21T20:07:29+00:00"
+  "hash": "a99d457df3d4034b",
+  "seq": 2,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "hardrock-207856@daer.miami-calendars": {
   "hash": "0ee4ba79efeacfff",
@@ -818,6 +918,41 @@
   "hash": "b043ca81d31e40db",
   "seq": 2,
   "modified": "2026-12-04T10:17:52+00:00"
+ },
+ "madradiomiami121626@shotgun.live": {
+  "hash": "51ee3606b1e6816a",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami121726@shotgun.live": {
+  "hash": "ab5f2352321f914e",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami121826@shotgun.live": {
+  "hash": "47a4d0091d31da6f",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami121926@shotgun.live": {
+  "hash": "20c61126bbea7a80",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami122326@shotgun.live": {
+  "hash": "3d264f077f0161bb",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami122626@shotgun.live": {
+  "hash": "d921f51a99210efe",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
+ },
+ "madradiomiami123026@shotgun.live": {
+  "hash": "38cdf601a3a242f2",
+  "seq": 0,
+  "modified": "2026-12-09T22:18:03+00:00"
  },
  "noche-mala@shotgun.live": {
   "hash": "f49cf65fa4e130b6",
