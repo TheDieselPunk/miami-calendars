@@ -1,32 +1,6 @@
 {
  "events": [
   {
-   "id": "edmtrain:551062",
-   "source": "edmtrain",
-   "title": "Lorraine, Wazoo",
-   "artists": [
-    "Lorraine",
-    "Wazoo"
-   ],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-08",
-   "start": "2026-12-09T03:00:00+00:00",
-   "end": "2026-12-09T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/lorraine-wazoo-and-more-the-boombox-12-8?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lorraine-wazoo-551062"
-   ]
-  },
-  {
    "id": "19hz:4451119-crespo",
    "source": "19hz+edmtrain",
    "title": "Crespo",
@@ -59,7 +33,7 @@
   {
    "id": "shotgun:madradiomiami120926",
    "source": "19hz+shotgun",
-   "title": "Join The Local Signal ))): Francula & Friends",
+   "title": "Francula / Rafa",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -159,6 +133,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/stephan-jolk-558428"
    ]
+  },
+  {
+   "id": "shotgun:kenmujo-w-ngy-an-odyssey-to-the-end-confliction",
+   "source": "shotgun",
+   "title": "Kenmujo W/ Ngy, An Odyssey To The End & Confliction",
+   "artists": [],
+   "venue": "American Legion Post 92",
+   "venue_slug": null,
+   "date": "2026-12-10",
+   "start": "2026-12-11T00:30:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$12.00",
+   "genres": [
+    "hardcore",
+    "punk",
+    "metalcore"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/kenmujo-w-ngy-an-odyssey-to-the-end-confliction"
   },
   {
    "id": "tablelist:6810917ebc7dfe84",
@@ -2183,6 +2181,29 @@
    ]
   },
   {
+   "id": "zeyzey:la-vida-boheme-set-acustico-16-dec",
+   "source": "venue",
+   "title": "La Vida Bohème (Set Acústico)",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-15",
+   "start": "2026-12-16T00:00:00+00:00",
+   "end": "2026-12-16T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "indie/alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/la-vida-boheme-set-acustico-16-dec",
+   "cancelled": false
+  },
+  {
    "id": "shotgun:comedy-night-at-churchill-s-14",
    "source": "shotgun",
    "title": "Comedy Night At Churchill's",
@@ -2201,29 +2222,6 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-14"
-  },
-  {
-   "id": "zeyzey:la-vida-boheme-set-acustico-16-dec",
-   "source": "venue",
-   "title": "La Vida Bohème (Set Acústico)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-16",
-   "start": "2026-12-17T00:00:00+00:00",
-   "end": "2026-12-17T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "indie/alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/la-vida-boheme-set-acustico-16-dec",
-   "cancelled": false
   },
   {
    "id": "tablelist:73add4b58328add6",
