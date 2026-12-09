@@ -1,55 +1,9 @@
 {
  "events": [
   {
-   "id": "19hz:4450867-onpartyxlunasola",
-   "source": "19hz",
-   "title": "Onparty X Luna Sol Art Basel",
-   "artists": [],
-   "venue": "Lunasol",
-   "venue_slug": "festivals",
-   "date": "2026-12-07",
-   "start": "2026-12-07T10:00:00+00:00",
-   "end": "2026-12-07T19:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$44-88",
-   "genres": [
-    "afro house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/on-party-x-luna-sol-art-basel"
-  },
-  {
-   "id": "19hz:4450927-damagedgoods",
-   "source": "19hz",
-   "title": "Damaged Goods",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-07",
-   "start": "2026-12-08T01:00:00+00:00",
-   "end": "2026-12-08T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $12-23",
-   "genres": [
-    "hip-hop",
-    "trap"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-T6LFVS"
-  },
-  {
-   "id": "shotgun:lorraine-wazoo-and-more-the-boombox-12-8",
-   "source": "edmtrain+shotgun",
-   "title": "Lorraine, Wazoo, And More @ The Boombox 12/8",
+   "id": "edmtrain:551062",
+   "source": "edmtrain",
+   "title": "Lorraine, Wazoo",
    "artists": [
     "Lorraine",
     "Wazoo"
@@ -57,48 +11,20 @@
    "venue": "The Boombox Miami",
    "venue_slug": "boombox",
    "date": "2026-12-08",
-   "start": "2026-12-08T23:00:00+00:00",
-   "end": "2026-12-09T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "start": "2026-12-09T03:00:00+00:00",
+   "end": "2026-12-09T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$22.70",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "Equinox Booking",
-   "description": "Equinox Booking Presents Lorrane Wazoo Icarus Kissed The Sun Dateline Consort $18 adv / $20 day of all ages doors 6 pm",
-   "url": "https://shotgun.live/en/events/lorraine-wazoo-and-more-the-boombox-12-8",
-   "tickets": "day of $20",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-06T16:08:42.000Z",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lorraine-wazoo-551062"
-   ]
-  },
-  {
-   "id": "shotgun:comedy-night-at-churchill-s-13",
-   "source": "shotgun",
-   "title": "Comedy Night At Churchill's",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-08",
-   "start": "2026-12-09T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-13"
+   "url": "https://shotgun.live/events/lorraine-wazoo-and-more-the-boombox-12-8?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lorraine-wazoo-551062"
+   ]
   },
   {
    "id": "19hz:4451119-crespo",
@@ -185,6 +111,29 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b06c422da2afa0001e90490"
+  },
+  {
+   "id": "edmtrain:559252",
+   "source": "edmtrain",
+   "title": "She Knows Best",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-09",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/she-knows-best-dec-09?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/she-knows-best-559252"
+   ]
   },
   {
    "id": "edmtrain:558428",
@@ -678,9 +627,11 @@
   },
   {
    "id": "shotgun:carlo-lio-dec-11",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Carlo Lio By Something Chill",
-   "artists": [],
+   "artists": [
+    "Carlo Lio"
+   ],
    "venue": "EDGE MIAMI",
    "venue_slug": null,
    "date": "2026-12-11",
@@ -691,14 +642,17 @@
    "ages": "",
    "price": "$20.00",
    "genres": [
-    "techno",
+    "house",
     "tech house",
-    "house"
+    "techno"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/carlo-lio-dec-11"
+   "url": "https://shotgun.live/en/events/carlo-lio-dec-11",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/carlo-lio-559341"
+   ]
   },
   {
    "id": "dice:6af1fa17b839de000132f36b",
@@ -933,6 +887,32 @@
    ]
   },
   {
+   "id": "edmtrain:559253",
+   "source": "edmtrain",
+   "title": "Israel Sunshine, Kike Roldan",
+   "artists": [
+    "Israel Sunshine",
+    "Kike Roldan"
+   ],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/deep-in-aire-dec-11?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/israel-sunshine-kike-roldan-559253"
+   ]
+  },
+  {
    "id": "edmtrain:558175",
    "source": "edmtrain",
    "title": "Nick Stracener",
@@ -1007,6 +987,33 @@
    "url": "https://dice.fm/event/yy2w2x?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/tim-engelhardt-eskuche-555637"
+   ]
+  },
+  {
+   "id": "edmtrain:559576",
+   "source": "edmtrain",
+   "title": "Deoca, Oscar L, Sophie Du Futur",
+   "artists": [
+    "Deoca",
+    "Oscar L",
+    "Sophie Du Futur"
+   ],
+   "venue": "The Trip",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "28 NE 14th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/vv3w27?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/deoca-oscar-l-559576"
    ]
   },
   {
@@ -1510,6 +1517,29 @@
    ]
   },
   {
+   "id": "shotgun:edge-saturday-dec-12",
+   "source": "shotgun",
+   "title": "Fulano, Bendr, Laraland, 717, Ian Ace, Lui Danzi",
+   "artists": [],
+   "venue": "EDGE MIAMI",
+   "venue_slug": null,
+   "date": "2026-12-12",
+   "start": "2026-12-13T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "tech house",
+    "latin house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/edge-saturday-dec-12"
+  },
+  {
    "id": "dice:6aecdfde59b33300013afd8c",
    "source": "19hz+dice+edmtrain",
    "title": "Satoshie Tomiie",
@@ -1769,7 +1799,7 @@
   },
   {
    "id": "shotgun:g-ear-box-001",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Gearbox 001",
    "artists": [],
    "venue": "The Boombox Miami",
@@ -1782,9 +1812,9 @@
    "ages": "",
    "price": "Free",
    "genres": [
+    "acid techno",
     "electronica",
-    "techno",
-    "acid techno"
+    "techno"
    ],
    "genres_inferred": false,
    "organizer": "The Boombox Miami",
@@ -1797,7 +1827,10 @@
     "latitude": 25.7287781,
     "longitude": -80.3169309
    },
-   "created": "2026-12-08T22:00:09.000Z"
+   "created": "2026-12-08T22:00:09.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/gearbox-001-559546"
+   ]
   },
   {
    "id": "edmtrain:546672",
@@ -2018,6 +2051,29 @@
    "alt_urls": [
     "https://calendar.zeyzeymiami.com/shows/ax-and-the-hatchetmen-the-late-checkout-tour-2026-13-dec"
    ]
+  },
+  {
+   "id": "shotgun:feeling-better-dec-13",
+   "source": "shotgun",
+   "title": "The Feeling Better Experience",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-13",
+   "start": "2026-12-14T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "tech house",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/feeling-better-dec-13"
   },
   {
    "id": "19hz:4451503-mistergray",
@@ -2993,6 +3049,33 @@
    ]
   },
   {
+   "id": "edmtrain:559482",
+   "source": "edmtrain",
+   "title": "Carista, m.O.N.R.O.E., CHKLTE",
+   "artists": [
+    "Carista",
+    "m.O.N.R.O.E.",
+    "CHKLTE"
+   ],
+   "venue": "Sable Miami",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/kx6mao?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/carista-m-o-n-r-o-e-559482"
+   ]
+  },
+  {
    "id": "hardrock:207853",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -3846,6 +3929,31 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle"
+  },
+  {
+   "id": "edmtrain:559323",
+   "source": "edmtrain",
+   "title": "Secret Thursdays",
+   "artists": [],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2026-12-24",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/nyvm88?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/secret-thursdays-559323"
+   ]
   },
   {
    "id": "19hz:4452655-am75",
@@ -6786,9 +6894,11 @@
   },
   {
    "id": "shotgun:stuba-afro-rituals-jan-08",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Stuba By Afro Rituals",
-   "artists": [],
+   "artists": [
+    "Stuba"
+   ],
    "venue": "AIRE Miami",
    "venue_slug": null,
    "date": "2027-01-08",
@@ -6805,7 +6915,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/stuba-afro-rituals-jan-08"
+   "url": "https://shotgun.live/en/events/stuba-afro-rituals-jan-08",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/by-afro-rituals-stuba-559254"
+   ]
   },
   {
    "id": "hardrock:212393",
@@ -6922,9 +7035,12 @@
   },
   {
    "id": "dice:6b1851b7ef0b9500012bb143",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "BEATCAMP x RUMBLE IN THE JUNGLE: CRAZE x Dieselboy",
-   "artists": [],
+   "artists": [
+    "Craze",
+    "Dieselboy"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2027-01-08",
@@ -6942,7 +7058,35 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b1851b7ef0b9500012bb143",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/beatcamp-x-rumble-in-the-jungle-craze-559555"
+   ]
+  },
+  {
+   "id": "edmtrain:559337",
+   "source": "edmtrain",
+   "title": "SAVI",
+   "artists": [
+    "SAVI"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-08",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-WO048L?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/savi-559337"
+   ]
   },
   {
    "id": "hardrock:212385",
@@ -8271,6 +8415,31 @@
    ]
   },
   {
+   "id": "edmtrain:559340",
+   "source": "edmtrain",
+   "title": "Lucky Lou",
+   "artists": [
+    "Lucky Lou"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-24",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-XMK76H?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lucky-lou-559340"
+   ]
+  },
+  {
    "id": "edmtrain:458947",
    "source": "edmtrain",
    "title": "Groove Cruise Miami 2027",
@@ -8597,9 +8766,11 @@
   },
   {
    "id": "dice:6b180f889c4b82000191d137",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Bushbaby",
-   "artists": [],
+   "artists": [
+    "Bushbaby"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-29",
@@ -8617,7 +8788,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b180f889c4b82000191d137",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/bushbaby-559363"
+   ]
   },
   {
    "id": "dice:6b00c31fcfcd400001f78263",
@@ -9744,9 +9918,11 @@
   },
   {
    "id": "hardrock:214386",
-   "source": "venue",
+   "source": "edmtrain+venue",
    "title": "Dash Berlin",
-   "artists": [],
+   "artists": [
+    "Dash Berlin"
+   ],
    "venue": "DAER Nightclub",
    "venue_slug": "daer",
    "date": "2027-02-20",
@@ -9761,7 +9937,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/214386",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/dash-berlin-559311"
+   ]
   },
   {
    "id": "19hz:4458136-cassian",

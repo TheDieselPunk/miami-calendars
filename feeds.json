@@ -87,7 +87,7 @@
   "name": "The Boombox Miami",
   "file": "boombox.ics",
   "events": 8,
-  "estimated_times": 0,
+  "estimated_times": 1,
   "next": "2026-12-08",
   "sources": [
    "19hz",
@@ -172,9 +172,9 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 27,
+  "events": 26,
   "estimated_times": 15,
-  "next": "2026-12-07",
+  "next": "2026-12-09",
   "sources": [
    "19hz",
    "edmtrain",

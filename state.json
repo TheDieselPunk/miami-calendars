@@ -1,9 +1,4 @@
 {
- "19hz-4450867-onpartyxlunasola@festivals.miami-calendars": {
-  "hash": "ac184d51a2fec7e6",
-  "seq": 1,
-  "modified": "2026-12-08T16:17:43+00:00"
- },
  "19hz-4451128-artbaselrecovery@festivals.miami-calendars": {
   "hash": "149700d867734999",
   "seq": 0,
@@ -415,9 +410,9 @@
   "modified": "2026-12-08T22:18:03+00:00"
  },
  "dice-6b180f889c4b82000191d137@floyd.miami-calendars": {
-  "hash": "5280b8877cfc4c23",
-  "seq": 0,
-  "modified": "2026-12-08T22:18:03+00:00"
+  "hash": "013950bb330413bc",
+  "seq": 1,
+  "modified": "2026-12-09T10:17:51+00:00"
  },
  "dice-6b181c2c9c4b8200017d513a@the-ground.miami-calendars": {
   "hash": "2125f1dfa807ff3a",
@@ -425,9 +420,9 @@
   "modified": "2026-12-08T22:18:03+00:00"
  },
  "dice-6b1851b7ef0b9500012bb143@the-ground.miami-calendars": {
-  "hash": "8c2d6cadadc1de8e",
-  "seq": 0,
-  "modified": "2026-12-08T22:18:03+00:00"
+  "hash": "74c8925b5e374a80",
+  "seq": 1,
+  "modified": "2026-12-09T10:17:51+00:00"
  },
  "dice-6b18556dd76dec0001cddf30@the-ground.miami-calendars": {
   "hash": "d75bf900733e8173",
@@ -504,6 +499,11 @@
   "seq": 2,
   "modified": "2026-09-22T00:50:09+00:00"
  },
+ "edmtrain-551062@boombox.miami-calendars": {
+  "hash": "a73f05798404eb8b",
+  "seq": 0,
+  "modified": "2026-12-09T10:17:51+00:00"
+ },
  "edmtrain-552879@festivals.miami-calendars": {
   "hash": "6039869f352f0451",
   "seq": 0,
@@ -530,9 +530,9 @@
   "modified": "2026-12-07T22:17:43+00:00"
  },
  "g-ear-box-001@shotgun.live": {
-  "hash": "ea0e9f7abbde1fc1",
-  "seq": 0,
-  "modified": "2026-12-08T22:18:03+00:00"
+  "hash": "23e6979377257285",
+  "seq": 1,
+  "modified": "2026-12-09T10:17:51+00:00"
  },
  "hardrock-207835@daer.miami-calendars": {
   "hash": "d3e007075ca331b2",
@@ -785,9 +785,9 @@
   "modified": "2026-11-10T22:18:24+00:00"
  },
  "hardrock-214386@daer.miami-calendars": {
-  "hash": "0a44ae7ea4edd120",
-  "seq": 1,
-  "modified": "2026-12-08T22:18:03+00:00"
+  "hash": "08d044e609bd4602",
+  "seq": 2,
+  "modified": "2026-12-09T10:17:51+00:00"
  },
  "hardrock-214387@daer.miami-calendars": {
   "hash": "8e93f4b6ec0ed1a7",
@@ -803,11 +803,6 @@
   "hash": "b73569f47e9cf405",
   "seq": 1,
   "modified": "2026-12-08T10:17:46+00:00"
- },
- "lorraine-wazoo-and-more-the-boombox-12-8@shotgun.live": {
-  "hash": "6be13e2e9919aed9",
-  "seq": 2,
-  "modified": "2026-12-08T16:17:43+00:00"
  },
  "madradiomiami120926@shotgun.live": {
   "hash": "5a6f8d62961f5da9",
