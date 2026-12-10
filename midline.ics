@@ -42,6 +42,23 @@ STATUS:CONFIRMED
 CATEGORIES:edm,house
 END:VEVENT
 BEGIN:VEVENT
+UID:edmtrain-559838@midline.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T080000Z
+SUMMARY:Shallou
+LOCATION:Midline Miami\, 2221 NW Miami Ct\, Miami\, FL 33127\, USA
+DESCRIPTION:Lineup: Shallou\nTimes are an estimate from Midline's usual hou
+ rs - the listing has no start time yet. Check the link.\nhttps://prod-nts-
+ api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEzNzIwOjc=/clickthru\nht
+ tps://edmtrain.com/miami-fl/shallou-559838
+URL:https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEzNz
+ IwOjc=/clickthru
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:19hz-4456024-heyz@midline.miami-calendars
 DTSTAMP:20260921T214009Z
 LAST-MODIFIED:20260921T214009Z

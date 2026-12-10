@@ -145,7 +145,7 @@
   "slug": "jolene",
   "name": "Jolene Sound Room",
   "file": "jolene.ics",
-  "events": 12,
+  "events": 13,
   "estimated_times": 0,
   "next": "2026-12-10",
   "sources": [
@@ -159,8 +159,8 @@
   "slug": "midline",
   "name": "Midline",
   "file": "midline.ics",
-  "events": 8,
-  "estimated_times": 2,
+  "events": 9,
+  "estimated_times": 3,
   "next": "2026-12-19",
   "sources": [
    "19hz",

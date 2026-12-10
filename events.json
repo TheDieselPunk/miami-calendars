@@ -956,6 +956,37 @@
    ]
   },
   {
+   "id": "edmtrain:559727",
+   "source": "edmtrain",
+   "title": "Bloom: Santelises, goa 98, Christopher James, Valentin Moreno, Ben Gordon",
+   "artists": [
+    "Santelises",
+    "goa 98",
+    "Christopher James",
+    "Valentin Moreno",
+    "Ben Gordon"
+   ],
+   "venue": "M2 Nightclub",
+   "venue_slug": null,
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "open-format"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/lqa27r?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/bloom-santelises-559727"
+   ]
+  },
+  {
    "id": "edmtrain:547838",
    "source": "edmtrain",
    "title": "Rooftop Sessions x Discoluminati: Party Pupils, MGR Mike",
@@ -3978,9 +4009,11 @@
   },
   {
    "id": "shotgun:madradiomiami122326",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Israel Sunshine",
-   "artists": [],
+   "artists": [
+    "Israel Sunshine"
+   ],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
    "date": "2026-12-23",
@@ -4005,7 +4038,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-09T19:49:31.000Z"
+   "created": "2026-12-09T19:49:31.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/israel-sunshine-559833"
+   ]
   },
   {
    "id": "edmtrain:558344",
@@ -4595,6 +4631,36 @@
    "url": "https://dice.fm/event/bvldgm-oscar-g-26th-dec-edge-miami-miami-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/oscar-g-551895"
+   ]
+  },
+  {
+   "id": "dice:6b19d1bea979d7000159a8a0",
+   "source": "dice+edmtrain",
+   "title": "Klaudie & Alezsandro",
+   "artists": [
+    "Klaudie",
+    "Alezsandro"
+   ],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2026-12-26",
+   "start": "2026-12-27T03:00:00+00:00",
+   "end": "2026-12-27T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b19d1bea979d7000159a8a0",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/klaudie-alezsandro-559823"
    ]
   },
   {
@@ -5848,7 +5914,7 @@
   {
    "id": "dice:6acea6ba0671d7000182aa7e",
    "source": "19hz+dice",
-   "title": "New Year's Eve",
+   "title": "New Year's Eve: Generous B Presents",
    "artists": [],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
@@ -6105,6 +6171,31 @@
    "url": "https://music.casa-neos.com?id=ku4o8itca3pvqr3wnhawoj1izf5tp0qp",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/themba-559128"
+   ]
+  },
+  {
+   "id": "edmtrain:559854",
+   "source": "edmtrain",
+   "title": "OMRI.",
+   "artists": [
+    "OMRI."
+   ],
+   "venue": "Sable Miami",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/qn2e79?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/omri-559854"
    ]
   },
   {
@@ -7152,9 +7243,11 @@
   },
   {
    "id": "dice:6b198b1a81640000013ab37d",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Ruze",
-   "artists": [],
+   "artists": [
+    "Ruze"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-03",
@@ -7172,7 +7265,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b198b1a81640000013ab37d",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ruze-559799"
+   ]
   },
   {
    "id": "edmtrain:559124",
@@ -7642,9 +7738,12 @@
   },
   {
    "id": "dice:6b198cdc1fac9800011c6c6c",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Mood Child: Manda Moor & Sirus Hood",
-   "artists": [],
+   "artists": [
+    "Manda Moor",
+    "Sirus Hood"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-10",
@@ -7662,7 +7761,35 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b198cdc1fac9800011c6c6c",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mood-child-manda-moor-559800"
+   ]
+  },
+  {
+   "id": "edmtrain:559785",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-10",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-KESJRU?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-559785"
+   ]
   },
   {
    "id": "shotgun:minotaur-booking-tx-dungeon-siege-pre-dungeon-fest-show",
@@ -8106,9 +8233,12 @@
   },
   {
    "id": "dice:6b198eae3fe2af000119ee4d",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Hydrosol: SHYBOI & Pure Immanence",
-   "artists": [],
+   "artists": [
+    "Shyboi",
+    "Pure Immanence"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-16",
@@ -8126,7 +8256,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b198eae3fe2af000119ee4d",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/shyboi-pure-immanence-559801"
+   ]
   },
   {
    "id": "19hz:4454782-twofriends",
@@ -8491,6 +8624,31 @@
    "alt_urls": [
     "https://dice.fm/event/py3lmy-hamro-22nd-jan-kemistry-fort-lauderdale-tickets",
     "https://edmtrain.com/fort-lauderdale-fl/hamro-sqishi-534522"
+   ]
+  },
+  {
+   "id": "edmtrain:559838",
+   "source": "edmtrain",
+   "title": "Shallou",
+   "artists": [
+    "Shallou"
+   ],
+   "venue": "Midline Miami",
+   "venue_slug": "midline",
+   "date": "2027-01-22",
+   "start": "2027-01-23T03:00:00+00:00",
+   "end": "2027-01-23T08:00:00+00:00",
+   "time_estimated": true,
+   "address": "2221 NW Miami Ct, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEzNzIwOjc=/clickthru",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/shallou-559838"
    ]
   },
   {
@@ -9162,6 +9320,31 @@
    ]
   },
   {
+   "id": "edmtrain:559786",
+   "source": "edmtrain",
+   "title": "Joe Maz",
+   "artists": [
+    "Joe Maz"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-28",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-LMBZ2W?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/joe-maz-559786"
+   ]
+  },
+  {
    "id": "edmtrain:557134",
    "source": "edmtrain",
    "title": "EDSea",
@@ -9762,7 +9945,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $10",
    "genres": [
     "house",
     "techno"
@@ -9772,6 +9955,31 @@
    "description": "",
    "url": "https://dice.fm/event/6b1816d88bfcab0001f106bd",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:559787",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-LZJZ3D?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-559787"
+   ]
   },
   {
    "id": "edmtrain:557137",
@@ -10199,9 +10407,11 @@
   },
   {
    "id": "dice:6b197b05a3e65000017596d3",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "DANNY AVILA",
-   "artists": [],
+   "artists": [
+    "DANNY AVILA"
+   ],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2027-02-12",
@@ -10219,7 +10429,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b197b05a3e65000017596d3",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/danny-avila-559824"
+   ]
   },
   {
    "id": "hardrock:214374",
@@ -10509,9 +10722,15 @@
   },
   {
    "id": "dice:6b18884552e02e00015ce0aa",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "SPF INFINI MIAMI: TDJ, CULT MEMBER & MORE",
-   "artists": [],
+   "artists": [
+    "TDJ",
+    "Cult Member",
+    "fayt",
+    "Gabriel & Dresden",
+    "Shadow Wizard Money Gang"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2027-02-19",
@@ -10529,7 +10748,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b18884552e02e00015ce0aa",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/tdj-cult-member-559884"
+   ]
   },
   {
    "id": "hardrock:214376",

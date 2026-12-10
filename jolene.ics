@@ -146,6 +146,23 @@ STATUS:CONFIRMED
 CATEGORIES:deep house,funky house
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b19d1bea979d7000159a8a0@jolene.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:0
+DTSTART:20261227T030000Z
+DTEND:20261227T090000Z
+SUMMARY:Klaudie & Alezsandro
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Klaudie\, Alezsandro\nTags (guess): house\, tech house
+ \nhttps://dice.fm/event/6b19d1bea979d7000159a8a0\nhttps://edmtrain.com/mia
+ mi-fl/klaudie-alezsandro-559823
+URL:https://dice.fm/event/6b19d1bea979d7000159a8a0
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6af76f74fd864c00010f921a@jolene.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z
@@ -166,12 +183,12 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6acea6ba0671d7000182aa7e@jolene.miami-calendars
-DTSTAMP:20261129T041759Z
-LAST-MODIFIED:20261129T041759Z
-SEQUENCE:0
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:1
 DTSTART:20270101T030000Z
 DTEND:20270101T090000Z
-SUMMARY:New Year's Eve
+SUMMARY:New Year's Eve: Generous B Presents
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
 DESCRIPTION:Tags (guess): house\, tech house\nAges: 21+\nhttps://dice.fm/ev
