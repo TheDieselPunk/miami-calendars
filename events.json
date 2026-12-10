@@ -2590,7 +2590,7 @@
   {
    "id": "shotgun:madradiomiami121826",
    "source": "shotgun",
-   "title": "Hedonism X Ro Bd: Chddr X Ricardito / Gadi Mitrani / Curva P",
+   "title": "Hedonism X Ro Bd",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -3022,6 +3022,38 @@
    ]
   },
   {
+   "id": "shotgun:thunder-box-vii",
+   "source": "shotgun",
+   "title": "Thunder Box VII",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-18",
+   "start": "2026-12-19T04:00:00+00:00",
+   "end": "2026-12-19T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "gabber",
+    "hardcore",
+    "breakbeat"
+   ],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "Gabber, happy hardcore and everything 160+ BPM at the Box. 🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must have physical ID",
+   "url": "https://shotgun.live/en/events/thunder-box-vii",
+   "tickets": "Early Bird $15 (sold out), GA $20",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-10T17:00:14.000Z"
+  },
+  {
    "id": "edmtrain:558769",
    "source": "edmtrain",
    "title": "Andy Martinez, Late London, Hakuna",
@@ -3253,7 +3285,7 @@
   {
    "id": "shotgun:madradiomiami121926",
    "source": "shotgun",
-   "title": "Blkmarket Music + T Bag Records / Wax'n Dance 2nd Anniv",
+   "title": "T Bag Records + Benefica + Wax'n Dance 2nd Anniv",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -3946,7 +3978,7 @@
   {
    "id": "shotgun:madradiomiami122326",
    "source": "edmtrain+shotgun",
-   "title": "Israel Sunshine",
+   "title": "Israel Sunshine & Friends",
    "artists": [
     "Israel Sunshine"
    ],
@@ -5192,7 +5224,7 @@
   {
    "id": "shotgun:madradiomiami123026",
    "source": "shotgun",
-   "title": "Cristobal On",
+   "title": "Cristobal On / Demenz",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -6424,6 +6456,30 @@
    ]
   },
   {
+   "id": "dice:6b1af4d6296fdc0001a1a8fc",
+   "source": "dice",
+   "title": "Claptone + D.O.D + Julia Sandstorm",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-01",
+   "start": "2027-01-02T04:00:00+00:00",
+   "end": "2027-01-02T14:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1af4d6296fdc0001a1a8fc",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b198970771ba700012eb4ba",
    "source": "dice",
    "title": "LAVACITY",
@@ -6980,6 +7036,30 @@
    "created": "2026-11-18T23:47:28.000Z"
   },
   {
+   "id": "dice:6b1afea9d8697c00018f26cd",
+   "source": "dice",
+   "title": "TBA",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-02",
+   "start": "2027-01-03T04:00:00+00:00",
+   "end": "2027-01-03T16:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $30",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1afea9d8697c00018f26cd",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b198a6a565de20001b57199",
    "source": "dice",
    "title": "TBA",
@@ -7176,6 +7256,30 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:v-vilhelm-the-lab-evershock-the-qu-live-churchill-s-pub",
+   "source": "shotgun",
+   "title": "Vvilhelm, The Lab, Evershock & The Qu Live @ Churchill's Pub",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2027-01-03",
+   "start": "2027-01-04T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$13.62",
+   "genres": [
+    "rock",
+    "shoegaze",
+    "psychedelic rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/v-vilhelm-the-lab-evershock-the-qu-live-churchill-s-pub"
   },
   {
    "id": "dice:6b198b1a81640000013ab37d",
@@ -7556,6 +7660,30 @@
     "https://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan#tickets",
     "https://edmtrain.com/miami-fl/black-rave-culture-shekdash-549482"
    ]
+  },
+  {
+   "id": "dice:6b1b0a8f87c20700018b2db5",
+   "source": "dice",
+   "title": "Meduza + Tini Gessler",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-09",
+   "start": "2027-01-10T04:00:00+00:00",
+   "end": "2027-01-10T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1b0a8f87c20700018b2db5",
+   "cancelled": false
   },
   {
    "id": "dice:6b19bda215c45600019a39dc",
@@ -7973,6 +8101,33 @@
    ]
   },
   {
+   "id": "shotgun:nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty",
+   "source": "edmtrain+shotgun",
+   "title": "Nights In Necropolis Presents: Grave Rave W/ K3y P4rty",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2027-01-16",
+   "start": "2027-01-17T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$11.25",
+   "genres": [
+    "acid techno",
+    "dark psytrance",
+    "gabber"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/nights-in-necropolis-presents-558810"
+   ]
+  },
+  {
    "id": "19hz:4454772-docbrownunlearnr",
    "source": "19hz+edmtrain",
    "title": "Doc Brown - Unlearn:Records Artist Showcase",
@@ -8168,6 +8323,30 @@
    ]
   },
   {
+   "id": "dice:6b1b0f922e67ce0001ad649b",
+   "source": "dice",
+   "title": "Victor Calderone + Red Axes",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-16",
+   "start": "2027-01-17T04:00:00+00:00",
+   "end": "2027-01-17T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1b0f922e67ce0001ad649b",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b198eae3fe2af000119ee4d",
    "source": "dice+edmtrain",
    "title": "Hydrosol: SHYBOI & Pure Immanence",
@@ -8222,29 +8401,6 @@
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020270116/saturday/?ref=ticketmaster",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/two-friends-553721"
-   ]
-  },
-  {
-   "id": "edmtrain:558810",
-   "source": "edmtrain",
-   "title": "Nights in Necropolis Presents",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2027-01-16",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "5501 NE 2nd Ave, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/nights-in-necropolis-presents-558810"
    ]
   },
   {
@@ -8313,6 +8469,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/haitian-vinyl-night-17-jan",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b1b128ec0e5d10001f6e331",
+   "source": "dice",
+   "title": "Damian Lazarus + Darco + Yamagucci",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-17",
+   "start": "2027-01-18T04:00:00+00:00",
+   "end": "2027-01-18T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $30",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1b128ec0e5d10001f6e331",
    "cancelled": false
   },
   {
@@ -8586,6 +8766,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/shallou-559838"
    ]
+  },
+  {
+   "id": "dice:6b1b1457bd035000012eedcc",
+   "source": "dice",
+   "title": "Mahmut Orhan + BAKKE",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-22",
+   "start": "2027-01-23T04:00:00+00:00",
+   "end": "2027-01-23T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1b1457bd035000012eedcc",
+   "cancelled": false
   },
   {
    "id": "dice:6aba864e4479fc0001853144",
@@ -9725,6 +9929,30 @@
    ]
   },
   {
+   "id": "dice:6b1ae15a5ef78b0001dbf95b",
+   "source": "dice",
+   "title": "PIV",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-01-30",
+   "start": "2027-01-31T04:00:00+00:00",
+   "end": "2027-01-31T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1ae15a5ef78b0001dbf95b",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b1811b23a5c0600012b3ff9",
    "source": "dice",
    "title": "Club Ratss: Gabss",
@@ -10244,6 +10472,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/icee-red-06-feb",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b1ad7d3f2e2840001aadefb",
+   "source": "dice",
+   "title": "EASTENDERZ",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-02-06",
+   "start": "2027-02-07T04:00:00+00:00",
+   "end": "2027-02-07T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $30",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1ad7d3f2e2840001aadefb",
    "cancelled": false
   },
   {
