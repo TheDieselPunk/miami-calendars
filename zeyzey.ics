@@ -518,6 +518,21 @@ URL:https://calendar.zeyzeymiami.com/shows/earlybirds-club-06-feb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-equiss-06-feb@zeyzey.miami-calendars
+DTSTAMP:20261210T161757Z
+LAST-MODIFIED:20261210T161757Z
+SEQUENCE:0
+DTSTART:20270207T020000Z
+DTEND:20270207T060000Z
+SUMMARY:EQUISS (Free Entry)
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ equiss-06-feb
+URL:https://calendar.zeyzeymiami.com/shows/equiss-06-feb
+STATUS:CONFIRMED
+CATEGORIES:dance/electronic
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-icee-red-06-feb@zeyzey.miami-calendars
 DTSTAMP:20261116T161811Z
 LAST-MODIFIED:20261116T161811Z
@@ -747,20 +762,18 @@ STATUS:CONFIRMED
 CATEGORIES:indie/alternative
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559216@zeyzey.miami-calendars
-DTSTAMP:20261208T221803Z
-LAST-MODIFIED:20261208T221803Z
+UID:zeyzey-lynnic-and-itsarius-09-apr@zeyzey.miami-calendars
+DTSTAMP:20261210T161757Z
+LAST-MODIFIED:20261210T161757Z
 SEQUENCE:0
-DTSTART:20270410T020000Z
+DTSTART:20270410T000000Z
 DTEND:20270410T070000Z
-SUMMARY:Lynnic\, ItsArius
-LOCATION:ZeyZey Miami\, 353 NE 61st St\, Miami\, FL 33137\, USA
-DESCRIPTION:Lineup: Lynnic\, ItsArius\nTimes are an estimate from ZeyZey Mi
- ami's usual hours - the listing has no start time yet. Check the link.\nht
- tps://lynnicitsarius.com/?utm_source=ig&utm_medium=social&utm_content=link
- _in_bio\nhttps://edmtrain.com/miami-fl/lynnic-itsarius-559216
-URL:https://lynnicitsarius.com/?utm_source=ig&utm_medium=social&utm_content
- =link_in_bio
+SUMMARY:Lynnic and ItsArius
+LOCATION:ZeyZey Miami
+DESCRIPTION:Lineup: Lynnic\, ItsArius\nhttps://calendar.zeyzeymiami.com/sho
+ ws/lynnic-and-itsarius-09-apr\nhttps://edmtrain.com/miami-fl/lynnic-itsari
+ us-559216
+URL:https://calendar.zeyzeymiami.com/shows/lynnic-and-itsarius-09-apr
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

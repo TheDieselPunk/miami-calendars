@@ -1,4 +1,9 @@
 {
+ "19hz-4451124-franculafriends@mad-radio.miami-calendars": {
+  "hash": "bea5c3ea6a3ef0f4",
+  "seq": 0,
+  "modified": "2026-12-10T16:17:57+00:00"
+ },
  "19hz-4451128-artbaselrecovery@festivals.miami-calendars": {
   "hash": "149700d867734999",
   "seq": 0,
@@ -584,11 +589,6 @@
   "seq": 0,
   "modified": "2026-12-08T10:17:46+00:00"
  },
- "edmtrain-559216@zeyzey.miami-calendars": {
-  "hash": "ca96f432126b01d7",
-  "seq": 0,
-  "modified": "2026-12-08T22:18:03+00:00"
- },
  "edmtrain-559650@midline.miami-calendars": {
   "hash": "55cae2f3f906216a",
   "seq": 0,
@@ -909,11 +909,6 @@
   "seq": 1,
   "modified": "2026-12-08T10:17:46+00:00"
  },
- "madradiomiami120926@shotgun.live": {
-  "hash": "9d616ba6fc6c8810",
-  "seq": 2,
-  "modified": "2026-12-09T16:17:43+00:00"
- },
  "madradiomiami121026@shotgun.live": {
   "hash": "ed6900353fc469af",
   "seq": 1,
@@ -1129,6 +1124,11 @@
   "seq": 3,
   "modified": "2026-12-03T22:18:00+00:00"
  },
+ "zeyzey-equiss-06-feb@zeyzey.miami-calendars": {
+  "hash": "6072daacd813917e",
+  "seq": 0,
+  "modified": "2026-12-10T16:17:57+00:00"
+ },
  "zeyzey-fruit-bats-29-apr@zeyzey.miami-calendars": {
   "hash": "2fb46fafe85f37b3",
   "seq": 1,
@@ -1173,6 +1173,11 @@
   "hash": "e8ba5325d0700636",
   "seq": 1,
   "modified": "2026-11-27T16:18:03+00:00"
+ },
+ "zeyzey-lynnic-and-itsarius-09-apr@zeyzey.miami-calendars": {
+  "hash": "68926db2b9393eb0",
+  "seq": 0,
+  "modified": "2026-12-10T16:17:57+00:00"
  },
  "zeyzey-meldrop-15-apr@zeyzey.miami-calendars": {
   "hash": "664bc80d0557f3c0",
