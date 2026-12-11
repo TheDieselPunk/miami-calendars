@@ -106,12 +106,12 @@ CATEGORIES:house,tech house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea21d01652850001c84cb3@club-space.miami-calendars
-DTSTAMP:20261116T221812Z
-LAST-MODIFIED:20261116T221812Z
-SEQUENCE:3
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:4
 DTSTART:20261228T040000Z
 DTEND:20261228T200000Z
-SUMMARY:Sara Landry + ØTTA
+SUMMARY:Sara Landry
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
 DESCRIPTION:Lineup: Sara Landry\, ØTTA\, Coffintexts\, Sister System\nTags
  : hard techno\, techno\, trance\nAges: 21+\nhttps://dice.fm/event/6aea21d0
@@ -171,27 +171,28 @@ CATEGORIES:deep house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1af4d6296fdc0001a1a8fc@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270102T040000Z
 DTEND:20270102T144500Z
 SUMMARY:Claptone + D.O.D + Julia Sandstorm
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1af4d6296
- fdc0001a1a8fc
+DESCRIPTION:Lineup: Claptone\, D.O.D\, Julia Sandstorm\nTags (guess): house
+ \, techno\nhttps://dice.fm/event/6b1af4d6296fdc0001a1a8fc\nhttps://edmtrai
+ n.com/miami-fl/claptone-d-o-d-560018
 URL:https://dice.fm/event/6b1af4d6296fdc0001a1a8fc
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1afea9d8697c00018f26cd@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270103T040000Z
 DTEND:20270103T164500Z
-SUMMARY:TBA
+SUMMARY:New Years Week: Saturday
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
 DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1afea9d86
  97c00018f26cd
@@ -217,60 +218,81 @@ CATEGORIES:electro,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1b0a8f87c20700018b2db5@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270110T040000Z
 DTEND:20270110T134500Z
 SUMMARY:Meduza + Tini Gessler
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1b0a8f87c
- 20700018b2db5
+DESCRIPTION:Lineup: Meduza\, Tini Gessler\nTags (guess): house\, techno\nht
+ tps://dice.fm/event/6b1b0a8f87c20700018b2db5\nhttps://edmtrain.com/miami-f
+ l/meduza-tini-gessler-560019
 URL:https://dice.fm/event/6b1b0a8f87c20700018b2db5
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
-UID:dice-6b1b0f922e67ce0001ad649b@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
+UID:edmtrain-560020@club-space.miami-calendars
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
 SEQUENCE:0
+DTSTART:20270116T040000Z
+DTEND:20270116T160000Z
+SUMMARY:AYYBO\, Murda Beatz\, TOBEHONEST
+LOCATION:Club Space\, Heart\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: AYYBO\, Murda Beatz\, TOBEHONEST\nTags (guess): house\,
+  techno\nTimes are an estimate from Club Space's usual hours - the listing
+  has no start time yet. Check the link.\nhttps://dice.fm/event/bvbw7m?pid=
+ d6342b83\nhttps://edmtrain.com/miami-fl/ayybo-murda-beatz-560020
+URL:https://dice.fm/event/bvbw7m?pid=d6342b83
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1b0f922e67ce0001ad649b@club-space.miami-calendars
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270117T040000Z
 DTEND:20270117T134500Z
 SUMMARY:Victor Calderone + Red Axes
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1b0f922e6
- 7ce0001ad649b
+DESCRIPTION:Lineup: Victor Calderone\, Red Axes\nTags (guess): house\, tech
+ no\nhttps://dice.fm/event/6b1b0f922e67ce0001ad649b\nhttps://edmtrain.com/m
+ iami-fl/victor-calderone-red-axes-560021
 URL:https://dice.fm/event/6b1b0f922e67ce0001ad649b
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1b128ec0e5d10001f6e331@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270118T040000Z
 DTEND:20270118T134500Z
 SUMMARY:Damian Lazarus + Darco + Yamagucci
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1b128ec0e
- 5d10001f6e331
+DESCRIPTION:Lineup: Damian Lazarus\, Darco\, Yamagucci\nTags (guess): house
+ \, techno\nhttps://dice.fm/event/6b1b128ec0e5d10001f6e331\nhttps://edmtrai
+ n.com/miami-fl/damian-lazarus-darco-560022
 URL:https://dice.fm/event/6b1b128ec0e5d10001f6e331
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1b1457bd035000012eedcc@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270123T040000Z
 DTEND:20270123T134500Z
 SUMMARY:Mahmut Orhan + BAKKE
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1b1457bd0
- 35000012eedcc
+DESCRIPTION:Lineup: Mahmut Orhan\, Bakke\nTags (guess): house\, techno\nhtt
+ ps://dice.fm/event/6b1b1457bd035000012eedcc\nhttps://edmtrain.com/miami-fl
+ /mahmut-orhan-bakke-560023
 URL:https://dice.fm/event/6b1b1457bd035000012eedcc
 STATUS:CONFIRMED
 CATEGORIES:house,techno
@@ -292,6 +314,23 @@ STATUS:CONFIRMED
 CATEGORIES:tech house,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:edmtrain-560024@club-space.miami-calendars
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:0
+DTSTART:20270130T040000Z
+DTEND:20270130T160000Z
+SUMMARY:Ahmed Spins\, Jay de Lys\, Mishell
+LOCATION:Club Space\, Heart\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Ahmed Spins\, Jay de Lys\, Mishell\nTags (guess): house
+ \, techno\nTimes are an estimate from Club Space's usual hours - the listi
+ ng has no start time yet. Check the link.\nhttps://dice.fm/event/r3ypkr?pi
+ d=d6342b83\nhttps://edmtrain.com/miami-fl/ahmed-spins-jay-de-lys-560024
+URL:https://dice.fm/event/r3ypkr?pid=d6342b83
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b1ae15a5ef78b0001dbf95b@club-space.miami-calendars
 DTSTAMP:20261210T221757Z
 LAST-MODIFIED:20261210T221757Z
@@ -308,15 +347,16 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1ad7d3f2e2840001aadefb@club-space.miami-calendars
-DTSTAMP:20261210T221757Z
-LAST-MODIFIED:20261210T221757Z
-SEQUENCE:0
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
 DTSTART:20270207T040000Z
 DTEND:20270207T134500Z
 SUMMARY:EASTENDERZ
 LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1ad7d3f2e
- 2840001aadefb
+DESCRIPTION:Lineup: East End Dubs\, Ilario Alicante\, Ms. Mada\nTags (guess
+ ): house\, techno\nhttps://dice.fm/event/6b1ad7d3f2e2840001aadefb\nhttps:/
+ /edmtrain.com/miami-fl/east-end-dubs-ilario-alicante-560025
 URL:https://dice.fm/event/6b1ad7d3f2e2840001aadefb
 STATUS:CONFIRMED
 CATEGORIES:house,techno

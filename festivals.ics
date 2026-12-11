@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451128-artbaselrecovery@festivals.miami-calendars
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:0
-DTSTART:20261210T030000Z
-DTEND:20261210T100000Z
-SUMMARY:Art Basel Recovery: Opi\, Sdot\, Ippo\, Jessy Nimni\, Tiffany Romer
- o\, Ad:Da
-LOCATION:Do Not Sit On The Furniture\, Miami Beach
-DESCRIPTION:Tags: progressive house\, tech house\nAges: 21+\nhttps://dice.f
- m/event/6b06c422da2afa0001e90490
-URL:https://dice.fm/event/6b06c422da2afa0001e90490
-STATUS:CONFIRMED
-CATEGORIES:progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-6810917ebc7dfe84@festivals.miami-calendars
 DTSTAMP:20261201T041801Z
 LAST-MODIFIED:20261201T041801Z
