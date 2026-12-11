@@ -43,30 +43,6 @@
    "url": "https://ra.co/events/2604326"
   },
   {
-   "id": "shotgun:kenmujo-w-ngy-an-odyssey-to-the-end-confliction",
-   "source": "shotgun",
-   "title": "Kenmujo W/ Ngy, An Odyssey To The End & Confliction",
-   "artists": [],
-   "venue": "American Legion Post 92",
-   "venue_slug": null,
-   "date": "2026-12-10",
-   "start": "2026-12-11T00:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$15.00",
-   "genres": [
-    "hardcore",
-    "punk",
-    "metalcore"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/kenmujo-w-ngy-an-odyssey-to-the-end-confliction"
-  },
-  {
    "id": "tablelist:6810917ebc7dfe84",
    "source": "tablelist",
    "title": "Festival of Light",
@@ -118,35 +94,6 @@
    ]
   },
   {
-   "id": "shotgun:gadi-mitrani-dec-10",
-   "source": "edmtrain+shotgun",
-   "title": "Gadi Mitrani & More",
-   "artists": [
-    "Gadi Mitrani"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-10",
-   "start": "2026-12-11T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "afro house",
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/gadi-mitrani-dec-10",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/gadi-mitrani-555510"
-   ]
-  },
-  {
    "id": "19hz:4451220-gadimitranisolun",
    "source": "19hz",
    "title": "Gadi Mitrani, Solune, No Worries, Eli David",
@@ -171,37 +118,26 @@
    "url": "https://posh.vip/e/open-aire-thursdays"
   },
   {
-   "id": "shotgun:madradiomiami121026",
-   "source": "19hz+shotgun",
+   "id": "19hz:4451220-femmefrequencysh",
+   "source": "19hz",
    "title": "Femme Frequency: Shelley De Vos / Gali",
    "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-10",
    "start": "2026-12-11T02:00:00+00:00",
    "end": "2026-12-11T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "21+",
-   "price": "Free",
+   "price": "free",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami121026",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-11-26T03:50:45.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami121026"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami121026"
   },
   {
    "id": "19hz:4451224-secretthursdays2",
@@ -239,7 +175,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $7",
+   "price": "$7+",
    "genres": [
     "breaks",
     "drum and bass",
@@ -254,6 +190,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/6ae0ea6918396c00010b34be"
+   ]
+  },
+  {
+   "id": "edmtrain:555510",
+   "source": "edmtrain",
+   "title": "Gadi Mitrani",
+   "artists": [
+    "Gadi Mitrani"
+   ],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/open-aire-thursdays?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/gadi-mitrani-555510"
    ]
   },
   {
@@ -1159,13 +1120,13 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$20.43",
+   "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "Equinox Booking",
    "description": "Equinox Booking Presents February Your Arms Are My Cocoon Sadness Abriction Leaving $18 adv / $20 day of 6 pm all ages Online Tickets are Limited! Once presale tickets are sold out, Tickets will only be available at the door based on capacity. Entry without a presale ticket is not guaranteed.",
    "url": "https://shotgun.live/en/events/february-your-arms-are-my-cocoon-sadnees-at-boombox-12-12",
-   "tickets": "General Admission $18",
+   "tickets": "General Admission $18 (sold out)",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -2776,6 +2737,30 @@
     "longitude": -80.3169309
    },
    "created": "2026-11-30T16:42:58.000Z"
+  },
+  {
+   "id": "shotgun:silver-angel-album-release-show",
+   "source": "shotgun",
+   "title": "Silver Angel Album Release Show",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": "2026-12-19T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$14.99",
+   "genres": [
+    "rock",
+    "shoegaze",
+    "alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/silver-angel-album-release-show"
   },
   {
    "id": "shotgun:madradiomiami121826",
