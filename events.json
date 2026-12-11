@@ -2921,6 +2921,30 @@
    "url": "https://dice.fm/event/6afdaa44388ff00001e01666"
   },
   {
+   "id": "shotgun:benjamin-lloyd-dec-18",
+   "source": "shotgun",
+   "title": "Benjamin Lloyd & More",
+   "artists": [],
+   "venue": "EDGE MIAMI",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": "2026-12-19T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "melodic house & techno",
+    "edm",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18"
+  },
+  {
    "id": "19hz:4451992-liquidearthkevge",
    "source": "19hz+edmtrain",
    "title": "Liquid Earth, kev Gee, Harrison Davis, Rhaff",
@@ -3855,6 +3879,34 @@
    ]
   },
   {
+   "id": "edmtrain:560106",
+   "source": "edmtrain",
+   "title": "GET LOST II - a phone-free house music experience: Memento, Just Miguel, RobbyBonez, Tommy Kinetic",
+   "artists": [
+    "Memento",
+    "Just Miguel",
+    "RobbyBonez",
+    "Tommy Kinetic"
+   ],
+   "venue": "Nowhere FTL",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "204 SW 2nd St, Fort Lauderdale, FL 33301, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/get-lost-ii-nowhere-special-event?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/get-lost-ii-a-phone-free-house-music-experience-memento-560106"
+   ]
+  },
+  {
    "id": "dice:6b05dbbafd16af00015acf39",
    "source": "dice",
    "title": "Race To Space",
@@ -3968,7 +4020,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$17.03",
+   "price": "$22.70",
    "genres": [
     "riddim"
    ],
@@ -7623,6 +7675,30 @@
    ]
   },
   {
+   "id": "dice:6b1c3880bd03500001a1ee37",
+   "source": "dice",
+   "title": "DJ Tennis",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-08",
+   "start": "2027-01-09T03:00:00+00:00",
+   "end": "2027-01-09T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $12",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b1c3880bd03500001a1ee37",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b09dd7cffd0de0001cd6619",
    "source": "19hz+dice+edmtrain",
    "title": "Jeff Mills + Marcel Dettmann + Danny Daze",
@@ -8270,27 +8346,6 @@
    "description": "",
    "url": "https://dice.fm/event/6b181c2c9c4b8200017d513a",
    "cancelled": false
-  },
-  {
-   "id": "hardrock:212387",
-   "source": "venue",
-   "title": "DAER Dayclub",
-   "artists": [],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2027-01-16",
-   "start": "2027-01-16T17:00:00+00:00",
-   "end": "2027-01-16T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/212387",
-   "generic_title": true
   },
   {
    "id": "zeyzey:doctor-calavera-16-jan",
@@ -11307,7 +11362,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"
@@ -11484,7 +11539,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$17.03",
+   "price": "$20.43",
    "genres": [
     "hardcore",
     "metalcore"
@@ -11493,14 +11548,14 @@
    "organizer": "Equinox Booking",
    "description": "Equinox Booking Presents Chamber Rosasharin Dream Fatigue $15 early bird $20 online $25 day of 6 pm doors",
    "url": "https://shotgun.live/en/events/chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21",
-   "tickets": "Early Bird $15, General Admission $18",
+   "tickets": "General Admission $18",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
     "latitude": 25.7287781,
     "longitude": -80.3169309
    },
-   "created": "2026-12-09T17:00:32.000Z"
+   "created": "2026-12-11T15:00:00.000Z"
   },
   {
    "id": "19hz:4458234-discofuturojungl",
@@ -11751,7 +11806,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"
