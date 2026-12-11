@@ -67,11 +67,9 @@
   },
   {
    "id": "19hz:4451215-gianniblu",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Gianni Blu",
-   "artists": [
-    "Gianni Blu"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-10",
@@ -88,10 +86,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://speakeasygo.com/event/EVE-RQRB7X",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/gianni-blu-545152"
-   ]
+   "url": "https://speakeasygo.com/event/EVE-RQRB7X"
   },
   {
    "id": "19hz:4451220-gadimitranisolun",
@@ -163,17 +158,17 @@
    "url": "https://link.dice.fm/R0ba00816c9f"
   },
   {
-   "id": "dice:6ae0ea6918396c00010b34be",
-   "source": "19hz+dice",
-   "title": "Forest Fires Radio",
+   "id": "19hz:4451224-forestfiresradio",
+   "source": "19hz",
+   "title": "Forest Fires Radio: Duality, Kiki Baby G, Guacho, Sel.6, Xilla b2b Julia Saturno",
    "artists": [],
-   "venue": "Jolene Sound Room Miami",
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-10",
    "start": "2026-12-11T03:00:00+00:00",
    "end": "2026-12-11T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$7+",
    "genres": [
@@ -186,36 +181,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ae0ea6918396c00010b34be",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6ae0ea6918396c00010b34be"
-   ]
-  },
-  {
-   "id": "edmtrain:555510",
-   "source": "edmtrain",
-   "title": "Gadi Mitrani",
-   "artists": [
-    "Gadi Mitrani"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-10",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/open-aire-thursdays?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/gadi-mitrani-555510"
-   ]
+   "url": "https://dice.fm/event/6ae0ea6918396c00010b34be"
   },
   {
    "id": "19hz:4451292-djtonyzuccaro",
@@ -10667,6 +10633,34 @@
    "url": "https://shotgun.live/en/events/cafe-grooves"
   },
   {
+   "id": "shotgun:in-good-hands-3",
+   "source": "shotgun",
+   "title": "In Good Hands 3",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-02-06",
+   "start": "2027-02-06T20:00:00+00:00",
+   "end": "2027-02-08T04:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$39.73",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Severed Records & Equinox Booking Presents In Good Hands 3 February 6 & 7. 2027 $35 single day $60 two day pass Location: The Boombox Miami All Ages",
+   "url": "https://shotgun.live/en/events/in-good-hands-3",
+   "tickets": "Weekend Pass (Both Days) $60, Day 1 Ticket (Saturday) $35, Day 2 Ticket (Sunday) $35",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-11T15:00:11.000Z"
+  },
+  {
    "id": "zeyzey:earlybirds-club-06-feb",
    "source": "venue",
    "title": "Earlybirds Club",
@@ -11499,7 +11493,7 @@
    "organizer": "Equinox Booking",
    "description": "Equinox Booking Presents Chamber Rosasharin Dream Fatigue $15 early bird $20 online $25 day of 6 pm doors",
    "url": "https://shotgun.live/en/events/chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21",
-   "tickets": "Early Bird $15",
+   "tickets": "Early Bird $15, General Admission $18",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
