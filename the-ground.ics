@@ -164,33 +164,37 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b16ef5338a3270001a60d60@the-ground.miami-calendars
-DTSTAMP:20261208T101746Z
-LAST-MODIFIED:20261208T101746Z
-SEQUENCE:1
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
 DTSTART:20270228T040000Z
 DTEND:20270228T100000Z
 SUMMARY:AEREA
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Aerea\nTags (guess): house\, techno\nhttps://dice.fm/ev
- ent/6b16ef5338a3270001a60d60\nhttps://edmtrain.com/miami-fl/aerea-558963
-URL:https://dice.fm/event/6b16ef5338a3270001a60d60
+DESCRIPTION:Lineup: Aerea\nTags: hard groove\, techno\, trance\nAges: 21+\n
+ https://dice.fm/event/bvbpmk-aerea-27th-feb-the-ground-miami-miami-tickets
+ \nhttps://edmtrain.com/miami-fl/aerea-558963
+URL:https://dice.fm/event/bvbpmk-aerea-27th-feb-the-ground-miami-miami-tick
+ ets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:hard groove,techno,trance
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b0e297b66f0e30001d0e6c9@the-ground.miami-calendars
-DTSTAMP:20261202T041803Z
-LAST-MODIFIED:20261202T041803Z
-SEQUENCE:1
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
 DTSTART:20270306T040000Z
 DTEND:20270306T100000Z
 SUMMARY:Baauer
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Baauer\nTags (guess): house\, techno\nhttps://dice.fm/e
- vent/6b0e297b66f0e30001d0e6c9\nhttps://edmtrain.com/miami-fl/baauer-557635
-URL:https://dice.fm/event/6b0e297b66f0e30001d0e6c9
+DESCRIPTION:Lineup: Baauer\nTags: trap\nAges: 21+\nhttps://dice.fm/event/lq
+ 8arr-baauer-5th-mar-the-ground-miami-miami-tickets\nhttps://edmtrain.com/m
+ iami-fl/baauer-557635
+URL:https://dice.fm/event/lq8arr-baauer-5th-mar-the-ground-miami-miami-tick
+ ets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:trap
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af1e273ced8d2000112e434@the-ground.miami-calendars
@@ -209,18 +213,19 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b0e2a37a5003900014fc3fa@the-ground.miami-calendars
-DTSTAMP:20261202T041803Z
-LAST-MODIFIED:20261202T041803Z
-SEQUENCE:1
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
 DTSTART:20270502T030000Z
 DTEND:20270502T090000Z
 SUMMARY:DJ_Dave
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: DJ_Dave\nTags (guess): house\, techno\nhttps://dice.fm/
- event/6b0e2a37a5003900014fc3fa\nhttps://edmtrain.com/miami-fl/dj-dave-5576
- 36
-URL:https://dice.fm/event/6b0e2a37a5003900014fc3fa
+DESCRIPTION:Lineup: DJ_Dave\nTags: dancepop\nAges: 21+\nhttps://dice.fm/eve
+ nt/lq8aqw-djdave-1st-may-the-ground-miami-miami-tickets\nhttps://edmtrain.
+ com/miami-fl/dj-dave-557636
+URL:https://dice.fm/event/lq8aqw-djdave-1st-may-the-ground-miami-miami-tick
+ ets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:dancepop
 END:VEVENT
 END:VCALENDAR

@@ -8,32 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-6810917ebc7dfe84@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
-DTSTART:20261211T003000Z
-DTEND:20261211T060000Z
-SUMMARY:Festival of Light
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://buy.tablelist.com/e/6810917ebc7dfe84
-URL:https://buy.tablelist.com/e/6810917ebc7dfe84
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-8dbb14571c3aa4d2@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:1
 DTSTART:20261212T010000Z
 DTEND:20261212T050000Z
 SUMMARY:Los Amigos Invisibles
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://buy.tablelist.com/e/8dbb14571c3
- aa4d2\nhttps://calendar.zeyzeymiami.com/shows/los-amigos-invisibles-11-dec
+DESCRIPTION:https://buy.tablelist.com/e/8dbb14571c3aa4d2
 URL:https://buy.tablelist.com/e/8dbb14571c3aa4d2
 STATUS:CONFIRMED
-CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-0f2541b42b18747e@zeyzey.miami-calendars
@@ -563,20 +548,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-electric-feels-indie-rock-electronic-dance-party-12-feb@zeyzey.m
  iami-calendars
-DTSTAMP:20261205T221757Z
-LAST-MODIFIED:20261205T221757Z
-SEQUENCE:0
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:1
 DTSTART:20270213T020000Z
 DTEND:20270213T080000Z
 SUMMARY:Electric Feels: Indie Rock + Electronic Dance Party
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- electric-feels-indie-rock-electronic-dance-party-12-feb\nhttps://edmtrain.
- com/miami-fl/electric-feels-indie-rock-electronic-dance-party-558482
+DESCRIPTION:Tags: indie dance\, indie rock\, synthpop\nAges: 18+\nhttps://c
+ alendar.zeyzeymiami.com/shows/electric-feels-indie-rock-electronic-dance-p
+ arty-12-feb\nhttps://app.opendate.io/e/electric-feels-indie-rock-electroni
+ c-dance-party-february-12-2027-813178?default_theme=true\nhttps://edmtrain
+ .com/miami-fl/electric-feels-indie-rock-electronic-dance-party-558482
 URL:https://calendar.zeyzeymiami.com/shows/electric-feels-indie-rock-electr
  onic-dance-party-12-feb
 STATUS:CONFIRMED
-CATEGORIES:dance/electronic
+CATEGORIES:indie dance,indie rock,synthpop
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-el-david-aguilar-13-feb@zeyzey.miami-calendars
@@ -703,19 +690,19 @@ CATEGORIES:rock
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-passion-pit-09-mar@zeyzey.miami-calendars
-DTSTAMP:20261208T221803Z
-LAST-MODIFIED:20261208T221803Z
-SEQUENCE:0
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:1
 DTSTART:20270310T000000Z
 DTEND:20270310T060000Z
 SUMMARY:Passion Pit - Spring Tour 2027
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Passion Pit\nTags: pop\nhttps://calendar.zeyzeymiami.co
- m/shows/passion-pit-09-mar\nhttps://edmtrain.com/miami-fl/passion-pit-5591
- 53
+DESCRIPTION:Lineup: Passion Pit\nTags: indie dance\, pop\, synthpop\nAges: 
+ All ages\nhttps://calendar.zeyzeymiami.com/shows/passion-pit-09-mar\nhttps
+ ://edmtrain.com/miami-fl/passion-pit-559153
 URL:https://calendar.zeyzeymiami.com/shows/passion-pit-09-mar
 STATUS:CONFIRMED
-CATEGORIES:pop
+CATEGORIES:indie dance,pop,synthpop
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-alex-sampson-14-mar@zeyzey.miami-calendars

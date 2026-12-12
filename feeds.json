@@ -45,7 +45,7 @@
   "slug": "domicile",
   "name": "Domicile",
   "file": "domicile.ics",
-  "events": 6,
+  "events": 7,
   "estimated_times": 1,
   "next": "2026-12-11",
   "sources": [
@@ -100,9 +100,9 @@
   "slug": "zeyzey",
   "name": "ZeyZey Miami",
   "file": "zeyzey.ics",
-  "events": 56,
+  "events": 55,
   "estimated_times": 0,
-  "next": "2026-12-10",
+  "next": "2026-12-11",
   "sources": [
    "19hz",
    "dice",
@@ -117,9 +117,9 @@
   "slug": "mad-radio",
   "name": "Mad Radio Miami",
   "file": "mad-radio.ics",
-  "events": 10,
+  "events": 9,
   "estimated_times": 0,
-  "next": "2026-12-10",
+  "next": "2026-12-11",
   "sources": [
    "19hz",
    "edmtrain",
@@ -131,9 +131,9 @@
   "slug": "daer",
   "name": "DAER (Hard Rock Hollywood)",
   "file": "daer.ics",
-  "events": 52,
+  "events": 51,
   "estimated_times": 0,
-  "next": "2026-12-11",
+  "next": "2026-12-12",
   "sources": [
    "19hz",
    "edmtrain",
@@ -145,9 +145,9 @@
   "slug": "jolene",
   "name": "Jolene Sound Room",
   "file": "jolene.ics",
-  "events": 14,
+  "events": 13,
   "estimated_times": 0,
-  "next": "2026-12-10",
+  "next": "2026-12-11",
   "sources": [
    "19hz",
    "dice",
@@ -172,14 +172,13 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 29,
-  "estimated_times": 19,
-  "next": "2026-12-10",
+  "events": 28,
+  "estimated_times": 18,
+  "next": "2026-12-11",
   "sources": [
    "19hz",
    "edmtrain",
-   "shotgun",
-   "tablelist"
+   "shotgun"
   ],
   "hours_note": "Anything not at a club: parks, amphitheaters, convention halls, pop-ups, plus festival-branded nights wherever they are."
  }

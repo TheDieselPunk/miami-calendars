@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-6810917ebc7dfe84@festivals.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
-DTSTART:20261211T003000Z
-DTEND:20261211T060000Z
-SUMMARY:Festival of Light
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://buy.tablelist.com/e/6810917ebc7dfe84
-URL:https://buy.tablelist.com/e/6810917ebc7dfe84
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4451316-dashthecoutureni@festivals.miami-calendars
 DTSTAMP:20261204T101752Z
 LAST-MODIFIED:20261204T101752Z
@@ -245,20 +232,22 @@ URL:https://www.groovecruise.com/groove-cruise-2028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-558872@festivals.miami-calendars
-DTSTAMP:20261208T101746Z
-LAST-MODIFIED:20261208T101746Z
+UID:19hz-4455448-projectdancetoge@festivals.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
 SEQUENCE:0
-DTSTART:20270123T200000Z
-DTEND:20270124T070000Z
-SUMMARY:Animato
-LOCATION:Miami MX Park\, 16665 Krome Ave\, Miami\, FL 33178\, USA
-DESCRIPTION:Lineup: Animato\nTimes are an estimate from Festivals & one-off
- s's usual hours - the listing has no start time yet. Check the link.\nhttp
- s://www.eventbrite.com/e/2005670252717?aff=ebdimtedmtrain\nhttps://edmtrai
- n.com/miami-fl/animato-558872
-URL:https://www.eventbrite.com/e/2005670252717?aff=ebdimtedmtrain
+DTSTART:20270124T030000Z
+DTEND:20270124T150000Z
+SUMMARY:Project Dance Together | Open Air Ft. Animato\, District Solaris\, 
+ Mario & Luigi\, Ru & Tatiana\, MOSES
+LOCATION:Miami Mx Park
+DESCRIPTION:Lineup: Animato\nTags: psytrance\nAges: 21+\nhttps://www.eventb
+ rite.com/e/project-dance-together-12h-psytrance-open-air-ft-animato-ticket
+ s-2005670252717\nhttps://edmtrain.com/miami-fl/animato-558872
+URL:https://www.eventbrite.com/e/project-dance-together-12h-psytrance-open-
+ air-ft-animato-tickets-2005670252717
 STATUS:CONFIRMED
+CATEGORIES:psytrance
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-458946@festivals.miami-calendars
@@ -387,19 +376,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vice-miami-music-week-2027@shotgun.live
-DTSTAMP:20261125T041803Z
-LAST-MODIFIED:20261125T041803Z
-SEQUENCE:0
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:1
 DTSTART:20270325T160000Z
-DTEND:20270325T210000Z
+DTEND:20270326T040000Z
 SUMMARY:Vice Miami Music Week 2027
 LOCATION:The Elser Hotel Miami
-DESCRIPTION:Tags: afro house\, house\, nu-disco\nhttps://shotgun.live/en/ev
- ents/vice-miami-music-week-2027\nhttps://edmtrain.com/miami-fl/vice-miami-
- music-week-556096
+DESCRIPTION:Tags: afro house\, house\, nu-disco\, progressive house\, tech 
+ house\nAges: 21+\nhttps://shotgun.live/en/events/vice-miami-music-week-202
+ 7\nhttps://edmtrain.com/miami-fl/vice-miami-music-week-556096
 URL:https://shotgun.live/en/events/vice-miami-music-week-2027
 STATUS:CONFIRMED
-CATEGORIES:afro house,house,nu-disco
+CATEGORIES:afro house,house,nu-disco,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-492064@festivals.miami-calendars

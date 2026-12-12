@@ -8,14 +8,14 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea02f973dd3500015ff82f@floyd.miami-calendars
-DTSTAMP:20261211T041803Z
-LAST-MODIFIED:20261211T041803Z
-SEQUENCE:3
+UID:19hz-4451323-sergiosaffediffe@floyd.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:0
 DTSTART:20261212T040000Z
 DTEND:20261212T100000Z
-SUMMARY:Differ & Friends: Sergio Saffe\, Differ b2b Nico Moon & More
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+SUMMARY:Sergio Saffe\, Differ b2b Nico Moon
+LOCATION:Floyd Miami
 DESCRIPTION:Lineup: DIFFER\, Nico Moon\, Sergio Saffe\, Conflectuado\, Scim
  mie\, Solkey\, Valvee\nTags: indie dance\, progressive house\nAges: 21+\nh
  ttps://dice.fm/event/2olrwp-differ-friends-11th-dec-floyd-miami-miami-tick
@@ -182,19 +182,21 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b119e00f8b6b70001511c0e@floyd.miami-calendars
-DTSTAMP:20261204T041756Z
-LAST-MODIFIED:20261204T041756Z
-SEQUENCE:1
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
 DTSTART:20270109T040000Z
 DTEND:20270109T100000Z
 SUMMARY:Traumer + Sweely
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Traumer\, Sweely\, Mai Iachetti\nTags (guess): house\, 
- techno\nhttps://dice.fm/event/6b119e00f8b6b70001511c0e\nhttps://edmtrain.c
- om/miami-fl/traumer-sweely-558184
-URL:https://dice.fm/event/6b119e00f8b6b70001511c0e
+DESCRIPTION:Lineup: Traumer\, Sweely\, Mai Iachetti\nTags: house\, minimal
+ \, techno\nAges: 21+\nhttps://dice.fm/event/dlk5vo-traumer-sweely-8th-jan-
+ floyd-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/traumer-sweely-55
+ 8184
+URL:https://dice.fm/event/dlk5vo-traumer-sweely-8th-jan-floyd-miami-miami-t
+ ickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:house,minimal,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b19bda215c45600019a39dc@floyd.miami-calendars
