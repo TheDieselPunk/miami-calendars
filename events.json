@@ -261,7 +261,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$23.10",
    "genres": [
     "metal",
     "metalcore",
@@ -310,7 +310,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$22.70",
+   "price": "",
    "genres": [
     "progressive house",
     "deep house",
@@ -539,7 +539,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "",
    "genres": [
     "house",
     "tech house",
@@ -598,7 +598,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10+",
    "genres": [
     "minimal",
     "tech house",
@@ -2333,6 +2333,26 @@
    "created": "2026-12-09T19:40:06.000Z"
   },
   {
+   "id": "shotgun:savage-laughter-a-comedy-show-at-savage-labs",
+   "source": "shotgun",
+   "title": "Savage Laughter: A Comedy Show At Savage Labs",
+   "artists": [],
+   "venue": "Savage Labs Wynwood",
+   "venue_slug": null,
+   "date": "2026-12-16",
+   "start": "2026-12-17T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/savage-laughter-a-comedy-show-at-savage-labs"
+  },
+  {
    "id": "tablelist:73add4b58328add6",
    "source": "tablelist+venue",
    "title": "Yung Bleu",
@@ -2467,8 +2487,8 @@
   },
   {
    "id": "shotgun:madradiomiami121726",
-   "source": "shotgun",
-   "title": "Femme Frequency / Soirée X Frameless: Derrik Muñoz /Anabelen",
+   "source": "edmtrain+shotgun",
+   "title": "Femme Frequency / Soirée X Frameless: Daizy / Amba /Anabelen",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -2494,7 +2514,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-09T19:43:05.000Z"
+   "created": "2026-12-09T19:43:05.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/femme-frequency-560268"
+   ]
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
@@ -2922,9 +2945,11 @@
   },
   {
    "id": "shotgun:benjamin-lloyd-dec-18",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Benjamin Lloyd & More",
-   "artists": [],
+   "artists": [
+    "Benjamin Lloyd"
+   ],
    "venue": "EDGE MIAMI",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -2935,14 +2960,17 @@
    "ages": "",
    "price": "$20.00",
    "genres": [
-    "melodic house & techno",
     "edm",
-    "house"
+    "house",
+    "melodic house & techno"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18"
+   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/benjamin-lloyd-560158"
+   ]
   },
   {
    "id": "19hz:4451992-liquidearthkevge",
@@ -3904,6 +3932,32 @@
    "url": "https://posh.vip/e/get-lost-ii-nowhere-special-event?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/get-lost-ii-a-phone-free-house-music-experience-memento-560106"
+   ]
+  },
+  {
+   "id": "edmtrain:560209",
+   "source": "edmtrain",
+   "title": "Lee Foss, Soul Clap",
+   "artists": [
+    "Lee Foss",
+    "Soul Clap"
+   ],
+   "venue": "Sable Miami",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/yyokga?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lee-foss-soul-clap-560209"
    ]
   },
   {
@@ -7676,9 +7730,11 @@
   },
   {
    "id": "dice:6b1c3880bd03500001a1ee37",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "DJ Tennis",
-   "artists": [],
+   "artists": [
+    "DJ Tennis"
+   ],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2027-01-08",
@@ -7696,7 +7752,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b1c3880bd03500001a1ee37",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-tennis-560172"
+   ]
   },
   {
    "id": "dice:6b09dd7cffd0de0001cd6619",
@@ -8658,7 +8717,8 @@
    "title": "Hydrosol: SHYBOI & Pure Immanence",
    "artists": [
     "Shyboi",
-    "Pure Immanence"
+    "Pure Immanence",
+    "Deep Cleansing"
    ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -10688,34 +10748,6 @@
    "url": "https://shotgun.live/en/events/cafe-grooves"
   },
   {
-   "id": "shotgun:in-good-hands-3",
-   "source": "shotgun",
-   "title": "In Good Hands 3",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2027-02-06",
-   "start": "2027-02-06T20:00:00+00:00",
-   "end": "2027-02-08T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$39.73",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "Equinox Booking",
-   "description": "Severed Records & Equinox Booking Presents In Good Hands 3 February 6 & 7. 2027 $35 single day $60 two day pass Location: The Boombox Miami All Ages",
-   "url": "https://shotgun.live/en/events/in-good-hands-3",
-   "tickets": "Weekend Pass (Both Days) $60, Day 1 Ticket (Saturday) $35, Day 2 Ticket (Sunday) $35",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-12-11T15:00:11.000Z"
-  },
-  {
    "id": "zeyzey:earlybirds-club-06-feb",
    "source": "venue",
    "title": "Earlybirds Club",
@@ -11055,6 +11087,33 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/danny-avila-559824"
+   ]
+  },
+  {
+   "id": "edmtrain:560155",
+   "source": "edmtrain",
+   "title": "Anthony Middleton",
+   "artists": [
+    "Anthony Middleton"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-12",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/aavdev?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/anthony-middleton-560155"
    ]
   },
   {
