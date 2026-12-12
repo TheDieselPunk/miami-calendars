@@ -610,7 +610,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$11.55",
+   "price": "",
    "genres": [
     "hardcore",
     "metal",
@@ -10866,6 +10866,34 @@
    "url": "https://shotgun.live/en/events/cafe-grooves"
   },
   {
+   "id": "shotgun:in-good-hands-3",
+   "source": "shotgun",
+   "title": "In Good Hands 3",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-02-06",
+   "start": "2027-02-06T20:00:00+00:00",
+   "end": "2027-02-08T04:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$39.73",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Severed Records & Equinox Booking Presents In Good Hands 3 February 6 & 7. 2027 $35 single day $60 two day pass Location: The Boombox Miami All Ages",
+   "url": "https://shotgun.live/en/events/in-good-hands-3",
+   "tickets": "Weekend Pass (Both Days) $60, Day 1 Ticket (Saturday) $35, Day 2 Ticket (Sunday) $35",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-11T15:00:11.000Z"
+  },
+  {
    "id": "zeyzey:earlybirds-club-06-feb",
    "source": "venue",
    "title": "Earlybirds Club",
@@ -11986,7 +12014,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $15",
+   "price": "From $20",
    "genres": [
     "hard groove",
     "techno",
