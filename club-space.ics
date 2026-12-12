@@ -8,17 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea1d9d1b1d7a0001c28ab0@club-space.miami-calendars
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:2
+UID:19hz-4451323-marcocarolasilvi@club-space.miami-calendars
+DTSTAMP:20261212T161756Z
+LAST-MODIFIED:20261212T161756Z
+SEQUENCE:0
 DTSTART:20261212T040000Z
 DTEND:20261212T200000Z
-SUMMARY:Marco Carola + Silvie Loto
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Marco Carola\, Silvie Loto\nTags: tech house\, techno\n
- Ages: 21+\nhttps://dice.fm/event/6aea1d9d1b1d7a0001c28ab0\nhttps://edmtrai
- n.com/miami-fl/marco-carola-silvie-loto-549792
+SUMMARY:Marco Carola\, Silvie Loto
+LOCATION:Club Space
+DESCRIPTION:Tags: tech house\, techno\nAges: 21+\nhttps://dice.fm/event/6ae
+ a1d9d1b1d7a0001c28ab0
 URL:https://dice.fm/event/6aea1d9d1b1d7a0001c28ab0
 STATUS:CONFIRMED
 CATEGORIES:tech house,techno

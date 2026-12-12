@@ -110,15 +110,9 @@
   },
   {
    "id": "19hz:4451316-aftercitojuliant",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Aftercito Julian Tate Bday: Jden, Julian Tate, Laredo, Sashymem Txhldm",
-   "artists": [
-    "JDEN",
-    "Good JuJu",
-    "Laredo",
-    "Txhldem",
-    "SASHYME"
-   ],
+   "artists": [],
    "venue": "Lion's Den at Fooqs",
    "venue_slug": null,
    "date": "2026-12-11",
@@ -138,10 +132,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/aftercitojuliantatebday",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/aftercito-julian-tate-bday-jden-558385"
-   ]
+   "url": "https://shotgun.live/en/events/aftercitojuliantatebday"
   },
   {
    "id": "19hz:4451316-collision001mont",
@@ -187,11 +178,9 @@
   },
   {
    "id": "19hz:4451316-victoriawhynot",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Victoria Whynot",
-   "artists": [
-    "Victoria Whynot"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-11",
@@ -207,18 +196,13 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://www.eventbrite.com/e/victoria-whynot-tickets-2004192674240",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/victoria-whynot-549466"
-   ]
+   "url": "https://www.eventbrite.com/e/victoria-whynot-tickets-2004192674240"
   },
   {
    "id": "19hz:4451320-davi",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Davi",
-   "artists": [
-    "DAVI"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-11",
@@ -235,10 +219,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ac675ea347f8b0001f1b2e0",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/davi-546737"
-   ]
+   "url": "https://dice.fm/event/6ac675ea347f8b0001f1b2e0"
   },
   {
    "id": "19hz:4451320-giohcecatotrypdo",
@@ -264,11 +245,9 @@
   },
   {
    "id": "19hz:4451320-nickstracener",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Nick Stracener",
-   "artists": [
-    "Nick Stracener"
-   ],
+   "artists": [],
    "venue": "Eagle",
    "venue_slug": null,
    "date": "2026-12-11",
@@ -285,27 +264,20 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/x9e9am-yuletied-ft-nick-stracener-11th-dec-eagle-wilton-manors-wilton-manors-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/nick-stracener-558175"
-   ]
+   "url": "https://dice.fm/event/x9e9am-yuletied-ft-nick-stracener-11th-dec-eagle-wilton-manors-wilton-manors-tickets"
   },
   {
-   "id": "dice:6af1fa17b839de000132f36b",
-   "source": "19hz+dice+edmtrain",
+   "id": "19hz:4451320-archiehamilton",
+   "source": "19hz",
    "title": "Archie Hamilton",
-   "artists": [
-    "Archie Hamilton",
-    "Mai Iachetti",
-    "Danyelino"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-11",
    "start": "2026-12-12T03:00:00+00:00",
    "end": "2026-12-12T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$10+",
    "genres": [
@@ -316,36 +288,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6af1fa17b839de000132f36b",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6af1fa17b839de000132f36b",
-    "https://edmtrain.com/miami-fl/archie-hamilton-mai-iachetti-551335"
-   ]
-  },
-  {
-   "id": "dice:6b0f5a9e2e1d0e0001322895",
-   "source": "dice",
-   "title": "MOKAI",
-   "artists": [],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-12-11",
-   "start": "2026-12-12T03:00:00+00:00",
-   "end": "2026-12-12T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
-   "ages": "",
-   "price": "From $13",
-   "genres": [
-    "bass",
-    "dubstep"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b0f5a9e2e1d0e0001322895",
-   "cancelled": false
+   "url": "https://dice.fm/event/6af1fa17b839de000132f36b"
   },
   {
    "id": "19hz:4451320-mutantbeat",
@@ -412,22 +355,19 @@
    "url": "https://ra.co/events/2528933"
   },
   {
-   "id": "dice:6aea1d9d1b1d7a0001c28ab0",
-   "source": "19hz+dice+edmtrain",
-   "title": "Marco Carola + Silvie Loto",
-   "artists": [
-    "Marco Carola",
-    "Silvie Loto"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4451323-marcocarolasilvi",
+   "source": "19hz",
+   "title": "Marco Carola, Silvie Loto",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-11",
    "start": "2026-12-12T04:00:00+00:00",
    "end": "2026-12-12T20:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $30",
+   "price": "$30+",
    "genres": [
     "tech house",
     "techno"
@@ -435,26 +375,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea1d9d1b1d7a0001c28ab0",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea1d9d1b1d7a0001c28ab0",
-    "https://edmtrain.com/miami-fl/marco-carola-silvie-loto-549792"
-   ]
+   "url": "https://dice.fm/event/6aea1d9d1b1d7a0001c28ab0"
   },
   {
    "id": "19hz:4451323-sergiosaffediffe",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sergio Saffe, Differ b2b Nico Moon",
-   "artists": [
-    "DIFFER",
-    "Nico Moon",
-    "Sergio Saffe",
-    "Conflectuado",
-    "Scimmie",
-    "Solkey",
-    "Valvee"
-   ],
+   "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-11",
@@ -471,14 +398,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/2olrwp-differ-friends-11th-dec-floyd-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/differ-nico-moon-557429"
-   ]
+   "url": "https://dice.fm/event/2olrwp-differ-friends-11th-dec-floyd-miami-miami-tickets"
   },
   {
    "id": "19hz:4451323-kitchenclubxnoct",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Kitchen Club X Nocturnal Mass 004",
    "artists": [],
    "venue": "The Boombox",
@@ -499,199 +423,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/kitchen-club-x-nocturnal-mass-004",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/kitchen-club-x-nocturnal-mass-004-558952"
-   ]
-  },
-  {
-   "id": "edmtrain:559253",
-   "source": "edmtrain",
-   "title": "Israel Sunshine, Kike Roldan",
-   "artists": [
-    "Israel Sunshine",
-    "Kike Roldan"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/deep-in-aire-dec-11?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/israel-sunshine-kike-roldan-559253"
-   ]
-  },
-  {
-   "id": "edmtrain:559341",
-   "source": "edmtrain",
-   "title": "Carlo Lio",
-   "artists": [
-    "Carlo Lio"
-   ],
-   "venue": "Edge Miami",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/carlo-lio-dec-11?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/carlo-lio-559341"
-   ]
-  },
-  {
-   "id": "edmtrain:559727",
-   "source": "edmtrain",
-   "title": "Bloom: Santelises, goa 98, Christopher James, Valentin Moreno, Ben Gordon",
-   "artists": [
-    "Santelises",
-    "goa 98",
-    "Christopher James",
-    "Valentin Moreno",
-    "Ben Gordon"
-   ],
-   "venue": "M2 Nightclub",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "open-format"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/lqa27r?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/bloom-santelises-559727"
-   ]
-  },
-  {
-   "id": "edmtrain:547838",
-   "source": "edmtrain",
-   "title": "Rooftop Sessions x Discoluminati: Party Pupils, MGR Mike",
-   "artists": [
-    "Party Pupils",
-    "MGR Mike"
-   ],
-   "venue": "Rooftop @1WLO",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1 W Las Olas Blvd #700, Fort Lauderdale, FL 33301, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://laylo.com/discoluminati/m/o95Fuf",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/rooftop-sessions-x-discoluminati-party-pupils-547838"
-   ]
-  },
-  {
-   "id": "edmtrain:555637",
-   "source": "edmtrain",
-   "title": "Tim Engelhardt, Eskuche",
-   "artists": [
-    "Tim Engelhardt",
-    "Eskuche"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/yy2w2x?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/tim-engelhardt-eskuche-555637"
-   ]
-  },
-  {
-   "id": "edmtrain:559576",
-   "source": "edmtrain",
-   "title": "Deoca, Oscar L, Sophie Du Futur",
-   "artists": [
-    "Deoca",
-    "Oscar L",
-    "Sophie Du Futur"
-   ],
-   "venue": "The Trip",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "28 NE 14th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/vv3w27?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/deoca-oscar-l-559576"
-   ]
-  },
-  {
-   "id": "edmtrain:550627",
-   "source": "edmtrain",
-   "title": "JEV, Groove District, LOWTIDE, NOSER",
-   "artists": [
-    "JEV",
-    "Groove District",
-    "LOWTIDE",
-    "NOSER"
-   ],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-11",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/73844639",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/jev-groove-district-550627"
-   ]
+   "url": "https://shotgun.live/en/events/kitchen-club-x-nocturnal-mass-004"
   },
   {
    "id": "hardrock:207851",
@@ -2395,6 +2127,63 @@
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020261217/mentirosa-thursday/?ref=raco"
   },
   {
+   "id": "edmtrain:560285",
+   "source": "edmtrain",
+   "title": "Keep The Dream Alive: Mr. Bill, pheel., Phyphr, ProleteR, Chris Karns, Digital Love Joint, Homemade Spaceship, Kinetik Groove, Dreamers Delight, Pure Colors, Abby Vice, Bemah, BLOSSM, Brotha Nature, buGATTI, Casual Commander, Choppy Oppy, Daytime Dan, dewpoint, Dizzlephunk, Float Like A Buffalo, Kiana Nadine, Krispee Biscuits, McWavy, Munchkin Kat, Noize Complaint, Philia, ROHAN SOLO, Sugar Nova, Spaceship Earth, StrykerSteele, TheBusiness., Woofax",
+   "artists": [
+    "Mr. Bill",
+    "pheel.",
+    "Phyphr",
+    "ProleteR",
+    "Chris Karns",
+    "Digital Love Joint",
+    "Homemade Spaceship",
+    "Kinetik Groove",
+    "Dreamers Delight",
+    "Pure Colors",
+    "Abby Vice",
+    "Bemah",
+    "BLOSSM",
+    "Brotha Nature",
+    "buGATTI",
+    "Casual Commander",
+    "Choppy Oppy",
+    "Daytime Dan",
+    "dewpoint",
+    "Dizzlephunk",
+    "Float Like A Buffalo",
+    "Kiana Nadine",
+    "Krispee Biscuits",
+    "McWavy",
+    "Munchkin Kat",
+    "Noize Complaint",
+    "Philia",
+    "ROHAN SOLO",
+    "Sugar Nova",
+    "Spaceship Earth",
+    "StrykerSteele",
+    "TheBusiness.",
+    "Woofax"
+   ],
+   "venue": "Live Stream",
+   "venue_slug": null,
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://keepthedreamalivecs.com",
+   "alt_urls": [
+    "https://edmtrain.com/live-streams/keep-the-dream-alive-560285"
+   ]
+  },
+  {
    "id": "edmtrain:549547",
    "source": "edmtrain",
    "title": "Skihouse: S1ms, Dexii, OK Rowan, twotrick",
@@ -3099,6 +2888,29 @@
    ]
   },
   {
+   "id": "edmtrain:560286",
+   "source": "edmtrain",
+   "title": "Keep The Dream Alive",
+   "artists": [],
+   "venue": "Live Stream",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://keepthedreamalivecs.com",
+   "alt_urls": [
+    "https://edmtrain.com/live-streams/keep-the-dream-alive-560286"
+   ]
+  },
+  {
    "id": "edmtrain:555404",
    "source": "edmtrain",
    "title": "German Brigante",
@@ -3790,6 +3602,29 @@
    "url": "https://music.mila-miami.com/"
   },
   {
+   "id": "edmtrain:560287",
+   "source": "edmtrain",
+   "title": "Keep The Dream Alive",
+   "artists": [],
+   "venue": "Live Stream",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://keepthedreamalivecs.com",
+   "alt_urls": [
+    "https://edmtrain.com/live-streams/keep-the-dream-alive-560287"
+   ]
+  },
+  {
    "id": "edmtrain:560106",
    "source": "edmtrain",
    "title": "GET LOST II - a phone-free house music experience: Memento, Just Miguel, RobbyBonez, Tommy Kinetic",
@@ -3870,7 +3705,7 @@
   {
    "id": "hardrock:207855",
    "source": "venue",
-   "title": "Ryan Castro",
+   "title": "DAER Dayclub",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -3886,7 +3721,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207855",
-   "generic_title": false
+   "generic_title": true
   },
   {
    "id": "19hz:4452160-kerrichandler",
@@ -4065,6 +3900,29 @@
    "description": "",
    "url": "https://dice.fm/event/6ae219d6be58e900015632e5",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:560288",
+   "source": "edmtrain",
+   "title": "Keep The Dream Alive",
+   "artists": [],
+   "venue": "Live Stream",
+   "venue_slug": null,
+   "date": "2026-12-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://keepthedreamalivecs.com",
+   "alt_urls": [
+    "https://edmtrain.com/live-streams/keep-the-dream-alive-560288"
+   ]
   },
   {
    "id": "19hz:4452367-arielassault",
