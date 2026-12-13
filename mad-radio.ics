@@ -8,43 +8,20 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451316-camaraderiepumah@mad-radio.miami-calendars
-DTSTAMP:20261212T101754Z
-LAST-MODIFIED:20261212T101754Z
+UID:19hz-4451412-hectorromerothel@mad-radio.miami-calendars
+DTSTAMP:20261213T101747Z
+LAST-MODIFIED:20261213T101747Z
 SEQUENCE:0
-DTSTART:20261212T020000Z
-DTEND:20261212T080000Z
-SUMMARY:Camaraderie: Puma / Harry Hm / Amare
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\nAges: 21+\nhttps://shotgun.live/en/events/madradio
- miami121126
-URL:https://shotgun.live/en/events/madradiomiami121126
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:madradiomiami121226@shotgun.live
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:2
 DTSTART:20261213T020000Z
 DTEND:20261213T080000Z
 SUMMARY:Hector Romero / The Love Tempo
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
- ut. Whether you´re a party pro or just vibing\, this is the spot. Tune in
-  our slick radio show serving up the latest tracks. Save the date and cath
-  the urban-chic experience at Mad Radio Miami. See you on the dance floor!
-  Come early\, stay late\, and let the night unfold FREE ENTRY BEFORE 10 PM
-  / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"
- \nLineup: Hector Romero\nTags: house\nTickets: AFTER 10 PM / EARLY BIRD $2
- 0\, FREE LADIES RSVP BEFORE 12 AM Free\nAges: 21+\nhttps://shotgun.live/en
- /events/madradiomiami121226\nhttps://edmtrain.com/miami-fl/hector-romero-5
- 56439
+LOCATION:Mad Radio
+DESCRIPTION:Lineup: Hector Romero\nTags: house\nAges: 21+\nhttps://shotgun.
+ live/en/events/madradiomiami121226\nhttps://edmtrain.com/miami-fl/hector-r
+ omero-556439
 URL:https://shotgun.live/en/events/madradiomiami121226
 STATUS:CONFIRMED
 CATEGORIES:house
-GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami121626@shotgun.live

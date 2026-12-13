@@ -8,31 +8,18 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-8dbb14571c3aa4d2@zeyzey.miami-calendars
-DTSTAMP:20261212T101754Z
-LAST-MODIFIED:20261212T101754Z
-SEQUENCE:1
-DTSTART:20261212T010000Z
-DTEND:20261212T050000Z
-SUMMARY:Los Amigos Invisibles
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://buy.tablelist.com/e/8dbb14571c3aa4d2
-URL:https://buy.tablelist.com/e/8dbb14571c3aa4d2
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-0f2541b42b18747e@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261213T101747Z
+LAST-MODIFIED:20261213T101747Z
+SEQUENCE:1
 DTSTART:20261213T030000Z
 DTEND:20261213T070000Z
 SUMMARY:Takuya Nakamura
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: wev\nTags: idm\, jungle\nAges: 18+\nhttps://buy.tableli
- st.com/e/0f2541b42b18747e\nhttps://calendar.zeyzeymiami.com/shows/takuya-n
- akamura-12-dec\nhttps://edmtrain.com/miami-fl/takuya-nakamura-543820\nhttp
- s://edmtrain.com/miami-fl/wev-536457\nhttps://ra.co/events/2532918
+ st.com/e/0f2541b42b18747e\nhttps://edmtrain.com/miami-fl/takuya-nakamura-5
+ 43820\nhttps://edmtrain.com/miami-fl/wev-536457\nhttps://ra.co/events/2532
+ 918
 URL:https://buy.tablelist.com/e/0f2541b42b18747e
 STATUS:CONFIRMED
 CATEGORIES:idm,jungle
