@@ -630,7 +630,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$23.00",
+   "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
@@ -1045,7 +1045,7 @@
   {
    "id": "shotgun:trailer-as-33-tour",
    "source": "shotgun",
-   "title": "Trailer As-33 Tour",
+   "title": "Trailer & As-33 From Sc: Disruption In December Tour",
    "artists": [],
    "venue": "Churchill's Pub",
    "venue_slug": null,
@@ -1398,7 +1398,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$14.99",
+   "price": "$15.00",
    "genres": [
     "rock",
     "shoegaze",
@@ -7169,6 +7169,30 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/5woyk8-tal-fussman-9th-jan-do-not-sit-on-the-furniture-miami-beach-tickets"
+  },
+  {
+   "id": "shotgun:meetmeinthebathroom",
+   "source": "shotgun",
+   "title": "Meetmeinthebathroom",
+   "artists": [],
+   "venue": "Tacos & Tattoos",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": "2027-01-10T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "indie",
+    "indie pop",
+    "indie rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/meetmeinthebathroom"
   },
   {
    "id": "zeyzey:omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan",

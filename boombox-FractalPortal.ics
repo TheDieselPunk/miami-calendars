@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TheDieselPunk//miami-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Boombox Miami
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:noche-mala@shotgun.live
+DTSTAMP:20261207T221743Z
+LAST-MODIFIED:20261207T221743Z
+SEQUENCE:1
+DTSTART:20261218T010000Z
+DTEND:20261218T060000Z
+SUMMARY:Noche Mala
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:SHOTGUN INFO: Bio: ❌NOCHE MALA @ THE BOOMBOX❌ 🎄📣All t
+ he noise\, noise\, Noise\, NOISE📣🎄 Tropicalia\, pschedelia\, and roc
+ k n’ roll hit THE BOOMBOX this DECEMBER 17th for ☃️🪾NOCHE MALA
+ 👹🏝️ Join THE WAX WORMS\, CUMBIAMBA\, and VILORIA for a HOT subtrop
+ ical celebration St. Nick HIMSELF would be scared of 😈🎄 Drinks\, vid
+ eo art installations\, and DJ afters deep into the dark night to keep you 
+ warm and weird👺🍻❄️ DON’T BE A SCROOGE‼️👹🎁\nTickets: 
+ EARLY BIRD $10 (sold out)\, T1 $15\nhttps://shotgun.live/en/events/noche-m
+ ala
+URL:https://shotgun.live/en/events/noche-mala
+STATUS:CONFIRMED
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:erode-and-sinister-feeling-at-the-boombox-12-18@shotgun.live
+DTSTAMP:20261130T221800Z
+LAST-MODIFIED:20261130T221800Z
+SEQUENCE:0
+DTSTART:20261218T230000Z
+DTEND:20261219T033000Z
+SUMMARY:Erode And Sinister Feeling At The Boombox 12/18
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Equinox booking Presents Erode Sinister Feeling Fallen God Exit
+  Life No Truth Detriment $15 online / $20 day of 6 pm all ages\nTags: hard
+ core\nPresented by: Equinox Booking\nTickets: General Admission $15\, Day 
+ of $20\nhttps://shotgun.live/en/events/erode-and-sinister-feeling-at-the-b
+ oombox-12-18
+URL:https://shotgun.live/en/events/erode-and-sinister-feeling-at-the-boombo
+ x-12-18
+STATUS:CONFIRMED
+CATEGORIES:hardcore
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:thunder-box-vii@shotgun.live
+DTSTAMP:20261210T221757Z
+LAST-MODIFIED:20261210T221757Z
+SEQUENCE:0
+DTSTART:20261219T040000Z
+DTEND:20261219T090000Z
+SUMMARY:Thunder Box VII
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Gabber\, happy hardcore and everything 160+ BPM at the Box. 
+ 🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must 
+ have physical ID\nTags: gabber\, hardcore\, breakbeat\nTickets: Early Bird
+  $15 (sold out)\, GA $20\nhttps://shotgun.live/en/events/thunder-box-vii
+URL:https://shotgun.live/en/events/thunder-box-vii
+STATUS:CONFIRMED
+CATEGORIES:gabber,hardcore,breakbeat
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4452088-pawsoutfurryrave@boombox.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:0
+DTSTART:20261220T030000Z
+DTEND:20261220T080000Z
+SUMMARY:Paws Out: Furry Rave
+LOCATION:The Boombox
+DESCRIPTION:Tags: gabber\, hardstyle\, hyperpop\nAges: 18+\nhttps://shotgun
+ .live/en/events/furry-rave
+URL:https://shotgun.live/en/events/furry-rave
+STATUS:CONFIRMED
+CATEGORIES:gabber,hardstyle,hyperpop
+END:VEVENT
+BEGIN:VEVENT
+UID:afterlife-the-purgatory@shotgun.live
+DTSTAMP:20261207T101740Z
+LAST-MODIFIED:20261207T101740Z
+SEQUENCE:2
+DTSTART:20270103T030000Z
+DTEND:20270103T100000Z
+SUMMARY:Afterlife (The Purgatory)
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:TALK LESS JUST DANCE X CRUSHEDBONES AFTERLIFE: THE PURGATORY 01
+ .02.27 • 10PM – END• 18+ I @weareaneurysm @gioo.adrian @steven.bello
+  @jwelset @kissparade II @chelxz @ecue.dj @gatedkix @n0xheav3n @sugarc0de 
+ TWO STAGES. 10 DIFFERENT DJs. ONE NIGHT OF HARD BEATS. SALTA USQUE AD MORT
+ EM #hardtechno #industrial #schranz #techno #rave\nLineup: jwelset\, kissp
+ arade\, HUNTER STEEL\, sugarc0de\nTags: hardtek\, techno\, gabber\nPresent
+ ed by: Talk Less Just Dance\nTickets: early bird $5.14 (sold out)\, TIER 2
+  🕊️ $10\nhttps://shotgun.live/en/events/afterlife-the-purgatory
+URL:https://shotgun.live/en/events/afterlife-the-purgatory
+STATUS:CONFIRMED
+CATEGORIES:hardtek,techno,gabber
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:in-good-hands-3@shotgun.live
+DTSTAMP:20261212T221752Z
+LAST-MODIFIED:20261212T221752Z
+SEQUENCE:0
+DTSTART:20270206T200000Z
+DTEND:20270208T040000Z
+SUMMARY:In Good Hands 3
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Severed Records & Equinox Booking Presents In Good Hands 3 Febr
+ uary 6 & 7. 2027 $35 single day $60 two day pass Location: The Boombox Mia
+ mi All Ages\nPresented by: Equinox Booking\nTickets: Weekend Pass (Both Da
+ ys) $60\, Day 1 Ticket (Saturday) $35\, Day 2 Ticket (Sunday) $35\nhttps:/
+ /shotgun.live/en/events/in-good-hands-3
+URL:https://shotgun.live/en/events/in-good-hands-3
+STATUS:CONFIRMED
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21@shotgun.live
+DTSTAMP:20261211T221759Z
+LAST-MODIFIED:20261211T221759Z
+SEQUENCE:2
+DTSTART:20270221T230000Z
+DTEND:20270222T033000Z
+SUMMARY:Chamber\, Rosasharin\, Dream Fatigue @ The Boombox 2/21
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Equinox Booking Presents Chamber Rosasharin Dream Fatigue $15 e
+ arly bird $20 online $25 day of 6 pm doors\nTags: hardcore\, metalcore\nPr
+ esented by: Equinox Booking\nTickets: General Admission $18\nhttps://shotg
+ un.live/en/events/chamber-rosasharin-dream-fatigue-niobe-the-boombox-2-21
+URL:https://shotgun.live/en/events/chamber-rosasharin-dream-fatigue-niobe-t
+ he-boombox-2-21
+STATUS:CONFIRMED
+CATEGORIES:hardcore,metalcore
+GEO:25.7287781;-80.3169309
+END:VEVENT
+END:VCALENDAR

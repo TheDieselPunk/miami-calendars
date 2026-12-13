@@ -1,0 +1,441 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TheDieselPunk//miami-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Festivals & one-offs
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:19hz-4451887-mrpauerfriends@festivals.miami-calendars
+DTSTAMP:20261017T161817Z
+LAST-MODIFIED:20261017T161817Z
+SEQUENCE:0
+DTSTART:20261218T010000Z
+DTEND:20261218T045900Z
+SUMMARY:Mr. Pauer & Friends
+LOCATION:Miami Beach Bandshell\, Miami Beach
+DESCRIPTION:Tags: afro house\, latin bass\nAges: All ages\nhttps://ra.co/ev
+ ents/2509687
+URL:https://ra.co/events/2509687
+STATUS:CONFIRMED
+CATEGORIES:afro house,latin bass
+END:VEVENT
+BEGIN:VEVENT
+UID:the-hall-club-monkey-safari@shotgun.live
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:1
+DTSTART:20261219T020000Z
+DTEND:20261219T080000Z
+SUMMARY:The Hall Club : Monkey Safari
+LOCATION:Miami
+DESCRIPTION:Tags: afro house\, deep house\, indie dance\, melodic house & t
+ echno\, progressive house\, tech house\nhttps://shotgun.live/en/events/the
+ -hall-club-monkey-safari
+URL:https://shotgun.live/en/events/the-hall-club-monkey-safari
+STATUS:CONFIRMED
+CATEGORIES:afro house,deep house,indie dance,melodic house & techno,progres
+ sive house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:xmas-x-the-hall-x-shyft-x-circle@shotgun.live
+DTSTAMP:20261120T221810Z
+LAST-MODIFIED:20261120T221810Z
+SEQUENCE:0
+DTSTART:20261225T045900Z
+DTEND:20261225T095900Z
+SUMMARY:Xmas X The Hall X Shyft X Circle
+LOCATION:Miami
+DESCRIPTION:Tags: indie dance\, tech house\, melodic house & techno\nhttps:
+ //shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle
+URL:https://shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle
+STATUS:CONFIRMED
+CATEGORIES:indie dance,tech house,melodic house & techno
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-523791@festivals.miami-calendars
+DTSTAMP:20261103T041809Z
+LAST-MODIFIED:20261103T041809Z
+SEQUENCE:3
+DTSTART:20261231T200000Z
+DTEND:20270101T070000Z
+SUMMARY:Dreamland New Years Festival: Matt Suave\, Ryan McClure
+LOCATION:Miami Beach\, Miami Beach\, FL\, USA
+DESCRIPTION:Lineup: Matt Suave\, Ryan McClure\nTimes are an estimate from F
+ estivals & one-offs's usual hours - the listing has no start time yet. Che
+ ck the link.\nhttps://www.tixr.com/pr/edmtrain/170476\nhttps://edmtrain.co
+ m/miami-fl/dreamland-new-years-festival-523791
+URL:https://www.tixr.com/pr/edmtrain/170476
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-countdown-miami-at-bayfront-park-2026@shotgun.live
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:2
+DTSTART:20261231T220000Z
+DTEND:20270101T070000Z
+SUMMARY:The Countdown Miami At Bayfront Park
+LOCATION:Bayfront Park
+DESCRIPTION:Lineup: AFROJACK\, Sean Paul\nTags: edm\, hip hop\, hip-hop\, h
+ ouse\, latin\, pop\, r&b\, reggae\nAges: All ages\nhttps://shotgun.live/en
+ /events/the-countdown-miami-at-bayfront-park-2026\nhttps://edmtrain.com/mi
+ ami-fl/the-countdown-miami-afrojack-553958
+URL:https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-202
+ 6
+STATUS:CONFIRMED
+CATEGORIES:edm,hip hop,hip-hop,house,latin,pop,r&b,reggae
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-523792@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270101T200000Z
+DTEND:20270102T070000Z
+SUMMARY:Dreamland New Years Festival
+LOCATION:Miami Beach\, Miami Beach\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.tixr.com/
+ pr/edmtrain/170476\nhttps://edmtrain.com/miami-fl/dreamland-new-years-fest
+ ival-523792
+URL:https://www.tixr.com/pr/edmtrain/170476
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-523794@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270102T200000Z
+DTEND:20270103T070000Z
+SUMMARY:Dreamland New Years Festival
+LOCATION:Miami Beach\, Miami Beach\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.tixr.com/
+ pr/edmtrain/170476\nhttps://edmtrain.com/miami-fl/dreamland-new-years-fest
+ ival-523794
+URL:https://www.tixr.com/pr/edmtrain/170476
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559704@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+DTEND:20270121T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559704
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4455235-groovecruise@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:1
+DTSTART:20270121T220000Z
+DTEND:20270122T140000Z
+SUMMARY:Groove Cruise
+LOCATION:1015 N America Way Ste 210
+DESCRIPTION:Tags: multigenre edm\nAges: 21+\nhttps://www.groovecruise.com/
+ \nhttps://edmtrain.com/miami-fl/groove-cruise-miami-2028-559705\nhttps://e
+ dmtrain.com/miami-fl/groove-cruise-miami-458943
+URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+CATEGORIES:multigenre edm
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-458944@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:3
+DTSTART:20270122T200000Z
+DTEND:20270123T070000Z
+SUMMARY:Groove Cruise Miami
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458944
+URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559706@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270122T200000Z
+DTEND:20270123T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559706
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-458945@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:3
+DTSTART:20270123T200000Z
+DTEND:20270124T070000Z
+SUMMARY:Groove Cruise Miami
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458945
+URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559707@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270123T200000Z
+DTEND:20270124T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559707
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4455448-projectdancetoge@festivals.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:0
+DTSTART:20270124T030000Z
+DTEND:20270124T150000Z
+SUMMARY:Project Dance Together | Open Air Ft. Animato\, District Solaris\, 
+ Mario & Luigi\, Ru & Tatiana\, MOSES
+LOCATION:Miami Mx Park
+DESCRIPTION:Lineup: Animato\nTags: psytrance\nAges: 21+\nhttps://www.eventb
+ rite.com/e/project-dance-together-12h-psytrance-open-air-ft-animato-ticket
+ s-2005670252717\nhttps://edmtrain.com/miami-fl/animato-558872
+URL:https://www.eventbrite.com/e/project-dance-together-12h-psytrance-open-
+ air-ft-animato-tickets-2005670252717
+STATUS:CONFIRMED
+CATEGORIES:psytrance
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-458946@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:3
+DTSTART:20270124T200000Z
+DTEND:20270125T070000Z
+SUMMARY:Groove Cruise Miami
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458946
+URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559708@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270124T200000Z
+DTEND:20270125T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559708
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-458947@festivals.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:3
+DTSTART:20270125T200000Z
+DTEND:20270126T070000Z
+SUMMARY:Groove Cruise Miami
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458947
+URL:https://www.groovecruise.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-midnight-masquerade@shotgun.live
+DTSTAMP:20261130T041752Z
+LAST-MODIFIED:20261130T041752Z
+SEQUENCE:0
+DTSTART:20270131T020000Z
+DTEND:20270131T070000Z
+SUMMARY:The Midnight Masquerade
+LOCATION:Biscayne Park
+DESCRIPTION:Tags: metal\, dark wave\, post-punk\nhttps://shotgun.live/en/ev
+ ents/the-midnight-masquerade
+URL:https://shotgun.live/en/events/the-midnight-masquerade
+STATUS:CONFIRMED
+CATEGORIES:metal,dark wave,post-punk
+END:VEVENT
+BEGIN:VEVENT
+UID:cafe-grooves@shotgun.live
+DTSTAMP:20261125T041803Z
+LAST-MODIFIED:20261125T041803Z
+SEQUENCE:0
+DTSTART:20270206T180000Z
+DTEND:20270206T230000Z
+SUMMARY:Café Grooves
+LOCATION:Miami Beach Bandshell
+DESCRIPTION:https://shotgun.live/en/events/cafe-grooves
+URL:https://shotgun.live/en/events/cafe-grooves
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-496902@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270226T200000Z
+DTEND:20270227T070000Z
+SUMMARY:We Belong Here - Miami
+LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
+ 9\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.webelongh
+ ere.world/miami/\nhttps://edmtrain.com/miami-fl/we-belong-here-miami-49690
+ 2
+URL:https://www.webelonghere.world/miami/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-496903@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270227T200000Z
+DTEND:20270228T070000Z
+SUMMARY:We Belong Here - Miami
+LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
+ 9\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.webelongh
+ ere.world/miami/\nhttps://edmtrain.com/miami-fl/we-belong-here-miami-49690
+ 3
+URL:https://www.webelonghere.world/miami/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-496904@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270228T200000Z
+DTEND:20270301T070000Z
+SUMMARY:We Belong Here - Miami
+LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
+ 9\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.webelongh
+ ere.world/miami/\nhttps://edmtrain.com/miami-fl/we-belong-here-miami-49690
+ 4
+URL:https://www.webelonghere.world/miami/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:vice-miami-music-week-2027@shotgun.live
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:1
+DTSTART:20270325T160000Z
+DTEND:20270326T040000Z
+SUMMARY:Vice Miami Music Week 2027
+LOCATION:The Elser Hotel Miami
+DESCRIPTION:Tags: afro house\, house\, nu-disco\, progressive house\, tech 
+ house\nAges: 21+\nhttps://shotgun.live/en/events/vice-miami-music-week-202
+ 7\nhttps://edmtrain.com/miami-fl/vice-miami-music-week-556096
+URL:https://shotgun.live/en/events/vice-miami-music-week-2027
+STATUS:CONFIRMED
+CATEGORIES:afro house,house,nu-disco,progressive house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-492064@festivals.miami-calendars
+DTSTAMP:20261121T041809Z
+LAST-MODIFIED:20261121T041809Z
+SEQUENCE:3
+DTSTART:20270326T190000Z
+DTEND:20270327T060000Z
+SUMMARY:Ultra Miami
+LOCATION:Bayfront Park\, 301 Biscayne Blvd\, Miami\, FL 33132\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://ultramusicfes
+ tival.com/tickets/miami-2027\nhttps://edmtrain.com/miami-fl/ultra-miami-49
+ 2064
+URL:https://ultramusicfestival.com/tickets/miami-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-492062@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270327T190000Z
+DTEND:20270328T060000Z
+SUMMARY:Ultra Miami
+LOCATION:Bayfront Park\, 301 Biscayne Blvd\, Miami\, FL 33132\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://ultramusicfes
+ tival.com/tickets/miami-2027\nhttps://edmtrain.com/miami-fl/ultra-miami-49
+ 2062
+URL:https://ultramusicfestival.com/tickets/miami-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-492063@festivals.miami-calendars
+DTSTAMP:20260922T005009Z
+LAST-MODIFIED:20260922T005009Z
+SEQUENCE:2
+DTSTART:20270328T190000Z
+DTEND:20270329T060000Z
+SUMMARY:Ultra Miami
+LOCATION:Bayfront Park\, 301 Biscayne Blvd\, Miami\, FL 33132\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://ultramusicfes
+ tival.com/tickets/miami-2027\nhttps://edmtrain.com/miami-fl/ultra-miami-49
+ 2063
+URL:https://ultramusicfestival.com/tickets/miami-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-552879@festivals.miami-calendars
+DTSTAMP:20261114T041823Z
+LAST-MODIFIED:20261114T041823Z
+SEQUENCE:0
+DTSTART:20270512T190000Z
+DTEND:20270513T060000Z
+SUMMARY:BUNT.
+LOCATION:North Beach Bandshell\, 7275 Collins Ave\, Miami Beach\, FL 33141
+ \, USA
+DESCRIPTION:Lineup: BUNT.\nTimes are an estimate from Festivals & one-offs'
+ s usual hours - the listing has no start time yet. Check the link.\nhttps:
+ //discopresents.com/event/2027-0512-miami-northbeachbandshell\nhttps://edm
+ train.com/miami-fl/bunt-552879
+URL:https://discopresents.com/event/2027-0512-miami-northbeachbandshell
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,369 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TheDieselPunk//miami-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Floyd
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:19hz-4451419-sagittariussoire@floyd.miami-calendars
+DTSTAMP:20261213T041748Z
+LAST-MODIFIED:20261213T041748Z
+SEQUENCE:0
+DTSTART:20261213T040000Z
+DTEND:20261213T120000Z
+SUMMARY:Sagittarius Soiree
+LOCATION:Floyd
+DESCRIPTION:Tags: darkwave\, goth\, post-punk\nPresented by: My Friend Mist
+ y X Otherworld\nAges: 21+\nhttps://link.dice.fm/sagsoiree
+URL:https://link.dice.fm/sagsoiree
+STATUS:CONFIRMED
+CATEGORIES:darkwave,goth,post-punk
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea031485f24b0001343ecc@floyd.miami-calendars
+DTSTAMP:20261126T041810Z
+LAST-MODIFIED:20261126T041810Z
+SEQUENCE:1
+DTSTART:20261214T040000Z
+DTEND:20261214T100000Z
+SUMMARY:Thunderpony's Saloon presents All Night Royal Rumble
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6aea031485f
+ 24b0001343ecc
+URL:https://dice.fm/event/6aea031485f24b0001343ecc
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6ae22470c173cf000152ed75@floyd.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:1
+DTSTART:20261219T040000Z
+DTEND:20261219T100000Z
+SUMMARY:KinAhau All Night Long
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/6ae22470c173cf000
+ 152ed75\nhttps://link.dice.fm/kinahauallnitefloyd
+URL:https://dice.fm/event/6ae22470c173cf000152ed75
+STATUS:CONFIRMED
+CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea032f2c05400001df7dfc@floyd.miami-calendars
+DTSTAMP:20261113T101829Z
+LAST-MODIFIED:20261113T101829Z
+SEQUENCE:2
+DTSTART:20261220T040000Z
+DTEND:20261220T100000Z
+SUMMARY:San Pacho
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: San Pacho\nTags: tech house\nAges: 21+\nhttps://dice.fm
+ /event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets\nhttps://edmtra
+ in.com/miami-fl/san-pacho-549830
+URL:https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-ticke
+ ts
+STATUS:CONFIRMED
+CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6ae219d6be58e900015632e5@floyd.miami-calendars
+DTSTAMP:20261028T221806Z
+LAST-MODIFIED:20261028T221806Z
+SEQUENCE:0
+DTSTART:20261221T040000Z
+DTEND:20261221T100000Z
+SUMMARY:Risqué: Yung Omz
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6ae219d6be5
+ 8e900015632e5
+URL:https://dice.fm/event/6ae219d6be58e900015632e5
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea03471652850001b13939@floyd.miami-calendars
+DTSTAMP:20261113T101829Z
+LAST-MODIFIED:20261113T101829Z
+SEQUENCE:2
+DTSTART:20261227T040000Z
+DTEND:20261227T100000Z
+SUMMARY:RE:FLECT
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nAges: 21+\nhttps://dice.fm/event/
+ yy28op-reflect-26th-dec-floyd-miami-miami-tickets\nhttps://edmtrain.com/mi
+ ami-fl/re-flect-549831
+URL:https://dice.fm/event/yy28op-reflect-26th-dec-floyd-miami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea036373dd35000163f300@floyd.miami-calendars
+DTSTAMP:20261113T101829Z
+LAST-MODIFIED:20261113T101829Z
+SEQUENCE:2
+DTSTART:20270101T040000Z
+DTEND:20270101T100000Z
+SUMMARY:NYE: Lisa's Kickback
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags: minimal\, tech house\nAges: 21+\nhttps://dice.fm/event/99
+ eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets\nhttps://edmtra
+ in.com/miami-fl/lisas-kickback-549832
+URL:https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-mi
+ ami-tickets
+STATUS:CONFIRMED
+CATEGORIES:minimal,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198970771ba700012eb4ba@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270102T040000Z
+DTEND:20270102T100000Z
+SUMMARY:LAVACITY
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b198970771
+ ba700012eb4ba
+URL:https://dice.fm/event/6b198970771ba700012eb4ba
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198a6a565de20001b57199@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270103T040000Z
+DTEND:20270103T100000Z
+SUMMARY:TBA
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b198a6a565
+ de20001b57199
+URL:https://dice.fm/event/6b198a6a565de20001b57199
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198b1a81640000013ab37d@floyd.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:1
+DTSTART:20270104T040000Z
+DTEND:20270104T100000Z
+SUMMARY:Ruze
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Ruze\nTags (guess): house\, techno\nhttps://dice.fm/eve
+ nt/6b198b1a81640000013ab37d\nhttps://edmtrain.com/miami-fl/ruze-559799
+URL:https://dice.fm/event/6b198b1a81640000013ab37d
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b119e00f8b6b70001511c0e@floyd.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
+DTSTART:20270109T040000Z
+DTEND:20270109T100000Z
+SUMMARY:Traumer + Sweely
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Traumer\, Sweely\, Mai Iachetti\nTags: house\, minimal
+ \, techno\nAges: 21+\nhttps://dice.fm/event/dlk5vo-traumer-sweely-8th-jan-
+ floyd-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/traumer-sweely-55
+ 8184
+URL:https://dice.fm/event/dlk5vo-traumer-sweely-8th-jan-floyd-miami-miami-t
+ ickets
+STATUS:CONFIRMED
+CATEGORIES:house,minimal,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b19bda215c45600019a39dc@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270110T040000Z
+DTEND:20270110T100000Z
+SUMMARY:Objects Don't Dance
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b19bda215c
+ 45600019a39dc
+URL:https://dice.fm/event/6b19bda215c45600019a39dc
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198cdc1fac9800011c6c6c@floyd.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:1
+DTSTART:20270111T040000Z
+DTEND:20270111T100000Z
+SUMMARY:Mood Child: Manda Moor & Sirus Hood
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Manda Moor\, Sirus Hood\nTags (guess): house\, techno\n
+ https://dice.fm/event/6b198cdc1fac9800011c6c6c\nhttps://edmtrain.com/miami
+ -fl/mood-child-manda-moor-559800
+URL:https://dice.fm/event/6b198cdc1fac9800011c6c6c
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198dc192d0600001221ac3@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270116T040000Z
+DTEND:20270116T100000Z
+SUMMARY:Easttown
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b198dc192d
+ 0600001221ac3
+URL:https://dice.fm/event/6b198dc192d0600001221ac3
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b198eae3fe2af000119ee4d@floyd.miami-calendars
+DTSTAMP:20261212T041758Z
+LAST-MODIFIED:20261212T041758Z
+SEQUENCE:2
+DTSTART:20270117T040000Z
+DTEND:20270117T100000Z
+SUMMARY:Hydrosol: SHYBOI & Pure Immanence
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Shyboi\, Pure Immanence\, Deep Cleansing\nTags (guess):
+  house\, techno\nhttps://dice.fm/event/6b198eae3fe2af000119ee4d\nhttps://e
+ dmtrain.com/miami-fl/shyboi-pure-immanence-559801
+URL:https://dice.fm/event/6b198eae3fe2af000119ee4d
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aba864e4479fc0001853144@floyd.miami-calendars
+DTSTAMP:20261021T101816Z
+LAST-MODIFIED:20261021T101816Z
+SEQUENCE:1
+DTSTART:20270123T040000Z
+DTEND:20270123T100000Z
+SUMMARY:TeeDee
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: TeeDee\nTags: house\nAges: 21+\nhttps://dice.fm/event/k
+ 676g9-teedee-22nd-jan-floyd-miami-miami-tickets\nhttps://edmtrain.com/miam
+ i-fl/teedee-541419
+URL:https://dice.fm/event/k676g9-teedee-22nd-jan-floyd-miami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1993918ab33e000187248d@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270124T040000Z
+DTEND:20270124T100000Z
+SUMMARY:TBA
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1993918ab
+ 33e000187248d
+URL:https://dice.fm/event/6b1993918ab33e000187248d
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1994cb899a460001d13524@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270125T040000Z
+DTEND:20270125T100000Z
+SUMMARY:RTA Sounds: Marian + Mellizos
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1994cb899
+ a460001d13524
+URL:https://dice.fm/event/6b1994cb899a460001d13524
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b180f889c4b82000191d137@floyd.miami-calendars
+DTSTAMP:20261209T101751Z
+LAST-MODIFIED:20261209T101751Z
+SEQUENCE:1
+DTSTART:20270130T040000Z
+DTEND:20270130T100000Z
+SUMMARY:Bushbaby
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Bushbaby\nTags (guess): house\, techno\nhttps://dice.fm
+ /event/6b180f889c4b82000191d137\nhttps://edmtrain.com/miami-fl/bushbaby-55
+ 9363
+URL:https://dice.fm/event/6b180f889c4b82000191d137
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1811b23a5c0600012b3ff9@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270131T040000Z
+DTEND:20270131T100000Z
+SUMMARY:Club Ratss: Gabss
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1811b23a5
+ c0600012b3ff9
+URL:https://dice.fm/event/6b1811b23a5c0600012b3ff9
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1816d88bfcab0001f106bd@floyd.miami-calendars
+DTSTAMP:20261209T221803Z
+LAST-MODIFIED:20261209T221803Z
+SEQUENCE:0
+DTSTART:20270201T040000Z
+DTEND:20270201T100000Z
+SUMMARY:TBA
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1816d88bf
+ cab0001f106bd
+URL:https://dice.fm/event/6b1816d88bfcab0001f106bd
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af34d6308291100017f7af4@floyd.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:2
+DTSTART:20270214T040000Z
+DTEND:20270214T100000Z
+SUMMARY:Modeselektor
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Modeselektor\nTags: idm\, techno\nAges: 21+\nhttps://di
+ ce.fm/event/lqa6ow-modeselektor-13th-feb-floyd-miami-miami-tickets\nhttps:
+ //edmtrain.com/miami-fl/modeselektor-551901
+URL:https://dice.fm/event/lqa6ow-modeselektor-13th-feb-floyd-miami-miami-ti
+ ckets
+STATUS:CONFIRMED
+CATEGORIES:idm,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea99dd2c054000010bb0c6@floyd.miami-calendars
+DTSTAMP:20261104T161802Z
+LAST-MODIFIED:20261104T161802Z
+SEQUENCE:0
+DTSTART:20270404T230000Z
+DTEND:20270405T020000Z
+SUMMARY:surround project: Joanne Robertson & Carla dal Forno
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6aea99dd2c0
+ 54000010bb0c6
+URL:https://dice.fm/event/6aea99dd2c054000010bb0c6
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+END:VCALENDAR

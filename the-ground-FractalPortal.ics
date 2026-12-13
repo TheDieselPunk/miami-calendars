@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TheDieselPunk//miami-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Ground at Space
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:dice-6aea037c73dd350001f850dd@the-ground.miami-calendars
+DTSTAMP:20261103T161801Z
+LAST-MODIFIED:20261103T161801Z
+SEQUENCE:0
+DTSTART:20261220T040000Z
+DTEND:20261220T100000Z
+SUMMARY:Midnight Service
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6aea037c73d
+ d350001f850dd
+URL:https://dice.fm/event/6aea037c73dd350001f850dd
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea039753eca80001c88dc8@the-ground.miami-calendars
+DTSTAMP:20261103T161801Z
+LAST-MODIFIED:20261103T161801Z
+SEQUENCE:0
+DTSTART:20261227T040000Z
+DTEND:20261227T100000Z
+SUMMARY:Perreo Del Futuro
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6aea039753e
+ ca80001c88dc8
+URL:https://dice.fm/event/6aea039753eca80001c88dc8
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6aea03af8723ec00012e16cc@the-ground.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:2
+DTSTART:20261228T040000Z
+DTEND:20261228T120000Z
+SUMMARY:Groovers Only
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Chico Rose\, Jeff Sorkowitz\, Bryan Softwell\, Swifi\nT
+ ags: tech house\nAges: 21+\nhttps://dice.fm/event/qnx52y-groovers-only-27t
+ h-dec-the-ground-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/chico-
+ rose-jeff-sorkowitz-556097
+URL:https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-mi
+ ami-tickets
+STATUS:CONFIRMED
+CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1851b7ef0b9500012bb143@the-ground.miami-calendars
+DTSTAMP:20261209T101751Z
+LAST-MODIFIED:20261209T101751Z
+SEQUENCE:1
+DTSTART:20270109T040000Z
+DTEND:20270109T120000Z
+SUMMARY:BEATCAMP x RUMBLE IN THE JUNGLE: CRAZE x Dieselboy
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Craze\, Dieselboy\nTags (guess): house\, techno\nhttps:
+ //dice.fm/event/6b1851b7ef0b9500012bb143\nhttps://edmtrain.com/miami-fl/be
+ atcamp-x-rumble-in-the-jungle-craze-559555
+URL:https://dice.fm/event/6b1851b7ef0b9500012bb143
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b18556dd76dec0001cddf30@the-ground.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20270110T040000Z
+DTEND:20270110T120000Z
+SUMMARY:Ritmo Celestial
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b18556dd76
+ dec0001cddf30
+URL:https://dice.fm/event/6b18556dd76dec0001cddf30
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b181c2c9c4b8200017d513a@the-ground.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20270116T040000Z
+DTEND:20270116T120000Z
+SUMMARY:sim0ne
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b181c2c9c4
+ b8200017d513a
+URL:https://dice.fm/event/6b181c2c9c4b8200017d513a
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b185dfc40cf0400015a8dbf@the-ground.miami-calendars
+DTSTAMP:20261208T221803Z
+LAST-MODIFIED:20261208T221803Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T120000Z
+SUMMARY:SAY TECH AND SMILE
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b185dfc40c
+ f0400015a8dbf
+URL:https://dice.fm/event/6b185dfc40cf0400015a8dbf
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b00c31fcfcd400001f78263@the-ground.miami-calendars
+DTSTAMP:20261125T041803Z
+LAST-MODIFIED:20261125T041803Z
+SEQUENCE:0
+DTSTART:20270130T040000Z
+DTEND:20270130T120000Z
+SUMMARY:Emo Nite
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b00c31fcfc
+ d400001f78263
+URL:https://dice.fm/event/6b00c31fcfcd400001f78263
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b18884552e02e00015ce0aa@the-ground.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:1
+DTSTART:20270220T040000Z
+DTEND:20270220T100000Z
+SUMMARY:SPF INFINI MIAMI: TDJ\, CULT MEMBER & MORE
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: TDJ\, Cult Member\, fayt\, Gabriel & Dresden\, Shadow W
+ izard Money Gang\nTags (guess): house\, techno\nhttps://dice.fm/event/6b18
+ 884552e02e00015ce0aa\nhttps://edmtrain.com/miami-fl/tdj-cult-member-559884
+URL:https://dice.fm/event/6b18884552e02e00015ce0aa
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b16ef5338a3270001a60d60@the-ground.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
+DTSTART:20270228T040000Z
+DTEND:20270228T100000Z
+SUMMARY:AEREA
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Aerea\nTags: hard groove\, techno\, trance\nAges: 21+\n
+ https://dice.fm/event/bvbpmk-aerea-27th-feb-the-ground-miami-miami-tickets
+ \nhttps://edmtrain.com/miami-fl/aerea-558963
+URL:https://dice.fm/event/bvbpmk-aerea-27th-feb-the-ground-miami-miami-tick
+ ets
+STATUS:CONFIRMED
+CATEGORIES:hard groove,techno,trance
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b0e297b66f0e30001d0e6c9@the-ground.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
+DTSTART:20270306T040000Z
+DTEND:20270306T100000Z
+SUMMARY:Baauer
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Baauer\nTags: trap\nAges: 21+\nhttps://dice.fm/event/lq
+ 8arr-baauer-5th-mar-the-ground-miami-miami-tickets\nhttps://edmtrain.com/m
+ iami-fl/baauer-557635
+URL:https://dice.fm/event/lq8arr-baauer-5th-mar-the-ground-miami-miami-tick
+ ets
+STATUS:CONFIRMED
+CATEGORIES:trap
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af1e273ced8d2000112e434@the-ground.miami-calendars
+DTSTAMP:20261109T221817Z
+LAST-MODIFIED:20261109T221817Z
+SEQUENCE:0
+DTSTART:20270307T040000Z
+DTEND:20270307T120000Z
+SUMMARY:Miss Bashful
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6af1e273ced
+ 8d2000112e434
+URL:https://dice.fm/event/6af1e273ced8d2000112e434
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b0e2a37a5003900014fc3fa@the-ground.miami-calendars
+DTSTAMP:20261212T101754Z
+LAST-MODIFIED:20261212T101754Z
+SEQUENCE:2
+DTSTART:20270502T030000Z
+DTEND:20270502T090000Z
+SUMMARY:DJ_Dave
+LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: DJ_Dave\nTags: dancepop\nAges: 21+\nhttps://dice.fm/eve
+ nt/lq8aqw-djdave-1st-may-the-ground-miami-miami-tickets\nhttps://edmtrain.
+ com/miami-fl/dj-dave-557636
+URL:https://dice.fm/event/lq8aqw-djdave-1st-may-the-ground-miami-miami-tick
+ ets
+STATUS:CONFIRMED
+CATEGORIES:dancepop
+END:VEVENT
+END:VCALENDAR

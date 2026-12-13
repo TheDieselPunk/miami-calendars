@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TheDieselPunk//miami-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jolene Sound Room
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:19hz-4451416-satoshitomiieamo@jolene.miami-calendars
+DTSTAMP:20261213T161743Z
+LAST-MODIFIED:20261213T161743Z
+SEQUENCE:0
+DTSTART:20261213T030000Z
+DTEND:20261213T090000Z
+SUMMARY:Satoshi Tomiie\, Amo\, Daizy
+LOCATION:Jolene Downtown
+DESCRIPTION:Tags: deep house\, techno\nAges: 21+\nhttps://dice.fm/event/6ae
+ cdfde59b33300013afd8c
+URL:https://dice.fm/event/6aecdfde59b33300013afd8c
+STATUS:CONFIRMED
+CATEGORIES:deep house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b16ee03e14abe000130cbfe@jolene.miami-calendars
+DTSTAMP:20261211T041803Z
+LAST-MODIFIED:20261211T041803Z
+SEQUENCE:1
+DTSTART:20261218T030000Z
+DTEND:20261218T090000Z
+SUMMARY:GARVIN\, JIMII\, & MEGUSTA
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/6b16ee03e14abe000
+ 130cbfe
+URL:https://dice.fm/event/6b16ee03e14abe000130cbfe
+STATUS:CONFIRMED
+CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b0723fcc475220001953935@jolene.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:1
+DTSTART:20261219T030000Z
+DTEND:20261219T090000Z
+SUMMARY:Generous B\, Baby Bass\, & Ben Roberts
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags: disco\, funk\, house\nAges: 21+\nhttps://dice.fm/event/6b
+ 0723fcc475220001953935
+URL:https://dice.fm/event/6b0723fcc475220001953935
+STATUS:CONFIRMED
+CATEGORIES:disco,funk,house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af7733ee0351200015bffd9@jolene.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:1
+DTSTART:20261220T030000Z
+DTEND:20261220T090000Z
+SUMMARY:Mano Le Tough
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Mano Le Tough\, Thunderpony\nTags: tech house\, techno
+ \nAges: 21+\nhttps://dice.fm/event/yy2pna-mano-le-tough-19th-dec-jolene-so
+ und-room-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/mano-le-tough-
+ thunderpony-552858
+URL:https://dice.fm/event/yy2pna-mano-le-tough-19th-dec-jolene-sound-room-m
+ iami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:tech house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6afdfe1e2d0125000139cc10@jolene.miami-calendars
+DTSTAMP:20261204T101752Z
+LAST-MODIFIED:20261204T101752Z
+SEQUENCE:2
+DTSTART:20261221T030000Z
+DTEND:20261221T090000Z
+SUMMARY:Jimi Jules
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Jimi Jules\, Max Stern\nTags: deep house\, minimal\, te
+ ch house\nAges: 21+\nhttps://dice.fm/event/6afdfe1e2d0125000139cc10\nhttps
+ ://edmtrain.com/miami-fl/jimi-jules-max-stern-554528
+URL:https://dice.fm/event/6afdfe1e2d0125000139cc10
+STATUS:CONFIRMED
+CATEGORIES:deep house,minimal,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af7760bfd864c0001b6da48@jolene.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:1
+DTSTART:20261226T030000Z
+DTEND:20261226T090000Z
+SUMMARY:DJ Three b2b Öona Dahl
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: DJ Three\, Öona Dahl\, DIFFER\nTags: deep house\, funk
+ y house\nAges: 21+\nhttps://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25t
+ h-dec-jolene-sound-room-miami-miami-tickets\nhttps://edmtrain.com/miami-fl
+ /dj-three-oona-dahl-552859
+URL:https://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-soun
+ d-room-miami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:deep house,funky house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b19d1bea979d7000159a8a0@jolene.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:0
+DTSTART:20261227T030000Z
+DTEND:20261227T090000Z
+SUMMARY:Klaudie & Alezsandro
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Klaudie\, Alezsandro\nTags (guess): house\, tech house
+ \nhttps://dice.fm/event/6b19d1bea979d7000159a8a0\nhttps://edmtrain.com/mia
+ mi-fl/klaudie-alezsandro-559823
+URL:https://dice.fm/event/6b19d1bea979d7000159a8a0
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af76f74fd864c00010f921a@jolene.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:1
+DTSTART:20261231T030000Z
+DTEND:20261231T090000Z
+SUMMARY:Ben UFO
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Ben UFO\, Jonny From Space\, Milo Ziro\nTags: house\, t
+ echno\nAges: 21+\nhttps://dice.fm/event/2olx77-ben-ufo-30th-dec-jolene-sou
+ nd-room-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/ben-ufo-jonny-f
+ rom-space-552860
+URL:https://dice.fm/event/2olx77-ben-ufo-30th-dec-jolene-sound-room-miami-m
+ iami-tickets
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6acea6ba0671d7000182aa7e@jolene.miami-calendars
+DTSTAMP:20261210T041805Z
+LAST-MODIFIED:20261210T041805Z
+SEQUENCE:1
+DTSTART:20270101T030000Z
+DTEND:20270101T090000Z
+SUMMARY:New Year's Eve: Generous B Presents
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nAges: 21+\nhttps://dice.fm/ev
+ ent/6acea6ba0671d7000182aa7e
+URL:https://dice.fm/event/6acea6ba0671d7000182aa7e
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b04d0492faee500018de7be@jolene.miami-calendars
+DTSTAMP:20261206T101740Z
+LAST-MODIFIED:20261206T101740Z
+SEQUENCE:1
+DTSTART:20270102T030000Z
+DTEND:20270102T090000Z
+SUMMARY:Matias Aguayo
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: Matias Aguayo\, Thunderpony\nTags: minimal\, techno\nAg
+ es: 21+\nhttps://dice.fm/event/783byp-matias-aguayo-1st-jan-jolene-sound-r
+ oom-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/matias-aguayo-thund
+ erpony-555615
+URL:https://dice.fm/event/783byp-matias-aguayo-1st-jan-jolene-sound-room-mi
+ ami-miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:minimal,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b1c3880bd03500001a1ee37@jolene.miami-calendars
+DTSTAMP:20261212T041758Z
+LAST-MODIFIED:20261212T041758Z
+SEQUENCE:1
+DTSTART:20270109T030000Z
+DTEND:20270109T090000Z
+SUMMARY:DJ Tennis
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: DJ Tennis\nTags (guess): house\, tech house\nhttps://di
+ ce.fm/event/6b1c3880bd03500001a1ee37\nhttps://edmtrain.com/miami-fl/dj-ten
+ nis-560172
+URL:https://dice.fm/event/6b1c3880bd03500001a1ee37
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6af3854e0c25ed00014a7b8a@jolene.miami-calendars
+DTSTAMP:20261121T161803Z
+LAST-MODIFIED:20261121T161803Z
+SEQUENCE:2
+DTSTART:20270131T030000Z
+DTEND:20270131T090000Z
+SUMMARY:DJ Swisha
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Lineup: DJ Swisha\nTags: club music\, footwork\, juke\nAges: 21
+ +\nhttps://dice.fm/event/pgokn8-dj-swisha-30th-jan-jolene-sound-room-miami
+ -miami-tickets\nhttps://edmtrain.com/miami-fl/dj-swisha-551934
+URL:https://dice.fm/event/pgokn8-dj-swisha-30th-jan-jolene-sound-room-miami
+ -miami-tickets
+STATUS:CONFIRMED
+CATEGORIES:club music,footwork,juke
+END:VEVENT
+END:VCALENDAR
