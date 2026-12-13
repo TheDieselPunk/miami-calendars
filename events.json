@@ -24,11 +24,9 @@
   },
   {
    "id": "19hz:4451392-frankwalker",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Frank Walker",
-   "artists": [
-    "Frank Walker"
-   ],
+   "artists": [],
    "venue": "Palm Tree Club",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -46,10 +44,7 @@
    "genres_inferred": false,
    "organizer": "Palm Tree Club Miami",
    "description": "",
-   "url": "https://posh.vip/e/frank-walker-presented-by-palm-tree-club-miami-copy",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/frank-walker-535917"
-   ]
+   "url": "https://posh.vip/e/frank-walker-presented-by-palm-tree-club-miami-copy"
   },
   {
    "id": "19hz:4451395-sampleclearanced",
@@ -123,11 +118,9 @@
   },
   {
    "id": "19hz:4451412-hectorromerothel",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Hector Romero / The Love Tempo",
-   "artists": [
-    "Hector Romero"
-   ],
+   "artists": [],
    "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-12",
@@ -143,10 +136,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami121226",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/hector-romero-556439"
-   ]
+   "url": "https://shotgun.live/en/events/madradiomiami121226"
   },
   {
    "id": "19hz:4451412-eddbrokensoundre",
@@ -170,11 +160,9 @@
   },
   {
    "id": "19hz:4451412-jameswyler",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "James Wyler",
-   "artists": [
-    "James Wyler"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -191,18 +179,13 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://dice.fm/event/vvp9m7-james-wyler-12th-dec-upside-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/james-wyler-554867"
-   ]
+   "url": "https://dice.fm/event/vvp9m7-james-wyler-12th-dec-upside-miami-tickets"
   },
   {
    "id": "19hz:4451416-sullivanking",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sullivan King",
-   "artists": [
-    "Sullivan King"
-   ],
+   "artists": [],
    "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-12",
@@ -218,18 +201,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sullivan-king-daer-dayclub-afterdark-213703",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/sullivan-king-550535"
-   ]
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sullivan-king-daer-dayclub-afterdark-213703"
   },
   {
    "id": "19hz:4451416-rodericsurrealfl",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Roderic, Surreal Flight",
-   "artists": [
-    "Roderic"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -246,18 +224,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea089b8723ec0001fbccc7",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/roderic-549814"
-   ]
+   "url": "https://dice.fm/event/6aea089b8723ec0001fbccc7"
   },
   {
    "id": "19hz:4451416-alexstein",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Alex Stein",
-   "artists": [
-    "Alex Stein"
-   ],
+   "artists": [],
    "venue": "Domicile",
    "venue_slug": "domicile",
    "date": "2026-12-12",
@@ -273,25 +246,20 @@
    "genres_inferred": false,
    "organizer": "Altrd State",
    "description": "",
-   "url": "https://dice.fm/event/6afda5e54510ba000182dc6d",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/alex-stein-554510"
-   ]
+   "url": "https://dice.fm/event/6afda5e54510ba000182dc6d"
   },
   {
-   "id": "dice:6aecdfde59b33300013afd8c",
-   "source": "19hz+dice+edmtrain",
-   "title": "Satoshie Tomiie",
-   "artists": [
-    "Satoshi Tomiie"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "id": "19hz:4451416-satoshitomiieamo",
+   "source": "19hz",
+   "title": "Satoshi Tomiie, Amo, Daizy",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-12",
    "start": "2026-12-13T03:00:00+00:00",
    "end": "2026-12-13T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$10+",
    "genres": [
@@ -301,36 +269,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aecdfde59b33300013afd8c",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aecdfde59b33300013afd8c",
-    "https://edmtrain.com/miami-fl/satoshi-tomiie-550561"
-   ]
-  },
-  {
-   "id": "dice:6b0f5cae2e1d0e000133ccb9",
-   "source": "dice",
-   "title": "CARLO VIEUX: LIVE PERFORMANCE",
-   "artists": [],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-12-12",
-   "start": "2026-12-13T03:00:00+00:00",
-   "end": "2026-12-13T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
-   "ages": "",
-   "price": "From $66",
-   "genres": [
-    "bass",
-    "dubstep"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b0f5cae2e1d0e000133ccb9",
-   "cancelled": false
+   "url": "https://dice.fm/event/6aecdfde59b33300013afd8c"
   },
   {
    "id": "19hz:4451416-justinshaffer",
@@ -354,12 +293,9 @@
   },
   {
    "id": "19hz:4451416-greenvelvetjusti",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Green Velvet, Justin Martin, Lumi",
-   "artists": [
-    "Green Velvet",
-    "Justin Martin"
-   ],
+   "artists": [],
    "venue": "Sable",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -376,41 +312,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://feverup.com/m/852013?utm_source=affiliate&utm_medium=impact&utm_campaign=852013&utm_content=254533_EDM%20Train%20LLC&irclickid=UUk1bFXu5xyZUgsxioys91IXUkrUbS0NRV701E0&irgwc=1&afsrc=1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/green-velvet-justin-martin-553553"
-   ]
-  },
-  {
-   "id": "edmtrain:559546",
-   "source": "edmtrain",
-   "title": "GEarBox 001",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-12",
-   "start": "2026-12-13T03:00:00+00:00",
-   "end": "2026-12-13T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/g-ear-box-001?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/gearbox-001-559546"
-   ]
+   "url": "https://feverup.com/m/852013?utm_source=affiliate&utm_medium=impact&utm_campaign=852013&utm_content=254533_EDM%20Train%20LLC&irclickid=UUk1bFXu5xyZUgsxioys91IXUkrUbS0NRV701E0&irgwc=1&afsrc=1"
   },
   {
    "id": "tablelist:0f2541b42b18747e",
-   "source": "19hz+edmtrain+tablelist",
+   "source": "19hz+tablelist",
    "title": "Takuya Nakamura",
-   "artists": [
-    "wev"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-12",
@@ -429,42 +337,30 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/0f2541b42b18747e",
    "alt_urls": [
-    "https://ra.co/events/2532918",
-    "https://edmtrain.com/miami-fl/wev-536457",
-    "https://edmtrain.com/miami-fl/takuya-nakamura-543820"
+    "https://ra.co/events/2532918"
    ]
   },
   {
-   "id": "dice:6aea1dc47426be0001570e63",
-   "source": "19hz+dice+edmtrain",
-   "title": "Max Styler + Emanuel Satie",
-   "artists": [
-    "Max Styler",
-    "Emanuel Satie",
-    "Danyelino",
-    "Tiffy Vera"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4451419-maxstyleremanuel",
+   "source": "19hz",
+   "title": "Max Styler, Emanuel Satie, Danyelino, Tiffy Vera",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-12",
    "start": "2026-12-13T04:00:00+00:00",
    "end": "2026-12-13T17:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $30",
+   "price": "$30+",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea1dc47426be0001570e63",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea1dc47426be0001570e63",
-    "https://edmtrain.com/miami-fl/max-styler-emanuel-satie-549793"
-   ]
+   "url": "https://dice.fm/event/6aea1dc47426be0001570e63"
   },
   {
    "id": "19hz:4451419-sagittariussoire",
@@ -492,16 +388,9 @@
   },
   {
    "id": "19hz:4451419-anotherweekendmi",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Another Weekend: Migue | Guto b2b Lolo | Chach b2b Beco | Natz",
-   "artists": [
-    "Migue",
-    "GUTO",
-    "Lolo",
-    "CHACH",
-    "BECO",
-    "NATZ"
-   ],
+   "artists": [],
    "venue": "Lunasol",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -517,10 +406,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://posh.vip/e/lunasol-in-bloom-aw-events",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lunasol-in-bloom-aw-events-migue-553682"
-   ]
+   "url": "https://posh.vip/e/lunasol-in-bloom-aw-events"
   },
   {
    "id": "19hz:4451422-darmon",
@@ -544,11 +430,9 @@
   },
   {
    "id": "19hz:4451422-sonnyfodera",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sonny Fodera",
-   "artists": [
-    "Sonny Fodera"
-   ],
+   "artists": [],
    "venue": "Liv Miami",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -565,19 +449,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.ticketweb.com/event/id/14322674",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sonny-fodera-537637"
-   ]
+   "url": "https://www.ticketweb.com/event/id/14322674"
   },
   {
    "id": "19hz:4451422-polovichberner",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Polovich, Berner",
-   "artists": [
-    "POLOVICH",
-    "Berner"
-   ],
+   "artists": [],
    "venue": "The Trip",
    "venue_slug": null,
    "date": "2026-12-12",
@@ -594,61 +472,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/3koq3p-polovich-12th-dec-the-trip-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/polovich-berner-557672"
-   ]
-  },
-  {
-   "id": "edmtrain:546672",
-   "source": "edmtrain",
-   "title": "Rhemmasfz, Randy Derricott / DJ RANZ",
-   "artists": [
-    "Rhemmasfz",
-    "Randy Derricott / DJ RANZ"
-   ],
-   "venue": "Tenth Level Tavern",
-   "venue_slug": null,
-   "date": "2026-12-12",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1242 NE 38th St, Oakland Park, FL 33334, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/yasumi-fiesta?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/rhemmasfz-randy-derricott-dj-ranz-546672"
-   ]
-  },
-  {
-   "id": "edmtrain:554245",
-   "source": "edmtrain",
-   "title": "Skihouse: maur.",
-   "artists": [
-    "maur."
-   ],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-12",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/72138607",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/skihouse-maur-554245"
-   ]
+   "url": "https://dice.fm/event/3koq3p-polovich-12th-dec-the-trip-miami-tickets"
   },
   {
    "id": "hardrock:207852",

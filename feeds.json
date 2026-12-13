@@ -72,9 +72,9 @@
   "slug": "kemistry",
   "name": "Kemistry (Fort Lauderdale)",
   "file": "kemistry.ics",
-  "events": 14,
+  "events": 13,
   "estimated_times": 0,
-  "next": "2026-12-12",
+  "next": "2026-12-18",
   "sources": [
    "19hz",
    "dice",
@@ -86,12 +86,11 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 8,
-  "estimated_times": 1,
-  "next": "2026-12-12",
+  "events": 7,
+  "estimated_times": 0,
+  "next": "2026-12-17",
   "sources": [
    "19hz",
-   "edmtrain",
    "shotgun"
   ],
   "hours_note": "Observed on Shotgun: club nights 10 PM-4 AM; live/hardcore shows 6-11 PM."

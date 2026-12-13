@@ -9,16 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4451416-alexstein@domicile.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:0
+DTSTAMP:20261213T161743Z
+LAST-MODIFIED:20261213T161743Z
+SEQUENCE:1
 DTSTART:20261213T030000Z
 DTEND:20261213T100000Z
 SUMMARY:Alex Stein
 LOCATION:Domicile
-DESCRIPTION:Lineup: Alex Stein\nTags: techno\nPresented by: Altrd State\nAg
- es: 18+\nhttps://dice.fm/event/6afda5e54510ba000182dc6d\nhttps://edmtrain.
- com/miami-fl/alex-stein-554510
+DESCRIPTION:Tags: techno\nPresented by: Altrd State\nAges: 18+\nhttps://dic
+ e.fm/event/6afda5e54510ba000182dc6d
 URL:https://dice.fm/event/6afda5e54510ba000182dc6d
 STATUS:CONFIRMED
 CATEGORIES:techno

@@ -8,17 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea1dc47426be0001570e63@club-space.miami-calendars
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:3
+UID:19hz-4451419-maxstyleremanuel@club-space.miami-calendars
+DTSTAMP:20261213T161743Z
+LAST-MODIFIED:20261213T161743Z
+SEQUENCE:0
 DTSTART:20261213T040000Z
 DTEND:20261213T170000Z
-SUMMARY:Max Styler + Emanuel Satie
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Max Styler\, Emanuel Satie\, Danyelino\, Tiffy Vera\nTa
- gs: house\nAges: 21+\nhttps://dice.fm/event/6aea1dc47426be0001570e63\nhttp
- s://edmtrain.com/miami-fl/max-styler-emanuel-satie-549793
+SUMMARY:Max Styler\, Emanuel Satie\, Danyelino\, Tiffy Vera
+LOCATION:Club Space
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/6aea1dc47426be000
+ 1570e63
 URL:https://dice.fm/event/6aea1dc47426be0001570e63
 STATUS:CONFIRMED
 CATEGORIES:house
