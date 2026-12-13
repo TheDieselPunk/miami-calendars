@@ -426,27 +426,6 @@
    "url": "https://shotgun.live/en/events/kitchen-club-x-nocturnal-mass-004"
   },
   {
-   "id": "hardrock:207851",
-   "source": "venue",
-   "title": "Rick Ross & Rubi Rose",
-   "artists": [],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-12-12",
-   "start": "2026-12-12T17:00:00+00:00",
-   "end": "2026-12-12T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207851",
-   "generic_title": false
-  },
-  {
    "id": "19hz:4451392-gennaro",
    "source": "19hz",
    "title": "Gennaro",
@@ -518,34 +497,6 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2604344"
-  },
-  {
-   "id": "shotgun:february-your-arms-are-my-cocoon-sadnees-at-boombox-12-12",
-   "source": "shotgun",
-   "title": "Febuary, Your Arms Are My Cocoon, Sadnees, At Boombox 12/12",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-12",
-   "start": "2026-12-12T23:00:00+00:00",
-   "end": "2026-12-13T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "Equinox Booking",
-   "description": "Equinox Booking Presents February Your Arms Are My Cocoon Sadness Abriction Leaving $18 adv / $20 day of 6 pm all ages Online Tickets are Limited! Once presale tickets are sold out, Tickets will only be available at the door based on capacity. Entry without a presale ticket is not guaranteed.",
-   "url": "https://shotgun.live/en/events/february-your-arms-are-my-cocoon-sadnees-at-boombox-12-12",
-   "tickets": "General Admission $18 (sold out)",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-10T17:08:02.000Z"
   },
   {
    "id": "shotgun:asylum-booking-at-churchill-s-pub",
@@ -657,7 +608,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$22.70",
+   "price": "Free",
    "genres": [
     "melodic house & techno",
     "progressive house",
@@ -667,50 +618,6 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/ella-romand-dec-12"
-  },
-  {
-   "id": "shotgun:nightmare-before-emo-x-mas",
-   "source": "shotgun",
-   "title": "Nightmare Before Emo X-Mas!",
-   "artists": [],
-   "venue": "Kava Daddy",
-   "venue_slug": null,
-   "date": "2026-12-12",
-   "start": "2026-12-13T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/nightmare-before-emo-x-mas"
-  },
-  {
-   "id": "shotgun:kava-point-rock-show",
-   "source": "shotgun",
-   "title": "Kava Point Rock Show",
-   "artists": [],
-   "venue": "Kava Point Kava Bar & Smoke Shop",
-   "venue_slug": null,
-   "date": "2026-12-12",
-   "start": "2026-12-13T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/kava-point-rock-show"
   },
   {
    "id": "shotgun:templarsatlasrosas",
@@ -983,7 +890,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "From $12",
    "genres": [
     "deep house",
     "techno"
@@ -1135,56 +1042,28 @@
    ]
   },
   {
-   "id": "dice:6ac7e104051f140001741eed",
-   "source": "19hz+dice",
-   "title": "Sagittarius Soirée: Mareux, Curses (live) & More",
+   "id": "19hz:4451419-sagittariussoire",
+   "source": "19hz",
+   "title": "Sagittarius Soiree",
    "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "the-ground",
+   "venue": "Floyd",
+   "venue_slug": "floyd",
    "date": "2026-12-12",
    "start": "2026-12-13T04:00:00+00:00",
    "end": "2026-12-13T12:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $15",
+   "price": "$15+",
    "genres": [
     "darkwave",
     "goth",
     "post-punk"
    ],
    "genres_inferred": false,
-   "organizer": "",
+   "organizer": "My Friend Misty X Otherworld",
    "description": "",
-   "url": "https://dice.fm/event/6ac7e104051f140001741eed",
-   "cancelled": false,
-   "alt_urls": [
-    "https://link.dice.fm/sagsoiree"
-   ]
-  },
-  {
-   "id": "dice:6ac7e104051f140001741eed",
-   "source": "dice",
-   "title": "Sagittarius Soirée: Mareux, Curses (live) & More",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-12",
-   "start": "2026-12-13T04:00:00+00:00",
-   "end": "2026-12-13T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "From $15",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ac7e104051f140001741eed",
-   "cancelled": false
+   "url": "https://link.dice.fm/sagsoiree"
   },
   {
    "id": "19hz:4451419-anotherweekendmi",
@@ -1275,7 +1154,7 @@
    "venue_slug": "boombox",
    "date": "2026-12-12",
    "start": "2026-12-13T04:30:00+00:00",
-   "end": "2026-12-13T10:00:00+00:00",
+   "end": "2026-12-13T08:30:00+00:00",
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",

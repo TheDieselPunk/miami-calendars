@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6ac7e104051f140001741eed@the-ground.miami-calendars
-DTSTAMP:20261109T221817Z
-LAST-MODIFIED:20261109T221817Z
-SEQUENCE:2
-DTSTART:20261213T040000Z
-DTEND:20261213T120000Z
-SUMMARY:Sagittarius Soirée: Mareux\, Curses (live) & More
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags: darkwave\, goth\, post-punk\nAges: 21+\nhttps://dice.fm/e
- vent/6ac7e104051f140001741eed\nhttps://link.dice.fm/sagsoiree
-URL:https://dice.fm/event/6ac7e104051f140001741eed
-STATUS:CONFIRMED
-CATEGORIES:darkwave,goth,post-punk
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aea037c73dd350001f850dd@the-ground.miami-calendars
 DTSTAMP:20261103T161801Z
 LAST-MODIFIED:20261103T161801Z

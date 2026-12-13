@@ -17,9 +17,9 @@
   "slug": "the-ground",
   "name": "The Ground at Space",
   "file": "the-ground.ics",
-  "events": 14,
+  "events": 13,
   "estimated_times": 0,
-  "next": "2026-12-12",
+  "next": "2026-12-19",
   "sources": [
    "19hz",
    "dice",
@@ -86,7 +86,7 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 10,
+  "events": 9,
   "estimated_times": 0,
   "next": "2026-12-11",
   "sources": [
@@ -131,7 +131,7 @@
   "slug": "daer",
   "name": "DAER (Hard Rock Hollywood)",
   "file": "daer.ics",
-  "events": 51,
+  "events": 50,
   "estimated_times": 0,
   "next": "2026-12-12",
   "sources": [
