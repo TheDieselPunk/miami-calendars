@@ -475,27 +475,6 @@
    "url": "https://dice.fm/event/3koq3p-polovich-12th-dec-the-trip-miami-tickets"
   },
   {
-   "id": "hardrock:207852",
-   "source": "venue",
-   "title": "Sunkiss Sunday",
-   "artists": [],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-12-13",
-   "start": "2026-12-13T17:00:00+00:00",
-   "end": "2026-12-13T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207852",
-   "generic_title": false
-  },
-  {
    "id": "19hz:4451488-ronyseikaly",
    "source": "19hz",
    "title": "Rony Seikaly",
@@ -616,26 +595,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/eelke-kleijn-536967"
    ]
-  },
-  {
-   "id": "shotgun:our-christmas-concert",
-   "source": "shotgun",
-   "title": "Our Christmas Concert",
-   "artists": [],
-   "venue": "Koubek Center",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T23:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/our-christmas-concert"
   },
   {
    "id": "shotgun:riot-sessions-dec-13",
@@ -792,30 +751,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/the-kimonos-556615"
    ]
-  },
-  {
-   "id": "dice:6aea031485f24b0001343ecc",
-   "source": "dice",
-   "title": "Thunderpony's Saloon presents All Night Royal Rumble",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-13",
-   "start": "2026-12-14T04:00:00+00:00",
-   "end": "2026-12-14T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "From $10",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aea031485f24b0001343ecc",
-   "cancelled": false
   },
   {
    "id": "19hz:4451599-efx",
@@ -1102,9 +1037,16 @@
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
-   "source": "19hz",
+   "source": "19hz+edmtrain",
    "title": "Secret Thursdays: Blake Transou, Kayzz, Marco Neves, Reydel, Sebastian Burka, The Feds, Yoi",
-   "artists": [],
+   "artists": [
+    "Reydel",
+    "Kayzz",
+    "Blake Transou",
+    "Marco Neves",
+    "Sebastian Burka",
+    "the feds"
+   ],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-17",
@@ -1121,7 +1063,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aff1bc341b1cb000104305f"
+   "url": "https://dice.fm/event/6aff1bc341b1cb000104305f",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/secret-thursdays-reydel-560340"
+   ]
   },
   {
    "id": "dice:6b16ee03e14abe000130cbfe",
@@ -2784,7 +2729,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": " (sold out)",
    "genres": [
     "house",
     "techno"
@@ -6059,6 +6004,33 @@
    ]
   },
   {
+   "id": "edmtrain:560371",
+   "source": "edmtrain",
+   "title": "Dan Ghenacia, Boo Williams, Reptant",
+   "artists": [
+    "Dan Ghenacia",
+    "Boo Williams",
+    "Reptant"
+   ],
+   "venue": "94th Aero Squadron",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1395 NW 57th Ave, Miami, FL 33126, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/r3y5ey?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dan-ghenacia-boo-williams-560371"
+   ]
+  },
+  {
    "id": "edmtrain:558350",
    "source": "edmtrain",
    "title": "Barker",
@@ -8098,29 +8070,6 @@
    ]
   },
   {
-   "id": "edmtrain:559704",
-   "source": "edmtrain",
-   "title": "Groove Cruise Miami 2028",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2027-01-20",
-   "start": "2027-01-20T20:00:00+00:00",
-   "end": "2027-01-21T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.groovecruise.com/groove-cruise-2028",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559704"
-   ]
-  },
-  {
    "id": "19hz:4455235-groovecruise",
    "source": "19hz+edmtrain",
    "title": "Groove Cruise",
@@ -8142,8 +8091,7 @@
    "description": "",
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-458943",
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559705"
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-458943"
    ]
   },
   {
@@ -8216,29 +8164,6 @@
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/groove-cruise-miami-458944"
-   ]
-  },
-  {
-   "id": "edmtrain:559706",
-   "source": "edmtrain",
-   "title": "Groove Cruise Miami 2028",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2027-01-22",
-   "start": "2027-01-22T20:00:00+00:00",
-   "end": "2027-01-23T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.groovecruise.com/groove-cruise-2028",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559706"
    ]
   },
   {
@@ -8494,29 +8419,6 @@
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/groove-cruise-miami-458945"
-   ]
-  },
-  {
-   "id": "edmtrain:559707",
-   "source": "edmtrain",
-   "title": "Groove Cruise Miami 2028",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2027-01-23",
-   "start": "2027-01-23T20:00:00+00:00",
-   "end": "2027-01-24T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.groovecruise.com/groove-cruise-2028",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559707"
    ]
   },
   {
@@ -8845,29 +8747,6 @@
    "url": "https://www.groovecruise.com/",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/groove-cruise-miami-458946"
-   ]
-  },
-  {
-   "id": "edmtrain:559708",
-   "source": "edmtrain",
-   "title": "Groove Cruise Miami 2028",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2027-01-24",
-   "start": "2027-01-24T20:00:00+00:00",
-   "end": "2027-01-25T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.groovecruise.com/groove-cruise-2028",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559708"
    ]
   },
   {
@@ -12092,6 +11971,121 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/ocean-alley-29-may",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:559704",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2028-01-20",
+   "start": "2028-01-20T20:00:00+00:00",
+   "end": "2028-01-21T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559704"
+   ]
+  },
+  {
+   "id": "edmtrain:559705",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2028-01-21",
+   "start": "2028-01-21T20:00:00+00:00",
+   "end": "2028-01-22T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559705"
+   ]
+  },
+  {
+   "id": "edmtrain:559706",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2028-01-22",
+   "start": "2028-01-22T20:00:00+00:00",
+   "end": "2028-01-23T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559706"
+   ]
+  },
+  {
+   "id": "edmtrain:559707",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2028-01-23",
+   "start": "2028-01-23T20:00:00+00:00",
+   "end": "2028-01-24T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559707"
+   ]
+  },
+  {
+   "id": "edmtrain:559708",
+   "source": "edmtrain",
+   "title": "Groove Cruise Miami 2028",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2028-01-24",
+   "start": "2028-01-24T20:00:00+00:00",
+   "end": "2028-01-25T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.groovecruise.com/groove-cruise-2028",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559708"
+   ]
   }
  ]
 }

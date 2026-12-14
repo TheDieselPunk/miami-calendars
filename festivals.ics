@@ -121,33 +121,16 @@ URL:https://www.tixr.com/pr/edmtrain/170476
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559704@festivals.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
-DTSTART:20270120T200000Z
-DTEND:20270121T070000Z
-SUMMARY:Groove Cruise Miami 2028
-LOCATION:Miami\, Miami\, FL\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://www.groovecru
- ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
- ami-2028-559704
-URL:https://www.groovecruise.com/groove-cruise-2028
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4455235-groovecruise@festivals.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:1
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:2
 DTSTART:20270121T220000Z
 DTEND:20270122T140000Z
 SUMMARY:Groove Cruise
 LOCATION:1015 N America Way Ste 210
 DESCRIPTION:Tags: multigenre edm\nAges: 21+\nhttps://www.groovecruise.com/
- \nhttps://edmtrain.com/miami-fl/groove-cruise-miami-2028-559705\nhttps://e
- dmtrain.com/miami-fl/groove-cruise-miami-458943
+ \nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458943
 URL:https://www.groovecruise.com/
 STATUS:CONFIRMED
 CATEGORIES:multigenre edm
@@ -168,22 +151,6 @@ URL:https://www.groovecruise.com/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559706@festivals.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
-DTSTART:20270122T200000Z
-DTEND:20270123T070000Z
-SUMMARY:Groove Cruise Miami 2028
-LOCATION:Miami\, Miami\, FL\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://www.groovecru
- ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
- ami-2028-559706
-URL:https://www.groovecruise.com/groove-cruise-2028
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-458945@festivals.miami-calendars
 DTSTAMP:20261209T221803Z
 LAST-MODIFIED:20261209T221803Z
@@ -196,22 +163,6 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
   the listing has no start time yet. Check the link.\nhttps://www.groovecru
  ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458945
 URL:https://www.groovecruise.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-559707@festivals.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
-DTSTART:20270123T200000Z
-DTEND:20270124T070000Z
-SUMMARY:Groove Cruise Miami 2028
-LOCATION:Miami\, Miami\, FL\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://www.groovecru
- ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
- ami-2028-559707
-URL:https://www.groovecruise.com/groove-cruise-2028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -245,22 +196,6 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
   the listing has no start time yet. Check the link.\nhttps://www.groovecru
  ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458946
 URL:https://www.groovecruise.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-559708@festivals.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
-DTSTART:20270124T200000Z
-DTEND:20270125T070000Z
-SUMMARY:Groove Cruise Miami 2028
-LOCATION:Miami\, Miami\, FL\, USA
-DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
-  the listing has no start time yet. Check the link.\nhttps://www.groovecru
- ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
- ami-2028-559708
-URL:https://www.groovecruise.com/groove-cruise-2028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -436,6 +371,86 @@ DESCRIPTION:Lineup: BUNT.\nTimes are an estimate from Festivals & one-offs'
  //discopresents.com/event/2027-0512-miami-northbeachbandshell\nhttps://edm
  train.com/miami-fl/bunt-552879
 URL:https://discopresents.com/event/2027-0512-miami-northbeachbandshell
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559704@festivals.miami-calendars
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:1
+DTSTART:20280120T200000Z
+DTEND:20280121T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559704
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559705@festivals.miami-calendars
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:0
+DTSTART:20280121T200000Z
+DTEND:20280122T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559705
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559706@festivals.miami-calendars
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:1
+DTSTART:20280122T200000Z
+DTEND:20280123T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559706
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559707@festivals.miami-calendars
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:1
+DTSTART:20280123T200000Z
+DTEND:20280124T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559707
+URL:https://www.groovecruise.com/groove-cruise-2028
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-559708@festivals.miami-calendars
+DTSTAMP:20261214T041749Z
+LAST-MODIFIED:20261214T041749Z
+SEQUENCE:1
+DTSTART:20280124T200000Z
+DTEND:20280125T070000Z
+SUMMARY:Groove Cruise Miami 2028
+LOCATION:Miami\, Miami\, FL\, USA
+DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
+  the listing has no start time yet. Check the link.\nhttps://www.groovecru
+ ise.com/groove-cruise-2028\nhttps://edmtrain.com/miami-fl/groove-cruise-mi
+ ami-2028-559708
+URL:https://www.groovecruise.com/groove-cruise-2028
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

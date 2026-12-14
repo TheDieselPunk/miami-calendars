@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 23,
+  "events": 22,
   "estimated_times": 0,
   "next": "2026-12-12",
   "sources": [
@@ -130,7 +130,7 @@
   "slug": "daer",
   "name": "DAER (Hard Rock Hollywood)",
   "file": "daer.ics",
-  "events": 49,
+  "events": 48,
   "estimated_times": 0,
   "next": "2026-12-12",
   "sources": [
@@ -171,8 +171,8 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 27,
-  "estimated_times": 18,
+  "events": 28,
+  "estimated_times": 19,
   "next": "2026-12-17",
   "sources": [
    "19hz",
