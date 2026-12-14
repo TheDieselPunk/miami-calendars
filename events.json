@@ -24,11 +24,9 @@
   },
   {
    "id": "19hz:4451488-wenzday",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Wenzday",
-   "artists": [
-    "Wenzday"
-   ],
+   "artists": [],
    "venue": "Sparrow",
    "venue_slug": null,
    "date": "2026-12-13",
@@ -44,10 +42,7 @@
    "genres_inferred": false,
    "organizer": "Paradise Found",
    "description": "",
-   "url": "https://posh.vip/e/paradise-found-presents-wenzday",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/wenzday-556077"
-   ]
+   "url": "https://posh.vip/e/paradise-found-presents-wenzday"
   },
   {
    "id": "19hz:4451491-pangeasessiondav",
@@ -96,11 +91,9 @@
   },
   {
    "id": "19hz:4451496-sundanceweelkekl",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sundance w/ Eelke Kleijn Live",
-   "artists": [
-    "Eelke Kleijn"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-13",
@@ -117,10 +110,7 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://ra.co/events/2551228",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/eelke-kleijn-536967"
-   ]
+   "url": "https://ra.co/events/2551228"
   },
   {
    "id": "tablelist:e3a9307b00fbc5e3",
@@ -144,13 +134,9 @@
   },
   {
    "id": "19hz:4451503-lazarocasanovani",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Lazaro Casanova, Nicole Fiallo, Doc Brown",
-   "artists": [
-    "Lazaro Casanova",
-    "Nicole Fiallo",
-    "Doc Brown"
-   ],
+   "artists": [],
    "venue": "1-800-Lucky",
    "venue_slug": null,
    "date": "2026-12-13",
@@ -167,18 +153,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/aavvxq-sundays-lazaro-casanova-nicole-fiallo-doc-brown-13th-dec-1-800-lucky-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557882"
-   ]
+   "url": "https://dice.fm/event/aavvxq-sundays-lazaro-casanova-nicole-fiallo-doc-brown-13th-dec-1-800-lucky-miami-tickets"
   },
   {
    "id": "19hz:4451503-mistergray",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Mister Gray",
-   "artists": [
-    "Mister Gray"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-13",
@@ -195,18 +176,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://speakeasygo.com/event/EVE-RPFFAB",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/mister-gray-545153"
-   ]
+   "url": "https://speakeasygo.com/event/EVE-RPFFAB"
   },
   {
    "id": "19hz:4451508-kimonos",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Kimonos",
-   "artists": [
-    "The Kimonos"
-   ],
+   "artists": [],
    "venue": "Bagatelle Miami River",
    "venue_slug": null,
    "date": "2026-12-13",
@@ -223,10 +199,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-7Z6TWX",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/the-kimonos-556615"
-   ]
+   "url": "https://spkeasy.com/event/EVE-7Z6TWX"
   },
   {
    "id": "19hz:4451599-efx",
@@ -3404,7 +3377,7 @@
   {
    "id": "dice:6aea03471652850001b13939",
    "source": "19hz+dice+edmtrain",
-   "title": "RE:FLECT",
+   "title": "RE:FLECT: Beste Hira, Max Stern & Shir Miya",
    "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
