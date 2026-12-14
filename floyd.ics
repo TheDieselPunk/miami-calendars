@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451419-sagittariussoire@floyd.miami-calendars
-DTSTAMP:20261213T041748Z
-LAST-MODIFIED:20261213T041748Z
-SEQUENCE:0
-DTSTART:20261213T040000Z
-DTEND:20261213T120000Z
-SUMMARY:Sagittarius Soiree
-LOCATION:Floyd
-DESCRIPTION:Tags: darkwave\, goth\, post-punk\nPresented by: My Friend Mist
- y X Otherworld\nAges: 21+\nhttps://link.dice.fm/sagsoiree
-URL:https://link.dice.fm/sagsoiree
-STATUS:CONFIRMED
-CATEGORIES:darkwave,goth,post-punk
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6ae22470c173cf000152ed75@floyd.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z

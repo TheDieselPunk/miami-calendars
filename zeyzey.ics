@@ -8,35 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-0f2541b42b18747e@zeyzey.miami-calendars
-DTSTAMP:20261213T161743Z
-LAST-MODIFIED:20261213T161743Z
-SEQUENCE:2
-DTSTART:20261213T030000Z
-DTEND:20261213T070000Z
-SUMMARY:Takuya Nakamura
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: idm\, jungle\nAges: 18+\nhttps://buy.tablelist.com/e/0f25
- 41b42b18747e\nhttps://ra.co/events/2532918
-URL:https://buy.tablelist.com/e/0f2541b42b18747e
-STATUS:CONFIRMED
-CATEGORIES:idm,jungle
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-e3a9307b00fbc5e3@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261214T101744Z
+LAST-MODIFIED:20261214T101744Z
+SEQUENCE:1
 DTSTART:20261214T000000Z
 DTEND:20261214T070000Z
 SUMMARY:Ax And The Hatchetmen - The Late Checkout Tour 2026
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: indie/alternative\nhttps://buy.tablelist.com/e/e3a9307b00
- fbc5e3\nhttps://calendar.zeyzeymiami.com/shows/ax-and-the-hatchetmen-the-l
- ate-checkout-tour-2026-13-dec
+DESCRIPTION:https://buy.tablelist.com/e/e3a9307b00fbc5e3
 URL:https://buy.tablelist.com/e/e3a9307b00fbc5e3
 STATUS:CONFIRMED
-CATEGORIES:indie/alternative
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-la-vida-boheme-set-acustico-16-dec@zeyzey.miami-calendars
