@@ -70,9 +70,9 @@ CATEGORIES:r&b/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-c5fa97a9191d38d3@zeyzey.miami-calendars
-DTSTAMP:20261201T161756Z
-LAST-MODIFIED:20261201T161756Z
-SEQUENCE:1
+DTSTAMP:20261214T221742Z
+LAST-MODIFIED:20261214T221742Z
+SEQUENCE:2
 DTSTART:20261220T000000Z
 DTEND:20261220T060000Z
 SUMMARY:Daymé Arocena - La Última Rumba
@@ -80,8 +80,7 @@ LOCATION:ZeyZey Miami
 DESCRIPTION:Tags: latin\nhttps://buy.tablelist.com/e/c5fa97a9191d38d3\nhttp
  s://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec\nh
  ttps://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec\nh
- ttps://calendar.zeyzeymiami.com/shows/salsa-z-19-dec\nhttps://calendar.zey
- zeymiami.com/shows/una-noche-en-nuyorico-19-dec
+ ttps://calendar.zeyzeymiami.com/shows/salsa-z-19-dec
 URL:https://buy.tablelist.com/e/c5fa97a9191d38d3
 STATUS:CONFIRMED
 CATEGORIES:latin
@@ -201,6 +200,19 @@ DESCRIPTION:Lineup: Dabeull\nTags: disco\, funk\nAges: 21+\nhttps://buy.tab
 URL:https://buy.tablelist.com/e/056afff492e2700b
 STATUS:CONFIRMED
 CATEGORIES:disco,funk
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-armen-miran-01-jan@zeyzey.miami-calendars
+DTSTAMP:20261214T221742Z
+LAST-MODIFIED:20261214T221742Z
+SEQUENCE:0
+DTSTART:20270102T010000Z
+DTEND:20270102T080000Z
+SUMMARY:Armen Miran
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan
+URL:https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-party-pupils-02-jan@zeyzey.miami-calendars
@@ -425,19 +437,6 @@ DESCRIPTION:Lineup: DJ Minx\, DJ Holographic\nTags: house\nAges: 21+\nhttps
 URL:https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan
 STATUS:CONFIRMED
 CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
-DTSTAMP:20261214T161742Z
-LAST-MODIFIED:20261214T161742Z
-SEQUENCE:0
-DTSTART:20270131T020000Z
-DTEND:20270131T060000Z
-SUMMARY:Bianconero
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
-URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
-STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
