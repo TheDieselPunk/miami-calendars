@@ -1942,7 +1942,7 @@
    ],
    "genres_inferred": false,
    "organizer": "The Boombox Miami",
-   "description": "Timeless records that keep the floor moving. DJ IDGAF KISSPARADE MISTER LO REN 18+ free for 12+ Must bring physical ID for entry",
+   "description": "Timeless records that keep the floor moving. DJ IDGAF KISSPARADE MISTER LO REN 21+: Free Entry 18+: Cover $ TBD Must bring physical ID for entry No photos of IDs will be accepted for entry",
    "url": "https://shotgun.live/en/events/ritmo-y-sabor",
    "tickets": "RSVP Free",
    "cancelled": false,
@@ -2360,6 +2360,29 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2599453"
+  },
+  {
+   "id": "shotgun:oscar-g-humans-alike-dec-20",
+   "source": "shotgun",
+   "title": "Humans Alike W/ Oscar G & More",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-20",
+   "start": "2026-12-21T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/oscar-g-humans-alike-dec-20"
   },
   {
    "id": "dice:6afdfe1e2d0125000139cc10",
@@ -4517,7 +4540,7 @@
   {
    "id": "shotgun:new-years-eve-2027-edge",
    "source": "shotgun",
-   "title": "Nye 2027 At Edge",
+   "title": "Nye 2027 W/ Amal Nemer At Edge",
    "artists": [],
    "venue": "EDGE MIAMI",
    "venue_slug": null,
@@ -4773,6 +4796,30 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b0f318d2e1d0e0001fd0c19"
+  },
+  {
+   "id": "shotgun:hoy-como-ayer-present-nye-w-ayme-canto",
+   "source": "shotgun",
+   "title": "Hoy Como Ayer Present: Nye W/ Ayme Canto",
+   "artists": [],
+   "venue": "Hoy Como Ayer",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": "2027-01-01T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$50.00",
+   "genres": [
+    "afro",
+    "r&b",
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/hoy-como-ayer-present-nye-w-ayme-canto"
   },
   {
    "id": "dice:6acea6ba0671d7000182aa7e",
@@ -5974,7 +6021,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $70",
+   "price": "From $80",
    "genres": [
     "techno"
    ],
