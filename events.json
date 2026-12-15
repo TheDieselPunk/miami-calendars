@@ -420,7 +420,7 @@
   {
    "id": "shotgun:marchik-dmeyer-dec-17",
    "source": "19hz+edmtrain+shotgun",
-   "title": "Marchik, Dmeyer, Marie Posa, Shikari",
+   "title": "Marchik, Dmeyer, Marie Posa, Fabio Lopes, Shikari",
    "artists": [
     "Marchik",
     "Dmeyer",
@@ -636,6 +636,29 @@
    "organizer": "",
    "description": "",
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020261217/mentirosa-thursday/?ref=raco"
+  },
+  {
+   "id": "edmtrain:560736",
+   "source": "edmtrain",
+   "title": "Rockwell Talent",
+   "artists": [],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-MMQIEM?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/rockwell-talent-560736"
+   ]
   },
   {
    "id": "edmtrain:560285",
@@ -1422,6 +1445,46 @@
    ]
   },
   {
+   "id": "edmtrain:560768",
+   "source": "edmtrain",
+   "title": "Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla",
+   "artists": [
+    "Booger",
+    "2svcio",
+    "91Octane",
+    "ChaosDubz",
+    "Cutgutz",
+    "Drench dubz",
+    "Ezy",
+    "Ginza Line",
+    "Jumbee",
+    "M:CASS",
+    "Notorious Nick",
+    "Oxys",
+    "Vengeance Dub",
+    "Verisa",
+    "Vyrus",
+    "Yilla"
+   ],
+   "venue": "Live Stream",
+   "venue_slug": null,
+   "date": "2026-12-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.twitch.tv/phanosity",
+   "alt_urls": [
+    "https://edmtrain.com/live-streams/phanosity-presents-holiday-for-charity-booger-560768"
+   ]
+  },
+  {
    "id": "edmtrain:555404",
    "source": "edmtrain",
    "title": "German Brigante",
@@ -1519,6 +1582,37 @@
    "url": "https://ra.co/events/2599621"
   },
   {
+   "id": "shotgun:benefica-pop-up-wax-n-dance-2nd-anniversary",
+   "source": "shotgun",
+   "title": "Benéfica Pop Up + Wax 'n Dance 2nd Anniversary",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-19",
+   "start": "2026-12-19T19:00:00+00:00",
+   "end": "2026-12-20T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, EE. UU.",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Benéfica",
+   "description": "Benéfica Pop Up by the River, with Mad Radio. Dec 19, 2 to 10 PM. Local brands, DJs curated by Wax 'N Dance (celebrating their 2nd anniversary), a special menu by chef Vima Castillo and the La Jardinea bar takeover, all by the river. Part of what the brands contribute goes to children in Colombia.",
+   "url": "https://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-anniversary",
+   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-15T00:01:03.000Z"
+  },
+  {
    "id": "19hz:4452064-vanjee",
    "source": "19hz",
    "title": "Vanjee",
@@ -1593,9 +1687,13 @@
   },
   {
    "id": "dice:6a6261171e9f6e0001fe74da",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "CANDYLAND : 30 YEAR ANNIVERSARY",
-   "artists": [],
+   "artists": [
+    "DJ Icey",
+    "Dillinja",
+    "Danny Daze"
+   ],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-12-19",
@@ -1613,7 +1711,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6a6261171e9f6e0001fe74da",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/candyland-dj-icey-524556"
+   ]
   },
   {
    "id": "19hz:4452079-krampusscratchdh",
@@ -1638,6 +1739,29 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2582223"
+  },
+  {
+   "id": "shotgun:yoko-presents-dec-19",
+   "source": "shotgun",
+   "title": "Yoko Presents",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": "2026-12-20T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$22.70",
+   "genres": [
+    "progressive house",
+    "organic house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/yoko-presents-dec-19"
   },
   {
    "id": "shotgun:madradiomiami121926",
@@ -1697,29 +1821,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/dosem-543813"
    ]
-  },
-  {
-   "id": "shotgun:yoko-presents-dec-19",
-   "source": "shotgun",
-   "title": "Yoko Presents",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": "2026-12-20T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "progressive house",
-    "organic house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/yoko-presents-dec-19"
   },
   {
    "id": "hardrock:207838",
@@ -3116,7 +3217,7 @@
   {
    "id": "shotgun:sam-baroni-mantra-dec-26",
    "source": "shotgun",
-   "title": "Sam Baroni By Mantr",
+   "title": "Sam Baroni By Mantra",
    "artists": [],
    "venue": "AIRE Miami",
    "venue_slug": null,
@@ -5150,7 +5251,7 @@
   {
    "id": "zeyzey:armen-miran-01-jan",
    "source": "venue",
-   "title": "Armen Miran",
+   "title": "Armen Miran (Free Entry)",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
@@ -5160,8 +5261,10 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
-   "genres": [],
+   "price": "Free",
+   "genres": [
+    "dance/electronic"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
@@ -6365,6 +6468,27 @@
    ]
   },
   {
+   "id": "zeyzey:y2kill-08-jan",
+   "source": "venue",
+   "title": "Y2KILL (Free Entry)",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-08",
+   "start": "2027-01-09T01:00:00+00:00",
+   "end": "2027-01-09T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/y2kill-08-jan",
+   "cancelled": false
+  },
+  {
    "id": "shotgun:stuba-afro-rituals-jan-08",
    "source": "edmtrain+shotgun",
    "title": "Stuba By Afro Rituals",
@@ -6374,7 +6498,7 @@
    "venue": "AIRE Miami",
    "venue_slug": null,
    "date": "2027-01-08",
-   "start": "2027-01-09T03:00:00+00:00",
+   "start": "2027-01-09T02:00:00+00:00",
    "end": null,
    "time_estimated": false,
    "address": "",

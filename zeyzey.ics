@@ -203,16 +203,18 @@ CATEGORIES:disco,funk
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-armen-miran-01-jan@zeyzey.miami-calendars
-DTSTAMP:20261214T221742Z
-LAST-MODIFIED:20261214T221742Z
-SEQUENCE:0
+DTSTAMP:20261215T041746Z
+LAST-MODIFIED:20261215T041746Z
+SEQUENCE:1
 DTSTART:20270102T010000Z
 DTEND:20270102T080000Z
-SUMMARY:Armen Miran
+SUMMARY:Armen Miran (Free Entry)
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ armen-miran-01-jan
 URL:https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan
 STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-party-pupils-02-jan@zeyzey.miami-calendars
@@ -245,6 +247,19 @@ DESCRIPTION:Tags: reggae\nhttps://calendar.zeyzeymiami.com/shows/uma-galera
 URL:https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan
 STATUS:CONFIRMED
 CATEGORIES:reggae
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-y2kill-08-jan@zeyzey.miami-calendars
+DTSTAMP:20261215T041746Z
+LAST-MODIFIED:20261215T041746Z
+SEQUENCE:0
+DTSTART:20270109T010000Z
+DTEND:20270109T080000Z
+SUMMARY:Y2KILL (Free Entry)
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/y2kill-08-jan
+URL:https://calendar.zeyzeymiami.com/shows/y2kill-08-jan
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-0
