@@ -380,10 +380,10 @@ CATEGORIES:punk
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-disco-domingo-volume-8-24-jan@zeyzey.miami-calendars
-DTSTAMP:20261208T161743Z
-LAST-MODIFIED:20261208T161743Z
-SEQUENCE:0
-DTSTART:20270124T170000Z
+DTSTAMP:20261215T161752Z
+LAST-MODIFIED:20261215T161752Z
+SEQUENCE:1
+DTSTART:20270124T190000Z
 DTEND:20270125T060000Z
 SUMMARY:Disco Domingo\, Volume 8
 LOCATION:ZeyZey Miami
@@ -714,6 +714,19 @@ STATUS:CONFIRMED
 CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-pete-bas-07-apr@zeyzey.miami-calendars
+DTSTAMP:20261215T161752Z
+LAST-MODIFIED:20261215T161752Z
+SEQUENCE:0
+DTSTART:20270407T230000Z
+DTEND:20270408T050000Z
+SUMMARY:Pete & Bas
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/pete-bas-07-apr
+URL:https://calendar.zeyzeymiami.com/shows/pete-bas-07-apr
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-the-growlers-city-club-live-08-apr@zeyzey.miami-calendars
 DTSTAMP:20261020T161813Z
 LAST-MODIFIED:20261020T161813Z
@@ -773,6 +786,19 @@ DESCRIPTION:Tags: jazz\nhttps://calendar.zeyzeymiami.com/shows/meldrop-15-a
 URL:https://calendar.zeyzeymiami.com/shows/meldrop-15-apr
 STATUS:CONFIRMED
 CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-rehash-24-apr@zeyzey.miami-calendars
+DTSTAMP:20261215T161752Z
+LAST-MODIFIED:20261215T161752Z
+SEQUENCE:0
+DTSTART:20270424T230000Z
+DTEND:20270425T050000Z
+SUMMARY:Rehash
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/rehash-24-apr
+URL:https://calendar.zeyzeymiami.com/shows/rehash-24-apr
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-fruit-bats-29-apr@zeyzey.miami-calendars
