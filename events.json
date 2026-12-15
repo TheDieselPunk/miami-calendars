@@ -1,207 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4451488-ronyseikaly",
-   "source": "19hz",
-   "title": "Rony Seikaly",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T21:00:00+00:00",
-   "end": "2026-12-14T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "19hz:4451488-wenzday",
-   "source": "19hz",
-   "title": "Wenzday",
-   "artists": [],
-   "venue": "Sparrow",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T21:00:00+00:00",
-   "end": "2026-12-14T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "Fort Lauderdale",
-   "ages": "",
-   "price": "$10+",
-   "genres": [
-    "bass house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Paradise Found",
-   "description": "",
-   "url": "https://posh.vip/e/paradise-found-presents-wenzday"
-  },
-  {
-   "id": "19hz:4451491-pangeasessiondav",
-   "source": "19hz",
-   "title": "Pangea Session: David Solero, Rich Medina, Sadar Bahar",
-   "artists": [],
-   "venue": "Dante's Hifi",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T22:00:00+00:00",
-   "end": "2026-12-14T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2604346"
-  },
-  {
-   "id": "19hz:4451491-chillinngrilling",
-   "source": "19hz",
-   "title": "Chillin N Grillin: Godisound",
-   "artists": [],
-   "venue": "Lion's Den at Fooqs",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T22:00:00+00:00",
-   "end": "2026-12-14T03:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "free w/rsvp",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.therumor.com/p/godi"
-  },
-  {
-   "id": "19hz:4451496-sundanceweelkekl",
-   "source": "19hz",
-   "title": "Sundance w/ Eelke Kleijn Live",
-   "artists": [],
-   "venue": "Upside",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-13T23:00:00+00:00",
-   "end": "2026-12-14T05:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free b4 8pm / $23",
-   "genres": [
-    "deep house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Apex",
-   "description": "",
-   "url": "https://ra.co/events/2551228"
-  },
-  {
-   "id": "tablelist:e3a9307b00fbc5e3",
-   "source": "tablelist",
-   "title": "Ax And The Hatchetmen - The Late Checkout Tour 2026",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-13",
-   "start": "2026-12-14T00:00:00+00:00",
-   "end": "2026-12-14T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/e3a9307b00fbc5e3"
-  },
-  {
-   "id": "19hz:4451503-lazarocasanovani",
-   "source": "19hz",
-   "title": "Lazaro Casanova, Nicole Fiallo, Doc Brown",
-   "artists": [],
-   "venue": "1-800-Lucky",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-14T01:00:00+00:00",
-   "end": "2026-12-14T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free",
-   "genres": [
-    "deep house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/aavvxq-sundays-lazaro-casanova-nicole-fiallo-doc-brown-13th-dec-1-800-lucky-miami-tickets"
-  },
-  {
-   "id": "19hz:4451503-mistergray",
-   "source": "19hz",
-   "title": "Mister Gray",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-14T01:00:00+00:00",
-   "end": "2026-12-14T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 1 / $23-34",
-   "genres": [
-    "house",
-    "pop"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-RPFFAB"
-  },
-  {
-   "id": "19hz:4451508-kimonos",
-   "source": "19hz",
-   "title": "Kimonos",
-   "artists": [],
-   "venue": "Bagatelle Miami River",
-   "venue_slug": null,
-   "date": "2026-12-13",
-   "start": "2026-12-14T02:00:00+00:00",
-   "end": "2026-12-14T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$104+",
-   "genres": [
-    "afro house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-7Z6TWX"
-  },
-  {
    "id": "19hz:4451599-efx",
    "source": "19hz",
    "title": "EFX",
@@ -1742,9 +1541,11 @@
   },
   {
    "id": "shotgun:yoko-presents-dec-19",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Yoko Presents",
-   "artists": [],
+   "artists": [
+    "Yoko"
+   ],
    "venue": "AIRE Miami",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -1755,13 +1556,16 @@
    "ages": "",
    "price": "$22.70",
    "genres": [
-    "progressive house",
-    "organic house"
+    "organic house",
+    "progressive house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/yoko-presents-dec-19"
+   "url": "https://shotgun.live/en/events/yoko-presents-dec-19",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/yoko-560787"
+   ]
   },
   {
    "id": "shotgun:madradiomiami121926",
@@ -2142,9 +1946,14 @@
   },
   {
    "id": "dice:6aea037c73dd350001f850dd",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Midnight Service: Dee Diggs & Jacob Meehan",
-   "artists": [],
+   "artists": [
+    "Dee Diggs",
+    "Jacob Meehan",
+    "Miguel Clark",
+    "Naim Zarzour"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2026-12-19",
@@ -2162,7 +1971,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6aea037c73dd350001f850dd",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dee-diggs-jacob-meehan-560933"
+   ]
   },
   {
    "id": "19hz:4452094-bensy",
@@ -2236,6 +2048,31 @@
    "url": "https://music.mila-miami.com/"
   },
   {
+   "id": "edmtrain:560829",
+   "source": "edmtrain",
+   "title": "Sortech",
+   "artists": [
+    "Sortech"
+   ],
+   "venue": "Edge Miami",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/qn2bdp?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/sortech-560829"
+   ]
+  },
+  {
    "id": "edmtrain:560287",
    "source": "edmtrain",
    "title": "Keep The Dream Alive",
@@ -2256,6 +2093,39 @@
    "url": "https://keepthedreamalivecs.com",
    "alt_urls": [
     "https://edmtrain.com/live-streams/keep-the-dream-alive-560287"
+   ]
+  },
+  {
+   "id": "edmtrain:560870",
+   "source": "edmtrain",
+   "title": "Secret Sessions: BLOTter, Cheech, Cleycoe, technick, Bsuave, Godgorio, Victoria Herrera",
+   "artists": [
+    "BLOTter",
+    "Cheech",
+    "Cleycoe",
+    "technick",
+    "Bsuave",
+    "Godgorio",
+    "Victoria Herrera"
+   ],
+   "venue": "M2 Nightclub",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "open-format"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/secret-sessions-36?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/secret-sessions-blotter-560870"
    ]
   },
   {
@@ -2534,6 +2404,31 @@
    "description": "",
    "url": "https://dice.fm/event/6ae219d6be58e900015632e5",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:560788",
+   "source": "edmtrain",
+   "title": "Oscar G",
+   "artists": [
+    "Oscar G"
+   ],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/7dx7p6?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/oscar-g-560788"
+   ]
   },
   {
    "id": "edmtrain:560288",
@@ -3216,9 +3111,12 @@
   },
   {
    "id": "shotgun:sam-baroni-mantra-dec-26",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Sam Baroni By Mantra",
-   "artists": [],
+   "artists": [
+    "Sam Baroni",
+    "MR.FULLTIM€"
+   ],
    "venue": "AIRE Miami",
    "venue_slug": null,
    "date": "2026-12-26",
@@ -3229,14 +3127,17 @@
    "ages": "",
    "price": "$22.70",
    "genres": [
-    "house",
     "afro house",
+    "house",
     "organic house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/sam-baroni-mantra-dec-26"
+   "url": "https://shotgun.live/en/events/sam-baroni-mantra-dec-26",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/by-mantra-sam-baroni-560790"
+   ]
   },
   {
    "id": "shotgun:krampus-revenge-2",
@@ -3549,7 +3450,11 @@
    "id": "dice:6aea03471652850001b13939",
    "source": "19hz+dice+edmtrain",
    "title": "RE:FLECT: Beste Hira, Max Stern & Shir Miya",
-   "artists": [],
+   "artists": [
+    "Beste Hira",
+    "Max Stern",
+    "Shir Miya"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-26",
@@ -3570,7 +3475,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/yy28op-reflect-26th-dec-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/re-flect-549831"
+    "https://edmtrain.com/miami-fl/re-flect-beste-hira-549831"
    ]
   },
   {
@@ -4859,9 +4764,13 @@
   },
   {
    "id": "dice:6acea6ba0671d7000182aa7e",
-   "source": "19hz+dice",
+   "source": "19hz+dice+edmtrain",
    "title": "New Year's Eve: Generous B Presents",
-   "artists": [],
+   "artists": [
+    "Ambrxse",
+    "9lives",
+    "Generous B"
+   ],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2026-12-31",
@@ -4881,7 +4790,8 @@
    "url": "https://dice.fm/event/6acea6ba0671d7000182aa7e",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/6acea6ba0671d7000182aa7e"
+    "https://dice.fm/event/6acea6ba0671d7000182aa7e",
+    "https://edmtrain.com/miami-fl/generous-b-presents-ambrxse-560859"
    ]
   },
   {
@@ -5146,6 +5056,31 @@
    "url": "https://dice.fm/event/qn2e79?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/omri-559854"
+   ]
+  },
+  {
+   "id": "edmtrain:560907",
+   "source": "edmtrain",
+   "title": "Galantis",
+   "artists": [
+    "Galantis"
+   ],
+   "venue": "Sagamore Hotel",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1671 Collins Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/vv37wg?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/galantis-560907"
    ]
   },
   {
@@ -6098,19 +6033,14 @@
    "id": "shotgun:afterlife-the-purgatory",
    "source": "shotgun",
    "title": "Afterlife (The Purgatory)",
-   "artists": [
-    "jwelset",
-    "kissparade",
-    "HUNTER STEEL",
-    "sugarc0de"
-   ],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
+   "artists": [],
+   "venue": "Miami, United States 🇺🇸",
+   "venue_slug": null,
    "date": "2027-01-02",
    "start": "2027-01-03T03:00:00+00:00",
-   "end": "2027-01-03T10:00:00+00:00",
+   "end": null,
    "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "address": "",
    "ages": "",
    "price": "$11.35",
    "genres": [
@@ -6119,17 +6049,9 @@
     "gabber"
    ],
    "genres_inferred": false,
-   "organizer": "Talk Less Just Dance",
-   "description": "TALK LESS JUST DANCE X CRUSHEDBONES AFTERLIFE: THE PURGATORY 01.02.27 • 10PM – END• 18+ I @weareaneurysm @gioo.adrian @steven.bello @jwelset @kissparade II @chelxz @ecue.dj @gatedkix @n0xheav3n @sugarc0de TWO STAGES. 10 DIFFERENT DJs. ONE NIGHT OF HARD BEATS. SALTA USQUE AD MORTEM #hardtechno #industrial #schranz #techno #rave",
-   "url": "https://shotgun.live/en/events/afterlife-the-purgatory",
-   "tickets": "early bird $5.14 (sold out), TIER 2 🕊️ $10",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-18T23:47:28.000Z"
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/afterlife-the-purgatory"
   },
   {
    "id": "dice:6b1afea9d8697c00018f26cd",
@@ -6465,6 +6387,35 @@
    "url": "https://spkeasy.com/event/EVE-2SJ60T?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/crespo-560036"
+   ]
+  },
+  {
+   "id": "edmtrain:560825",
+   "source": "edmtrain",
+   "title": "Jessy, Kike Roldan, Jessy Nimni",
+   "artists": [
+    "Jessy",
+    "Kike Roldan",
+    "Jessy Nimni"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-06",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/8ve2k2?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/jessy-kike-roldan-560825"
    ]
   },
   {
@@ -7224,9 +7175,13 @@
   },
   {
    "id": "dice:6b198dc192d0600001221ac3",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Easttown",
-   "artists": [],
+   "artists": [
+    "Easttown",
+    "Ms. Mada",
+    "MARTE"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-15",
@@ -7244,7 +7199,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b198dc192d0600001221ac3",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/easttown-ms-mada-560838"
+   ]
   },
   {
    "id": "dice:6b181c2c9c4b8200017d513a",
@@ -7272,9 +7230,11 @@
   },
   {
    "id": "hardrock:212387",
-   "source": "venue",
+   "source": "edmtrain+venue",
    "title": "Subtronics",
-   "artists": [],
+   "artists": [
+    "Subtronics"
+   ],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
    "date": "2027-01-16",
@@ -7289,7 +7249,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/212387",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/subtronics-560822"
+   ]
   },
   {
    "id": "zeyzey:doctor-calavera-16-jan",
