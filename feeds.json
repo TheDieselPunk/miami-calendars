@@ -17,8 +17,8 @@
   "slug": "the-ground",
   "name": "The Ground at Space",
   "file": "the-ground.ics",
-  "events": 13,
-  "estimated_times": 0,
+  "events": 14,
+  "estimated_times": 1,
   "next": "2026-12-19",
   "sources": [
    "19hz",
@@ -157,8 +157,8 @@
   "slug": "midline",
   "name": "Midline",
   "file": "midline.ics",
-  "events": 9,
-  "estimated_times": 3,
+  "events": 10,
+  "estimated_times": 4,
   "next": "2026-12-19",
   "sources": [
    "19hz",

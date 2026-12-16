@@ -42,6 +42,23 @@ STATUS:CONFIRMED
 CATEGORIES:edm,house
 END:VEVENT
 BEGIN:VEVENT
+UID:edmtrain-561329@midline.miami-calendars
+DTSTAMP:20261216T101817Z
+LAST-MODIFIED:20261216T101817Z
+SEQUENCE:0
+DTSTART:20270118T030000Z
+DTEND:20270118T080000Z
+SUMMARY:Glee Night
+LOCATION:Midline Miami\, 2221 NW Miami Ct\, Miami\, FL 33127\, USA
+DESCRIPTION:Times are an estimate from Midline's usual hours - the listing 
+ has no start time yet. Check the link.\nhttps://prod-nts-api.seeticketsusa
+ .us/v1.0.0/promote/YWZmOlNUVVMtNzEyOTQ5Ojc=/clickthru\nhttps://edmtrain.co
+ m/miami-fl/glee-night-561329
+URL:https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEyOT
+ Q5Ojc=/clickthru
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-559838@midline.miami-calendars
 DTSTAMP:20261210T041805Z
 LAST-MODIFIED:20261210T041805Z

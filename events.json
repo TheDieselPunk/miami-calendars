@@ -1,28 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4451599-efx",
-   "source": "19hz",
-   "title": "EFX",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-14",
-   "start": "2026-12-15T01:00:00+00:00",
-   "end": "2026-12-15T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $12-23",
-   "genres": [
-    "big room house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/e11even/efx-at-e11even"
-  },
-  {
    "id": "shotgun:melo-timeless-music-classics-art-basel-edition-3",
    "source": "shotgun",
    "title": "Melo:Timeless Music Classics W/ Six Millz, Rob Flow & Abstru",
@@ -69,6 +47,30 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/dirty-circuit-life-14"
+  },
+  {
+   "id": "shotgun:open-mic-at-churchill-s-pub-21",
+   "source": "shotgun",
+   "title": "Open Mic : Every Wednesday",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-16",
+   "start": "2026-12-17T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "post-punk",
+    "rock",
+    "alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/open-mic-at-churchill-s-pub-21"
   },
   {
    "id": "shotgun:madradiomiami121626",
@@ -287,6 +289,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/femme-frequency-560268"
    ]
+  },
+  {
+   "id": "shotgun:vocal-jukebox-every-thursday-17",
+   "source": "shotgun",
+   "title": "Vocal Jukebox : Every Thursday",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-17",
+   "start": "2026-12-18T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "post-punk",
+    "rock",
+    "punk"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/vocal-jukebox-every-thursday-17"
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
@@ -856,7 +882,10 @@
    "source": "19hz+edmtrain",
    "title": "Liquid Earth, kev Gee, Harrison Davis, Rhaff",
    "artists": [
-    "Liquid Earth (Urulu)"
+    "Liquid Earth (Urulu)",
+    "Kev Gee",
+    "Harrison Davis",
+    "rhaff"
    ],
    "venue": "Fooq's",
    "venue_slug": null,
@@ -1699,7 +1728,11 @@
    "source": "edmtrain+shotgun",
    "title": "Alves, Sortech, & More (Victor Ramos' Birthday Bash)",
    "artists": [
-    "Sortech"
+    "Sortech",
+    "Alves",
+    "Villa",
+    "Yordy",
+    "2Kpos"
    ],
    "venue": "EDGE MIAMI",
    "venue_slug": null,
@@ -1719,7 +1752,7 @@
    "description": "",
    "url": "https://shotgun.live/en/events/alves-sortech-more-dec-19",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/sortech-560829"
+    "https://edmtrain.com/miami-fl/victor-ramos-birthday-sortech-560829"
    ]
   },
   {
@@ -2094,13 +2127,12 @@
   {
    "id": "edmtrain:560870",
    "source": "edmtrain",
-   "title": "Secret Sessions: BLOTter, Cheech, Cleycoe, technick, Bsuave, Godgorio, Victoria Herrera",
+   "title": "Secret Sessions: Cheech, Cleycoe, technick, Suavé, Godgorio, Victoria Herrera",
    "artists": [
-    "BLOTter",
     "Cheech",
     "Cleycoe",
     "technick",
-    "Bsuave",
+    "Suavé",
     "Godgorio",
     "Victoria Herrera"
    ],
@@ -2121,7 +2153,7 @@
    "description": "",
    "url": "https://posh.vip/e/secret-sessions-36?t=edmtrain",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/secret-sessions-blotter-560870"
+    "https://edmtrain.com/miami-fl/secret-sessions-cheech-560870"
    ]
   },
   {
@@ -4523,9 +4555,11 @@
   },
   {
    "id": "shotgun:new-years-eve-2027-edge",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Nye 2027 W/ Amal Nemer At Edge",
-   "artists": [],
+   "artists": [
+    "Amal Nemer"
+   ],
    "venue": "EDGE MIAMI",
    "venue_slug": null,
    "date": "2026-12-31",
@@ -4542,7 +4576,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/new-years-eve-2027-edge"
+   "url": "https://shotgun.live/en/events/new-years-eve-2027-edge",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/amal-nemer-555096"
+   ]
   },
   {
    "id": "dice:6ae37fbe8bf64200012df1ae",
@@ -5252,9 +5289,13 @@
   },
   {
    "id": "dice:6b218c4089ab2100012975ec",
-   "source": "dice+venue",
+   "source": "dice+edmtrain+venue",
    "title": "Dance Therapy Presents: Armen Miran @ ZeyZey",
-   "artists": [],
+   "artists": [
+    "Armen Miran",
+    "MindGazm",
+    "Ro Rousseau"
+   ],
    "venue": "ZeyZey",
    "venue_slug": "zeyzey",
    "date": "2027-01-01",
@@ -5273,7 +5314,8 @@
    "url": "https://dice.fm/event/6b218c4089ab2100012975ec",
    "cancelled": false,
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan"
+    "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan",
+    "https://edmtrain.com/miami-fl/dance-therapy-armen-miran-561540"
    ]
   },
   {
@@ -6489,6 +6531,58 @@
    ]
   },
   {
+   "id": "edmtrain:559335",
+   "source": "edmtrain",
+   "title": "Renn Mateos",
+   "artists": [
+    "Renn Mateos"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-06",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-H8BC84?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/renn-mateos-559335"
+   ]
+  },
+  {
+   "id": "edmtrain:561213",
+   "source": "edmtrain",
+   "title": "Secret Thursdays: Reydel",
+   "artists": [
+    "Reydel"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/w8wgox?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/secret-thursdays-reydel-561213"
+   ]
+  },
+  {
    "id": "zeyzey:y2kill-08-jan",
    "source": "venue",
    "title": "Y2KILL (Free Entry)",
@@ -7091,6 +7185,31 @@
    ]
   },
   {
+   "id": "edmtrain:559338",
+   "source": "edmtrain",
+   "title": "Rockwell",
+   "artists": [
+    "Rockwell"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-13",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-T9ZD05?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/rockwell-559338"
+   ]
+  },
+  {
    "id": "shotgun:minotaur-booking-tx-dungeon-siege-pre-dungeon-fest-show",
    "source": "shotgun",
    "title": "Minotaur Booking & Tx Dungeon Siege: Pre Dungeon Fest Show",
@@ -7109,6 +7228,56 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/minotaur-booking-tx-dungeon-siege-pre-dungeon-fest-show"
+  },
+  {
+   "id": "edmtrain:561222",
+   "source": "edmtrain",
+   "title": "Gianni Blu",
+   "artists": [
+    "Gianni Blu"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-14",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-KQL2GW?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/gianni-blu-561222"
+   ]
+  },
+  {
+   "id": "edmtrain:561341",
+   "source": "edmtrain",
+   "title": "Mike Nervous",
+   "artists": [
+    "Mike Nervous"
+   ],
+   "venue": "Negroni Bistro & Sushi Bar",
+   "venue_slug": null,
+   "date": "2027-01-14",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "3201 Buena Vista Blvd, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/bvb5po?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mike-nervous-561341"
+   ]
   },
   {
    "id": "zeyzey:lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan",
@@ -7760,6 +7929,29 @@
    "cancelled": false
   },
   {
+   "id": "edmtrain:561329",
+   "source": "edmtrain",
+   "title": "Glee Night",
+   "artists": [],
+   "venue": "Midline Miami",
+   "venue_slug": "midline",
+   "date": "2027-01-17",
+   "start": "2027-01-18T03:00:00+00:00",
+   "end": "2027-01-18T08:00:00+00:00",
+   "time_estimated": true,
+   "address": "2221 NW Miami Ct, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEyOTQ5Ojc=/clickthru",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/glee-night-561329"
+   ]
+  },
+  {
    "id": "dice:6b1b128ec0e5d10001f6e331",
    "source": "dice+edmtrain",
    "title": "Damian Lazarus + Darco + Yamagucci",
@@ -7788,6 +7980,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/miami-fl/damian-lazarus-darco-560022"
+   ]
+  },
+  {
+   "id": "edmtrain:561224",
+   "source": "edmtrain",
+   "title": "A-TRAIN",
+   "artists": [
+    "A-TRAIN"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-TW9WFT?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/a-train-561224"
    ]
   },
   {
@@ -7837,6 +8054,31 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-21-jan",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:561225",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-21",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-XWN64L?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-561225"
+   ]
   },
   {
    "id": "edmtrain:556116",
@@ -8625,6 +8867,31 @@
    ]
   },
   {
+   "id": "edmtrain:561226",
+   "source": "edmtrain",
+   "title": "Rockwell",
+   "artists": [
+    "Rockwell"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-27",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-6QNOTR?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/rockwell-561226"
+   ]
+  },
+  {
    "id": "edmtrain:557133",
    "source": "edmtrain",
    "title": "EDSea",
@@ -8953,6 +9220,31 @@
    "cancelled": false
   },
   {
+   "id": "edmtrain:561227",
+   "source": "edmtrain",
+   "title": "Ruckus",
+   "artists": [
+    "Ruckus"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-29",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-E0CIEF?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ruckus-561227"
+   ]
+  },
+  {
    "id": "edmtrain:557135",
    "source": "edmtrain",
    "title": "EDSea",
@@ -9272,6 +9564,32 @@
    ]
   },
   {
+   "id": "edmtrain:561544",
+   "source": "edmtrain",
+   "title": "PIV Showcase",
+   "artists": [],
+   "venue": "The Ground at Space",
+   "venue_slug": "the-ground",
+   "date": "2027-01-30",
+   "start": "2027-01-31T04:00:00+00:00",
+   "end": "2027-01-31T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/bvbwrm?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/piv-showcase-561544"
+   ]
+  },
+  {
    "id": "edmtrain:557136",
    "source": "edmtrain",
    "title": "EDSea",
@@ -9393,9 +9711,9 @@
   {
    "id": "edmtrain:559787",
    "source": "edmtrain",
-   "title": "Damaged Goods",
+   "title": "PHARRÖ",
    "artists": [
-    "Damaged Goods"
+    "PHARRÖ"
    ],
    "venue": "E11EVEN",
    "venue_slug": null,
@@ -9412,7 +9730,7 @@
    "description": "",
    "url": "https://spkeasy.com/event/EVE-LZJZ3D?t=edmtrain",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/damaged-goods-559787"
+    "https://edmtrain.com/miami-fl/pharro-559787"
    ]
   },
   {
@@ -9980,11 +10298,15 @@
    ]
   },
   {
-   "id": "edmtrain:561153",
+   "id": "edmtrain:561423",
    "source": "edmtrain",
-   "title": "Road To Forbidden Kingdom: GorillaT",
+   "title": "GorillaT, Dream Takers, PLSMA, Hunt, Mike Check",
    "artists": [
-    "GorillaT"
+    "GorillaT",
+    "Dream Takers",
+    "PLSMA",
+    "Hunt",
+    "Mike Check"
    ],
    "venue": "Backyard Ft. Lauderdale",
    "venue_slug": null,
@@ -10001,7 +10323,7 @@
    "description": "",
    "url": "https://posh.vip/e/paradise-presents-gorillat-at-backyard-ftl-road-to-forbidden-kingdom?t=edmtrain",
    "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/road-to-forbidden-kingdom-gorillat-561153"
+    "https://edmtrain.com/fort-lauderdale-fl/gorillat-dream-takers-561423"
    ]
   },
   {
@@ -10351,6 +10673,33 @@
    ]
   },
   {
+   "id": "edmtrain:561212",
+   "source": "edmtrain",
+   "title": "Mira",
+   "artists": [
+    "Mira"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/aavgr2?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mira-561212"
+   ]
+  },
+  {
    "id": "hardrock:214376",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -10429,9 +10778,11 @@
   },
   {
    "id": "dice:6b2184dbd81c4e000148bd8e",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Chaos in the CBD",
-   "artists": [],
+   "artists": [
+    "Chaos In The CBD"
+   ],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2027-02-20",
@@ -10449,7 +10800,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b2184dbd81c4e000148bd8e",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/chaos-in-the-cbd-561269"
+   ]
   },
   {
    "id": "dice:6b1faa99d4536000019f0ebe",
@@ -11108,6 +11462,31 @@
    ]
   },
   {
+   "id": "edmtrain:561297",
+   "source": "edmtrain",
+   "title": "TWINSICK",
+   "artists": [
+    "TWINSICK"
+   ],
+   "venue": "LIV Miami",
+   "venue_slug": null,
+   "date": "2027-03-12",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "4441 Collins Ave, Miami Beach, FL 33140, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ticketmaster.evyy.net/c/254533/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fid%2F15117053",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/twinsick-561297"
+   ]
+  },
+  {
    "id": "shotgun:scattered-remnants-fl-debut",
    "source": "shotgun",
    "title": "Scattered Remnants Exclusive Fl Debut",
@@ -11157,6 +11536,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/sidequest-556842"
+   ]
+  },
+  {
+   "id": "edmtrain:561298",
+   "source": "edmtrain",
+   "title": "Matroda",
+   "artists": [
+    "Matroda"
+   ],
+   "venue": "LIV Miami",
+   "venue_slug": null,
+   "date": "2027-03-13",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "4441 Collins Ave, Miami Beach, FL 33140, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ticketmaster.evyy.net/c/254533/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fid%2F15117033",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/matroda-561298"
    ]
   },
   {
