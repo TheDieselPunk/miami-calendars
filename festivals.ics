@@ -323,6 +323,32 @@ URL:https://www.webelonghere.world/miami/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aire-mmw2027-wednesday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270325T010000Z
+DTEND:20270325T060000Z
+SUMMARY:Mmw 2027 - Wednesday
+LOCATION:AIRE Miami
+DESCRIPTION:https://shotgun.live/en/events/aire-mmw2027-wednesday
+URL:https://shotgun.live/en/events/aire-mmw2027-wednesday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mmw-2027-wednesday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270325T020000Z
+DTEND:20270325T070000Z
+SUMMARY:Mmw 2027: Wednesday
+LOCATION:EDGE Miami
+DESCRIPTION:https://shotgun.live/en/events/mmw-2027-wednesday
+URL:https://shotgun.live/en/events/mmw-2027-wednesday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:vice-miami-music-week-2027@shotgun.live
 DTSTAMP:20261212T101754Z
 LAST-MODIFIED:20261212T101754Z
@@ -339,6 +365,32 @@ STATUS:CONFIRMED
 CATEGORIES:afro house,house,nu-disco,progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
+UID:aire-mmw2027-thursday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270326T010000Z
+DTEND:20270326T060000Z
+SUMMARY:Mmw 2027 - Thursday
+LOCATION:AIRE Miami
+DESCRIPTION:https://shotgun.live/en/events/aire-mmw2027-thursday
+URL:https://shotgun.live/en/events/aire-mmw2027-thursday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mmw-2027-thursday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270326T020000Z
+DTEND:20270326T070000Z
+SUMMARY:Mmw 2027: Thursday
+LOCATION:EDGE Miami
+DESCRIPTION:https://shotgun.live/en/events/mmw-2027-thursday
+URL:https://shotgun.live/en/events/mmw-2027-thursday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-492064@festivals.miami-calendars
 DTSTAMP:20261121T041809Z
 LAST-MODIFIED:20261121T041809Z
@@ -352,6 +404,32 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
  tival.com/tickets/miami-2027\nhttps://edmtrain.com/miami-fl/ultra-miami-49
  2064
 URL:https://ultramusicfestival.com/tickets/miami-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aire-mmw2027-friday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270327T010000Z
+DTEND:20270327T060000Z
+SUMMARY:Mmw 2027 - Friday
+LOCATION:AIRE Miami
+DESCRIPTION:https://shotgun.live/en/events/aire-mmw2027-friday
+URL:https://shotgun.live/en/events/aire-mmw2027-friday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mmw-2027-friday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270327T020000Z
+DTEND:20270327T070000Z
+SUMMARY:Mmw 2027: Friday
+LOCATION:EDGE Miami
+DESCRIPTION:https://shotgun.live/en/events/mmw-2027-friday
+URL:https://shotgun.live/en/events/mmw-2027-friday
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -371,6 +449,32 @@ URL:https://ultramusicfestival.com/tickets/miami-2027
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aire-mmw2027-saturday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270328T010000Z
+DTEND:20270328T060000Z
+SUMMARY:Mmw 2027 - Saturday
+LOCATION:AIRE Miami
+DESCRIPTION:https://shotgun.live/en/events/aire-mmw2027-saturday
+URL:https://shotgun.live/en/events/aire-mmw2027-saturday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mmw-2027-saturday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270328T020000Z
+DTEND:20270328T070000Z
+SUMMARY:Mmw 2027: Saturday
+LOCATION:EDGE Miami
+DESCRIPTION:https://shotgun.live/en/events/mmw-2027-saturday
+URL:https://shotgun.live/en/events/mmw-2027-saturday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-492063@festivals.miami-calendars
 DTSTAMP:20260922T005009Z
 LAST-MODIFIED:20260922T005009Z
@@ -384,6 +488,32 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
  tival.com/tickets/miami-2027\nhttps://edmtrain.com/miami-fl/ultra-miami-49
  2063
 URL:https://ultramusicfestival.com/tickets/miami-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aire-mmw2027-sunday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270329T010000Z
+DTEND:20270329T060000Z
+SUMMARY:Mmw 2027 - Sunday
+LOCATION:AIRE Miami
+DESCRIPTION:https://shotgun.live/en/events/aire-mmw2027-sunday
+URL:https://shotgun.live/en/events/aire-mmw2027-sunday
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mmw-2027-sunday@shotgun.live
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270329T020000Z
+DTEND:20270329T070000Z
+SUMMARY:Mmw 2027: Sunday
+LOCATION:EDGE Miami
+DESCRIPTION:https://shotgun.live/en/events/mmw-2027-sunday
+URL:https://shotgun.live/en/events/mmw-2027-sunday
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

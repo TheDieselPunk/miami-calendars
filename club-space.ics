@@ -56,6 +56,21 @@ STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b22fcb7d7063600018851b6@club-space.miami-calendars
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20261220T212000Z
+DTEND:20261221T012000Z
+SUMMARY:Space Yoga
+LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b22fcb7d70
+ 63600018851b6
+URL:https://dice.fm/event/6b22fcb7d7063600018851b6
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6aea21817426be0001f0121d@club-space.miami-calendars
 DTSTAMP:20261117T221813Z
 LAST-MODIFIED:20261117T221813Z
@@ -310,6 +325,21 @@ LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
 DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1ae15a5ef
  78b0001dbf95b
 URL:https://dice.fm/event/6b1ae15a5ef78b0001dbf95b
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b21aabdf427950001fac980@club-space.miami-calendars
+DTSTAMP:20261216T221750Z
+LAST-MODIFIED:20261216T221750Z
+SEQUENCE:0
+DTSTART:20270206T040000Z
+DTEND:20270206T134500Z
+SUMMARY:Interplanetary Criminal + Silva Bumpa + Sidney Charles
+LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b21aabdf42
+ 7950001fac980
+URL:https://dice.fm/event/6b21aabdf427950001fac980
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
