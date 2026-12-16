@@ -23,49 +23,6 @@
    "url": "https://spkeasy.com/e11even/efx-at-e11even"
   },
   {
-   "id": "zeyzey:la-vida-boheme-set-acustico-16-dec",
-   "source": "venue",
-   "title": "La Vida Bohème (Set Acústico)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-15",
-   "start": "2026-12-16T00:00:00+00:00",
-   "end": "2026-12-16T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "indie/alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/la-vida-boheme-set-acustico-16-dec",
-   "cancelled": false
-  },
-  {
-   "id": "shotgun:comedy-night-at-churchill-s-14",
-   "source": "shotgun",
-   "title": "Comedy Night At Churchill's",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-15",
-   "start": "2026-12-16T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-14"
-  },
-  {
    "id": "shotgun:melo-timeless-music-classics-art-basel-edition-3",
    "source": "shotgun",
    "title": "Melo:Timeless Music Classics W/ Six Millz, Rob Flow & Abstru",
@@ -88,6 +45,30 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/melo-timeless-music-classics-art-basel-edition-3"
+  },
+  {
+   "id": "shotgun:dirty-circuit-life-14",
+   "source": "shotgun",
+   "title": "Dirty Circuit Life #14",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-16",
+   "start": "2026-12-17T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "downtempo",
+    "hypnotic techno",
+    "electro"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/dirty-circuit-life-14"
   },
   {
    "id": "shotgun:madradiomiami121626",
@@ -1714,6 +1695,34 @@
    ]
   },
   {
+   "id": "shotgun:alves-sortech-more-dec-19",
+   "source": "edmtrain+shotgun",
+   "title": "Alves, Sortech, & More (Victor Ramos' Birthday Bash)",
+   "artists": [
+    "Sortech"
+   ],
+   "venue": "EDGE MIAMI",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": "2026-12-20T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/alves-sortech-more-dec-19",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/sortech-560829"
+   ]
+  },
+  {
    "id": "dice:6af7733ee0351200015bffd9",
    "source": "19hz+dice+edmtrain",
    "title": "Mano Le Tough",
@@ -2058,31 +2067,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:560829",
-   "source": "edmtrain",
-   "title": "Sortech",
-   "artists": [
-    "Sortech"
-   ],
-   "venue": "Edge Miami",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/qn2bdp?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sortech-560829"
-   ]
   },
   {
    "id": "edmtrain:560287",
@@ -4678,6 +4662,30 @@
    ]
   },
   {
+   "id": "shotgun:nye-yaya",
+   "source": "shotgun",
+   "title": "Nye @ Yaya Hosted By The Dreamers",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$115.00",
+   "genres": [
+    "house",
+    "dance",
+    "pop"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/nye-yaya"
+  },
+  {
    "id": "19hz:4453236-dreamland2026mai",
    "source": "19hz",
    "title": "Dreamland 2026 Main Event",
@@ -5243,17 +5251,17 @@
    ]
   },
   {
-   "id": "zeyzey:armen-miran-01-jan",
-   "source": "venue",
-   "title": "Armen Miran (Free Entry)",
+   "id": "dice:6b218c4089ab2100012975ec",
+   "source": "dice+venue",
+   "title": "Dance Therapy Presents: Armen Miran @ ZeyZey",
    "artists": [],
-   "venue": "ZeyZey Miami",
+   "venue": "ZeyZey",
    "venue_slug": "zeyzey",
    "date": "2027-01-01",
    "start": "2027-01-02T01:00:00+00:00",
-   "end": "2027-01-02T08:00:00+00:00",
+   "end": "2027-01-02T07:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "353 Northeast 61st Street, Miami, Florida 33137, United States",
    "ages": "",
    "price": "Free",
    "genres": [
@@ -5262,8 +5270,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan",
-   "cancelled": false
+   "url": "https://dice.fm/event/6b218c4089ab2100012975ec",
+   "cancelled": false,
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan"
+   ]
   },
   {
    "id": "19hz:4453332-dreamland2026mea",
@@ -5429,7 +5440,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $53",
+   "price": "From $60",
    "genres": [
     "bass music",
     "dubstep"
@@ -6021,7 +6032,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $80",
+   "price": "From $60",
    "genres": [
     "techno"
    ],
@@ -9969,6 +9980,31 @@
    ]
   },
   {
+   "id": "edmtrain:561153",
+   "source": "edmtrain",
+   "title": "Road To Forbidden Kingdom: GorillaT",
+   "artists": [
+    "GorillaT"
+   ],
+   "venue": "Backyard Ft. Lauderdale",
+   "venue_slug": null,
+   "date": "2027-02-12",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "100 SW 3rd Ave, Fort Lauderdale, FL 33301, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/paradise-presents-gorillat-at-backyard-ftl-road-to-forbidden-kingdom?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/road-to-forbidden-kingdom-gorillat-561153"
+   ]
+  },
+  {
    "id": "edmtrain:560155",
    "source": "edmtrain",
    "title": "Anthony Middleton",
@@ -10390,6 +10426,30 @@
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/dash-berlin-559311"
    ]
+  },
+  {
+   "id": "dice:6b2184dbd81c4e000148bd8e",
+   "source": "dice",
+   "title": "Chaos in the CBD",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-02-20",
+   "start": "2027-02-21T03:00:00+00:00",
+   "end": "2027-02-21T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2184dbd81c4e000148bd8e",
+   "cancelled": false
   },
   {
    "id": "dice:6b1faa99d4536000019f0ebe",

@@ -104,6 +104,21 @@ STATUS:CONFIRMED
 CATEGORIES:edm,hip hop,hip-hop,house,latin,pop,r&b,reggae
 END:VEVENT
 BEGIN:VEVENT
+UID:nye-yaya@shotgun.live
+DTSTAMP:20261216T041749Z
+LAST-MODIFIED:20261216T041749Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+DTEND:20270101T070000Z
+SUMMARY:Nye @ Yaya Hosted By The Dreamers
+LOCATION:Miami
+DESCRIPTION:Tags: house\, dance\, pop\nhttps://shotgun.live/en/events/nye-y
+ aya
+URL:https://shotgun.live/en/events/nye-yaya
+STATUS:CONFIRMED
+CATEGORIES:house,dance,pop
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-523792@festivals.miami-calendars
 DTSTAMP:20260922T005009Z
 LAST-MODIFIED:20260922T005009Z
