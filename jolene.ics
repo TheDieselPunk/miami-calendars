@@ -185,17 +185,34 @@ CATEGORIES:house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b22e383d706360001144991@jolene.miami-calendars
-DTSTAMP:20261216T221750Z
-LAST-MODIFIED:20261216T221750Z
-SEQUENCE:0
+DTSTAMP:20261217T041754Z
+LAST-MODIFIED:20261217T041754Z
+SEQUENCE:1
 DTSTART:20270110T030000Z
 DTEND:20270110T090000Z
 SUMMARY:INVT
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b22e38
- 3d706360001144991
+DESCRIPTION:Lineup: INVT\, MARTE\nTags (guess): house\, tech house\nhttps:/
+ /dice.fm/event/6b22e383d706360001144991\nhttps://edmtrain.com/miami-fl/inv
+ t-marte-561717
 URL:https://dice.fm/event/6b22e383d706360001144991
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b234b69f2592c0001b68b8b@jolene.miami-calendars
+DTSTAMP:20261217T041754Z
+LAST-MODIFIED:20261217T041754Z
+SEQUENCE:0
+DTSTART:20270124T030000Z
+DTEND:20270124T090000Z
+SUMMARY:Vlada
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b234b6
+ 9f2592c0001b68b8b
+URL:https://dice.fm/event/6b234b69f2592c0001b68b8b
 STATUS:CONFIRMED
 CATEGORIES:house,tech house
 END:VEVENT

@@ -45,8 +45,8 @@
   "slug": "domicile",
   "name": "Domicile",
   "file": "domicile.ics",
-  "events": 5,
-  "estimated_times": 1,
+  "events": 6,
+  "estimated_times": 2,
   "next": "2026-12-18",
   "sources": [
    "19hz",
@@ -143,7 +143,7 @@
   "slug": "jolene",
   "name": "Jolene Sound Room",
   "file": "jolene.ics",
-  "events": 13,
+  "events": 14,
   "estimated_times": 0,
   "next": "2026-12-17",
   "sources": [

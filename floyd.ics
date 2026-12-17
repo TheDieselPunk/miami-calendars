@@ -120,15 +120,16 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198b1a81640000013ab37d@floyd.miami-calendars
-DTSTAMP:20261210T041805Z
-LAST-MODIFIED:20261210T041805Z
-SEQUENCE:1
+DTSTAMP:20261217T041754Z
+LAST-MODIFIED:20261217T041754Z
+SEQUENCE:2
 DTSTART:20270104T040000Z
 DTEND:20270104T100000Z
 SUMMARY:Ruze
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Ruze\nTags (guess): house\, techno\nhttps://dice.fm/eve
- nt/6b198b1a81640000013ab37d\nhttps://edmtrain.com/miami-fl/ruze-559799
+DESCRIPTION:Lineup: Ruze\, Ale Acosta\, DEDRO\nTags (guess): house\, techno
+ \nhttps://dice.fm/event/6b198b1a81640000013ab37d\nhttps://edmtrain.com/mia
+ mi-fl/ruze-ale-acosta-559799
 URL:https://dice.fm/event/6b198b1a81640000013ab37d
 STATUS:CONFIRMED
 CATEGORIES:house,techno
@@ -325,15 +326,16 @@ CATEGORIES:idm,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b22f6b2372b6e00019020df@floyd.miami-calendars
-DTSTAMP:20261216T221750Z
-LAST-MODIFIED:20261216T221750Z
-SEQUENCE:0
+DTSTAMP:20261217T041754Z
+LAST-MODIFIED:20261217T041754Z
+SEQUENCE:1
 DTSTART:20270221T040000Z
 DTEND:20270221T100000Z
 SUMMARY:Chris Liebing
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b22f6b2372
- b6e00019020df
+DESCRIPTION:Lineup: Chris Liebing\nTags (guess): house\, techno\nhttps://di
+ ce.fm/event/6b22f6b2372b6e00019020df\nhttps://edmtrain.com/miami-fl/chris-
+ liebing-561710
 URL:https://dice.fm/event/6b22f6b2372b6e00019020df
 STATUS:CONFIRMED
 CATEGORIES:house,techno
