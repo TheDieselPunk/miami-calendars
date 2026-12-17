@@ -119,6 +119,21 @@ STATUS:CONFIRMED
 CATEGORIES:house,dance,pop
 END:VEVENT
 BEGIN:VEVENT
+UID:galacticnye@shotgun.live
+DTSTAMP:20261217T221749Z
+LAST-MODIFIED:20261217T221749Z
+SEQUENCE:0
+DTSTART:20270101T045900Z
+DTEND:20270101T095900Z
+SUMMARY:Galacticnye
+LOCATION:Miami
+DESCRIPTION:Tags: afro house\, reggaeton\, latin house\nhttps://shotgun.liv
+ e/en/events/galacticnye
+URL:https://shotgun.live/en/events/galacticnye
+STATUS:CONFIRMED
+CATEGORIES:afro house,reggaeton,latin house
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-523792@festivals.miami-calendars
 DTSTAMP:20260922T005009Z
 LAST-MODIFIED:20260922T005009Z

@@ -490,7 +490,7 @@
   {
    "id": "shotgun:silver-angel-album-release-show",
    "source": "shotgun",
-   "title": "Silver Angel Album Release Show",
+   "title": "December 18th Show",
    "artists": [],
    "venue": "Churchill's Pub",
    "venue_slug": null,
@@ -500,7 +500,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$11.35",
    "genres": [
     "rock",
     "shoegaze",
@@ -1039,7 +1039,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "18+",
-   "price": "$20.00",
+   "price": "$20",
    "genres": [
     "breakbeat",
     "breakcore",
@@ -1051,7 +1051,7 @@
    "organizer": "The Boombox Miami",
    "description": "Gabber, happy hardcore and everything 160+ BPM at the Box. 🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must have physical ID",
    "url": "https://shotgun.live/en/events/thunder-box-vii",
-   "tickets": "Early Bird $15 (sold out), GA $20",
+   "tickets": "Early Bird $15 (sold out), GA $20 (sold out)",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1328,6 +1328,30 @@
    "url": "https://ra.co/events/2599621"
   },
   {
+   "id": "shotgun:miami-synth-meet-5",
+   "source": "shotgun",
+   "title": "Miami Synth Meet 5",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": "2026-12-19T19:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [
+    "experimental",
+    "techno",
+    "idm"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/miami-synth-meet-5"
+  },
+  {
    "id": "shotgun:benefica-pop-up-wax-n-dance-2nd-anniversary",
    "source": "shotgun",
    "title": "Benéfica Pop Up + Wax 'n Dance 2nd Anniversary",
@@ -1420,7 +1444,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$18.00",
+   "price": "$20.00",
    "genres": [
     "pop rock",
     "indie rock",
@@ -2412,7 +2436,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $22",
+   "price": "From $20",
    "genres": [
     "deep house",
     "minimal",
@@ -2696,9 +2720,9 @@
    "url": "https://music.mila-miami.com/"
   },
   {
-   "id": "shotgun:ella-dar-mori-inaya-mish",
+   "id": "shotgun:sydney-blu-dec-24",
    "source": "shotgun",
-   "title": "Ella Darr, Møri, Inaya, Mish",
+   "title": "Sydney Blu & More",
    "artists": [],
    "venue": "AIRE Miami",
    "venue_slug": null,
@@ -2717,7 +2741,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/ella-dar-mori-inaya-mish"
+   "url": "https://shotgun.live/en/events/sydney-blu-dec-24"
   },
   {
    "id": "hardrock:214220",
@@ -3343,7 +3367,7 @@
   {
    "id": "hardrock:207840",
    "source": "venue",
-   "title": "DAER Nightclub",
+   "title": "Alex Sensation",
    "artists": [],
    "venue": "DAER Nightclub",
    "venue_slug": "daer",
@@ -3359,7 +3383,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207840",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4452760-deemonterosurrea",
@@ -4749,7 +4773,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$115.00",
+   "price": "$107.40",
    "genres": [
     "house",
     "dance",
@@ -4921,7 +4945,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $30",
+   "price": "From $20",
    "genres": [
     "house",
     "tech house"
@@ -5174,6 +5198,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/marten-lou-559133"
    ]
+  },
+  {
+   "id": "shotgun:galacticnye",
+   "source": "shotgun",
+   "title": "Galacticnye",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-31",
+   "start": "2027-01-01T04:59:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "afro house",
+    "reggaeton",
+    "latin house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/galacticnye"
   },
   {
    "id": "edmtrain:561737",
@@ -6177,11 +6225,9 @@
   },
   {
    "id": "19hz:4453432-camelphat",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Camelphat",
-   "artists": [
-    "CamelPhat"
-   ],
+   "artists": [],
    "venue": "M2",
    "venue_slug": null,
    "date": "2027-01-02",
@@ -6199,10 +6245,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://resistancemiami.com/tickets/january-2-camelphat/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/camelphat-555424"
-   ]
+   "url": "https://resistancemiami.com/tickets/january-2-camelphat/"
   },
   {
    "id": "19hz:4453432-camelphat",
@@ -6382,6 +6425,35 @@
    "url": "https://dice.fm/event/xe82rm?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/loud-luxury-ty-sunderland-546412"
+   ]
+  },
+  {
+   "id": "edmtrain:562124",
+   "source": "edmtrain",
+   "title": "CamelPhat, Dreya V, Rod B.",
+   "artists": [
+    "CamelPhat",
+    "Dreya V",
+    "Rod B."
+   ],
+   "venue": "M2 Nightclub",
+   "venue_slug": null,
+   "date": "2027-01-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "open-format"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://resistancemiami.com/tickets/january-2-camelphat/",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/camelphat-dreya-v-562124"
    ]
   },
   {
@@ -6643,6 +6715,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/renn-mateos-559335"
    ]
+  },
+  {
+   "id": "dice:6b2437066f74740001ac3e12",
+   "source": "dice",
+   "title": "CALL TO ACTION",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-07",
+   "start": "2027-01-08T03:00:00+00:00",
+   "end": "2027-01-08T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2437066f74740001ac3e12",
+   "cancelled": false
   },
   {
    "id": "edmtrain:561213",
@@ -8471,7 +8567,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $24",
+   "price": "From $20",
    "genres": [
     "house"
    ],
@@ -9323,6 +9419,61 @@
    "url": "https://dice.fm/event/wwnnkx-francesca-lombardo-29th-jan-do-not-sit-on-the-furniture-miami-beach-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/francesca-lombardo-548797"
+   ]
+  },
+  {
+   "id": "dice:6b24387e83d6a000011dc526",
+   "source": "dice",
+   "title": "Eli Escobar (All Night Long)",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-29",
+   "start": "2027-01-30T03:00:00+00:00",
+   "end": "2027-01-30T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $7",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b24387e83d6a000011dc526",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b2338a2f2592c0001eee538",
+   "source": "dice+edmtrain",
+   "title": "PHASEONE",
+   "artists": [
+    "PhaseOne",
+    "Hekler",
+    "Kattana"
+   ],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-01-29",
+   "start": "2027-01-30T03:00:00+00:00",
+   "end": "2027-01-30T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2338a2f2592c0001eee538",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/phaseone-hekler-562108"
    ]
   },
   {
@@ -10424,6 +10575,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/east-end-dubs-ilario-alicante-560025"
    ]
+  },
+  {
+   "id": "dice:6b241954305e690001c25307",
+   "source": "dice",
+   "title": "Conducta",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-06",
+   "start": "2027-02-07T04:00:00+00:00",
+   "end": "2027-02-07T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $15",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b241954305e690001c25307",
+   "cancelled": false
   },
   {
    "id": "hardrock:214373",

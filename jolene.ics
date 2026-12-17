@@ -167,6 +167,22 @@ STATUS:CONFIRMED
 CATEGORIES:minimal,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b2437066f74740001ac3e12@jolene.miami-calendars
+DTSTAMP:20261217T221749Z
+LAST-MODIFIED:20261217T221749Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T090000Z
+SUMMARY:CALL TO ACTION
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b24370
+ 66f74740001ac3e12
+URL:https://dice.fm/event/6b2437066f74740001ac3e12
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b1c3880bd03500001a1ee37@jolene.miami-calendars
 DTSTAMP:20261212T041758Z
 LAST-MODIFIED:20261212T041758Z
@@ -213,6 +229,22 @@ LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
 DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b234b6
  9f2592c0001b68b8b
 URL:https://dice.fm/event/6b234b69f2592c0001b68b8b
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b24387e83d6a000011dc526@jolene.miami-calendars
+DTSTAMP:20261217T221749Z
+LAST-MODIFIED:20261217T221749Z
+SEQUENCE:0
+DTSTART:20270130T030000Z
+DTEND:20270130T090000Z
+SUMMARY:Eli Escobar (All Night Long)
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b24387
+ e83d6a000011dc526
+URL:https://dice.fm/event/6b24387e83d6a000011dc526
 STATUS:CONFIRMED
 CATEGORIES:house,tech house
 END:VEVENT
