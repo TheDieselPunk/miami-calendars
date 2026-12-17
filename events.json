@@ -1,109 +1,6 @@
 {
  "events": [
   {
-   "id": "shotgun:melo-timeless-music-classics-art-basel-edition-3",
-   "source": "shotgun",
-   "title": "Melo:Timeless Music Classics W/ Six Millz, Rob Flow & Abstru",
-   "artists": [],
-   "venue": "The Sylvester",
-   "venue_slug": null,
-   "date": "2026-12-16",
-   "start": "2026-12-17T01:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "house",
-    "r&b",
-    "hip hop"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/melo-timeless-music-classics-art-basel-edition-3"
-  },
-  {
-   "id": "shotgun:dirty-circuit-life-14",
-   "source": "shotgun",
-   "title": "Dirty Circuit Life #14",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-16",
-   "start": "2026-12-17T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "downtempo",
-    "hypnotic techno",
-    "electro"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/dirty-circuit-life-14"
-  },
-  {
-   "id": "shotgun:open-mic-at-churchill-s-pub-21",
-   "source": "shotgun",
-   "title": "Open Mic : Every Wednesday",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-16",
-   "start": "2026-12-17T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "post-punk",
-    "rock",
-    "alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/open-mic-at-churchill-s-pub-21"
-  },
-  {
-   "id": "shotgun:madradiomiami121626",
-   "source": "shotgun",
-   "title": "Divina / Samiheadd / Adam At The Door / Videoboy & Giacomo",
-   "artists": [],
-   "venue": "Mad Radio Miami",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-16",
-   "start": "2026-12-17T02:00:00+00:00",
-   "end": "2026-12-17T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "deep house",
-    "house"
-   ],
-   "genres_inferred": true,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami121626",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-09T19:40:06.000Z"
-  },
-  {
    "id": "tablelist:73add4b58328add6",
    "source": "tablelist+venue",
    "title": "Yung Bleu",
@@ -1131,7 +1028,7 @@
   },
   {
    "id": "shotgun:thunder-box-vii",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Thunder Box VII",
    "artists": [],
    "venue": "The Boombox Miami",
@@ -1141,12 +1038,14 @@
    "end": "2026-12-19T09:00:00+00:00",
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
+   "ages": "18+",
    "price": "$20.00",
    "genres": [
+    "breakbeat",
+    "breakcore",
     "gabber",
-    "hardcore",
-    "breakbeat"
+    "happy hardcore",
+    "hardcore"
    ],
    "genres_inferred": false,
    "organizer": "The Boombox Miami",
@@ -1159,7 +1058,10 @@
     "latitude": 25.7287781,
     "longitude": -80.3169309
    },
-   "created": "2026-12-10T17:00:14.000Z"
+   "created": "2026-12-10T17:00:14.000Z",
+   "alt_urls": [
+    "https://shotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_campaign=share_event&utm_term=violetal529"
+   ]
   },
   {
    "id": "19hz:4451998-aabel",
@@ -1381,7 +1283,7 @@
   },
   {
    "id": "hardrock:207853",
-   "source": "venue",
+   "source": "19hz+venue",
    "title": "Pinto",
    "artists": [],
    "venue": "DAER Dayclub",
@@ -1391,14 +1293,17 @@
    "end": "2026-12-19T23:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 2 / $37",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207853",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853"
+   ]
   },
   {
    "id": "19hz:4452048-turntablebagelho",
@@ -2300,7 +2205,7 @@
   },
   {
    "id": "hardrock:207855",
-   "source": "venue",
+   "source": "19hz+venue",
    "title": "Sunkiss Sunday",
    "artists": [],
    "venue": "DAER Dayclub",
@@ -2310,14 +2215,17 @@
    "end": "2026-12-20T23:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
+   "ages": "21+",
+   "price": "$37 pre",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207855",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-december-20th-daer-dayclub-207855"
+   ]
   },
   {
    "id": "19hz:4452160-kerrichandler",
@@ -2755,7 +2663,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "progressive house"
    ],
@@ -2835,7 +2743,7 @@
   {
    "id": "19hz:4452568-secretthursdaysf",
    "source": "19hz+edmtrain",
-   "title": "Secret Thursdays: Facee, Rsa, Lamak, Santos, Luidanzi � Spyridon, Reydel, Twoj",
+   "title": "Secret Thursdays: Facee, Rsa, Lamak, Santos, Luidanzi + Spyridon, Reydel, Twoj",
    "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
@@ -2845,7 +2753,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "progressive house",
     "tech house"
@@ -5466,7 +5374,7 @@
   },
   {
    "id": "dice:6b218c4089ab2100012975ec",
-   "source": "dice+edmtrain+venue",
+   "source": "19hz+dice+edmtrain+venue",
    "title": "Dance Therapy Presents: Armen Miran @ ZeyZey",
    "artists": [
     "Armen Miran",
@@ -5480,10 +5388,11 @@
    "end": "2027-01-02T07:00:00+00:00",
    "time_estimated": false,
    "address": "353 Northeast 61st Street, Miami, Florida 33137, United States",
-   "ages": "",
+   "ages": "18+",
    "price": "Free",
    "genres": [
-    "dance/electronic"
+    "deep house",
+    "progressive house"
    ],
    "genres_inferred": false,
    "organizer": "",
@@ -5492,6 +5401,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan",
+    "https://partiful.com/e/phtFW9CGENiYrKFNBxSM",
     "https://edmtrain.com/miami-fl/dance-therapy-armen-miran-561540"
    ]
   },
@@ -12141,7 +12051,7 @@
    ]
   },
   {
-   "id": "19hz:4461120-wintermusicconfe",
+   "id": "19hz:4461172-wintermusicconfe",
    "source": "19hz+edmtrain",
    "title": "Winter Music Conference 2027",
    "artists": [],
