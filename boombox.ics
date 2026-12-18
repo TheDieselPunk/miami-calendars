@@ -8,33 +8,10 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:noche-mala@shotgun.live
-DTSTAMP:20261207T221743Z
-LAST-MODIFIED:20261207T221743Z
-SEQUENCE:1
-DTSTART:20261218T010000Z
-DTEND:20261218T060000Z
-SUMMARY:Noche Mala
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:SHOTGUN INFO: Bio: ❌NOCHE MALA @ THE BOOMBOX❌ 🎄📣All t
- he noise\, noise\, Noise\, NOISE📣🎄 Tropicalia\, pschedelia\, and roc
- k n’ roll hit THE BOOMBOX this DECEMBER 17th for ☃️🪾NOCHE MALA
- 👹🏝️ Join THE WAX WORMS\, CUMBIAMBA\, and VILORIA for a HOT subtrop
- ical celebration St. Nick HIMSELF would be scared of 😈🎄 Drinks\, vid
- eo art installations\, and DJ afters deep into the dark night to keep you 
- warm and weird👺🍻❄️ DON’T BE A SCROOGE‼️👹🎁\nTickets: 
- EARLY BIRD $10 (sold out)\, T1 $15\nhttps://shotgun.live/en/events/noche-m
- ala
-URL:https://shotgun.live/en/events/noche-mala
-STATUS:CONFIRMED
-GEO:25.7287781;-80.3169309
-END:VEVENT
-BEGIN:VEVENT
 UID:erode-and-sinister-feeling-at-the-boombox-12-18@shotgun.live
-DTSTAMP:20261130T221800Z
-LAST-MODIFIED:20261130T221800Z
-SEQUENCE:0
+DTSTAMP:20261218T101741Z
+LAST-MODIFIED:20261218T101741Z
+SEQUENCE:1
 DTSTART:20261218T230000Z
 DTEND:20261219T033000Z
 SUMMARY:Erode And Sinister Feeling At The Boombox 12/18
@@ -42,9 +19,8 @@ LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
  \, USA
 DESCRIPTION:Equinox booking Presents Erode Sinister Feeling Fallen God Exit
   Life No Truth Detriment $15 online / $20 day of 6 pm all ages\nTags: hard
- core\nPresented by: Equinox Booking\nTickets: General Admission $15\, Day 
- of $20\nhttps://shotgun.live/en/events/erode-and-sinister-feeling-at-the-b
- oombox-12-18
+ core\nPresented by: Equinox Booking\nTickets: Day of $20\nhttps://shotgun.
+ live/en/events/erode-and-sinister-feeling-at-the-boombox-12-18
 URL:https://shotgun.live/en/events/erode-and-sinister-feeling-at-the-boombo
  x-12-18
 STATUS:CONFIRMED
@@ -53,9 +29,9 @@ GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:thunder-box-vii@shotgun.live
-DTSTAMP:20261217T221749Z
-LAST-MODIFIED:20261217T221749Z
-SEQUENCE:2
+DTSTAMP:20261218T101741Z
+LAST-MODIFIED:20261218T101741Z
+SEQUENCE:3
 DTSTART:20261219T040000Z
 DTEND:20261219T090000Z
 SUMMARY:Thunder Box VII
@@ -64,8 +40,8 @@ LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
 DESCRIPTION:Gabber\, happy hardcore and everything 160+ BPM at the Box. 
  🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must 
  have physical ID\nTags: breakbeat\, breakcore\, gabber\, happy hardcore\, 
- hardcore\nTickets: Early Bird $15 (sold out)\, GA $20 (sold out)\nAges: 18
- +\nhttps://shotgun.live/en/events/thunder-box-vii
+ hardcore\nTickets: Early Bird $15 (sold out)\, GA $20 (sold out)\, LAST CH
+ ANCE $25\nAges: 18+\nhttps://shotgun.live/en/events/thunder-box-vii
 URL:https://shotgun.live/en/events/thunder-box-vii
 STATUS:CONFIRMED
 CATEGORIES:breakbeat,breakcore,gabber,happy hardcore,hardcore

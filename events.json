@@ -2,7 +2,7 @@
  "events": [
   {
    "id": "tablelist:73add4b58328add6",
-   "source": "tablelist+venue",
+   "source": "tablelist",
    "title": "Yung Bleu",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -14,16 +14,11 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [
-    "hip-hop/rap"
-   ],
+   "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://buy.tablelist.com/e/73add4b58328add6",
-   "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/yung-bleu-17-dec"
-   ]
+   "url": "https://buy.tablelist.com/e/73add4b58328add6"
   },
   {
    "id": "19hz:4451887-mrpauerfriends",
@@ -49,44 +44,16 @@
    "url": "https://ra.co/events/2509687"
   },
   {
-   "id": "shotgun:noche-mala",
-   "source": "shotgun",
-   "title": "Noche Mala",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-17",
-   "start": "2026-12-18T01:00:00+00:00",
-   "end": "2026-12-18T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$15.00",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "SHOTGUN INFO: Bio: ❌NOCHE MALA @ THE BOOMBOX❌ 🎄📣All the noise, noise, Noise, NOISE📣🎄 Tropicalia, pschedelia, and rock n’ roll hit THE BOOMBOX this DECEMBER 17th for ☃️🪾NOCHE MALA👹🏝️ Join THE WAX WORMS, CUMBIAMBA, and VILORIA for a HOT subtropical celebration St. Nick HIMSELF would be scared of 😈🎄 Drinks, video art installations, and DJ afters deep into the dark night to keep you warm and weird👺🍻❄️ DON’T BE A SCROOGE‼️👹🎁",
-   "url": "https://shotgun.live/en/events/noche-mala",
-   "tickets": "EARLY BIRD $10 (sold out), T1 $15",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-24T22:00:00.000Z"
-  },
-  {
-   "id": "shotgun:marchik-dmeyer-dec-17",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Marchik, Dmeyer, Marie Posa, Fabio Lopes, Shikari",
+   "id": "19hz:4451892-marchikdmeyermar",
+   "source": "19hz+edmtrain",
+   "title": "Marchik, Dmeyer, Marie Posa, Shikari",
    "artists": [
     "Marchik",
     "Dmeyer",
     "Marie Posa",
     "Shikari"
    ],
-   "venue": "AIRE Miami",
+   "venue": "Aire",
    "venue_slug": null,
    "date": "2026-12-17",
    "start": "2026-12-18T02:00:00+00:00",
@@ -94,76 +61,41 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$22.70",
+   "price": "free w/rsvp b4 midnight / $23",
    "genres": [
     "afro house",
-    "house",
     "indie dance"
    ],
    "genres_inferred": false,
-   "organizer": "",
+   "organizer": "Pitch Park",
    "description": "",
    "url": "https://shotgun.live/en/events/marchik-dmeyer-dec-17",
    "alt_urls": [
-    "https://shotgun.live/en/events/marchik-dmeyer-dec-17",
     "https://edmtrain.com/miami-fl/marchik-dmeyer-555601"
    ]
   },
   {
-   "id": "shotgun:trailer-as-33-tour",
-   "source": "shotgun",
-   "title": "Trailer & As-33 From Sc: Disruption In December Tour",
+   "id": "19hz:4451892-femmefrequencyso",
+   "source": "19hz+edmtrain",
+   "title": "Femme Frequency / Soiree X Frameless: Daizy / Amba /Anabelen",
    "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-17",
-   "start": "2026-12-18T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$12.00",
-   "genres": [
-    "metal",
-    "hard rock",
-    "alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/trailer-as-33-tour"
-  },
-  {
-   "id": "shotgun:madradiomiami121726",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Femme Frequency / Soirée X Frameless: Daizy / Amba /Anabelen",
-   "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-17",
    "start": "2026-12-18T02:00:00+00:00",
    "end": "2026-12-18T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "Free",
+   "price": "free w/rsvp",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "organizer": "",
+   "description": "",
    "url": "https://shotgun.live/en/events/madradiomiami121726",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-09T19:43:05.000Z",
    "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami121726",
     "https://edmtrain.com/miami-fl/femme-frequency-560268"
    ]
   },
@@ -186,30 +118,6 @@
    "organizer": "",
    "description": "",
    "url": "https://777tix.com"
-  },
-  {
-   "id": "shotgun:vocal-jukebox-every-thursday-17",
-   "source": "shotgun",
-   "title": "Vocal Jukebox : Every Thursday",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-17",
-   "start": "2026-12-18T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "post-punk",
-    "rock",
-    "punk"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/vocal-jukebox-every-thursday-17"
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
@@ -532,7 +440,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$17.03",
+   "price": "$22.70",
    "genres": [
     "hardcore"
    ],
@@ -540,7 +448,7 @@
    "organizer": "Equinox Booking",
    "description": "Equinox booking Presents Erode Sinister Feeling Fallen God Exit Life No Truth Detriment $15 online / $20 day of 6 pm all ages",
    "url": "https://shotgun.live/en/events/erode-and-sinister-feeling-at-the-boombox-12-18",
-   "tickets": "General Admission $15, Day of $20",
+   "tickets": "Day of $20",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1200,7 +1108,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "18+",
-   "price": "$20",
+   "price": "$25.00",
    "genres": [
     "breakbeat",
     "breakcore",
@@ -1212,7 +1120,7 @@
    "organizer": "The Boombox Miami",
    "description": "Gabber, happy hardcore and everything 160+ BPM at the Box. 🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must have physical ID",
    "url": "https://shotgun.live/en/events/thunder-box-vii",
-   "tickets": "Early Bird $15 (sold out), GA $20 (sold out)",
+   "tickets": "Early Bird $15 (sold out), GA $20 (sold out), LAST CHANCE $25",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -5020,7 +4928,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $200",
+   "price": "From $206 (sold out)",
    "genres": [
     "tech house"
    ],
@@ -9013,7 +8921,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $20",
+   "price": "From $24",
    "genres": [
     "house"
    ],

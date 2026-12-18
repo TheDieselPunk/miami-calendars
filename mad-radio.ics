@@ -8,26 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:madradiomiami121726@shotgun.live
-DTSTAMP:20261218T041757Z
-LAST-MODIFIED:20261218T041757Z
-SEQUENCE:2
+UID:19hz-4451892-femmefrequencyso@mad-radio.miami-calendars
+DTSTAMP:20261218T101741Z
+LAST-MODIFIED:20261218T101741Z
+SEQUENCE:0
 DTSTART:20261218T020000Z
 DTEND:20261218T080000Z
-SUMMARY:Femme Frequency / Soirée X Frameless: Daizy / Amba /Anabelen
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"FEMME FREQUENCY™ is MAD® cultural platform placing women at
-  the center of the music scene\, featuring local\, international\, and eme
- rging DJs\, the stories behind the music\, culture\, talent\, and communit
- y. A safe space to discover\, play\, and belong. See you on the dance floo
- r! Come early\, stay late\, and let the night unfold FREE ENTRY +25 YEARS 
- OLD HAPPY HOUR 5 PM - 9 PM"\nTags: house\nTickets: RSVP Free\nAges: 25+\nh
- ttps://shotgun.live/en/events/madradiomiami121726\nhttps://edmtrain.com/mi
- ami-fl/femme-frequency-560268
+SUMMARY:Femme Frequency / Soiree X Frameless: Daizy / Amba /Anabelen
+LOCATION:Mad Radio
+DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
+ miami121726\nhttps://edmtrain.com/miami-fl/femme-frequency-560268
 URL:https://shotgun.live/en/events/madradiomiami121726
 STATUS:CONFIRMED
 CATEGORIES:house
-GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami121826@shotgun.live
