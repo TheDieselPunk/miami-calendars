@@ -915,7 +915,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $20",
+   "price": "From $30",
    "genres": [
     "house"
    ],
@@ -1326,7 +1326,7 @@
    "organizer": "Benéfica",
    "description": "Benéfica Pop Up by the River, with Mad Radio. Dec 19, 2 to 10 PM. Local brands, DJs curated by Wax 'N Dance (celebrating their 2nd anniversary), a special menu by chef Vima Castillo and the La Jardinea bar takeover, all by the river. Part of what the brands contribute goes to children in Colombia.",
    "url": "https://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-anniversary",
-   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05",
+   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05, Free Before 10PM Free",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -2816,6 +2816,58 @@
    ]
   },
   {
+   "id": "shotgun:savage-laughter-a-comedy-show-at-savage-labs-2",
+   "source": "shotgun",
+   "title": "Savage Laughter: A Comedy Show At Savage Labs",
+   "artists": [],
+   "venue": "Savage Labs Wynwood",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": "2026-12-24T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/savage-laughter-a-comedy-show-at-savage-labs-2"
+  },
+  {
+   "id": "shotgun:the-night-before-the-night-before-christmas-003",
+   "source": "shotgun",
+   "title": "The Night Before - The Night Before Christmas : 003",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-23",
+   "start": "2026-12-24T02:00:00+00:00",
+   "end": "2026-12-24T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "dark wave",
+    "electronica",
+    "synthwave"
+   ],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "Twas the night before-the night before Christmas, and The Boombox is back at it again with another holi-dazing function with an evening of dark, cold wave tunes. Lineup TBA ______________________________ Rain or Shine 21 & Over: Free Entry 18 & Over: $10 Cover All Sales Are Final Physical ID’s Only No Photos Of ID’s Will Be Accepted",
+   "url": "https://shotgun.live/en/events/the-night-before-the-night-before-christmas-003",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-18T18:30:11.000Z"
+  },
+  {
    "id": "19hz:4452472-omertayarmarcono",
    "source": "19hz+edmtrain",
    "title": "Omer Tayar, Marco Norma, Kamcoco, Jessy Nimni, Joc Cavana, Marina In Law",
@@ -3081,6 +3133,30 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/mints-on-the-house-dec-25"
+  },
+  {
+   "id": "dice:6b2497261ef6ac0001110be3",
+   "source": "dice",
+   "title": "CHRISTMAS RAVE",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2026-12-25",
+   "start": "2026-12-26T02:00:00+00:00",
+   "end": "2026-12-26T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2497261ef6ac0001110be3",
+   "cancelled": false
   },
   {
    "id": "19hz:4452660-gamerravenightma",
@@ -3745,7 +3821,7 @@
   {
    "id": "dice:6aea039753eca80001c88dc8",
    "source": "dice",
-   "title": "Perreo Del Futuro",
+   "title": "Perreo Del Pasado",
    "artists": [],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
@@ -4713,6 +4789,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/gab-rhome-552809"
    ]
+  },
+  {
+   "id": "shotgun:churchill-s-pub-presents-new-year-s-eve-massacre",
+   "source": "shotgun",
+   "title": "Churchill's Pub Presents New Year's Eve Massacre",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$23.10",
+   "genres": [
+    "rock",
+    "punk",
+    "thrash metal"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/churchill-s-pub-presents-new-year-s-eve-massacre"
   },
   {
    "id": "hardrock:207897",
@@ -6946,7 +7046,7 @@
   {
    "id": "dice:6b2437066f74740001ac3e12",
    "source": "dice",
-   "title": "CALL TO ACTION",
+   "title": "CALL TO ACTION: Into the Jungle",
    "artists": [],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
@@ -8023,6 +8123,30 @@
    ]
   },
   {
+   "id": "shotgun:hexed-miami-ft-modele-vazum-spectral-body",
+   "source": "shotgun",
+   "title": "Hexed Miami Ft. Modele + Vazum + Spectral Body",
+   "artists": [],
+   "venue": "Las Rosas",
+   "venue_slug": null,
+   "date": "2027-01-16",
+   "start": "2027-01-17T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$18.04",
+   "genres": [
+    "dark wave",
+    "post-punk",
+    "alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/hexed-miami-ft-modele-vazum-spectral-body"
+  },
+  {
    "id": "19hz:4454772-docbrownunlearnr",
    "source": "19hz+edmtrain",
    "title": "Doc Brown - Unlearn:Records Artist Showcase",
@@ -8854,7 +8978,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "From $10",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"
@@ -9616,6 +9740,29 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/edsea-557134"
    ]
+  },
+  {
+   "id": "zeyzey:gasolina-reggaeton-party-29-jan",
+   "source": "venue",
+   "title": "Gasolina Reggaeton Party",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-29",
+   "start": "2027-01-30T02:00:00+00:00",
+   "end": "2027-01-30T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/gasolina-reggaeton-party-29-jan",
+   "cancelled": false
   },
   {
    "id": "zeyzey:salsa-z-presents-rebolu-29-jan",
@@ -12383,7 +12530,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"
