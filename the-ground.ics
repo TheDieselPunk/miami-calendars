@@ -9,19 +9,21 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:dice-6aea037c73dd350001f850dd@the-ground.miami-calendars
-DTSTAMP:20261215T123005Z
-LAST-MODIFIED:20261215T123005Z
-SEQUENCE:2
+DTSTAMP:20261218T041757Z
+LAST-MODIFIED:20261218T041757Z
+SEQUENCE:3
 DTSTART:20261220T040000Z
 DTEND:20261220T100000Z
 SUMMARY:Midnight Service: Dee Diggs & Jacob Meehan
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
 DESCRIPTION:Lineup: Dee Diggs\, Jacob Meehan\, Miguel Clark\, Naim Zarzour
- \nTags (guess): house\, techno\nhttps://dice.fm/event/6aea037c73dd350001f8
- 50dd\nhttps://edmtrain.com/miami-fl/dee-diggs-jacob-meehan-560933
-URL:https://dice.fm/event/6aea037c73dd350001f850dd
+ \nTags: house\nAges: 21+\nhttps://dice.fm/event/w83vwx-midnight-service-de
+ e-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets\nhttps://edmt
+ rain.com/miami-fl/dee-diggs-jacob-meehan-560933
+URL:https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19
+ th-dec-the-ground-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea039753eca80001c88dc8@the-ground.miami-calendars

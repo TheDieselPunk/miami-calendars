@@ -28,20 +28,22 @@ CATEGORIES:bass music,dubstep
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6a6261171e9f6e0001fe74da@kemistry.miami-calendars
-DTSTAMP:20261215T041746Z
-LAST-MODIFIED:20261215T041746Z
-SEQUENCE:1
+DTSTAMP:20261218T041757Z
+LAST-MODIFIED:20261218T041757Z
+SEQUENCE:2
 DTSTART:20261220T010000Z
 DTEND:20261220T090000Z
 SUMMARY:CANDYLAND : 30 YEAR ANNIVERSARY
 LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
  312\, United States
-DESCRIPTION:Lineup: DJ Icey\, Dillinja\, Danny Daze\nTags (guess): bass\, d
- ubstep\nhttps://dice.fm/event/6a6261171e9f6e0001fe74da\nhttps://edmtrain.c
- om/fort-lauderdale-fl/candyland-dj-icey-524556
-URL:https://dice.fm/event/6a6261171e9f6e0001fe74da
+DESCRIPTION:Lineup: DJ Icey\, Dillinja\, Danny Daze\nTags: breaks\, drum an
+ d bass\, electro\, miami bass\nAges: 18+\nhttps://dice.fm/event/6dopd2-can
+ dyland-30-year-anniversary-19th-dec-kemistry-fort-lauderdale-tickets\nhttp
+ s://edmtrain.com/fort-lauderdale-fl/candyland-dj-icey-524556
+URL:https://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kem
+ istry-fort-lauderdale-tickets
 STATUS:CONFIRMED
-CATEGORIES:bass,dubstep
+CATEGORIES:breaks,drum and bass,electro,miami bass
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6a60e5e3f0b16700018157d5@kemistry.miami-calendars
@@ -78,6 +80,23 @@ URL:https://dice.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemis
  try-fort-lauderdale-tickets
 STATUS:CONFIRMED
 CATEGORIES:hard techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b22ff2698dcba000187f2f2@kemistry.miami-calendars
+DTSTAMP:20261218T041757Z
+LAST-MODIFIED:20261218T041757Z
+SEQUENCE:0
+DTSTART:20270109T030000Z
+DTEND:20270109T070000Z
+SUMMARY:OG NIXIN
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Lineup: OG Nixin\, Sanzu\, YUNIT.\nTags: dubstep\, riddim\nhttp
+ s://dice.fm/event/6b22ff2698dcba000187f2f2\nhttps://edmtrain.com/fort-laud
+ erdale-fl/og-nixin-sanzu-562294
+URL:https://dice.fm/event/6b22ff2698dcba000187f2f2
+STATUS:CONFIRMED
+CATEGORIES:dubstep,riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af9273325a1a100013ad38c@kemistry.miami-calendars
@@ -153,15 +172,15 @@ CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2338a2f2592c0001eee538@kemistry.miami-calendars
-DTSTAMP:20261217T221749Z
-LAST-MODIFIED:20261217T221749Z
-SEQUENCE:0
+DTSTAMP:20261218T041757Z
+LAST-MODIFIED:20261218T041757Z
+SEQUENCE:1
 DTSTART:20270130T030000Z
 DTEND:20270130T080000Z
 SUMMARY:PHASEONE
 LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
  312\, United States
-DESCRIPTION:Lineup: PhaseOne\, Hekler\, Kattana\nTags (guess): bass\, dubst
+DESCRIPTION:Lineup: PhaseOne\, Hekler\, KATTANA\nTags (guess): bass\, dubst
  ep\nhttps://dice.fm/event/6b2338a2f2592c0001eee538\nhttps://edmtrain.com/f
  ort-lauderdale-fl/phaseone-hekler-562108
 URL:https://dice.fm/event/6b2338a2f2592c0001eee538
@@ -203,6 +222,23 @@ URL:https://dice.fm/event/eo98bw-tynan-5th-feb-kemistry-fort-lauderdale-tic
  kets
 STATUS:CONFIRMED
 CATEGORIES:dubstep
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-562194@kemistry.miami-calendars
+DTSTAMP:20261218T041757Z
+LAST-MODIFIED:20261218T041757Z
+SEQUENCE:0
+DTSTART:20270209T030000Z
+DTEND:20270209T090000Z
+SUMMARY:OG Nixin\, Sanzu\, YUNIT
+LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
+DESCRIPTION:Lineup: OG Nixin\, Sanzu\, YUNIT\nTags: dubstep\, riddim\nTimes
+  are an estimate from Kemistry (Fort Lauderdale)'s usual hours - the listi
+ ng has no start time yet. Check the link.\nhttps://dice.fm/event/992gmd?pi
+ d=d6342b83\nhttps://edmtrain.com/fort-lauderdale-fl/og-nixin-sanzu-562194
+URL:https://dice.fm/event/992gmd?pid=d6342b83
+STATUS:CONFIRMED
+CATEGORIES:dubstep,riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b197b05a3e65000017596d3@kemistry.miami-calendars

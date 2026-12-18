@@ -58,8 +58,8 @@
   "slug": "factory-town",
   "name": "Factory Town",
   "file": "factory-town.ics",
-  "events": 4,
-  "estimated_times": 0,
+  "events": 9,
+  "estimated_times": 5,
   "next": "2026-12-31",
   "sources": [
    "19hz",
@@ -72,8 +72,8 @@
   "slug": "kemistry",
   "name": "Kemistry (Fort Lauderdale)",
   "file": "kemistry.ics",
-  "events": 15,
-  "estimated_times": 0,
+  "events": 17,
+  "estimated_times": 1,
   "next": "2026-12-18",
   "sources": [
    "19hz",
@@ -120,6 +120,7 @@
   "estimated_times": 0,
   "next": "2026-12-17",
   "sources": [
+   "19hz",
    "edmtrain",
    "shotgun"
   ],
@@ -170,8 +171,8 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 41,
-  "estimated_times": 19,
+  "events": 46,
+  "estimated_times": 24,
   "next": "2026-12-17",
   "sources": [
    "19hz",
