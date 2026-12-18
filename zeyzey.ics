@@ -223,16 +223,18 @@ CATEGORIES:reggae
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-y2kill-08-jan@zeyzey.miami-calendars
-DTSTAMP:20261215T041746Z
-LAST-MODIFIED:20261215T041746Z
-SEQUENCE:0
+DTSTAMP:20261218T161744Z
+LAST-MODIFIED:20261218T161744Z
+SEQUENCE:1
 DTSTART:20270109T010000Z
 DTEND:20270109T080000Z
 SUMMARY:Y2KILL (Free Entry)
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/y2kill-08-jan
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ y2kill-08-jan
 URL:https://calendar.zeyzeymiami.com/shows/y2kill-08-jan
 STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-0
@@ -425,6 +427,19 @@ DESCRIPTION:Lineup: DJ Minx\, DJ Holographic\nTags: house\nAges: 21+\nhttps
 URL:https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan
 STATUS:CONFIRMED
 CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
+DTSTAMP:20261218T161744Z
+LAST-MODIFIED:20261218T161744Z
+SEQUENCE:0
+DTSTART:20270131T020000Z
+DTEND:20270131T060000Z
+SUMMARY:Bianconero
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
+URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
@@ -715,6 +730,19 @@ URL:https://calendar.zeyzeymiami.com/shows/alex-sampson-14-mar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-akriila-24-mar@zeyzey.miami-calendars
+DTSTAMP:20261218T161744Z
+LAST-MODIFIED:20261218T161744Z
+SEQUENCE:0
+DTSTART:20270324T230000Z
+DTEND:20270325T050000Z
+SUMMARY:AKRIILA
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/akriila-24-mar
+URL:https://calendar.zeyzeymiami.com/shows/akriila-24-mar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-almost-monday-06-apr@zeyzey.miami-calendars
 DTSTAMP:20261127T161803Z
 LAST-MODIFIED:20261127T161803Z
@@ -772,6 +800,21 @@ DESCRIPTION:Lineup: Lynnic\, ItsArius\nhttps://calendar.zeyzeymiami.com/sho
  us-559216
 URL:https://calendar.zeyzeymiami.com/shows/lynnic-and-itsarius-09-apr
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-mike-10-apr@zeyzey.miami-calendars
+DTSTAMP:20261218T161744Z
+LAST-MODIFIED:20261218T161744Z
+SEQUENCE:0
+DTSTART:20270411T000000Z
+DTEND:20270411T050000Z
+SUMMARY:MIKE
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: hip-hop/rap\nhttps://calendar.zeyzeymiami.com/shows/mike-
+ 10-apr
+URL:https://calendar.zeyzeymiami.com/shows/mike-10-apr
+STATUS:CONFIRMED
+CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-john-splithoff-15-apr@zeyzey.miami-calendars

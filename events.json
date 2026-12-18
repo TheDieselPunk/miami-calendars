@@ -45,14 +45,9 @@
   },
   {
    "id": "19hz:4451892-marchikdmeyermar",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Marchik, Dmeyer, Marie Posa, Shikari",
-   "artists": [
-    "Marchik",
-    "Dmeyer",
-    "Marie Posa",
-    "Shikari"
-   ],
+   "artists": [],
    "venue": "Aire",
    "venue_slug": null,
    "date": "2026-12-17",
@@ -69,14 +64,11 @@
    "genres_inferred": false,
    "organizer": "Pitch Park",
    "description": "",
-   "url": "https://shotgun.live/en/events/marchik-dmeyer-dec-17",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/marchik-dmeyer-555601"
-   ]
+   "url": "https://shotgun.live/en/events/marchik-dmeyer-dec-17"
   },
   {
    "id": "19hz:4451892-femmefrequencyso",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Femme Frequency / Soiree X Frameless: Daizy / Amba /Anabelen",
    "artists": [],
    "venue": "Mad Radio",
@@ -94,10 +86,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami121726",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/femme-frequency-560268"
-   ]
+   "url": "https://shotgun.live/en/events/madradiomiami121726"
   },
   {
    "id": "19hz:4451892-sapphosholidaysp",
@@ -121,16 +110,9 @@
   },
   {
    "id": "19hz:4451896-secretthursdaysb",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Secret Thursdays: Blake Transou, Kayzz, Marco Neves, Reydel, Sebastian Burka, The Feds, Yoi",
-   "artists": [
-    "Reydel",
-    "Kayzz",
-    "Blake Transou",
-    "Marco Neves",
-    "Sebastian Burka",
-    "the feds"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-17",
@@ -147,23 +129,20 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aff1bc341b1cb000104305f",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/secret-thursdays-reydel-560340"
-   ]
+   "url": "https://dice.fm/event/6aff1bc341b1cb000104305f"
   },
   {
-   "id": "dice:6b16ee03e14abe000130cbfe",
-   "source": "19hz+dice",
-   "title": "GARVIN, JIMII, & MEGUSTA",
+   "id": "19hz:4451896-garvinjimiimegus",
+   "source": "19hz",
+   "title": "Garvin, Jimii, Megusta",
    "artists": [],
-   "venue": "Jolene Sound Room Miami",
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-17",
    "start": "2026-12-18T03:00:00+00:00",
    "end": "2026-12-18T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$7",
    "genres": [
@@ -172,19 +151,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b16ee03e14abe000130cbfe",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6b16ee03e14abe000130cbfe"
-   ]
+   "url": "https://dice.fm/event/6b16ee03e14abe000130cbfe"
   },
   {
    "id": "19hz:4451899-chrisvalencia",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Chris Valencia",
-   "artists": [
-    "Chris Valencia"
-   ],
+   "artists": [],
    "venue": "Selva",
    "venue_slug": null,
    "date": "2026-12-17",
@@ -200,10 +173,7 @@
    "genres_inferred": false,
    "organizer": "Selva",
    "description": "",
-   "url": "https://posh.vip/e/chris-valencia-selva-11",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/chris-valencia-554165"
-   ]
+   "url": "https://posh.vip/e/chris-valencia-selva-11"
   },
   {
    "id": "19hz:4451902-onoma",
@@ -247,92 +217,6 @@
    "organizer": "",
    "description": "",
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020261217/mentirosa-thursday/?ref=raco"
-  },
-  {
-   "id": "edmtrain:560736",
-   "source": "edmtrain",
-   "title": "Rockwell Talent",
-   "artists": [],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-12-17",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-MMQIEM?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/rockwell-talent-560736"
-   ]
-  },
-  {
-   "id": "edmtrain:560285",
-   "source": "edmtrain",
-   "title": "Keep The Dream Alive: Lucid Vision, MIDIcinal, Nyquist, SNDY, Float Like A Buffalo, Noize Complaint, Indigo, cap'n nocap'n, The Floss Boss, Echo Pilot, Foundation Mecca",
-   "artists": [
-    "Lucid Vision",
-    "MIDIcinal",
-    "Nyquist",
-    "SNDY",
-    "Float Like A Buffalo",
-    "Noize Complaint",
-    "Indigo",
-    "cap'n nocap'n",
-    "The Floss Boss",
-    "Echo Pilot",
-    "Foundation Mecca"
-   ],
-   "venue": "Live Stream",
-   "venue_slug": null,
-   "date": "2026-12-17",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://keepthedreamalivecs.com",
-   "alt_urls": [
-    "https://edmtrain.com/live-streams/keep-the-dream-alive-560285"
-   ]
-  },
-  {
-   "id": "edmtrain:549547",
-   "source": "edmtrain",
-   "title": "Skihouse: S1ms, Dexii, OK Rowan, twotrick",
-   "artists": [
-    "S1ms",
-    "Dexii",
-    "OK Rowan",
-    "twotrick"
-   ],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-17",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/71335529",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/skihouse-s1ms-549547"
-   ]
   },
   {
    "id": "19hz:4451964-djtonyzuccaro",
@@ -4883,6 +4767,26 @@
    ]
   },
   {
+   "id": "shotgun:midnight-in-miami-new-year-s-eve-at-delano-miami-beach",
+   "source": "shotgun",
+   "title": "Midnight In Miami | New Year's Eve At Delano Miami Beach",
+   "artists": [],
+   "venue": "Delano Miami Beach",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$347.75",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/midnight-in-miami-new-year-s-eve-at-delano-miami-beach"
+  },
+  {
    "id": "shotgun:new-years-eve-2027-edge",
    "source": "edmtrain+shotgun",
    "title": "Nye 2027 W/ Amal Nemer At Edge",
@@ -4928,7 +4832,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $206 (sold out)",
+   "price": "From $200",
    "genres": [
     "tech house"
    ],
@@ -7104,7 +7008,9 @@
    "address": "",
    "ages": "",
    "price": "Free",
-   "genres": [],
+   "genres": [
+    "dance/electronic"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
@@ -10102,6 +10008,27 @@
    "url": "https://shotgun.live/en/events/the-midnight-masquerade"
   },
   {
+   "id": "zeyzey:bianconero-30-jan",
+   "source": "venue",
+   "title": "Bianconero",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-30",
+   "start": "2027-01-31T02:00:00+00:00",
+   "end": "2027-01-31T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/bianconero-30-jan",
+   "cancelled": false
+  },
+  {
    "id": "hardrock:212401",
    "source": "19hz+edmtrain+venue",
    "title": "Malaa",
@@ -12701,6 +12628,27 @@
    ]
   },
   {
+   "id": "zeyzey:akriila-24-mar",
+   "source": "venue",
+   "title": "AKRIILA",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-03-24",
+   "start": "2027-03-24T23:00:00+00:00",
+   "end": "2027-03-25T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/akriila-24-mar",
+   "cancelled": false
+  },
+  {
    "id": "shotgun:aire-mmw2027-wednesday",
    "source": "shotgun",
    "title": "Mmw 2027 - Wednesday",
@@ -13336,6 +13284,29 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/lynnic-itsarius-559216"
    ]
+  },
+  {
+   "id": "zeyzey:mike-10-apr",
+   "source": "venue",
+   "title": "MIKE",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-04-10",
+   "start": "2027-04-11T00:00:00+00:00",
+   "end": "2027-04-11T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "hip-hop/rap"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/mike-10-apr",
+   "cancelled": false
   },
   {
    "id": "zeyzey:john-splithoff-15-apr",

@@ -9,15 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4451892-femmefrequencyso@mad-radio.miami-calendars
-DTSTAMP:20261218T101741Z
-LAST-MODIFIED:20261218T101741Z
-SEQUENCE:0
+DTSTAMP:20261218T161744Z
+LAST-MODIFIED:20261218T161744Z
+SEQUENCE:1
 DTSTART:20261218T020000Z
 DTEND:20261218T080000Z
 SUMMARY:Femme Frequency / Soiree X Frameless: Daizy / Amba /Anabelen
 LOCATION:Mad Radio
 DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
- miami121726\nhttps://edmtrain.com/miami-fl/femme-frequency-560268
+ miami121726
 URL:https://shotgun.live/en/events/madradiomiami121726
 STATUS:CONFIRMED
 CATEGORIES:house
