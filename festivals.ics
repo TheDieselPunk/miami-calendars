@@ -8,38 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451887-mrpauerfriends@festivals.miami-calendars
-DTSTAMP:20261017T161817Z
-LAST-MODIFIED:20261017T161817Z
-SEQUENCE:0
-DTSTART:20261218T010000Z
-DTEND:20261218T045900Z
-SUMMARY:Mr. Pauer & Friends
-LOCATION:Miami Beach Bandshell\, Miami Beach
-DESCRIPTION:Tags: afro house\, latin bass\nAges: All ages\nhttps://ra.co/ev
- ents/2509687
-URL:https://ra.co/events/2509687
-STATUS:CONFIRMED
-CATEGORIES:afro house,latin bass
-END:VEVENT
-BEGIN:VEVENT
-UID:the-hall-club-monkey-safari@shotgun.live
-DTSTAMP:20261121T161803Z
-LAST-MODIFIED:20261121T161803Z
-SEQUENCE:1
-DTSTART:20261219T020000Z
-DTEND:20261219T080000Z
-SUMMARY:The Hall Club : Monkey Safari
-LOCATION:Miami
-DESCRIPTION:Tags: afro house\, deep house\, indie dance\, melodic house & t
- echno\, progressive house\, tech house\nhttps://shotgun.live/en/events/the
- -hall-club-monkey-safari
-URL:https://shotgun.live/en/events/the-hall-club-monkey-safari
-STATUS:CONFIRMED
-CATEGORIES:afro house,deep house,indie dance,melodic house & techno,progres
- sive house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:oscar-g-humans-alike-dec-20@shotgun.live
 DTSTAMP:20261215T221748Z
 LAST-MODIFIED:20261215T221748Z
@@ -163,6 +131,23 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
  pr/edmtrain/170476\nhttps://edmtrain.com/miami-fl/dreamland-new-years-fest
  ival-523794
 URL:https://www.tixr.com/pr/edmtrain/170476
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:edmtrain-562659@festivals.miami-calendars
+DTSTAMP:20261219T101745Z
+LAST-MODIFIED:20261219T101745Z
+SEQUENCE:0
+DTSTART:20270116T200000Z
+DTEND:20270117T070000Z
+SUMMARY:Nora En Pure
+LOCATION:The Shorely At Marina Village\, 849 Seabreeze Blvd\, Fort Lauderda
+ le\, FL 33316\, USA
+DESCRIPTION:Lineup: Nora En Pure\nTimes are an estimate from Festivals & on
+ e-offs's usual hours - the listing has no start time yet. Check the link.
+ \nhttps://www.eventbrite.com/e/2006559637892?aff=ebdimtedmtrain\nhttps://e
+ dmtrain.com/fort-lauderdale-fl/nora-en-pure-562659
+URL:https://www.eventbrite.com/e/2006559637892?aff=ebdimtedmtrain
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

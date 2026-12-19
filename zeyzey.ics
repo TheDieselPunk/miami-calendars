@@ -8,34 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-73add4b58328add6@zeyzey.miami-calendars
-DTSTAMP:20261218T101741Z
-LAST-MODIFIED:20261218T101741Z
-SEQUENCE:1
-DTSTART:20261218T000000Z
-DTEND:20261218T060000Z
-SUMMARY:Yung Bleu
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://buy.tablelist.com/e/73add4b58328add6
-URL:https://buy.tablelist.com/e/73add4b58328add6
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b1806d4f7fe8600010b65be@zeyzey.miami-calendars
-DTSTAMP:20261208T221803Z
-LAST-MODIFIED:20261208T221803Z
-SEQUENCE:0
+DTSTAMP:20261219T101745Z
+LAST-MODIFIED:20261219T101745Z
+SEQUENCE:1
 DTSTART:20261219T030000Z
 DTEND:20261219T070000Z
 SUMMARY:DND & Friends: Miami
 LOCATION:ZeyZey\, 353 Northeast 61st Street\, Miami\, Florida 33137\, Unite
  d States
-DESCRIPTION:Tags: r&b/soul\nhttps://dice.fm/event/6b1806d4f7fe8600010b65be
- \nhttps://buy.tablelist.com/e/a810e1b3cc696cb0\nhttps://calendar.zeyzeymia
- mi.com/shows/i-love-r-b-party-18-dec
+DESCRIPTION:https://dice.fm/event/6b1806d4f7fe8600010b65be\nhttps://buy.tab
+ lelist.com/e/a810e1b3cc696cb0
 URL:https://dice.fm/event/6b1806d4f7fe8600010b65be
 STATUS:CONFIRMED
-CATEGORIES:r&b/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-c5fa97a9191d38d3@zeyzey.miami-calendars

@@ -8,24 +8,21 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:thunder-box-vii@shotgun.live
-DTSTAMP:20261218T101741Z
-LAST-MODIFIED:20261218T101741Z
-SEQUENCE:3
-DTSTART:20261219T040000Z
+UID:19hz-4451947-thunderboxdjflap@boombox.miami-calendars
+DTSTAMP:20261219T101745Z
+LAST-MODIFIED:20261219T101745Z
+SEQUENCE:0
+DTSTART:20261218T160000Z
 DTEND:20261219T090000Z
-SUMMARY:Thunder Box VII
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:Gabber\, happy hardcore and everything 160+ BPM at the Box. 
- 🎧 DJ FLAPJACK · KRIMESCENE · DJ REEBOK · KRASHKAM · MANGO 18+ Must 
- have physical ID\nTags: breakbeat\, breakcore\, gabber\, happy hardcore\, 
- hardcore\nTickets: Early Bird $15 (sold out)\, GA $20 (sold out)\, LAST CH
- ANCE $25\nAges: 18+\nhttps://shotgun.live/en/events/thunder-box-vii
-URL:https://shotgun.live/en/events/thunder-box-vii
+SUMMARY:Thunderbox: DJ Flapjack
+LOCATION:The Boombox
+DESCRIPTION:Tags: breakcore\, gabber\, happy hardcore\nAges: 18+\nhttps://s
+ hotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_campaign=share_
+ event&utm_term=violetal529
+URL:https://shotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_cam
+ paign=share_event&utm_term=violetal529
 STATUS:CONFIRMED
-CATEGORIES:breakbeat,breakcore,gabber,happy hardcore,hardcore
-GEO:25.7287781;-80.3169309
+CATEGORIES:breakcore,gabber,happy hardcore
 END:VEVENT
 BEGIN:VEVENT
 UID:ritmo-y-sabor@shotgun.live
@@ -49,9 +46,9 @@ GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:the-night-before-the-night-before-christmas-003@shotgun.live
-DTSTAMP:20261218T221749Z
-LAST-MODIFIED:20261218T221749Z
-SEQUENCE:0
+DTSTAMP:20261219T101745Z
+LAST-MODIFIED:20261219T101745Z
+SEQUENCE:1
 DTSTART:20261224T020000Z
 DTEND:20261224T080000Z
 SUMMARY:The Night Before - The Night Before Christmas : 003
@@ -63,7 +60,8 @@ DESCRIPTION:Twas the night before-the night before Christmas\, and The Boom
  or Shine 21 & Over: Free Entry 18 & Over: $10 Cover All Sales Are Final Ph
  ysical ID’s Only No Photos Of ID’s Will Be Accepted\nTags: dark wave\,
   electronica\, synthwave\nTickets: RSVP Free\nhttps://shotgun.live/en/even
- ts/the-night-before-the-night-before-christmas-003
+ ts/the-night-before-the-night-before-christmas-003\nhttps://edmtrain.com/m
+ iami-fl/the-night-before-the-night-before-christmas-003-562646
 URL:https://shotgun.live/en/events/the-night-before-the-night-before-christ
  mas-003
 STATUS:CONFIRMED
