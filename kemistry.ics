@@ -8,19 +8,16 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6a6267e25c999a000109f8ae@kemistry.miami-calendars
-DTSTAMP:20261128T161811Z
-LAST-MODIFIED:20261128T161811Z
-SEQUENCE:1
+UID:19hz-4451992-theresistanceris@kemistry.miami-calendars
+DTSTAMP:20261219T161741Z
+LAST-MODIFIED:20261219T161741Z
+SEQUENCE:0
 DTSTART:20261219T030000Z
 DTEND:20261219T090000Z
-SUMMARY:THE RESISTANCE
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Lineup: The Resistance\, Automhate (Vyle Set)\nTags: bass music
- \, dubstep\nAges: 18+\nhttps://dice.fm/event/7dxyd9-the-resistance-18th-de
- c-kemistry-fort-lauderdale-tickets\nhttps://edmtrain.com/fort-lauderdale-f
- l/the-resistance-automhate-vyle-set-524125
+SUMMARY:The Resistance: Rise of the Shadowcell\, Automhate\, Vyle
+LOCATION:Kemistry\, Fort Lauderdale
+DESCRIPTION:Tags: bass music\, dubstep\nAges: 18+\nhttps://dice.fm/event/7d
+ xyd9-the-resistance-18th-dec-kemistry-fort-lauderdale-tickets
 URL:https://dice.fm/event/7dxyd9-the-resistance-18th-dec-kemistry-fort-laud
  erdale-tickets
 STATUS:CONFIRMED

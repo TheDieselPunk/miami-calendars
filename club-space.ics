@@ -8,20 +8,34 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea1d431652850001b21949@club-space.miami-calendars
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:2
+UID:19hz-4451995-sidepiecewestend@club-space.miami-calendars
+DTSTAMP:20261219T161741Z
+LAST-MODIFIED:20261219T161741Z
+SEQUENCE:0
 DTSTART:20261219T040000Z
 DTEND:20261219T200000Z
-SUMMARY:Sidepiece + Westend
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: SIDEPIECE\, WESTEND\nTags: tech house\nAges: 21+\nhttps
- ://dice.fm/event/6aea1d431652850001b21949\nhttps://edmtrain.com/miami-fl/s
- idepiece-westend-549713
+SUMMARY:Sidepiece\, Westend\, Bakke\, Thunderpony
+LOCATION:Club Space
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/6aea1d431652
+ 850001b21949
 URL:https://dice.fm/event/6aea1d431652850001b21949
 STATUS:CONFIRMED
 CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b22fcb7d7063600018851b6@club-space.miami-calendars
+DTSTAMP:20261219T161741Z
+LAST-MODIFIED:20261219T161741Z
+SEQUENCE:1
+DTSTART:20261219T212000Z
+DTEND:20261219T224500Z
+SUMMARY:Space Yoga
+LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b22fcb7d70
+ 63600018851b6
+URL:https://dice.fm/event/6b22fcb7d7063600018851b6
+STATUS:CONFIRMED
+CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea20f485f24b0001ab78a6@club-space.miami-calendars
@@ -52,21 +66,6 @@ LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
 DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b05dbbafd1
  6af00015acf39
 URL:https://dice.fm/event/6b05dbbafd16af00015acf39
-STATUS:CONFIRMED
-CATEGORIES:house,techno
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6b22fcb7d7063600018851b6@club-space.miami-calendars
-DTSTAMP:20261216T221750Z
-LAST-MODIFIED:20261216T221750Z
-SEQUENCE:0
-DTSTART:20261220T212000Z
-DTEND:20261221T012000Z
-SUMMARY:Space Yoga
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b22fcb7d70
- 63600018851b6
-URL:https://dice.fm/event/6b22fcb7d7063600018851b6
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT

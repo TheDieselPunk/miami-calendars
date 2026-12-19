@@ -70,15 +70,9 @@
   },
   {
    "id": "19hz:4451976-downtownmiamihol",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Downtown Miami Holiday Pop-Up: 2AR, Ariza, Ellen, Jianism, and Aaron Raz",
-   "artists": [
-    "2AR",
-    "Ariza",
-    "Ellen",
-    "Aaron Raz",
-    "Jianism"
-   ],
+   "artists": [],
    "venue": "Sippin' On Saigon",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -92,10 +86,7 @@
    "genres_inferred": false,
    "organizer": "888",
    "description": "",
-   "url": "https://posh.vip/e/downtown-miami-holiday-popup",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/downtown-miami-holiday-pop-up-2ar-556922"
-   ]
+   "url": "https://posh.vip/e/downtown-miami-holiday-popup"
   },
   {
    "id": "19hz:4451976-intothegrooveavi",
@@ -140,14 +131,30 @@
    "url": "https://spkeasy.com/e11even/shift-at-e11even"
   },
   {
+   "id": "tablelist:a810e1b3cc696cb0",
+   "source": "tablelist",
+   "title": "I Love R&B Party",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-18",
+   "start": "2026-12-19T01:00:00+00:00",
+   "end": "2026-12-19T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://buy.tablelist.com/e/a810e1b3cc696cb0"
+  },
+  {
    "id": "19hz:4451988-thehallclubmonke",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "The Hall Club : Monkey Safari, Polk, Kamcoco, Santi Orellana b2b Agustin Vallejo",
-   "artists": [
-    "Monkey Safari",
-    "Polk",
-    "Kamcoco"
-   ],
+   "artists": [],
    "venue": "59 Northwest 28th Street",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -166,10 +173,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/the-hall-club-monkey-safari",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/monkey-safari-polk-552388"
-   ]
+   "url": "https://shotgun.live/en/events/the-hall-club-monkey-safari"
   },
   {
    "id": "19hz:4451988-hedonismxrobd",
@@ -195,13 +199,9 @@
   },
   {
    "id": "19hz:4451992-mellowrecordssho",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Mellow Records Showcase - Andy Martinez, Hakuna, Late London",
-   "artists": [
-    "Andy Martinez",
-    "Late London",
-    "Hakuna"
-   ],
+   "artists": [],
    "venue": "1-800-Lucky",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -217,10 +217,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://posh.vip/e/mellow-records-showcase-1800lucky-1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/andy-martinez-late-london-558769"
-   ]
+   "url": "https://posh.vip/e/mellow-records-showcase-1800lucky-1"
   },
   {
    "id": "19hz:4451992-misifubyfiin",
@@ -268,11 +265,9 @@
   },
   {
    "id": "19hz:4451992-pippiciezsurreal",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Pippi Ciez, Surreal Flight",
-   "artists": [
-    "Pippi Ciez"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -288,10 +283,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea11325c15a40001c630bc",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/pippi-ciez-549815"
-   ]
+   "url": "https://dice.fm/event/6aea11325c15a40001c630bc"
   },
   {
    "id": "19hz:4451992-happymorgue",
@@ -318,11 +310,9 @@
   },
   {
    "id": "19hz:4451992-benjaminlloyd",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Benjamin Lloyd",
-   "artists": [
-    "Benjamin Lloyd"
-   ],
+   "artists": [],
    "venue": "Edge",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -338,21 +328,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/benjamin-lloyd-560158"
-   ]
+   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18"
   },
   {
    "id": "19hz:4451992-liquidearthkevge",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Liquid Earth, kev Gee, Harrison Davis, Rhaff",
-   "artists": [
-    "Liquid Earth (Urulu)",
-    "Kev Gee",
-    "Harrison Davis",
-    "rhaff"
-   ],
+   "artists": [],
    "venue": "Fooq's",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -370,23 +352,20 @@
    "genres_inferred": false,
    "organizer": "Un_Mute",
    "description": "",
-   "url": "https://dice.fm/event/qnxd6x-unmute-presents-liquid-earth-18th-dec-fooqs-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/un-mute-presents-liquid-earth-urulu-556634"
-   ]
+   "url": "https://dice.fm/event/qnxd6x-unmute-presents-liquid-earth-18th-dec-fooqs-miami-tickets"
   },
   {
-   "id": "dice:6b0723fcc475220001953935",
-   "source": "19hz+dice",
-   "title": "Generous B, Baby Bass, & Ben Roberts",
+   "id": "19hz:4451992-generousbbabybas",
+   "source": "19hz",
+   "title": "Generous B, Baby Bass, Ben Roberts",
    "artists": [],
-   "venue": "Jolene Sound Room Miami",
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-18",
    "start": "2026-12-19T03:00:00+00:00",
    "end": "2026-12-19T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$20.01",
    "genres": [
@@ -397,29 +376,22 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b0723fcc475220001953935",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6b0723fcc475220001953935"
-   ]
+   "url": "https://dice.fm/event/6b0723fcc475220001953935"
   },
   {
-   "id": "dice:6a6267e25c999a000109f8ae",
-   "source": "19hz+dice+edmtrain",
-   "title": "THE RESISTANCE",
-   "artists": [
-    "The Resistance",
-    "Automhate (Vyle Set)"
-   ],
+   "id": "19hz:4451992-theresistanceris",
+   "source": "19hz",
+   "title": "The Resistance: Rise of the Shadowcell, Automhate, Vyle",
+   "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-12-18",
    "start": "2026-12-19T03:00:00+00:00",
    "end": "2026-12-19T09:00:00+00:00",
    "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "address": "Fort Lauderdale",
    "ages": "18+",
-   "price": "From $40",
+   "price": "$39.67",
    "genres": [
     "bass music",
     "dubstep"
@@ -427,12 +399,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/7dxyd9-the-resistance-18th-dec-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/7dxyd9-the-resistance-18th-dec-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/the-resistance-automhate-vyle-set-524125"
-   ]
+   "url": "https://dice.fm/event/7dxyd9-the-resistance-18th-dec-kemistry-fort-lauderdale-tickets"
   },
   {
    "id": "19hz:4451992-mommanumat",
@@ -483,11 +450,9 @@
   },
   {
    "id": "19hz:4451992-kloud",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Kloud",
-   "artists": [
-    "KLOUD"
-   ],
+   "artists": [],
    "venue": "Studio 60",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -503,10 +468,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/bbgwwg-kloud-18th-dec-studio-60-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/kloud-535570"
-   ]
+   "url": "https://dice.fm/event/bbgwwg-kloud-18th-dec-studio-60-miami-miami-tickets"
   },
   {
    "id": "19hz:4451992-crystalcastlesin",
@@ -554,58 +516,26 @@
    "url": "https://ra.co/events/2528935"
   },
   {
-   "id": "dice:6b1806d4f7fe8600010b65be",
-   "source": "dice+tablelist",
-   "title": "DND & Friends: Miami",
+   "id": "19hz:4451995-sidepiecewestend",
+   "source": "19hz",
+   "title": "Sidepiece, Westend, Bakke, Thunderpony",
    "artists": [],
-   "venue": "ZeyZey",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "353 Northeast 61st Street, Miami, Florida 33137, United States",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b1806d4f7fe8600010b65be",
-   "cancelled": false,
-   "alt_urls": [
-    "https://buy.tablelist.com/e/a810e1b3cc696cb0"
-   ]
-  },
-  {
-   "id": "dice:6aea1d431652850001b21949",
-   "source": "19hz+dice+edmtrain",
-   "title": "Sidepiece + Westend",
-   "artists": [
-    "SIDEPIECE",
-    "WESTEND"
-   ],
-   "venue": "Club Space Miami",
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-18",
    "start": "2026-12-19T04:00:00+00:00",
    "end": "2026-12-19T20:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $20",
+   "price": "$20+",
    "genres": [
     "tech house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea1d431652850001b21949",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea1d431652850001b21949",
-    "https://edmtrain.com/miami-fl/sidepiece-westend-549713"
-   ]
+   "url": "https://dice.fm/event/6aea1d431652850001b21949"
   },
   {
    "id": "19hz:4451995-kinahau",
@@ -653,11 +583,9 @@
   },
   {
    "id": "19hz:4451995-jworra",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "J Worra",
-   "artists": [
-    "J. Worra"
-   ],
+   "artists": [],
    "venue": "Selva",
    "venue_slug": null,
    "date": "2026-12-18",
@@ -675,10 +603,7 @@
    "genres_inferred": false,
    "organizer": "Selva",
    "description": "",
-   "url": "https://posh.vip/e/j-worra-selva",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/j-worra-550617"
-   ]
+   "url": "https://posh.vip/e/j-worra-selva"
   },
   {
    "id": "19hz:4451998-aabel",
@@ -699,202 +624,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "edmtrain:553934",
-   "source": "edmtrain",
-   "title": "Fiin",
-   "artists": [
-    "Fiin"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/misifu-fiin-dec-18?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/fiin-553934"
-   ]
-  },
-  {
-   "id": "edmtrain:560286",
-   "source": "edmtrain",
-   "title": "Keep The Dream Alive: Mr. Bill, Phyphr, MAX V.K, buGATTI, DreamLake, Nimbo, Brotha Nature, Louie Letdown, StrykerSteele, dewpoint, Abby Vice, twoleggedzoo, Choppy Oppy, Missing Reflections, HR Shovenstuff, gruvami, Gibbs, Mayple, Bro Short, Mithridates, Dizzlephunk, KrisNova, HOLOWATTS, R!Aht",
-   "artists": [
-    "Mr. Bill",
-    "Phyphr",
-    "MAX V.K",
-    "buGATTI",
-    "DreamLake",
-    "Nimbo",
-    "Brotha Nature",
-    "Louie Letdown",
-    "StrykerSteele",
-    "dewpoint",
-    "Abby Vice",
-    "twoleggedzoo",
-    "Choppy Oppy",
-    "Missing Reflections",
-    "HR Shovenstuff",
-    "gruvami",
-    "Gibbs",
-    "Mayple",
-    "Bro Short",
-    "Mithridates",
-    "Dizzlephunk",
-    "KrisNova",
-    "HOLOWATTS",
-    "R!Aht"
-   ],
-   "venue": "Live Stream",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://keepthedreamalivecs.com",
-   "alt_urls": [
-    "https://edmtrain.com/live-streams/keep-the-dream-alive-560286"
-   ]
-  },
-  {
-   "id": "edmtrain:560768",
-   "source": "edmtrain",
-   "title": "Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla",
-   "artists": [
-    "Booger",
-    "2svcio",
-    "91Octane",
-    "ChaosDubz",
-    "Cutgutz",
-    "Drench dubz",
-    "Ezy",
-    "Ginza Line",
-    "Jumbee",
-    "M:CASS",
-    "Notorious Nick",
-    "Oxys",
-    "Vengeance Dub",
-    "Verisa",
-    "Vyrus",
-    "Yilla"
-   ],
-   "venue": "Live Stream",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.twitch.tv/phanosity",
-   "alt_urls": [
-    "https://edmtrain.com/live-streams/phanosity-presents-holiday-for-charity-booger-560768"
-   ]
-  },
-  {
-   "id": "edmtrain:555404",
-   "source": "edmtrain",
-   "title": "German Brigante",
-   "artists": [
-    "German Brigante"
-   ],
-   "venue": "M2 Nightclub",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "open-format"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/unity-pres-german-brigante-m2-miami?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/german-brigante-555404"
-   ]
-  },
-  {
-   "id": "edmtrain:561670",
-   "source": "edmtrain",
-   "title": "Somewhere Underground: the feds, Quito, NathanNarcc, Pedro Gonzales, Standby",
-   "artists": [
-    "the feds",
-    "Quito",
-    "NathanNarcc",
-    "Pedro Gonzales",
-    "Standby"
-   ],
-   "venue": "Nowhere FTL",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "204 SW 2nd St, Fort Lauderdale, FL 33301, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/somewhere-underground-nowhere-special-event-2?utm_source=ig&utm_medium=social&utm_content=link_in_bio&t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/somewhere-underground-the-feds-561670"
-   ]
-  },
-  {
-   "id": "edmtrain:559482",
-   "source": "edmtrain",
-   "title": "Carista, m.O.N.R.O.E., CHKLTE",
-   "artists": [
-    "Carista",
-    "m.O.N.R.O.E.",
-    "CHKLTE"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/kx6mao?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/carista-m-o-n-r-o-e-559482"
-   ]
   },
   {
    "id": "hardrock:207853",
@@ -1021,6 +750,30 @@
    "organizer": "",
    "description": "",
    "url": "https://music.casa-neos.com/"
+  },
+  {
+   "id": "dice:6b22fcb7d7063600018851b6",
+   "source": "dice",
+   "title": "Space Yoga",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2026-12-19",
+   "start": "2026-12-19T21:20:00+00:00",
+   "end": "2026-12-19T22:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": " (sold out)",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b22fcb7d7063600018851b6",
+   "cancelled": false
   },
   {
    "id": "19hz:4452067-babyjesusfriends",
@@ -2034,30 +1787,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "dice:6b22fcb7d7063600018851b6",
-   "source": "dice",
-   "title": "Space Yoga",
-   "artists": [],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-12-20",
-   "start": "2026-12-20T21:20:00+00:00",
-   "end": "2026-12-21T01:20:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": " (sold out)",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b22fcb7d7063600018851b6",
-   "cancelled": false
   },
   {
    "id": "19hz:4452163-cristobalonfrien",
