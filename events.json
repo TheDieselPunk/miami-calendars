@@ -312,36 +312,6 @@
    "url": "https://777tix.com"
   },
   {
-   "id": "shotgun:erode-and-sinister-feeling-at-the-boombox-12-18",
-   "source": "shotgun",
-   "title": "Erode And Sinister Feeling At The Boombox 12/18",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-18",
-   "start": "2026-12-18T23:00:00+00:00",
-   "end": "2026-12-19T03:30:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "hardcore"
-   ],
-   "genres_inferred": false,
-   "organizer": "Equinox Booking",
-   "description": "Equinox booking Presents Erode Sinister Feeling Fallen God Exit Life No Truth Detriment $15 online / $20 day of 6 pm all ages",
-   "url": "https://shotgun.live/en/events/erode-and-sinister-feeling-at-the-boombox-12-18",
-   "tickets": "Day of $20",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-11-30T16:42:58.000Z"
-  },
-  {
    "id": "shotgun:silver-angel-album-release-show",
    "source": "shotgun",
    "title": "December 18th Show",
@@ -680,7 +650,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $7",
+   "price": "$20.01",
    "genres": [
     "disco",
     "funk",
@@ -2577,7 +2547,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $22",
+   "price": "From $22 (sold out)",
    "genres": [
     "deep house",
     "minimal",
@@ -5130,7 +5100,10 @@
    "source": "19hz+edmtrain",
    "title": "Shai T",
    "artists": [
-    "Shai T"
+    "Shai T",
+    "Lucas Zárate",
+    "Reydel",
+    "Jessy Nimni"
    ],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
@@ -5149,7 +5122,7 @@
    "description": "",
    "url": "https://dice.fm/event/6ad74a5e46bb100001569969",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/shai-t-546504"
+    "https://edmtrain.com/miami-fl/shai-t-lucas-zarate-546504"
    ]
   },
   {
@@ -5174,6 +5147,34 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b0f318d2e1d0e0001fd0c19"
+  },
+  {
+   "id": "dice:6aea036373dd35000163f300",
+   "source": "19hz+dice+edmtrain",
+   "title": "NYE: Lisa's Kickback",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2026-12-31",
+   "start": "2027-01-01T03:00:00+00:00",
+   "end": "2027-01-01T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "21+",
+   "price": "From $15",
+   "genres": [
+    "minimal",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
+    "https://edmtrain.com/miami-fl/lisas-kickback-549832"
+   ]
   },
   {
    "id": "shotgun:hoy-como-ayer-present-nye-w-ayme-canto",
@@ -5359,34 +5360,6 @@
    ]
   },
   {
-   "id": "dice:6aea036373dd35000163f300",
-   "source": "19hz+dice+edmtrain",
-   "title": "NYE: Lisa's Kickback",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-31",
-   "start": "2027-01-01T04:00:00+00:00",
-   "end": "2027-01-01T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "From $15",
-   "genres": [
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/lisas-kickback-549832"
-   ]
-  },
-  {
    "id": "19hz:4453246-themba",
    "source": "19hz+edmtrain",
    "title": "Themba",
@@ -5493,6 +5466,33 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/galacticnye"
+  },
+  {
+   "id": "edmtrain:562588",
+   "source": "edmtrain",
+   "title": "Guns, Miss Michigan, The Osceola Brothers",
+   "artists": [
+    "Guns",
+    "Miss Michigan",
+    "The Osceola Brothers"
+   ],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "5501 NE 2nd Ave, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/churchill-s-pub-presents-new-year-s-eve-massacre?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/guns-miss-michigan-562588"
+   ]
   },
   {
    "id": "edmtrain:561737",
@@ -5802,7 +5802,7 @@
   {
    "id": "hardrock:208378",
    "source": "venue",
-   "title": "DAER Nightclub",
+   "title": "Lil Baby",
    "artists": [],
    "venue": "DAER Nightclub",
    "venue_slug": "daer",
@@ -5818,7 +5818,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/208378",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4453336-nicomorano",
@@ -7397,6 +7397,30 @@
    "generic_title": true
   },
   {
+   "id": "shotgun:softspell-viloria-iiry-serviette-love",
+   "source": "shotgun",
+   "title": "Softspell, Viloria, Iiry, Serviette Love",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": "2027-01-10T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [
+    "indie rock",
+    "alternative",
+    "rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/softspell-viloria-iiry-serviette-love"
+  },
+  {
    "id": "hardrock:212394",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -8124,9 +8148,16 @@
   },
   {
    "id": "shotgun:hexed-miami-ft-modele-vazum-spectral-body",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Hexed Miami Ft. Modele + Vazum + Spectral Body",
-   "artists": [],
+   "artists": [
+    "Modele",
+    "VAZUM",
+    "Shirl LeGion",
+    "Ciguapa305",
+    "DJ Dino",
+    "djrippinkittin"
+   ],
    "venue": "Las Rosas",
    "venue_slug": null,
    "date": "2027-01-16",
@@ -8137,14 +8168,17 @@
    "ages": "",
    "price": "$18.04",
    "genres": [
+    "alternative",
     "dark wave",
-    "post-punk",
-    "alternative"
+    "post-punk"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/hexed-miami-ft-modele-vazum-spectral-body"
+   "url": "https://shotgun.live/en/events/hexed-miami-ft-modele-vazum-spectral-body",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/modele-vazum-562524"
+   ]
   },
   {
    "id": "19hz:4454772-docbrownunlearnr",
@@ -9032,6 +9066,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/groove-cruise-miami-458945"
    ]
+  },
+  {
+   "id": "shotgun:emo-night-iii",
+   "source": "shotgun",
+   "title": "Emo Night III",
+   "artists": [],
+   "venue": "South Miami",
+   "venue_slug": null,
+   "date": "2027-01-23",
+   "start": "2027-01-23T22:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [
+    "rock",
+    "alternative",
+    "hard rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/emo-night-iii"
   },
   {
    "id": "dice:6a90ca5b0f25790001832792",
@@ -11142,6 +11200,31 @@
    ]
   },
   {
+   "id": "edmtrain:562501",
+   "source": "edmtrain",
+   "title": "Suttun",
+   "artists": [
+    "Suttun"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-10",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-1XMQQE?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/suttun-562501"
+   ]
+  },
+  {
    "id": "shotgun:insomniac-propaganda",
    "source": "shotgun",
    "title": "Insomniac + Iron Buddha, Sumo | Psych Night At Propaganda!",
@@ -11271,6 +11354,38 @@
    "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/danny-avila-559824"
+   ]
+  },
+  {
+   "id": "dice:6b25a3862f252700012fecaf",
+   "source": "dice+edmtrain",
+   "title": "Odd Mob + Marco Strous",
+   "artists": [
+    "Odd Mob",
+    "Marco Strous",
+    "Ms. Mada",
+    "Danyelino"
+   ],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-02-12",
+   "start": "2027-02-13T04:00:00+00:00",
+   "end": "2027-02-13T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $20",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b25a3862f252700012fecaf",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/odd-mob-marco-strous-562570"
    ]
   },
   {
@@ -11454,6 +11569,33 @@
    ]
   },
   {
+   "id": "edmtrain:562490",
+   "source": "edmtrain",
+   "title": "Elif",
+   "artists": [
+    "Elif"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-13",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/5w38my?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/elif-562490"
+   ]
+  },
+  {
    "id": "edmtrain:550774",
    "source": "edmtrain",
    "title": "Bassnectar",
@@ -11522,6 +11664,31 @@
    "url": "https://www.tixr.com/pr/edmtrain/213717",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/bassnectar-550775"
+   ]
+  },
+  {
+   "id": "edmtrain:562502",
+   "source": "edmtrain",
+   "title": "Prankstisci",
+   "artists": [
+    "Prankstisci"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-16",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-IYXFU0?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/prankstisci-562502"
    ]
   },
   {
@@ -11887,6 +12054,33 @@
    ]
   },
   {
+   "id": "edmtrain:562491",
+   "source": "edmtrain",
+   "title": "Lehar",
+   "artists": [
+    "Lehar"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/8ver9r?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lehar-562491"
+   ]
+  },
+  {
    "id": "hardrock:214378",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -12024,6 +12218,33 @@
    "description": "",
    "url": "https://tixr.com/e/214387",
    "generic_title": true
+  },
+  {
+   "id": "edmtrain:562492",
+   "source": "edmtrain",
+   "title": "MANTi",
+   "artists": [
+    "MANTi"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-26",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/69dwg7?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/manti-562492"
+   ]
   },
   {
    "id": "hardrock:214379",
@@ -13284,6 +13505,32 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/mmw-2027-sunday"
+  },
+  {
+   "id": "edmtrain:562503",
+   "source": "edmtrain",
+   "title": "Suttun, Joe Maz",
+   "artists": [
+    "Suttun",
+    "Joe Maz"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-04-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-030G46?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/suttun-joe-maz-562503"
+   ]
   },
   {
    "id": "dice:6aea99dd2c054000010bb0c6",

@@ -361,4 +361,20 @@ URL:https://dice.fm/event/6b1ad7d3f2e2840001aadefb
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b25a3862f252700012fecaf@club-space.miami-calendars
+DTSTAMP:20261219T041753Z
+LAST-MODIFIED:20261219T041753Z
+SEQUENCE:0
+DTSTART:20270213T040000Z
+DTEND:20270213T134500Z
+SUMMARY:Odd Mob + Marco Strous
+LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Odd Mob\, Marco Strous\, Ms. Mada\, Danyelino\nTags (gu
+ ess): house\, techno\nhttps://dice.fm/event/6b25a3862f252700012fecaf\nhttp
+ s://edmtrain.com/miami-fl/odd-mob-marco-strous-562570
+URL:https://dice.fm/event/6b25a3862f252700012fecaf
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
 END:VCALENDAR
