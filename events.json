@@ -675,30 +675,6 @@
    "url": "https://ra.co/events/2599621"
   },
   {
-   "id": "shotgun:miami-synth-meet-5",
-   "source": "shotgun",
-   "title": "Miami Synth Meet 5",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$10.00",
-   "genres": [
-    "experimental",
-    "techno",
-    "idm"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/miami-synth-meet-5"
-  },
-  {
    "id": "shotgun:benefica-pop-up-wax-n-dance-2nd-anniversary",
    "source": "shotgun",
    "title": "Benéfica Pop Up + Wax 'n Dance 2nd Anniversary",
@@ -750,30 +726,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "dice:6b22fcb7d7063600018851b6",
-   "source": "dice",
-   "title": "Space Yoga",
-   "artists": [],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-12-19",
-   "start": "2026-12-19T21:20:00+00:00",
-   "end": "2026-12-19T22:45:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": " (sold out)",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b22fcb7d7063600018851b6",
-   "cancelled": false
   },
   {
    "id": "19hz:4452067-babyjesusfriends",
@@ -835,7 +787,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "$24.99",
    "genres": [
     "pop rock",
     "indie rock",
@@ -1731,7 +1683,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": " (sold out)",
    "genres": [
     "house",
     "techno"
@@ -3333,27 +3285,6 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:zeyzey-juniors-27-dec",
-   "source": "venue",
-   "title": "ZeyZey Juniors",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-27",
-   "start": "2026-12-27T17:00:00+00:00",
-   "end": "2026-12-28T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-27-dec",
-   "cancelled": false
-  },
-  {
    "id": "19hz:4452828-static",
    "source": "19hz",
    "title": "Static",
@@ -4217,7 +4148,7 @@
   {
    "id": "hardrock:207897",
    "source": "venue",
-   "title": "New Year's Eve 2027",
+   "title": "Wiz Khalifa - New Year's Eve 2027",
    "artists": [],
    "venue": "DAER Dayclub Afterdark",
    "venue_slug": "daer",
@@ -4524,6 +4455,28 @@
    "organizer": "",
    "description": "",
    "url": "https://www.tixr.com/groups/daerrooftopsouthflorida/events/chacal-new-year-s-eve-rooftop-live-208224"
+  },
+  {
+   "id": "shotgun:miami-new-year-s-eve-at-the-rooftop-at-the-goodtime-hotel",
+   "source": "shotgun",
+   "title": "Miami New Year's Eve At The Rooftop At The Goodtime Hotel",
+   "artists": [],
+   "venue": "the goodtime hotel, Miami Beach, a Tribute Portfolio Hotel",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$29.99",
+   "genres": [
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/miami-new-year-s-eve-at-the-rooftop-at-the-goodtime-hotel"
   },
   {
    "id": "19hz:4453240-shait",
