@@ -727,16 +727,18 @@ CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-pete-bas-07-apr@zeyzey.miami-calendars
-DTSTAMP:20261215T161752Z
-LAST-MODIFIED:20261215T161752Z
-SEQUENCE:0
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:1
 DTSTART:20270407T230000Z
 DTEND:20270408T050000Z
 SUMMARY:Pete & Bas
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/pete-bas-07-apr
+DESCRIPTION:Tags: hip-hop/rap\nhttps://calendar.zeyzeymiami.com/shows/pete-
+ bas-07-apr
 URL:https://calendar.zeyzeymiami.com/shows/pete-bas-07-apr
 STATUS:CONFIRMED
+CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-the-growlers-city-club-live-08-apr@zeyzey.miami-calendars

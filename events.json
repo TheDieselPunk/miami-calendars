@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4452048-pinto",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Pinto",
-   "artists": [
-    "Pinto"
-   ],
+   "artists": [],
    "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-19",
@@ -20,10 +18,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/pinto-fl-562690"
-   ]
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853"
   },
   {
    "id": "19hz:4452048-turntablebagelho",
@@ -110,23 +105,19 @@
    "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3"
   },
   {
-   "id": "dice:6a6261171e9f6e0001fe74da",
-   "source": "19hz+dice+edmtrain",
-   "title": "CANDYLAND : 30 YEAR ANNIVERSARY",
-   "artists": [
-    "DJ Icey",
-    "Dillinja",
-    "Danny Daze"
-   ],
+   "id": "19hz:4452079-candyland30yeara",
+   "source": "19hz",
+   "title": "Candyland : 30 Year Anniversary - DJ Icey, Dillinja, Danny Daze",
+   "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-12-19",
    "start": "2026-12-20T01:00:00+00:00",
    "end": "2026-12-20T09:00:00+00:00",
    "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "address": "Fort Lauderdale",
    "ages": "18+",
-   "price": "From $40",
+   "price": "$26+",
    "genres": [
     "breaks",
     "drum and bass",
@@ -136,12 +127,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/candyland-dj-icey-524556"
-   ]
+   "url": "https://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kemistry-fort-lauderdale-tickets"
   },
   {
    "id": "19hz:4452079-krampusscratchdh",
@@ -214,11 +200,9 @@
   },
   {
    "id": "19hz:4452084-dosem",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Dosem",
-   "artists": [
-    "Dosem"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -235,18 +219,13 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://dice.fm/event/mxwqd9-dosem-19th-dec-upside-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dosem-543813"
-   ]
+   "url": "https://dice.fm/event/mxwqd9-dosem-19th-dec-upside-miami-tickets"
   },
   {
    "id": "19hz:4452088-steveaoki",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Steve Aoki",
-   "artists": [
-    "Steve Aoki"
-   ],
+   "artists": [],
    "venue": "Daer Nightclub",
    "venue_slug": "daer",
    "date": "2026-12-19",
@@ -265,10 +244,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightclub-207838",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/steve-aoki-558815"
-   ]
+   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightclub-207838"
   },
   {
    "id": "19hz:4452088-beticaljessynimn",
@@ -295,15 +271,9 @@
   },
   {
    "id": "19hz:4452088-spreetektroidgrl",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Spree: Tektroidgrl, Zettaflare, Mania, Femxx, Antichris",
-   "artists": [
-    "ANTICHRIS",
-    "TEKTROIDgrl",
-    "MANIA",
-    "FEMMX",
-    "ZETTAFLARE"
-   ],
+   "artists": [],
    "venue": "Domicile",
    "venue_slug": "domicile",
    "date": "2026-12-19",
@@ -320,22 +290,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b0e0f5766f0e30001998ad3",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/domicile-invites-spree-antichris-556988"
-   ]
+   "url": "https://dice.fm/event/6b0e0f5766f0e30001998ad3"
   },
   {
    "id": "19hz:4452088-victorramosbirth",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Victor Ramos Birthday: Sortech, Alves, Villa",
-   "artists": [
-    "Sortech",
-    "Alves",
-    "Villa",
-    "Yordy",
-    "2Kpos"
-   ],
+   "artists": [],
    "venue": "Edge",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -351,10 +312,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/qn2bdp-victor-ramos-birthday-sortech-alves-villa-19th-dec-edge-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/victor-ramos-birthday-sortech-560829"
-   ]
+   "url": "https://dice.fm/event/qn2bdp-victor-ramos-birthday-sortech-alves-villa-19th-dec-edge-miami-miami-tickets"
   },
   {
    "id": "19hz:4452088-santasoireedanii",
@@ -380,20 +338,17 @@
    "url": "https://partiful.com/e/n4NKhIysmijXv8BDz44g"
   },
   {
-   "id": "dice:6af7733ee0351200015bffd9",
-   "source": "19hz+dice+edmtrain",
-   "title": "Mano Le Tough",
-   "artists": [
-    "Mano Le Tough",
-    "Thunderpony"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "id": "19hz:4452088-manoletoughthund",
+   "source": "19hz",
+   "title": "Mano Le Tough, Thunderpony",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-19",
    "start": "2026-12-20T03:00:00+00:00",
    "end": "2026-12-20T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$10+",
    "genres": [
@@ -403,12 +358,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/yy2pna-mano-le-tough-19th-dec-jolene-sound-room-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/yy2pna-mano-le-tough-19th-dec-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/mano-le-tough-thunderpony-552858"
-   ]
+   "url": "https://dice.fm/event/yy2pna-mano-le-tough-19th-dec-jolene-sound-room-miami-miami-tickets"
   },
   {
    "id": "19hz:4452088-fredmiguel",
@@ -434,11 +384,9 @@
   },
   {
    "id": "19hz:4452088-heartmasbautista",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "He(Art)Mas - Bautista, G. Segurola, Dave Acosta, Esser, Di Natale, Ryen Bieber, Lule",
-   "artists": [
-    "BAUTISTA"
-   ],
+   "artists": [],
    "venue": "Lunasol",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -454,23 +402,13 @@
    "genres_inferred": false,
    "organizer": "Feverroom",
    "description": "",
-   "url": "https://posh.vip/e/heart-christmas",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/bautista-558866"
-   ]
+   "url": "https://posh.vip/e/heart-christmas"
   },
   {
    "id": "19hz:4452088-secretsessions",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Secret Sessions",
-   "artists": [
-    "Cheech",
-    "Cleycoe",
-    "technick",
-    "Suavé",
-    "Godgorio",
-    "Victoria Herrera"
-   ],
+   "artists": [],
    "venue": "M2",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -486,18 +424,13 @@
    "genres_inferred": false,
    "organizer": "Rekreo Live",
    "description": "",
-   "url": "https://posh.vip/e/secret-sessions-36",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/secret-sessions-cheech-560870"
-   ]
+   "url": "https://posh.vip/e/secret-sessions-36"
   },
   {
    "id": "19hz:4452088-eazybaked",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Eazybaked",
-   "artists": [
-    "EAZYBAKED"
-   ],
+   "artists": [],
    "venue": "Midline",
    "venue_slug": "midline",
    "date": "2026-12-19",
@@ -515,21 +448,13 @@
    "genres_inferred": false,
    "organizer": "Midline",
    "description": "",
-   "url": "https://wl.eventim.us/event/eazybaked/706643?afflky=Midline&nts_trk=1bb6e67a-b285-4f4e-a912-299ed27425cb",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/eazybaked-540836"
-   ]
+   "url": "https://wl.eventim.us/event/eazybaked/706643?afflky=Midline&nts_trk=1bb6e67a-b285-4f4e-a912-299ed27425cb"
   },
   {
    "id": "19hz:4452088-getlostii",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Get Lost II",
-   "artists": [
-    "Memento",
-    "Just Miguel",
-    "RobbyBonez",
-    "Tommy Kinetic"
-   ],
+   "artists": [],
    "venue": "Nowhere Ftl",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -546,19 +471,13 @@
    "genres_inferred": false,
    "organizer": "Nowhere Ftl",
    "description": "",
-   "url": "https://posh.vip/e/get-lost-ii-nowhere-special-event",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/get-lost-ii-a-phone-free-house-music-experience-memento-560106"
-   ]
+   "url": "https://posh.vip/e/get-lost-ii-nowhere-special-event"
   },
   {
    "id": "19hz:4452088-leefosssoulclap",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Lee Foss, Soul Clap",
-   "artists": [
-    "Lee Foss",
-    "Soul Clap"
-   ],
+   "artists": [],
    "venue": "Sable",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -575,20 +494,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/yyokga-lee-foss-soul-clap-19th-dec-sable-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lee-foss-soul-clap-560209"
-   ]
+   "url": "https://dice.fm/event/yyokga-lee-foss-soul-clap-19th-dec-sable-miami-miami-tickets"
   },
   {
    "id": "19hz:4452088-cyclopsmachakisp",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Cyclops, Machaki, Sportmode",
-   "artists": [
-    "CYCLOPS",
-    "MACHAKI",
-    "SPORTMODE"
-   ],
+   "artists": [],
    "venue": "Studio 60",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -605,10 +517,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/oe9kwy-cyclops-machaki-sportmode-19th-dec-studio-60-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/cyclops-machaki-534106"
-   ]
+   "url": "https://dice.fm/event/oe9kwy-cyclops-machaki-sportmode-19th-dec-studio-60-miami-miami-tickets"
   },
   {
    "id": "19hz:4452088-clubperreofelizn",
@@ -658,25 +567,19 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "dice:6aea20f485f24b0001ab78a6",
-   "source": "19hz+dice+edmtrain",
-   "title": "(A-Z) Arodes + Chris Avantgarde + Genesi + Jørd + Layla Benitez",
-   "artists": [
-    "Arodes",
-    "Chris Avantgarde",
-    "GENESI",
-    "Jørd",
-    "Layla Benitez"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4452091-arodeschrisavant",
+   "source": "19hz",
+   "title": "Arodes, Chris Avantgarde, Genesi, Jord, Layla Benitez",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-19",
    "start": "2026-12-20T04:00:00+00:00",
    "end": "2026-12-20T20:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $25",
+   "price": "$25+",
    "genres": [
     "playa tech",
     "progressive house"
@@ -684,20 +587,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea20f485f24b0001ab78a6",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea20f485f24b0001ab78a6",
-    "https://edmtrain.com/miami-fl/arodes-chris-avantgarde-549794"
-   ]
+   "url": "https://dice.fm/event/6aea20f485f24b0001ab78a6"
   },
   {
    "id": "19hz:4452091-sanpachodanyelin",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "San Pacho, Danyelino, Will Buck",
-   "artists": [
-    "San Pacho"
-   ],
+   "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-19",
@@ -713,18 +609,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/san-pacho-549830"
-   ]
+   "url": "https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets"
   },
   {
    "id": "19hz:4452091-safar",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Safar",
-   "artists": [
-    "SAFAR"
-   ],
+   "artists": [],
    "venue": "Selva",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -740,21 +631,13 @@
    "genres_inferred": false,
    "organizer": "Selva",
    "description": "",
-   "url": "https://posh.vip/e/safar-selva",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/safar-554166"
-   ]
+   "url": "https://posh.vip/e/safar-selva"
   },
   {
    "id": "19hz:4452091-midnightserviced",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Midnight Service: Dee Diggs & Jacob Meehan",
-   "artists": [
-    "Dee Diggs",
-    "Jacob Meehan",
-    "Miguel Clark",
-    "Naim Zarzour"
-   ],
+   "artists": [],
    "venue": "The Ground",
    "venue_slug": "the-ground",
    "date": "2026-12-19",
@@ -770,10 +653,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dee-diggs-jacob-meehan-560933"
-   ]
+   "url": "https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets"
   },
   {
    "id": "19hz:4452094-bensy",
@@ -800,11 +680,9 @@
   },
   {
    "id": "19hz:4452094-joelcorry",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Joel Corry",
-   "artists": [
-    "Joel Corry"
-   ],
+   "artists": [],
    "venue": "Liv Nightclub",
    "venue_slug": null,
    "date": "2026-12-19",
@@ -821,10 +699,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261219/joel-corry/?ref=ticketmaster",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/joel-corry-554823"
-   ]
+   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261219/joel-corry/?ref=ticketmaster"
   },
   {
    "id": "19hz:4452094-iifaces",
@@ -845,110 +720,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:560787",
-   "source": "edmtrain",
-   "title": "Yoko",
-   "artists": [
-    "Yoko"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/yoko-presents?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/yoko-560787"
-   ]
-  },
-  {
-   "id": "edmtrain:560287",
-   "source": "edmtrain",
-   "title": "Keep The Dream Alive: Chris Karns, Digital Love Joint, Dreamers Delight, Yilo, Thai Jesus, Butl3r, D0min0, Polly Hocket, asoluna, Bemah, Kiana Nadine, Philia, Jaspr, Just Walt, JVICE MUZIK, Journey., Krispee Biscuits, AliV, Munchkin Kat, Anozira, Croozshipp, Loop Story, Mondokoosh, Sassfactory, Slob Gnarly, Spaceship Earth, Frankly Dope, CAVED, Evening Bass, Thvggernaut, Techtonic",
-   "artists": [
-    "Chris Karns",
-    "Digital Love Joint",
-    "Dreamers Delight",
-    "Yilo",
-    "Thai Jesus",
-    "Butl3r",
-    "D0min0",
-    "Polly Hocket",
-    "asoluna",
-    "Bemah",
-    "Kiana Nadine",
-    "Philia",
-    "Jaspr",
-    "Just Walt",
-    "JVICE MUZIK",
-    "Journey.",
-    "Krispee Biscuits",
-    "AliV",
-    "Munchkin Kat",
-    "Anozira",
-    "Croozshipp",
-    "Loop Story",
-    "Mondokoosh",
-    "Sassfactory",
-    "Slob Gnarly",
-    "Spaceship Earth",
-    "Frankly Dope",
-    "CAVED",
-    "Evening Bass",
-    "Thvggernaut",
-    "Techtonic"
-   ],
-   "venue": "Live Stream",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://keepthedreamalivecs.com",
-   "alt_urls": [
-    "https://edmtrain.com/live-streams/keep-the-dream-alive-560287"
-   ]
-  },
-  {
-   "id": "dice:6b05dbbafd16af00015acf39",
-   "source": "dice",
-   "title": "Race To Space",
-   "artists": [],
-   "venue": "Club Space Miami",
-   "venue_slug": "club-space",
-   "date": "2026-12-20",
-   "start": "2026-12-20T12:00:00+00:00",
-   "end": "2026-12-20T16:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b05dbbafd16af00015acf39",
-   "cancelled": false
   },
   {
    "id": "hardrock:207855",
@@ -12332,7 +12103,9 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [],
+   "genres": [
+    "hip-hop/rap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",

@@ -9,33 +9,31 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452048-pinto@daer.miami-calendars
-DTSTAMP:20261220T101741Z
-LAST-MODIFIED:20261220T101741Z
-SEQUENCE:0
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:1
 DTSTART:20261219T170000Z
 DTEND:20261220T000000Z
 SUMMARY:Pinto
 LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Lineup: Pinto\nAges: 21+\nhttps://www.tixr.com/groups/daerdaycl
- ubsouthflorida/events/saturday-december-19th-daer-dayclub-207853\nhttps://
- edmtrain.com/fort-lauderdale-fl/pinto-fl-562690
+DESCRIPTION:Ages: 21+\nhttps://www.tixr.com/groups/daerdayclubsouthflorida/
+ events/saturday-december-19th-daer-dayclub-207853
 URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-dec
  ember-19th-daer-dayclub-207853
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4452088-steveaoki@daer.miami-calendars
-DTSTAMP:20261220T101741Z
-LAST-MODIFIED:20261220T101741Z
-SEQUENCE:0
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:1
 DTSTART:20261220T030000Z
 DTEND:20261220T090000Z
 SUMMARY:Steve Aoki
 LOCATION:Daer Nightclub\, Hollywood
-DESCRIPTION:Lineup: Steve Aoki\nTags: big room\, hip-hop\, pop edm\, trap\n
- Ages: 21+\nhttps://www.tixr.com/groups/daernightclubsouthflorida/events/st
- eve-aoki-daer-nightclub-207838\nhttps://edmtrain.com/fort-lauderdale-fl/st
- eve-aoki-558815
+DESCRIPTION:Tags: big room\, hip-hop\, pop edm\, trap\nAges: 21+\nhttps://w
+ ww.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightc
+ lub-207838
 URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki
  -daer-nightclub-207838
 STATUS:CONFIRMED

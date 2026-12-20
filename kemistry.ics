@@ -8,19 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6a6261171e9f6e0001fe74da@kemistry.miami-calendars
-DTSTAMP:20261218T041757Z
-LAST-MODIFIED:20261218T041757Z
-SEQUENCE:2
+UID:19hz-4452079-candyland30yeara@kemistry.miami-calendars
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:0
 DTSTART:20261220T010000Z
 DTEND:20261220T090000Z
-SUMMARY:CANDYLAND : 30 YEAR ANNIVERSARY
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Lineup: DJ Icey\, Dillinja\, Danny Daze\nTags: breaks\, drum an
- d bass\, electro\, miami bass\nAges: 18+\nhttps://dice.fm/event/6dopd2-can
- dyland-30-year-anniversary-19th-dec-kemistry-fort-lauderdale-tickets\nhttp
- s://edmtrain.com/fort-lauderdale-fl/candyland-dj-icey-524556
+SUMMARY:Candyland : 30 Year Anniversary - DJ Icey\, Dillinja\, Danny Daze
+LOCATION:Kemistry\, Fort Lauderdale
+DESCRIPTION:Tags: breaks\, drum and bass\, electro\, miami bass\nAges: 18+
+ \nhttps://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kemi
+ stry-fort-lauderdale-tickets
 URL:https://dice.fm/event/6dopd2-candyland-30-year-anniversary-19th-dec-kem
  istry-fort-lauderdale-tickets
 STATUS:CONFIRMED

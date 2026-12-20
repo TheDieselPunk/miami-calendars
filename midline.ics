@@ -9,17 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452088-eazybaked@midline.miami-calendars
-DTSTAMP:20261002T221826Z
-LAST-MODIFIED:20261002T221826Z
-SEQUENCE:0
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:1
 DTSTART:20261220T030000Z
 DTEND:20261220T080000Z
 SUMMARY:Eazybaked
 LOCATION:Midline
-DESCRIPTION:Lineup: EAZYBAKED\nTags: bass music\, glitch-hop\, trap\nAges: 
- 21+\nhttps://wl.eventim.us/event/eazybaked/706643?afflky=Midline&nts_trk=1
- bb6e67a-b285-4f4e-a912-299ed27425cb\nhttps://edmtrain.com/miami-fl/eazybak
- ed-540836
+DESCRIPTION:Tags: bass music\, glitch-hop\, trap\nAges: 21+\nhttps://wl.eve
+ ntim.us/event/eazybaked/706643?afflky=Midline&nts_trk=1bb6e67a-b285-4f4e-a
+ 912-299ed27425cb
 URL:https://wl.eventim.us/event/eazybaked/706643?afflky=Midline&nts_trk=1bb
  6e67a-b285-4f4e-a912-299ed27425cb
 STATUS:CONFIRMED

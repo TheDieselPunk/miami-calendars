@@ -9,16 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452091-sanpachodanyelin@floyd.miami-calendars
-DTSTAMP:20261220T041739Z
-LAST-MODIFIED:20261220T041739Z
-SEQUENCE:0
+DTSTAMP:20261220T161736Z
+LAST-MODIFIED:20261220T161736Z
+SEQUENCE:1
 DTSTART:20261220T040000Z
 DTEND:20261220T100000Z
 SUMMARY:San Pacho\, Danyelino\, Will Buck
 LOCATION:Floyd Miami
-DESCRIPTION:Lineup: San Pacho\nTags: tech house\nAges: 21+\nhttps://dice.fm
- /event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets\nhttps://edmtra
- in.com/miami-fl/san-pacho-549830
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/m2bvxr-san-p
+ acho-19th-dec-floyd-miami-miami-tickets
 URL:https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-ticke
  ts
 STATUS:CONFIRMED
