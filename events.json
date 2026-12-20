@@ -1434,6 +1434,31 @@
    "url": "https://shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle"
   },
   {
+   "id": "edmtrain:559334",
+   "source": "edmtrain",
+   "title": "Zeus Morillo",
+   "artists": [
+    "Zeus Morillo"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2026-12-24",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-DJ95AB?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/zeus-morillo-559334"
+   ]
+  },
+  {
    "id": "19hz:4452640-joezi",
    "source": "19hz",
    "title": "Joezi",
@@ -3412,6 +3437,29 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/nye-yaya"
+  },
+  {
+   "id": "shotgun:tulum-ritual",
+   "source": "shotgun",
+   "title": "Tulum Ritual",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": "festivals",
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$56.74",
+   "genres": [
+    "tech house",
+    "afro house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/tulum-ritual"
   },
   {
    "id": "19hz:4453236-dreamland2026mai",

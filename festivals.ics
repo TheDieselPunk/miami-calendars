@@ -87,6 +87,21 @@ STATUS:CONFIRMED
 CATEGORIES:house,dance,pop
 END:VEVENT
 BEGIN:VEVENT
+UID:tulum-ritual@shotgun.live
+DTSTAMP:20261220T221736Z
+LAST-MODIFIED:20261220T221736Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+DTEND:20270101T070000Z
+SUMMARY:Tulum Ritual
+LOCATION:Miami
+DESCRIPTION:Tags: tech house\, afro house\nhttps://shotgun.live/en/events/t
+ ulum-ritual
+URL:https://shotgun.live/en/events/tulum-ritual
+STATUS:CONFIRMED
+CATEGORIES:tech house,afro house
+END:VEVENT
+BEGIN:VEVENT
 UID:galacticnye@shotgun.live
 DTSTAMP:20261217T221749Z
 LAST-MODIFIED:20261217T221749Z
