@@ -626,33 +626,6 @@
    "url": "https://music.casa-neos.com/"
   },
   {
-   "id": "hardrock:207853",
-   "source": "19hz+edmtrain+venue",
-   "title": "Pinto",
-   "artists": [
-    "Pinto"
-   ],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-12-19",
-   "start": "2026-12-19T17:00:00+00:00",
-   "end": "2026-12-19T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "21+",
-   "price": "free w/rsvp b4 2 / $37",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207853",
-   "generic_title": false,
-   "alt_urls": [
-    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853",
-    "https://edmtrain.com/fort-lauderdale-fl/pinto-fl-562690"
-   ]
-  },
-  {
    "id": "19hz:4452048-turntablebagelho",
    "source": "19hz",
    "title": "Turntable Bagel: Holiday Edition - Sombra, Benton, Jinks",
@@ -696,7 +669,7 @@
    "organizer": "Benéfica",
    "description": "Benéfica Pop Up by the River, with Mad Radio. Dec 19, 2 to 10 PM. Local brands, DJs curated by Wax 'N Dance (celebrating their 2nd anniversary), a special menu by chef Vima Castillo and the La Jardinea bar takeover, all by the river. Part of what the brands contribute goes to children in Colombia.",
    "url": "https://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-anniversary",
-   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05, Free Before 10PM Free",
+   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -770,8 +743,7 @@
    "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3",
    "alt_urls": [
     "https://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec",
-    "https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec",
-    "https://calendar.zeyzeymiami.com/shows/salsa-z-19-dec"
+    "https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec"
    ]
   },
   {
@@ -815,7 +787,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $26",
+   "price": "From $40",
    "genres": [
     "breaks",
     "drum and bass",
@@ -983,7 +955,7 @@
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
    "ages": "21+",
-   "price": "$40",
+   "price": "free w/rsvp b4 2 / $37",
    "genres": [
     "big room",
     "hip-hop",
@@ -996,8 +968,10 @@
    "url": "https://tixr.com/e/207838",
    "generic_title": false,
    "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853",
     "https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightclub-207838",
-    "https://edmtrain.com/fort-lauderdale-fl/steve-aoki-558815"
+    "https://edmtrain.com/fort-lauderdale-fl/steve-aoki-558815",
+    "https://edmtrain.com/fort-lauderdale-fl/pinto-fl-562690"
    ]
   },
   {
@@ -1421,9 +1395,9 @@
    ]
   },
   {
-   "id": "dice:6aea032f2c05400001df7dfc",
-   "source": "19hz+dice+edmtrain",
-   "title": "San Pacho",
+   "id": "19hz:4452091-sanpachodanyelin",
+   "source": "19hz+edmtrain",
+   "title": "San Pacho, Danyelino, Will Buck",
    "artists": [
     "San Pacho"
    ],
@@ -1433,9 +1407,9 @@
    "start": "2026-12-20T04:00:00+00:00",
    "end": "2026-12-20T10:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $30",
+   "price": "$30+",
    "genres": [
     "tech house"
    ],
@@ -1443,9 +1417,7 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/san-pacho-549830"
    ]
   },
@@ -1498,7 +1470,7 @@
    ],
    "genres_inferred": false,
    "organizer": "The Boombox Miami",
-   "description": "Timeless records that keep the floor moving. DJ IDGAF KISSPARADE MISTER LO REN 21+: Free Entry 18+: Cover $ TBD Must bring physical ID for entry No photos of IDs will be accepted for entry",
+   "description": "Timeless records that keep the floor moving. DJ IDGAF KISSPARADE MISTER LO REN 21+: Free Entry 18+: $10 Cover Must bring physical ID for entry No photos of IDs will be accepted for entry",
    "url": "https://shotgun.live/en/events/ritmo-y-sabor",
    "tickets": "RSVP Free",
    "cancelled": false,
@@ -1683,7 +1655,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": " (sold out)",
+   "price": "",
    "genres": [
     "house",
     "techno"
@@ -1923,7 +1895,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $22 (sold out)",
+   "price": "From $22",
    "genres": [
     "deep house",
     "minimal",
@@ -4148,7 +4120,7 @@
   {
    "id": "hardrock:207897",
    "source": "venue",
-   "title": "Wiz Khalifa - New Year's Eve 2027",
+   "title": "Wiz Khalifa - New Year's Eve",
    "artists": [],
    "venue": "DAER Dayclub Afterdark",
    "venue_slug": "daer",
