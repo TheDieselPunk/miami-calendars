@@ -8,41 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451947-thunderboxdjflap@boombox.miami-calendars
-DTSTAMP:20261219T101745Z
-LAST-MODIFIED:20261219T101745Z
+UID:19hz-4452088-pawsoutfurryrave@boombox.miami-calendars
+DTSTAMP:20261220T101741Z
+LAST-MODIFIED:20261220T101741Z
 SEQUENCE:0
-DTSTART:20261218T160000Z
-DTEND:20261219T090000Z
-SUMMARY:Thunderbox: DJ Flapjack
+DTSTART:20261220T030000Z
+DTEND:20261220T080000Z
+SUMMARY:Paws Out: Furry Rave
 LOCATION:The Boombox
-DESCRIPTION:Tags: breakcore\, gabber\, happy hardcore\nAges: 18+\nhttps://s
- hotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_campaign=share_
- event&utm_term=violetal529
-URL:https://shotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_cam
- paign=share_event&utm_term=violetal529
+DESCRIPTION:Tags: gabber\, hardstyle\, hyperpop\nAges: 18+\nhttps://shotgun
+ .live/en/events/furry-rave
+URL:https://shotgun.live/en/events/furry-rave
 STATUS:CONFIRMED
-CATEGORIES:breakcore,gabber,happy hardcore
-END:VEVENT
-BEGIN:VEVENT
-UID:ritmo-y-sabor@shotgun.live
-DTSTAMP:20261220T041739Z
-LAST-MODIFIED:20261220T041739Z
-SEQUENCE:2
-DTSTART:20261220T040000Z
-DTEND:20261220T090000Z
-SUMMARY:Ritmo Y Sabor
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:Timeless records that keep the floor moving. DJ IDGAF KISSPARAD
- E MISTER LO REN 21+: Free Entry 18+: $10 Cover Must bring physical ID for 
- entry No photos of IDs will be accepted for entry\nTags: gabber\, hardstyl
- e\, hyperpop\, salsa\nTickets: RSVP Free\nAges: 18+\nhttps://shotgun.live/
- en/events/ritmo-y-sabor
-URL:https://shotgun.live/en/events/ritmo-y-sabor
-STATUS:CONFIRMED
-CATEGORIES:gabber,hardstyle,hyperpop,salsa
-GEO:25.7287781;-80.3169309
+CATEGORIES:gabber,hardstyle,hyperpop
 END:VEVENT
 BEGIN:VEVENT
 UID:the-night-before-the-night-before-christmas-003@shotgun.live

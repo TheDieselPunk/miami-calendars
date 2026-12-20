@@ -8,66 +8,19 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4451988-hedonismxrobd@mad-radio.miami-calendars
-DTSTAMP:20261219T101745Z
-LAST-MODIFIED:20261219T101745Z
+UID:19hz-4452084-tbagrecordsbenef@mad-radio.miami-calendars
+DTSTAMP:20261220T101741Z
+LAST-MODIFIED:20261220T101741Z
 SEQUENCE:0
-DTSTART:20261219T020000Z
-DTEND:20261219T080000Z
-SUMMARY:Hedonism X Ro Bd
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
- miami121826
-URL:https://shotgun.live/en/events/madradiomiami121826
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:benefica-pop-up-wax-n-dance-2nd-anniversary@shotgun.live
-DTSTAMP:20261220T041739Z
-LAST-MODIFIED:20261220T041739Z
-SEQUENCE:2
-DTSTART:20261219T190000Z
-DTEND:20261220T080000Z
-SUMMARY:Benéfica Pop Up + Wax 'n Dance 2nd Anniversary
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, EE.
-  UU.
-DESCRIPTION:Benéfica Pop Up by the River\, with Mad Radio. Dec 19\, 2 to 1
- 0 PM. Local brands\, DJs curated by Wax 'N Dance (celebrating their 2nd an
- niversary)\, a special menu by chef Vima Castillo and the La Jardinea bar 
- takeover\, all by the river. Part of what the brands contribute goes to ch
- ildren in Colombia.\nTags (guess): deep house\, house\nPresented by: Bené
- fica\nTickets: Donation $10 $8.81\, Donation $20 $17.62\, Donation $50 $44
- .05\nhttps://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-annive
- rsary
-URL:https://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-annivers
- ary
-STATUS:CONFIRMED
-CATEGORIES:deep house,house
-GEO:25.8462027;-80.1851332
-END:VEVENT
-BEGIN:VEVENT
-UID:madradiomiami121926@shotgun.live
-DTSTAMP:20261218T041757Z
-LAST-MODIFIED:20261218T041757Z
-SEQUENCE:2
 DTSTART:20261220T020000Z
 DTEND:20261220T080000Z
 SUMMARY:T Bag Records + Benefica + Wax'n Dance 2nd Anniv
-LOCATION:Mad Radio Miami\, 7700 Biscayne Boulevard\, Miami\, FL 33138\, USA
-DESCRIPTION:"The river venue sets the stage for a stylish yet chill night o
- ut. Whether you´re a party pro or just vibing\, this is the spot. Tune in
-  our slick radio show serving up the latest tracks. Save the date and cath
-  the urban-chic experience at Mad Radio Miami. See you on the dance floor!
-  Come early\, stay late\, and let the night unfold FREE ENTRY BEFORE 10 PM
-  / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM"
- \nTags: house\nTickets: AFTER 10 PM / EARLY BIRD $20\, FREE LADIES RSVP BE
- FORE 12 AM Free\nAges: 25+\nhttps://shotgun.live/en/events/madradiomiami12
- 1926
+LOCATION:Mad Radio
+DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
+ miami121926
 URL:https://shotgun.live/en/events/madradiomiami121926
 STATUS:CONFIRMED
 CATEGORIES:house
-GEO:25.8462027;-80.1851332
 END:VEVENT
 BEGIN:VEVENT
 UID:madradiomiami122326@shotgun.live

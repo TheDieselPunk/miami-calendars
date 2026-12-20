@@ -1,629 +1,29 @@
 {
  "events": [
   {
-   "id": "19hz:4451947-thunderboxdjflap",
-   "source": "19hz",
-   "title": "Thunderbox: DJ Flapjack",
-   "artists": [],
-   "venue": "The Boombox",
-   "venue_slug": "boombox",
-   "date": "2026-12-18",
-   "start": "2026-12-18T16:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$20",
-   "genres": [
-    "breakcore",
-    "gabber",
-    "happy hardcore"
+   "id": "19hz:4452048-pinto",
+   "source": "19hz+edmtrain",
+   "title": "Pinto",
+   "artists": [
+    "Pinto"
    ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/thunder-box-vii?uhandle=violetal529&utm_campaign=share_event&utm_term=violetal529"
-  },
-  {
-   "id": "19hz:4451964-djtonyzuccaro",
-   "source": "19hz",
-   "title": "DJ Tony Zuccaro",
-   "artists": [],
-   "venue": "Twist",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-18T20:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "free",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.facebook.com/events/1131069818948791/1131069902282116/"
-  },
-  {
-   "id": "19hz:4451971-cristobalonnando",
-   "source": "19hz",
-   "title": "Cristobal On & Nando",
-   "artists": [],
-   "venue": "Miami Sound Bar",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-18T22:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2610055"
-  },
-  {
-   "id": "19hz:4451976-downtownmiamihol",
-   "source": "19hz",
-   "title": "Downtown Miami Holiday Pop-Up: 2AR, Ariza, Ellen, Jianism, and Aaron Raz",
-   "artists": [],
-   "venue": "Sippin' On Saigon",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-18T23:00:00+00:00",
-   "end": "2026-12-19T03:15:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "888",
-   "description": "",
-   "url": "https://posh.vip/e/downtown-miami-holiday-popup"
-  },
-  {
-   "id": "19hz:4451976-intothegrooveavi",
-   "source": "19hz",
-   "title": "Into The Groove: A Vinyl Dance Party",
-   "artists": [],
-   "venue": "Supernatural Haus",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-18T23:00:00+00:00",
-   "end": "2026-12-19T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://777tix.com"
-  },
-  {
-   "id": "19hz:4451983-shift",
-   "source": "19hz",
-   "title": "Shift",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T01:00:00+00:00",
-   "end": "2026-12-19T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "pop edm"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/e11even/shift-at-e11even"
-  },
-  {
-   "id": "tablelist:a810e1b3cc696cb0",
-   "source": "tablelist",
-   "title": "I Love R&B Party",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-18",
-   "start": "2026-12-19T01:00:00+00:00",
-   "end": "2026-12-19T05:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/a810e1b3cc696cb0"
-  },
-  {
-   "id": "19hz:4451988-thehallclubmonke",
-   "source": "19hz",
-   "title": "The Hall Club : Monkey Safari, Polk, Kamcoco, Santi Orellana b2b Agustin Vallejo",
-   "artists": [],
-   "venue": "59 Northwest 28th Street",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T02:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "free w/rsvp b4 midnight / $23",
-   "genres": [
-    "deep house",
-    "indie dance",
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/the-hall-club-monkey-safari"
-  },
-  {
-   "id": "19hz:4451988-hedonismxrobd",
-   "source": "19hz",
-   "title": "Hedonism X Ro Bd",
-   "artists": [],
-   "venue": "Mad Radio",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-18",
-   "start": "2026-12-19T02:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "25+",
-   "price": "free w/rsvp b4 midnight / $20+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami121826"
-  },
-  {
-   "id": "19hz:4451992-mellowrecordssho",
-   "source": "19hz",
-   "title": "Mellow Records Showcase - Andy Martinez, Hakuna, Late London",
-   "artists": [],
-   "venue": "1-800-Lucky",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/mellow-records-showcase-1800lucky-1"
-  },
-  {
-   "id": "19hz:4451992-misifubyfiin",
-   "source": "19hz",
-   "title": "Misifu By Fiin",
-   "artists": [],
-   "venue": "Aire",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "free w/rsvp b4 midnight ladies / $23",
-   "genres": [
-    "afro house",
-    "indie dance",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/misifu-fiin-dec-18"
-  },
-  {
-   "id": "19hz:4451992-yungmiami",
-   "source": "19hz",
-   "title": "Yung Miami",
-   "artists": [],
-   "venue": "Daer Nightclub",
+   "venue": "Daer Dayclub",
    "venue_slug": "daer",
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
+   "date": "2026-12-19",
+   "start": "2026-12-19T17:00:00+00:00",
+   "end": "2026-12-20T00:00:00+00:00",
    "time_estimated": false,
    "address": "Hollywood",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $37",
+   "price": "free w/rsvp b4 2 / $37",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/yung-miami-daer-nightclub-207837"
-  },
-  {
-   "id": "19hz:4451992-pippiciezsurreal",
-   "source": "19hz",
-   "title": "Pippi Ciez, Surreal Flight",
-   "artists": [],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$18+",
-   "genres": [
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aea11325c15a40001c630bc"
-  },
-  {
-   "id": "19hz:4451992-happymorgue",
-   "source": "19hz",
-   "title": "Happy Morgue",
-   "artists": [],
-   "venue": "Domicile",
-   "venue_slug": "domicile",
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$15+",
-   "genres": [
-    "edm",
-    "rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6afdaa44388ff00001e01666"
-  },
-  {
-   "id": "19hz:4451992-benjaminlloyd",
-   "source": "19hz",
-   "title": "Benjamin Lloyd",
-   "artists": [],
-   "venue": "Edge",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $20+",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/benjamin-lloyd-dec-18"
-  },
-  {
-   "id": "19hz:4451992-liquidearthkevge",
-   "source": "19hz",
-   "title": "Liquid Earth, kev Gee, Harrison Davis, Rhaff",
-   "artists": [],
-   "venue": "Fooq's",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$12.12",
-   "genres": [
-    "house",
-    "tech house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "Un_Mute",
-   "description": "",
-   "url": "https://dice.fm/event/qnxd6x-unmute-presents-liquid-earth-18th-dec-fooqs-miami-tickets"
-  },
-  {
-   "id": "19hz:4451992-generousbbabybas",
-   "source": "19hz",
-   "title": "Generous B, Baby Bass, Ben Roberts",
-   "artists": [],
-   "venue": "Jolene Downtown",
-   "venue_slug": "jolene",
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$20.01",
-   "genres": [
-    "disco",
-    "funk",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b0723fcc475220001953935"
-  },
-  {
-   "id": "19hz:4451992-theresistanceris",
-   "source": "19hz",
-   "title": "The Resistance: Rise of the Shadowcell, Automhate, Vyle",
-   "artists": [],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Fort Lauderdale",
-   "ages": "18+",
-   "price": "$39.67",
-   "genres": [
-    "bass music",
-    "dubstep"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/7dxyd9-the-resistance-18th-dec-kemistry-fort-lauderdale-tickets"
-  },
-  {
-   "id": "19hz:4451992-mommanumat",
-   "source": "19hz",
-   "title": "Mom, Manumat",
-   "artists": [],
-   "venue": "Lion's Den at Fooqs",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 11pm",
-   "genres": [
-    "playa tech",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.therumor.com/p/mom"
-  },
-  {
-   "id": "19hz:4451992-masssignalcarist",
-   "source": "19hz",
-   "title": "Mass Signal: Carista, M.O.N.R.O.E. + Chklte",
-   "artists": [],
-   "venue": "Sable",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "free w/rsvp / $20+",
-   "genres": [
-    "house",
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/kx6mao-mass-signal-carista-monroe-chklte-18th-dec-sable-miami-miami-tickets"
-  },
-  {
-   "id": "19hz:4451992-kloud",
-   "source": "19hz",
-   "title": "Kloud",
-   "artists": [],
-   "venue": "Studio 60",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T12:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$16.99",
-   "genres": [
-    "hard techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/bbgwwg-kloud-18th-dec-studio-60-miami-miami-tickets"
-  },
-  {
-   "id": "19hz:4451992-crystalcastlesin",
-   "source": "19hz",
-   "title": "Crystal Castles Indie Sleaze Night",
-   "artists": [],
-   "venue": "Supernatural Haus",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "",
-   "genres": [
-    "electro",
-    "synthpop"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://777tix.com"
-  },
-  {
-   "id": "19hz:4451992-thepickle",
-   "source": "19hz",
-   "title": "The Pickle",
-   "artists": [],
-   "venue": "The Pickle",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T03:00:00+00:00",
-   "end": "2026-12-19T13:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.20-22.35",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2528935"
-  },
-  {
-   "id": "19hz:4451995-sidepiecewestend",
-   "source": "19hz",
-   "title": "Sidepiece, Westend, Bakke, Thunderpony",
-   "artists": [],
-   "venue": "Club Space",
-   "venue_slug": "club-space",
-   "date": "2026-12-18",
-   "start": "2026-12-19T04:00:00+00:00",
-   "end": "2026-12-19T20:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$20+",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aea1d431652850001b21949"
-  },
-  {
-   "id": "19hz:4451995-kinahau",
-   "source": "19hz",
-   "title": "Kinahau",
-   "artists": [],
-   "venue": "Floyd",
-   "venue_slug": "floyd",
-   "date": "2026-12-18",
-   "start": "2026-12-19T04:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$20+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://link.dice.fm/kinahauallnitefloyd"
-  },
-  {
-   "id": "19hz:4451995-unityopeningpart",
-   "source": "19hz",
-   "title": "Unity Opening Party: German Brigante",
-   "artists": [],
-   "venue": "M2",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T04:00:00+00:00",
-   "end": "2026-12-19T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$34+",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Picante",
-   "description": "",
-   "url": "https://posh.vip/e/unity-pres-german-brigante-m2-miami"
-  },
-  {
-   "id": "19hz:4451995-jworra",
-   "source": "19hz",
-   "title": "J Worra",
-   "artists": [],
-   "venue": "Selva",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T04:00:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$35+",
-   "genres": [
-    "bass house",
-    "deep house",
-    "funky house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Selva",
-   "description": "",
-   "url": "https://posh.vip/e/j-worra-selva"
-  },
-  {
-   "id": "19hz:4451998-aabel",
-   "source": "19hz",
-   "title": "Aabel",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-18",
-   "start": "2026-12-19T04:30:00+00:00",
-   "end": "2026-12-19T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/pinto-fl-562690"
+   ]
   },
   {
    "id": "19hz:4452048-turntablebagelho",
@@ -646,37 +46,6 @@
    "organizer": "Shadow Media",
    "description": "",
    "url": "https://ra.co/events/2599621"
-  },
-  {
-   "id": "shotgun:benefica-pop-up-wax-n-dance-2nd-anniversary",
-   "source": "shotgun",
-   "title": "Benéfica Pop Up + Wax 'n Dance 2nd Anniversary",
-   "artists": [],
-   "venue": "Mad Radio Miami",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:00:00+00:00",
-   "end": "2026-12-20T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, EE. UU.",
-   "ages": "",
-   "price": "$10.00",
-   "genres": [
-    "deep house",
-    "house"
-   ],
-   "genres_inferred": true,
-   "organizer": "Benéfica",
-   "description": "Benéfica Pop Up by the River, with Mad Radio. Dec 19, 2 to 10 PM. Local brands, DJs curated by Wax 'N Dance (celebrating their 2nd anniversary), a special menu by chef Vima Castillo and the La Jardinea bar takeover, all by the river. Part of what the brands contribute goes to children in Colombia.",
-   "url": "https://shotgun.live/en/events/benefica-pop-up-wax-n-dance-2nd-anniversary",
-   "tickets": "Donation $10 $8.81, Donation $20 $17.62, Donation $50 $44.05",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-15T00:01:03.000Z"
   },
   {
    "id": "19hz:4452064-vanjee",
@@ -722,7 +91,7 @@
   },
   {
    "id": "tablelist:c5fa97a9191d38d3",
-   "source": "tablelist+venue",
+   "source": "tablelist",
    "title": "Daymé Arocena - La Última Rumba",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -733,42 +102,12 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
-   "genres": [
-    "latin"
-   ],
+   "price": "",
+   "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3",
-   "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/dayme-arocena-la-ultima-rumba-19-dec",
-    "https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-free-entry-19-dec"
-   ]
-  },
-  {
-   "id": "shotgun:buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl",
-   "source": "shotgun",
-   "title": "Buko Boys Floating Around Tour At Churchills Miami, Fl",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": "2026-12-20T00:30:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$24.99",
-   "genres": [
-    "pop rock",
-    "indie rock",
-    "alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl"
+   "url": "https://buy.tablelist.com/e/c5fa97a9191d38d3"
   },
   {
    "id": "dice:6a6261171e9f6e0001fe74da",
@@ -829,34 +168,6 @@
    "url": "https://ra.co/events/2582223"
   },
   {
-   "id": "shotgun:yoko-presents-dec-19",
-   "source": "edmtrain+shotgun",
-   "title": "Yoko Presents",
-   "artists": [
-    "Yoko"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": "2026-12-20T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "organic house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/yoko-presents-dec-19",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/yoko-560787"
-   ]
-  },
-  {
    "id": "19hz:4452084-kikeroldannaylas",
    "source": "19hz",
    "title": "Kike Roldan, Nayla Scozzesi, Seb4",
@@ -880,37 +191,26 @@
    "url": "https://posh.vip/e/yoko-presents"
   },
   {
-   "id": "shotgun:madradiomiami121926",
-   "source": "19hz+shotgun",
+   "id": "19hz:4452084-tbagrecordsbenef",
+   "source": "19hz",
    "title": "T Bag Records + Benefica + Wax'n Dance 2nd Anniv",
    "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-19",
    "start": "2026-12-20T02:00:00+00:00",
    "end": "2026-12-20T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "$21.80",
+   "price": "Free w/RSVP b4 midnight ladies / $22",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami121926",
-   "tickets": "AFTER 10 PM / EARLY BIRD $20, FREE LADIES RSVP BEFORE 12 AM Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-09T19:48:00.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami121926"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami121926"
   },
   {
    "id": "19hz:4452084-dosem",
@@ -941,21 +241,21 @@
    ]
   },
   {
-   "id": "hardrock:207838",
-   "source": "19hz+edmtrain+venue",
+   "id": "19hz:4452088-steveaoki",
+   "source": "19hz+edmtrain",
    "title": "Steve Aoki",
    "artists": [
     "Steve Aoki"
    ],
-   "venue": "DAER Nightclub",
+   "venue": "Daer Nightclub",
    "venue_slug": "daer",
    "date": "2026-12-19",
    "start": "2026-12-20T03:00:00+00:00",
    "end": "2026-12-20T09:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
-   "price": "free w/rsvp b4 2 / $37",
+   "price": "$40",
    "genres": [
     "big room",
     "hip-hop",
@@ -965,13 +265,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/207838",
-   "generic_title": false,
+   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightclub-207838",
    "alt_urls": [
-    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-19th-daer-dayclub-207853",
-    "https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightclub-207838",
-    "https://edmtrain.com/fort-lauderdale-fl/steve-aoki-558815",
-    "https://edmtrain.com/fort-lauderdale-fl/pinto-fl-562690"
+    "https://edmtrain.com/fort-lauderdale-fl/steve-aoki-558815"
    ]
   },
   {
@@ -1028,29 +324,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/domicile-invites-spree-antichris-556988"
    ]
-  },
-  {
-   "id": "shotgun:alves-sortech-more-dec-19",
-   "source": "shotgun",
-   "title": "Alves, Sortech, & More (Victor Ramos' Birthday Bash)",
-   "artists": [],
-   "venue": "EDGE MIAMI",
-   "venue_slug": null,
-   "date": "2026-12-19",
-   "start": "2026-12-20T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [
-    "tech house",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/alves-sortech-more-dec-19"
   },
   {
    "id": "19hz:4452088-victorramosbirth",
@@ -1122,7 +395,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10+",
    "genres": [
     "tech house",
     "techno"
@@ -1361,6 +634,30 @@
    "url": "https://ra.co/events/2610022"
   },
   {
+   "id": "19hz:4452088-pawsoutfurryrave",
+   "source": "19hz",
+   "title": "Paws Out: Furry Rave",
+   "artists": [],
+   "venue": "The Boombox",
+   "venue_slug": "boombox",
+   "date": "2026-12-19",
+   "start": "2026-12-20T03:00:00+00:00",
+   "end": "2026-12-20T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$5.14-10",
+   "genres": [
+    "gabber",
+    "hardstyle",
+    "hyperpop"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/furry-rave"
+  },
+  {
    "id": "dice:6aea20f485f24b0001ab78a6",
    "source": "19hz+dice+edmtrain",
    "title": "(A-Z) Arodes + Chris Avantgarde + Genesi + Jørd + Layla Benitez",
@@ -1449,44 +746,8 @@
    ]
   },
   {
-   "id": "shotgun:ritmo-y-sabor",
-   "source": "19hz+shotgun",
-   "title": "Ritmo Y Sabor",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-19",
-   "start": "2026-12-20T04:00:00+00:00",
-   "end": "2026-12-20T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "18+",
-   "price": "Free",
-   "genres": [
-    "gabber",
-    "hardstyle",
-    "hyperpop",
-    "salsa"
-   ],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "Timeless records that keep the floor moving. DJ IDGAF KISSPARADE MISTER LO REN 21+: Free Entry 18+: $10 Cover Must bring physical ID for entry No photos of IDs will be accepted for entry",
-   "url": "https://shotgun.live/en/events/ritmo-y-sabor",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-12-15T15:00:14.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/furry-rave"
-   ]
-  },
-  {
-   "id": "dice:6aea037c73dd350001f850dd",
-   "source": "19hz+dice+edmtrain",
+   "id": "19hz:4452091-midnightserviced",
+   "source": "19hz+edmtrain",
    "title": "Midnight Service: Dee Diggs & Jacob Meehan",
    "artists": [
     "Dee Diggs",
@@ -1494,15 +755,15 @@
     "Miguel Clark",
     "Naim Zarzour"
    ],
-   "venue": "The Ground Miami",
+   "venue": "The Ground",
    "venue_slug": "the-ground",
    "date": "2026-12-19",
    "start": "2026-12-20T04:00:00+00:00",
    "end": "2026-12-20T10:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $20",
+   "price": "$20",
    "genres": [
     "house"
    ],
@@ -1510,9 +771,7 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/dee-diggs-jacob-meehan-560933"
    ]
   },
@@ -1586,6 +845,31 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
+  },
+  {
+   "id": "edmtrain:560787",
+   "source": "edmtrain",
+   "title": "Yoko",
+   "artists": [
+    "Yoko"
+   ],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/yoko-presents?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/yoko-560787"
+   ]
   },
   {
    "id": "edmtrain:560287",
@@ -1895,7 +1179,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $22",
+   "price": "From $22 (sold out)",
    "genres": [
     "deep house",
     "minimal",
