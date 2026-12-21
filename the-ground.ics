@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452091-midnightserviced@the-ground.miami-calendars
-DTSTAMP:20261220T161736Z
-LAST-MODIFIED:20261220T161736Z
-SEQUENCE:1
-DTSTART:20261220T040000Z
-DTEND:20261220T100000Z
-SUMMARY:Midnight Service: Dee Diggs & Jacob Meehan
-LOCATION:The Ground
-DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/w83vwx-midnight-s
- ervice-dee-diggs-jacob-meehan-19th-dec-the-ground-miami-miami-tickets
-URL:https://dice.fm/event/w83vwx-midnight-service-dee-diggs-jacob-meehan-19
- th-dec-the-ground-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aea039753eca80001c88dc8@the-ground.miami-calendars
 DTSTAMP:20261218T221749Z
 LAST-MODIFIED:20261218T221749Z

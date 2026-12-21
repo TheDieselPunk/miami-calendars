@@ -8,37 +8,22 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452091-sanpachodanyelin@floyd.miami-calendars
-DTSTAMP:20261220T161736Z
-LAST-MODIFIED:20261220T161736Z
-SEQUENCE:1
-DTSTART:20261220T040000Z
-DTEND:20261220T100000Z
-SUMMARY:San Pacho\, Danyelino\, Will Buck
-LOCATION:Floyd Miami
-DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/m2bvxr-san-p
- acho-19th-dec-floyd-miami-miami-tickets
-URL:https://dice.fm/event/m2bvxr-san-pacho-19th-dec-floyd-miami-miami-ticke
- ts
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aea03471652850001b13939@floyd.miami-calendars
-DTSTAMP:20261215T123005Z
-LAST-MODIFIED:20261215T123005Z
-SEQUENCE:4
+DTSTAMP:20261221T101737Z
+LAST-MODIFIED:20261221T101737Z
+SEQUENCE:5
 DTSTART:20261227T040000Z
 DTEND:20261227T100000Z
 SUMMARY:RE:FLECT: Beste Hira\, Max Stern & Shir Miya
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Beste Hira\, Max Stern\, Shir Miya\nTags (guess): house
- \, techno\nAges: 21+\nhttps://dice.fm/event/yy28op-reflect-26th-dec-floyd-
- miami-miami-tickets\nhttps://edmtrain.com/miami-fl/re-flect-beste-hira-549
- 831
-URL:https://dice.fm/event/yy28op-reflect-26th-dec-floyd-miami-miami-tickets
+DESCRIPTION:Lineup: Beste Hira\, Max Stern\, Shir Miya\nTags: progressive h
+ ouse\, tech house\nAges: 21+\nhttps://dice.fm/event/yy28op-reflect-beste-h
+ ira-max-stern-shir-miya-26th-dec-floyd-miami-miami-tickets\nhttps://edmtra
+ in.com/miami-fl/re-flect-beste-hira-549831
+URL:https://dice.fm/event/yy28op-reflect-beste-hira-max-stern-shir-miya-26t
+ h-dec-floyd-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea036373dd35000163f300@floyd.miami-calendars

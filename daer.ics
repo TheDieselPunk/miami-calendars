@@ -8,38 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452048-pinto@daer.miami-calendars
-DTSTAMP:20261220T161736Z
-LAST-MODIFIED:20261220T161736Z
-SEQUENCE:1
-DTSTART:20261219T170000Z
-DTEND:20261220T000000Z
-SUMMARY:Pinto
-LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Ages: 21+\nhttps://www.tixr.com/groups/daerdayclubsouthflorida/
- events/saturday-december-19th-daer-dayclub-207853
-URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-dec
- ember-19th-daer-dayclub-207853
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4452088-steveaoki@daer.miami-calendars
-DTSTAMP:20261220T161736Z
-LAST-MODIFIED:20261220T161736Z
-SEQUENCE:1
-DTSTART:20261220T030000Z
-DTEND:20261220T090000Z
-SUMMARY:Steve Aoki
-LOCATION:Daer Nightclub\, Hollywood
-DESCRIPTION:Tags: big room\, hip-hop\, pop edm\, trap\nAges: 21+\nhttps://w
- ww.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki-daer-nightc
- lub-207838
-URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/steve-aoki
- -daer-nightclub-207838
-STATUS:CONFIRMED
-CATEGORIES:big room,hip-hop,pop edm,trap
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4452144-sunkisssunday@daer.miami-calendars
 DTSTAMP:20261221T041742Z
 LAST-MODIFIED:20261221T041742Z
