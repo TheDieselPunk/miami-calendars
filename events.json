@@ -246,6 +246,30 @@
    "cancelled": false
   },
   {
+   "id": "shotgun:melo-timeless-music-classics-flyguy-djabstru",
+   "source": "shotgun",
+   "title": "Melo:Timeless Music Classics W/ Fly Guy & Dj Abstru",
+   "artists": [],
+   "venue": "The Sylvester",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": "2026-12-24T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "hip hop",
+    "soul",
+    "r&b"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/melo-timeless-music-classics-flyguy-djabstru"
+  },
+  {
    "id": "zeyzey:black-chiney-sound-free-entry-24-dec",
    "source": "venue",
    "title": "Black Chiney Sound (Free Entry)",
@@ -305,26 +329,6 @@
     "https://shotgun.live/en/events/madradiomiami122326",
     "https://edmtrain.com/miami-fl/israel-sunshine-559833"
    ]
-  },
-  {
-   "id": "shotgun:savage-laughter-a-comedy-show-at-savage-labs-2",
-   "source": "shotgun",
-   "title": "Savage Laughter: A Comedy Show At Savage Labs",
-   "artists": [],
-   "venue": "Savage Labs Wynwood",
-   "venue_slug": null,
-   "date": "2026-12-23",
-   "start": "2026-12-24T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/savage-laughter-a-comedy-show-at-savage-labs-2"
   },
   {
    "id": "shotgun:the-night-before-the-night-before-christmas-003",
@@ -1252,7 +1256,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "$25.00",
    "genres": [
     "house",
     "tech house"
@@ -1515,7 +1519,7 @@
   {
    "id": "hardrock:207857",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Sunkiss Sunday",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -1531,7 +1535,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207857",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4452828-static",
@@ -2237,7 +2241,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "All ages",
-   "price": "$71.95",
+   "price": "$106.86",
    "genres": [
     "edm",
     "hip hop",
@@ -2319,9 +2323,9 @@
    ]
   },
   {
-   "id": "shotgun:nye-2027-gab-rhome",
+   "id": "shotgun:nye-2027-pendulum-steve-lawler-gab-rhome",
    "source": "shotgun",
-   "title": "Nye 2027 With Gab Rhome",
+   "title": "Pendulum Nye W/ Steve Lawler, Gab Rhome & More",
    "artists": [],
    "venue": "AIRE Miami",
    "venue_slug": null,
@@ -2334,13 +2338,13 @@
    "price": "$24.99",
    "genres": [
     "house",
-    "progressive house",
-    "melodic house & techno"
+    "melodic house & techno",
+    "indie dance"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/nye-2027-gab-rhome"
+   "url": "https://shotgun.live/en/events/nye-2027-pendulum-steve-lawler-gab-rhome"
   },
   {
    "id": "19hz:4453236-airenewyearseve",
@@ -3735,6 +3739,34 @@
    ]
   },
   {
+   "id": "edmtrain:562840",
+   "source": "edmtrain",
+   "title": "Midnight Tyrannosaurus",
+   "artists": [
+    "Midnight Tyrannosaurus"
+   ],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-01-01",
+   "start": "2027-01-02T03:00:00+00:00",
+   "end": "2027-01-02T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/2owkkp?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/midnight-tyrannosaurus-562840"
+   ]
+  },
+  {
    "id": "dice:6b1af4d6296fdc0001a1a8fc",
    "source": "dice+edmtrain",
    "title": "Claptone + D.O.D + Julia Sandstorm",
@@ -3771,7 +3803,7 @@
   {
    "id": "dice:6b198970771ba700012eb4ba",
    "source": "dice",
-   "title": "LAVACITY",
+   "title": "LAVACITY: DB Cooper, Kujo B2B Duvan Prieto, Caracol & More",
    "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -4047,6 +4079,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/presented-by-palm-tree-club-miami-crespo-557057"
    ]
+  },
+  {
+   "id": "shotgun:a-gx-lo-presents-brew-lot-social-w-sukh-knight",
+   "source": "shotgun",
+   "title": "Agxlo Presents Brew Lot Social W/ Sukh Knight",
+   "artists": [],
+   "venue": "Epoca Brewing",
+   "venue_slug": null,
+   "date": "2027-01-02",
+   "start": "2027-01-02T22:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$12.00",
+   "genres": [
+    "grime",
+    "dubstep",
+    "drum & bass"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/a-gx-lo-presents-brew-lot-social-w-sukh-knight"
   },
   {
    "id": "19hz:4453420-dreamland2026the",
@@ -5360,7 +5416,7 @@
   {
    "id": "dice:6b19bda215c45600019a39dc",
    "source": "dice",
-   "title": "Objects Don't Dance",
+   "title": "ODD: DJ Python + Ciel (Live)",
    "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -9811,6 +9867,29 @@
    "generic_title": true
   },
   {
+   "id": "zeyzey:bone-thugs-n-harmony-20-feb",
+   "source": "venue",
+   "title": "Bone Thugs-N-Harmony",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-02-20",
+   "start": "2027-02-21T01:00:00+00:00",
+   "end": "2027-02-21T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "hip-hop/rap"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/bone-thugs-n-harmony-20-feb",
+   "cancelled": false
+  },
+  {
    "id": "zeyzey:embrz-20-feb",
    "source": "19hz+edmtrain+venue",
    "title": "EMBRZ",
@@ -10334,6 +10413,30 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/furry-rave"
+  },
+  {
+   "id": "dice:6b28f39a42d9430001980170",
+   "source": "dice",
+   "title": "CHUS & CEBALLOS",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-02-27",
+   "start": "2027-02-28T03:00:00+00:00",
+   "end": "2027-02-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $26",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b28f39a42d9430001980170",
+   "cancelled": false
   },
   {
    "id": "19hz:4458808-barelyaliveprese",

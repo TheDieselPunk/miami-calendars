@@ -61,6 +61,24 @@ STATUS:CONFIRMED
 CATEGORIES:hard techno
 END:VEVENT
 BEGIN:VEVENT
+UID:edmtrain-562840@kemistry.miami-calendars
+DTSTAMP:20261221T221741Z
+LAST-MODIFIED:20261221T221741Z
+SEQUENCE:0
+DTSTART:20270102T030000Z
+DTEND:20270102T090000Z
+SUMMARY:Midnight Tyrannosaurus
+LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
+DESCRIPTION:Lineup: Midnight Tyrannosaurus\nTags (guess): bass\, dubstep\nT
+ imes are an estimate from Kemistry (Fort Lauderdale)'s usual hours - the l
+ isting has no start time yet. Check the link.\nhttps://dice.fm/event/2owkk
+ p?pid=d6342b83\nhttps://edmtrain.com/fort-lauderdale-fl/midnight-tyrannosa
+ urus-562840
+URL:https://dice.fm/event/2owkkp?pid=d6342b83
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b22ff2698dcba000187f2f2@kemistry.miami-calendars
 DTSTAMP:20261218T041757Z
 LAST-MODIFIED:20261218T041757Z
@@ -249,6 +267,22 @@ LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
 DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b1faa99d45
  36000019f0ebe
 URL:https://dice.fm/event/6b1faa99d4536000019f0ebe
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b28f39a42d9430001980170@kemistry.miami-calendars
+DTSTAMP:20261221T221741Z
+LAST-MODIFIED:20261221T221741Z
+SEQUENCE:0
+DTSTART:20270228T030000Z
+DTEND:20270228T080000Z
+SUMMARY:CHUS & CEBALLOS
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b28f39a42d
+ 9430001980170
+URL:https://dice.fm/event/6b28f39a42d9430001980170
 STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
