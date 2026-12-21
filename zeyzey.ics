@@ -9,15 +9,14 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:tablelist-f6601f8b0a7abeb1@zeyzey.miami-calendars
-DTSTAMP:20261221T041742Z
-LAST-MODIFIED:20261221T041742Z
-SEQUENCE:1
+DTSTAMP:20261221T161741Z
+LAST-MODIFIED:20261221T161741Z
+SEQUENCE:2
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Lukas & Frank
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Lukas & Frank\nhttps://buy.tablelist.com/e/f6601f8b0a7a
- beb1\nhttps://edmtrain.com/miami-fl/lukas-and-frank-542965
+DESCRIPTION:https://buy.tablelist.com/e/f6601f8b0a7abeb1
 URL:https://buy.tablelist.com/e/f6601f8b0a7abeb1
 STATUS:CONFIRMED
 END:VEVENT
@@ -383,6 +382,19 @@ STATUS:CONFIRMED
 CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
+DTSTAMP:20261221T161741Z
+LAST-MODIFIED:20261221T161741Z
+SEQUENCE:0
+DTSTART:20270131T020000Z
+DTEND:20270131T060000Z
+SUMMARY:Bianconero ft. Abraham\, Santelises & Karim b2b Jöshua Ritmö
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
+URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
 DTSTAMP:20261127T161803Z
 LAST-MODIFIED:20261127T161803Z
@@ -472,16 +484,18 @@ CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-arc-de-soleil-07-feb@zeyzey.miami-calendars
-DTSTAMP:20261112T161823Z
-LAST-MODIFIED:20261112T161823Z
-SEQUENCE:0
+DTSTAMP:20261221T161741Z
+LAST-MODIFIED:20261221T161741Z
+SEQUENCE:1
 DTSTART:20270207T230000Z
 DTEND:20270208T060000Z
 SUMMARY:Arc De Soleil
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/arc-de-soleil-07-feb
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ arc-de-soleil-07-feb
 URL:https://calendar.zeyzeymiami.com/shows/arc-de-soleil-07-feb
 STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-electric-feels-indie-rock-electronic-dance-party-12-feb@zeyzey.m

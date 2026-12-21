@@ -66,11 +66,9 @@
   },
   {
    "id": "tablelist:f6601f8b0a7abeb1",
-   "source": "edmtrain+tablelist",
+   "source": "tablelist",
    "title": "Lukas & Frank",
-   "artists": [
-    "Lukas & Frank"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-20",
@@ -84,20 +82,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://buy.tablelist.com/e/f6601f8b0a7abeb1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lukas-and-frank-542965"
-   ]
+   "url": "https://buy.tablelist.com/e/f6601f8b0a7abeb1"
   },
   {
    "id": "19hz:4452168-doriancraftb2bba",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Dorian Craft b2b Baron - Dec 20",
-   "artists": [
-    "Dorian Craft",
-    "Baron",
-    "Baron"
-   ],
+   "artists": [],
    "venue": "Bagatelle Miami River",
    "venue_slug": null,
    "date": "2026-12-20",
@@ -114,10 +105,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-FCMLRN",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dorian-craft-baron-556616"
-   ]
+   "url": "https://spkeasy.com/event/EVE-FCMLRN"
   },
   {
    "id": "19hz:4452175-sundaysbodyworkd",
@@ -164,22 +152,19 @@
    "url": "https://shotgun.live/events/oscar-g-humans-alike-dec-20"
   },
   {
-   "id": "dice:6afdfe1e2d0125000139cc10",
-   "source": "19hz+dice+edmtrain",
-   "title": "Jimi Jules",
-   "artists": [
-    "Jimi Jules",
-    "Max Stern"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "id": "19hz:4452184-jimijulesmaxster",
+   "source": "19hz",
+   "title": "Jimi Jules, Max Stern",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-20",
    "start": "2026-12-21T03:00:00+00:00",
    "end": "2026-12-21T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
-   "price": "From $22 (sold out)",
+   "price": "$17 pre",
    "genres": [
     "deep house",
     "minimal",
@@ -188,105 +173,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6afdfe1e2d0125000139cc10",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6afdfe1e2d0125000139cc10",
-    "https://edmtrain.com/miami-fl/jimi-jules-max-stern-554528"
-   ]
-  },
-  {
-   "id": "edmtrain:560788",
-   "source": "edmtrain",
-   "title": "Oscar G",
-   "artists": [
-    "Oscar G"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/7dx7p6?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/oscar-g-560788"
-   ]
-  },
-  {
-   "id": "edmtrain:560288",
-   "source": "edmtrain",
-   "title": "Keep The Dream Alive: pheel., Pure Colors, ProleteR, BLOSSM, Buttonz, Woofax, Daytime Dan, ROHAN SOLO, TheBusiness., Butl3r, Casual Commander, 4th Kind, Kidkayd3, Sugar Nova, Ennote, Mikey Thunder, McWavy, FRKTAL",
-   "artists": [
-    "pheel.",
-    "Pure Colors",
-    "ProleteR",
-    "BLOSSM",
-    "Buttonz",
-    "Woofax",
-    "Daytime Dan",
-    "ROHAN SOLO",
-    "TheBusiness.",
-    "Butl3r",
-    "Casual Commander",
-    "4th Kind",
-    "Kidkayd3",
-    "Sugar Nova",
-    "Ennote",
-    "Mikey Thunder",
-    "McWavy",
-    "FRKTAL"
-   ],
-   "venue": "Live Stream",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://keepthedreamalivecs.com",
-   "alt_urls": [
-    "https://edmtrain.com/live-streams/keep-the-dream-alive-560288"
-   ]
-  },
-  {
-   "id": "edmtrain:562795",
-   "source": "edmtrain",
-   "title": "Sortech, Dayana Glezz",
-   "artists": [
-    "Sortech",
-    "Dayana Glezz"
-   ],
-   "venue": "The Trip",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "28 NE 14th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/2owkgm?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sortech-dayana-glezz-562795"
-   ]
+   "url": "https://dice.fm/event/6afdfe1e2d0125000139cc10"
   },
   {
    "id": "19hz:4452367-arielassault",
@@ -814,6 +701,37 @@
    "cancelled": false
   },
   {
+   "id": "shotgun:madradiomiami122526",
+   "source": "shotgun",
+   "title": "Lou Flores & Friends",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-25",
+   "start": "2026-12-26T02:00:00+00:00",
+   "end": "2026-12-26T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami122526",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-21T15:34:45.000Z"
+  },
+  {
    "id": "19hz:4452660-gamerravenightma",
    "source": "19hz+edmtrain",
    "title": "Gamer Rave | Nightmare On Christmas",
@@ -1180,7 +1098,7 @@
   {
    "id": "shotgun:madradiomiami122626",
    "source": "19hz+shotgun",
-   "title": "Dj Ray",
+   "title": "Dj Ray & Ez Dee (All Night Long)",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -2717,6 +2635,37 @@
    ]
   },
   {
+   "id": "shotgun:madradiomiami123126",
+   "source": "shotgun",
+   "title": "New Year At Mad: Pantha / La Combi / Milaq",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2026-12-31",
+   "start": "2027-01-01T02:00:00+00:00",
+   "end": "2027-01-01T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami123126",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-21T15:39:21.000Z"
+  },
+  {
    "id": "shotgun:nye-yaya",
    "source": "shotgun",
    "title": "Nye @ Yaya Hosted By The Dreamers",
@@ -3536,6 +3485,37 @@
    "organizer": "",
    "description": "",
    "url": "https://www.tixr.com/groups/dreamlandnye/events/dreamland-new-years-festival-170476"
+  },
+  {
+   "id": "shotgun:madradiomiami010127",
+   "source": "shotgun",
+   "title": "People Playing Tunes: Salinas / Slon / Dantescu / Deoca",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-01",
+   "start": "2027-01-02T02:00:00+00:00",
+   "end": "2027-01-02T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010127",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-21T16:02:41.000Z"
   },
   {
    "id": "shotgun:subculture-capricorn-solar-return-show",
@@ -7827,7 +7807,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $20",
+   "price": "From $562",
    "genres": [
     "bass",
     "dubstep"
@@ -8075,6 +8055,27 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/the-midnight-masquerade"
+  },
+  {
+   "id": "zeyzey:bianconero-30-jan",
+   "source": "venue",
+   "title": "Bianconero ft. Abraham, Santelises & Karim b2b Jöshua Ritmö",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-30",
+   "start": "2027-01-31T02:00:00+00:00",
+   "end": "2027-01-31T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/bianconero-30-jan",
+   "cancelled": false
   },
   {
    "id": "hardrock:212401",
@@ -9005,7 +9006,9 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [],
+   "genres": [
+    "dance/electronic"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
