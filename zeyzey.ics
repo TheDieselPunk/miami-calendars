@@ -22,16 +22,15 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:tablelist-f6601f8b0a7abeb1@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261221T041742Z
+LAST-MODIFIED:20261221T041742Z
+SEQUENCE:1
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Lukas & Frank
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: Lukas & Frank\nhttps://buy.tablelist.com/e/f6601f8b0a7a
- beb1\nhttps://calendar.zeyzeymiami.com/shows/lukas-frank-11-oct\nhttps://e
- dmtrain.com/miami-fl/lukas-and-frank-542965
+ beb1\nhttps://edmtrain.com/miami-fl/lukas-and-frank-542965
 URL:https://buy.tablelist.com/e/f6601f8b0a7abeb1
 STATUS:CONFIRMED
 END:VEVENT
@@ -228,10 +227,10 @@ CATEGORIES:rock
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-doctor-calavera-16-jan@zeyzey.miami-calendars
-DTSTAMP:20261127T161803Z
-LAST-MODIFIED:20261127T161803Z
-SEQUENCE:1
-DTSTART:20270117T010000Z
+DTSTAMP:20261221T041742Z
+LAST-MODIFIED:20261221T041742Z
+SEQUENCE:2
+DTSTART:20270117T000000Z
 DTEND:20270117T060000Z
 SUMMARY:Doctor Calavera
 LOCATION:ZeyZey Miami
@@ -395,19 +394,6 @@ DESCRIPTION:Lineup: DJ Minx\, DJ Holographic\nTags: house\nAges: 21+\nhttps
 URL:https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan
 STATUS:CONFIRMED
 CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
-DTSTAMP:20261218T161744Z
-LAST-MODIFIED:20261218T161744Z
-SEQUENCE:0
-DTSTART:20270131T020000Z
-DTEND:20270131T060000Z
-SUMMARY:Bianconero
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
-URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
-STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars

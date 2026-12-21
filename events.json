@@ -722,28 +722,24 @@
    "url": "https://music.mila-miami.com/"
   },
   {
-   "id": "hardrock:207855",
-   "source": "19hz+venue",
+   "id": "19hz:4452144-sunkisssunday",
+   "source": "19hz",
    "title": "Sunkiss Sunday",
    "artists": [],
-   "venue": "DAER Dayclub",
+   "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-20",
    "start": "2026-12-20T17:00:00+00:00",
-   "end": "2026-12-20T23:00:00+00:00",
+   "end": "2026-12-21T00:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
    "price": "$37 pre",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/207855",
-   "generic_title": false,
-   "alt_urls": [
-    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-december-20th-daer-dayclub-207855"
-   ]
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-december-20th-daer-dayclub-207855"
   },
   {
    "id": "19hz:4452160-kerrichandler",
@@ -791,7 +787,7 @@
   },
   {
    "id": "tablelist:f6601f8b0a7abeb1",
-   "source": "edmtrain+tablelist+venue",
+   "source": "edmtrain+tablelist",
    "title": "Lukas & Frank",
    "artists": [
     "Lukas & Frank"
@@ -811,7 +807,6 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/f6601f8b0a7abeb1",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/lukas-frank-11-oct",
     "https://edmtrain.com/miami-fl/lukas-and-frank-542965"
    ]
   },
@@ -967,30 +962,6 @@
    ]
   },
   {
-   "id": "dice:6ae219d6be58e900015632e5",
-   "source": "dice",
-   "title": "Risqué: Yung Omz",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-20",
-   "start": "2026-12-21T04:00:00+00:00",
-   "end": "2026-12-21T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "From $10",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6ae219d6be58e900015632e5",
-   "cancelled": false
-  },
-  {
    "id": "edmtrain:560788",
    "source": "edmtrain",
    "title": "Oscar G",
@@ -1055,6 +1026,32 @@
    "url": "https://keepthedreamalivecs.com",
    "alt_urls": [
     "https://edmtrain.com/live-streams/keep-the-dream-alive-560288"
+   ]
+  },
+  {
+   "id": "edmtrain:562795",
+   "source": "edmtrain",
+   "title": "Sortech, Dayana Glezz",
+   "artists": [
+    "Sortech",
+    "Dayana Glezz"
+   ],
+   "venue": "The Trip",
+   "venue_slug": null,
+   "date": "2026-12-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "28 NE 14th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/2owkgm?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/sortech-dayana-glezz-562795"
    ]
   },
   {
@@ -3914,7 +3911,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "$28.38",
    "genres": [
     "afro house",
     "reggaeton",
@@ -3924,6 +3921,36 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/galacticnye"
+  },
+  {
+   "id": "edmtrain:562747",
+   "source": "edmtrain",
+   "title": "TULUM RITUAL: Pantoja, Reagan, Zander, Thalita Tailer, Lauro, The Giant",
+   "artists": [
+    "Pantoja",
+    "Reagan",
+    "Zander",
+    "Thalita Tailer",
+    "Lauro",
+    "The Giant"
+   ],
+   "venue": "Bronco Wynwood",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2235 N Miami Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/tulum-soul?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/tulum-ritual-pantoja-562747"
+   ]
   },
   {
    "id": "edmtrain:562588",
@@ -4561,33 +4588,6 @@
    ]
   },
   {
-   "id": "edmtrain:560371",
-   "source": "edmtrain",
-   "title": "Dan Ghenacia, Boo Williams, Reptant",
-   "artists": [
-    "Dan Ghenacia",
-    "Boo Williams",
-    "Reptant"
-   ],
-   "venue": "94th Aero Squadron",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1395 NW 57th Ave, Miami, FL 33126, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/r3y5ey?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dan-ghenacia-boo-williams-560371"
-   ]
-  },
-  {
    "id": "edmtrain:558350",
    "source": "edmtrain",
    "title": "Barker",
@@ -4610,6 +4610,31 @@
    "url": "https://dice.fm/event/vv38ed?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/barker-558350"
+   ]
+  },
+  {
+   "id": "edmtrain:562788",
+   "source": "edmtrain",
+   "title": "Arodes",
+   "artists": [
+    "Arodes"
+   ],
+   "venue": "Selva Miami",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "800 Brickell Ave, Miami, FL 33131, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/special-guest-selva?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/arodes-562788"
    ]
   },
   {
@@ -5030,30 +5055,6 @@
    "organizer": "Resistance",
    "description": "",
    "url": "https://dice.fm/partner/tickets/event/lqa5pw-resistance-camelphat-2nd-jan-m2-miami-miami-beach-tickets"
-  },
-  {
-   "id": "shotgun:afterlife-the-purgatory",
-   "source": "shotgun",
-   "title": "Afterlife (The Purgatory)",
-   "artists": [],
-   "venue": "Miami, United States 🇺🇸",
-   "venue_slug": null,
-   "date": "2027-01-02",
-   "start": "2027-01-03T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.35",
-   "genres": [
-    "hardtek",
-    "techno",
-    "gabber"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/afterlife-the-purgatory"
   },
   {
    "id": "dice:6b1afea9d8697c00018f26cd",
@@ -6608,7 +6609,7 @@
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-16",
-   "start": "2027-01-17T01:00:00+00:00",
+   "start": "2027-01-17T00:00:00+00:00",
    "end": "2027-01-17T06:00:00+00:00",
    "time_estimated": false,
    "address": "",
@@ -8771,27 +8772,6 @@
    "url": "https://shotgun.live/en/events/the-midnight-masquerade"
   },
   {
-   "id": "zeyzey:bianconero-30-jan",
-   "source": "venue",
-   "title": "Bianconero",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-01-30",
-   "start": "2027-01-31T02:00:00+00:00",
-   "end": "2027-01-31T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/bianconero-30-jan",
-   "cancelled": false
-  },
-  {
    "id": "hardrock:212401",
    "source": "19hz+edmtrain+venue",
    "title": "Malaa",
@@ -9728,6 +9708,32 @@
    "cancelled": false
   },
   {
+   "id": "edmtrain:562766",
+   "source": "edmtrain",
+   "title": "Mister Gray, PHARRÖ",
+   "artists": [
+    "Mister Gray",
+    "PHARRÖ"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-07",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-B5PLI3?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mister-gray-pharro-562766"
+   ]
+  },
+  {
    "id": "edmtrain:562194",
    "source": "edmtrain",
    "title": "OG Nixin, Sanzu, YUNIT",
@@ -9755,6 +9761,31 @@
    "url": "https://dice.fm/event/992gmd?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/og-nixin-sanzu-562194"
+   ]
+  },
+  {
+   "id": "edmtrain:562767",
+   "source": "edmtrain",
+   "title": "Tegi",
+   "artists": [
+    "Tegi"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-09",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-U7GLDP?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/tegi-562767"
    ]
   },
   {
@@ -10225,6 +10256,31 @@
    ]
   },
   {
+   "id": "edmtrain:562768",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-15",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-SG2009?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-562768"
+   ]
+  },
+  {
    "id": "edmtrain:562502",
    "source": "edmtrain",
    "title": "Prankstisci",
@@ -10247,6 +10303,31 @@
    "url": "https://spkeasy.com/event/EVE-IYXFU0?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/prankstisci-562502"
+   ]
+  },
+  {
+   "id": "edmtrain:562769",
+   "source": "edmtrain",
+   "title": "Chizzle",
+   "artists": [
+    "Chizzle"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-O6LCJR?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/chizzle-562769"
    ]
   },
   {
@@ -10709,6 +10790,30 @@
    "organizer": "The Playlist",
    "description": "",
    "url": "https://dice.fm/event/698523f74d472d0001196989"
+  },
+  {
+   "id": "shotgun:afterlife-the-purgatory",
+   "source": "shotgun",
+   "title": "Afterlife (The Purgatory)",
+   "artists": [],
+   "venue": "Miami, United States 🇺🇸",
+   "venue_slug": null,
+   "date": "2027-02-25",
+   "start": "2027-02-26T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$11.35",
+   "genres": [
+    "hardtek",
+    "techno",
+    "gabber"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/afterlife-the-purgatory"
   },
   {
    "id": "edmtrain:496902",
