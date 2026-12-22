@@ -4519,7 +4519,7 @@
   {
    "id": "dice:6b198a6a565de20001b57199",
    "source": "dice",
-   "title": "TBA",
+   "title": "House Hats",
    "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -10084,29 +10084,6 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:bone-thugs-n-harmony-20-feb",
-   "source": "venue",
-   "title": "Bone Thugs-N-Harmony",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-02-20",
-   "start": "2027-02-21T01:00:00+00:00",
-   "end": "2027-02-21T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "hip-hop/rap"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/bone-thugs-n-harmony-20-feb",
-   "cancelled": false
-  },
-  {
    "id": "zeyzey:embrz-20-feb",
    "source": "19hz+venue",
    "title": "EMBRZ",
@@ -10460,6 +10437,29 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/early-show-mamas-gun-26-feb",
+   "cancelled": false
+  },
+  {
+   "id": "zeyzey:bone-thugs-n-harmony-20-feb",
+   "source": "venue",
+   "title": "Bone Thugs-N-Harmony",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-02-26",
+   "start": "2027-02-27T01:00:00+00:00",
+   "end": "2027-02-27T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "hip-hop/rap"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/bone-thugs-n-harmony-20-feb",
    "cancelled": false
   },
   {

@@ -594,21 +594,6 @@ URL:https://calendar.zeyzeymiami.com/shows/carlos-willengton-19-feb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-bone-thugs-n-harmony-20-feb@zeyzey.miami-calendars
-DTSTAMP:20261221T221741Z
-LAST-MODIFIED:20261221T221741Z
-SEQUENCE:0
-DTSTART:20270221T010000Z
-DTEND:20270221T060000Z
-SUMMARY:Bone Thugs-N-Harmony
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: hip-hop/rap\nhttps://calendar.zeyzeymiami.com/shows/bone-
- thugs-n-harmony-20-feb
-URL:https://calendar.zeyzeymiami.com/shows/bone-thugs-n-harmony-20-feb
-STATUS:CONFIRMED
-CATEGORIES:hip-hop/rap
-END:VEVENT
-BEGIN:VEVENT
 UID:zeyzey-embrz-20-feb@zeyzey.miami-calendars
 DTSTAMP:20261222T041745Z
 LAST-MODIFIED:20261222T041745Z
@@ -638,6 +623,21 @@ DESCRIPTION:Tags: r&b/soul\nhttps://calendar.zeyzeymiami.com/shows/early-sh
 URL:https://calendar.zeyzeymiami.com/shows/early-show-mamas-gun-26-feb
 STATUS:CONFIRMED
 CATEGORIES:r&b/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:zeyzey-bone-thugs-n-harmony-20-feb@zeyzey.miami-calendars
+DTSTAMP:20261222T221742Z
+LAST-MODIFIED:20261222T221742Z
+SEQUENCE:1
+DTSTART:20270227T010000Z
+DTEND:20270227T080000Z
+SUMMARY:Bone Thugs-N-Harmony
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: hip-hop/rap\nhttps://calendar.zeyzeymiami.com/shows/bone-
+ thugs-n-harmony-20-feb
+URL:https://calendar.zeyzeymiami.com/shows/bone-thugs-n-harmony-20-feb
+STATUS:CONFIRMED
+CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-mike-dunn-27-feb@zeyzey.miami-calendars
