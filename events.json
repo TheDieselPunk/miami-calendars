@@ -1,181 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4452144-sunkisssunday",
-   "source": "19hz",
-   "title": "Sunkiss Sunday",
-   "artists": [],
-   "venue": "Daer Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-12-20",
-   "start": "2026-12-20T17:00:00+00:00",
-   "end": "2026-12-21T00:00:00+00:00",
-   "time_estimated": false,
-   "address": "Hollywood",
-   "ages": "21+",
-   "price": "$37 pre",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-december-20th-daer-dayclub-207855"
-  },
-  {
-   "id": "19hz:4452160-kerrichandler",
-   "source": "19hz",
-   "title": "Kerri Chandler",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": "2026-12-20T21:00:00+00:00",
-   "end": "2026-12-21T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "deep house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "19hz:4452163-cristobalonfrien",
-   "source": "19hz",
-   "title": "Cristobal On & Friends",
-   "artists": [],
-   "venue": "Lion's Den at Fooqs",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": "2026-12-20T22:00:00+00:00",
-   "end": "2026-12-21T03:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "free w/rsvp",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.therumor.com/p/cristobal"
-  },
-  {
-   "id": "tablelist:f6601f8b0a7abeb1",
-   "source": "tablelist",
-   "title": "Lukas & Frank",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-20",
-   "start": "2026-12-20T22:00:00+00:00",
-   "end": "2026-12-21T02:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/f6601f8b0a7abeb1"
-  },
-  {
-   "id": "19hz:4452168-doriancraftb2bba",
-   "source": "19hz",
-   "title": "Dorian Craft b2b Baron - Dec 20",
-   "artists": [],
-   "venue": "Bagatelle Miami River",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": "2026-12-20T23:00:00+00:00",
-   "end": "2026-12-21T04:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$104+",
-   "genres": [
-    "deep house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-FCMLRN"
-  },
-  {
-   "id": "19hz:4452175-sundaysbodyworkd",
-   "source": "19hz",
-   "title": "Sundays: Bodywork - Drewski, J.V.O, Justin Garcia, Cruz Control, Erick Sierra, Sublime Alain, Dos Santos, Lazaro Casanova, Nicole Fiallo",
-   "artists": [],
-   "venue": "1-800-Lucky",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": "2026-12-21T01:00:00+00:00",
-   "end": "2026-12-21T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free",
-   "genres": [
-    "deep house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2599453"
-  },
-  {
-   "id": "19hz:4452175-oscargkikemoreno",
-   "source": "19hz",
-   "title": "Oscar G, Kike Moreno, AbueKev, Vayze, Randy Rene",
-   "artists": [],
-   "venue": "Aire",
-   "venue_slug": null,
-   "date": "2026-12-20",
-   "start": "2026-12-21T01:00:00+00:00",
-   "end": "2026-12-21T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 10pm / $17+",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Humans Alike",
-   "description": "",
-   "url": "https://shotgun.live/events/oscar-g-humans-alike-dec-20"
-  },
-  {
-   "id": "19hz:4452184-jimijulesmaxster",
-   "source": "19hz",
-   "title": "Jimi Jules, Max Stern",
-   "artists": [],
-   "venue": "Jolene Downtown",
-   "venue_slug": "jolene",
-   "date": "2026-12-20",
-   "start": "2026-12-21T03:00:00+00:00",
-   "end": "2026-12-21T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$17 pre",
-   "genres": [
-    "deep house",
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6afdfe1e2d0125000139cc10"
-  },
-  {
    "id": "19hz:4452367-arielassault",
    "source": "19hz+edmtrain",
    "title": "Ariel Assault",
@@ -786,6 +611,26 @@
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/gamer-rave-555574"
    ]
+  },
+  {
+   "id": "shotgun:bloom-m2-9",
+   "source": "shotgun",
+   "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
+   "artists": [],
+   "venue": "Club M2 Miami",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/bloom-m2-9"
   },
   {
    "id": "hardrock:207839",
@@ -11139,9 +10984,9 @@
    ]
   },
   {
-   "id": "dice:6b078b4e78ca1a0001cb2a38",
-   "source": "dice+edmtrain",
-   "title": "SIDE QUEST",
+   "id": "edmtrain:556841",
+   "source": "edmtrain",
+   "title": "SIDEQUEST",
    "artists": [
     "SIDEQUEST"
    ],
@@ -11149,11 +10994,11 @@
    "venue_slug": "kemistry",
    "date": "2027-03-12",
    "start": "2027-03-13T03:00:00+00:00",
-   "end": "2027-03-13T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "end": "2027-03-13T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
    "ages": "",
-   "price": "From $33",
+   "price": "",
    "genres": [
     "bass",
     "dubstep"
@@ -11161,8 +11006,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b078b4e78ca1a0001cb2a38",
-   "cancelled": false,
+   "url": "https://www.instagram.com/p/DgYAnwOFP2m/?fqnt=YmlrMW1oaDN0bmR2",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/sidequest-556841"
    ]
@@ -11245,9 +11089,9 @@
    "url": "https://shotgun.live/en/events/scattered-remnants-fl-debut"
   },
   {
-   "id": "dice:6b078c303eb0c300010fc571",
-   "source": "dice+edmtrain",
-   "title": "SIDE QUEST",
+   "id": "edmtrain:556842",
+   "source": "edmtrain",
+   "title": "SIDEQUEST",
    "artists": [
     "SIDEQUEST"
    ],
@@ -11255,11 +11099,11 @@
    "venue_slug": "kemistry",
    "date": "2027-03-13",
    "start": "2027-03-14T03:00:00+00:00",
-   "end": "2027-03-14T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "end": "2027-03-14T08:00:00+00:00",
+   "time_estimated": true,
+   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
    "ages": "",
-   "price": "From $33",
+   "price": "",
    "genres": [
     "bass",
     "dubstep"
@@ -11267,8 +11111,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b078c303eb0c300010fc571",
-   "cancelled": false,
+   "url": "https://www.instagram.com/p/DgYAnwOFP2m/?fqnt=YmlrMW1oaDN0bmR2",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/sidequest-556842"
    ]
