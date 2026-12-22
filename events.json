@@ -7847,6 +7847,29 @@
    ]
   },
   {
+   "id": "zeyzey:salsa-z-29-jan",
+   "source": "venue",
+   "title": "Salsa Z",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-29",
+   "start": "2027-01-30T00:00:00+00:00",
+   "end": "2027-01-30T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/salsa-z-29-jan",
+   "cancelled": false
+  },
+  {
    "id": "zeyzey:gasolina-reggaeton-party-29-jan",
    "source": "venue",
    "title": "Gasolina Reggaeton Party",
@@ -8137,6 +8160,27 @@
    "cancelled": false
   },
   {
+   "id": "zeyzey:salsa-vs-perreo-29-jan",
+   "source": "venue",
+   "title": "Salsa vs Perreo",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-29",
+   "start": "2027-01-30T04:00:00+00:00",
+   "end": "2027-01-30T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-29-jan",
+   "cancelled": false
+  },
+  {
    "id": "edmtrain:561227",
    "source": "edmtrain",
    "title": "Ruckus",
@@ -8273,7 +8317,9 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [],
+   "genres": [
+    "dance/electronic"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",

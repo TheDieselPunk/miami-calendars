@@ -322,6 +322,21 @@ STATUS:CONFIRMED
 CATEGORIES:indie/alternative
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-salsa-z-29-jan@zeyzey.miami-calendars
+DTSTAMP:20261222T161742Z
+LAST-MODIFIED:20261222T161742Z
+SEQUENCE:0
+DTSTART:20270130T000000Z
+DTEND:20270130T080000Z
+SUMMARY:Salsa Z
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: latin\nhttps://calendar.zeyzeymiami.com/shows/salsa-z-29-
+ jan
+URL:https://calendar.zeyzeymiami.com/shows/salsa-z-29-jan
+STATUS:CONFIRMED
+CATEGORIES:latin
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-gasolina-reggaeton-party-29-jan@zeyzey.miami-calendars
 DTSTAMP:20261218T221749Z
 LAST-MODIFIED:20261218T221749Z
@@ -352,6 +367,19 @@ STATUS:CONFIRMED
 CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-salsa-vs-perreo-29-jan@zeyzey.miami-calendars
+DTSTAMP:20261222T161742Z
+LAST-MODIFIED:20261222T161742Z
+SEQUENCE:0
+DTSTART:20270130T040000Z
+DTEND:20270130T080000Z
+SUMMARY:Salsa vs Perreo
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-29-jan
+URL:https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-29-jan
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-nervous-records-30-jan@zeyzey.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z
@@ -370,16 +398,18 @@ CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
-DTSTAMP:20261221T161741Z
-LAST-MODIFIED:20261221T161741Z
-SEQUENCE:0
+DTSTAMP:20261222T161742Z
+LAST-MODIFIED:20261222T161742Z
+SEQUENCE:1
 DTSTART:20270131T020000Z
 DTEND:20270131T060000Z
 SUMMARY:Bianconero ft. Abraham\, Santelises & Karim b2b Jöshua Ritmö
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
+DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
+ bianconero-30-jan
 URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
 STATUS:CONFIRMED
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
