@@ -4,7 +4,7 @@
   "name": "Club Space",
   "file": "club-space.ics",
   "events": 19,
-  "estimated_times": 2,
+  "estimated_times": 1,
   "next": "2026-12-26",
   "sources": [
    "19hz",
@@ -31,7 +31,7 @@
   "slug": "floyd",
   "name": "Floyd",
   "file": "floyd.ics",
-  "events": 20,
+  "events": 22,
   "estimated_times": 0,
   "next": "2026-12-26",
   "sources": [
@@ -72,8 +72,8 @@
   "slug": "kemistry",
   "name": "Kemistry (Fort Lauderdale)",
   "file": "kemistry.ics",
-  "events": 18,
-  "estimated_times": 2,
+  "events": 19,
+  "estimated_times": 1,
   "next": "2026-12-25",
   "sources": [
    "19hz",
@@ -171,7 +171,7 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 45,
+  "events": 47,
   "estimated_times": 25,
   "next": "2026-12-24",
   "sources": [

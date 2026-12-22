@@ -74,19 +74,19 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198b1a81640000013ab37d@floyd.miami-calendars
-DTSTAMP:20261217T041754Z
-LAST-MODIFIED:20261217T041754Z
-SEQUENCE:2
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:3
 DTSTART:20270104T040000Z
 DTEND:20270104T100000Z
 SUMMARY:Ruze
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Ruze\, Ale Acosta\, DEDRO\nTags (guess): house\, techno
- \nhttps://dice.fm/event/6b198b1a81640000013ab37d\nhttps://edmtrain.com/mia
- mi-fl/ruze-ale-acosta-559799
-URL:https://dice.fm/event/6b198b1a81640000013ab37d
+DESCRIPTION:Lineup: Ruze\, Ale Acosta\, DEDRO\nTags: guaracha\, jersey club
+ \, tech house\nAges: 21+\nhttps://dice.fm/event/aavo32-ruze-3rd-jan-floyd-
+ miami-miami-tickets\nhttps://edmtrain.com/miami-fl/ruze-ale-acosta-559799
+URL:https://dice.fm/event/aavo32-ruze-3rd-jan-floyd-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:guaracha,jersey club,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b119e00f8b6b70001511c0e@floyd.miami-calendars
@@ -108,66 +108,72 @@ CATEGORIES:house,minimal,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b19bda215c45600019a39dc@floyd.miami-calendars
-DTSTAMP:20261221T221741Z
-LAST-MODIFIED:20261221T221741Z
-SEQUENCE:1
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:2
 DTSTART:20270110T040000Z
 DTEND:20270110T100000Z
 SUMMARY:ODD: DJ Python + Ciel (Live)
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b19bda215c
- 45600019a39dc
+DESCRIPTION:Lineup: DJ Python\, Ciel\nTags (guess): house\, techno\nhttps:/
+ /dice.fm/event/6b19bda215c45600019a39dc\nhttps://edmtrain.com/miami-fl/dj-
+ python-ciel-562911
 URL:https://dice.fm/event/6b19bda215c45600019a39dc
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198cdc1fac9800011c6c6c@floyd.miami-calendars
-DTSTAMP:20261210T041805Z
-LAST-MODIFIED:20261210T041805Z
-SEQUENCE:1
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:2
 DTSTART:20270111T040000Z
 DTEND:20270111T100000Z
 SUMMARY:Mood Child: Manda Moor & Sirus Hood
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Manda Moor\, Sirus Hood\nTags (guess): house\, techno\n
- https://dice.fm/event/6b198cdc1fac9800011c6c6c\nhttps://edmtrain.com/miami
- -fl/mood-child-manda-moor-559800
-URL:https://dice.fm/event/6b198cdc1fac9800011c6c6c
+DESCRIPTION:Lineup: Manda Moor\, Sirus Hood\nTags: deep house\, disco\nAges
+ : 21+\nhttps://dice.fm/event/kx6baq-mood-child-manda-moor-sirus-hood-10th-
+ jan-floyd-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/mood-child-ma
+ nda-moor-559800
+URL:https://dice.fm/event/kx6baq-mood-child-manda-moor-sirus-hood-10th-jan-
+ floyd-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:deep house,disco
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198dc192d0600001221ac3@floyd.miami-calendars
-DTSTAMP:20261215T123005Z
-LAST-MODIFIED:20261215T123005Z
-SEQUENCE:1
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:2
 DTSTART:20270116T040000Z
 DTEND:20270116T100000Z
 SUMMARY:Easttown
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Easttown\, Ms. Mada\, MARTE\nTags (guess): house\, tech
- no\nhttps://dice.fm/event/6b198dc192d0600001221ac3\nhttps://edmtrain.com/m
- iami-fl/easttown-ms-mada-560838
-URL:https://dice.fm/event/6b198dc192d0600001221ac3
+DESCRIPTION:Lineup: Easttown\, Ms. Mada\, MARTE\nTags: house\nAges: 21+\nht
+ tps://dice.fm/event/5w3v7y-easttown-15th-jan-floyd-miami-miami-tickets\nht
+ tps://edmtrain.com/miami-fl/easttown-ms-mada-560838
+URL:https://dice.fm/event/5w3v7y-easttown-15th-jan-floyd-miami-miami-ticket
+ s
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198eae3fe2af000119ee4d@floyd.miami-calendars
-DTSTAMP:20261212T041758Z
-LAST-MODIFIED:20261212T041758Z
-SEQUENCE:2
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:3
 DTSTART:20270117T040000Z
 DTEND:20270117T100000Z
 SUMMARY:Hydrosol: SHYBOI & Pure Immanence
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Shyboi\, Pure Immanence\, Deep Cleansing\nTags (guess):
-  house\, techno\nhttps://dice.fm/event/6b198eae3fe2af000119ee4d\nhttps://e
- dmtrain.com/miami-fl/shyboi-pure-immanence-559801
-URL:https://dice.fm/event/6b198eae3fe2af000119ee4d
+DESCRIPTION:Lineup: Shyboi\, Pure Immanence\, Deep Cleansing\nTags: techno
+ \nAges: 21+\nhttps://dice.fm/event/nyvgk8-hydrosol-shyboi-pure-immanence-1
+ 6th-jan-floyd-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/shyboi-pu
+ re-immanence-559801
+URL:https://dice.fm/event/nyvgk8-hydrosol-shyboi-pure-immanence-16th-jan-fl
+ oyd-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aba864e4479fc0001853144@floyd.miami-calendars
@@ -307,6 +313,37 @@ DESCRIPTION:Lineup: Chris Liebing\nTags (guess): house\, techno\nhttps://di
  ce.fm/event/6b22f6b2372b6e00019020df\nhttps://edmtrain.com/miami-fl/chris-
  liebing-561710
 URL:https://dice.fm/event/6b22f6b2372b6e00019020df
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b296d9ffbbfe400015b5d27@floyd.miami-calendars
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:0
+DTSTART:20270227T040000Z
+DTEND:20270227T100000Z
+SUMMARY:ODD: Donato Dozzy
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Donato Dozzy\nTags (guess): house\, techno\nhttps://dic
+ e.fm/event/6b296d9ffbbfe400015b5d27\nhttps://edmtrain.com/miami-fl/donato-
+ dozzy-562912
+URL:https://dice.fm/event/6b296d9ffbbfe400015b5d27
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b296f8d50832f0001bd3ffb@floyd.miami-calendars
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:0
+DTSTART:20270320T030000Z
+DTEND:20270320T090000Z
+SUMMARY:ODD: ISAbella + mad miran
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b296f8d508
+ 32f0001bd3ffb
+URL:https://dice.fm/event/6b296f8d50832f0001bd3ffb
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT

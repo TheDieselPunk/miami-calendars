@@ -61,20 +61,35 @@ STATUS:CONFIRMED
 CATEGORIES:hard techno
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-562840@kemistry.miami-calendars
-DTSTAMP:20261221T221741Z
-LAST-MODIFIED:20261221T221741Z
+UID:dice-6b28f5762f252700010524b5@kemistry.miami-calendars
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
 SEQUENCE:0
 DTSTART:20270102T030000Z
-DTEND:20270102T090000Z
-SUMMARY:Midnight Tyrannosaurus
-LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
-DESCRIPTION:Lineup: Midnight Tyrannosaurus\nTags (guess): bass\, dubstep\nT
- imes are an estimate from Kemistry (Fort Lauderdale)'s usual hours - the l
- isting has no start time yet. Check the link.\nhttps://dice.fm/event/2owkk
- p?pid=d6342b83\nhttps://edmtrain.com/fort-lauderdale-fl/midnight-tyrannosa
- urus-562840
-URL:https://dice.fm/event/2owkkp?pid=d6342b83
+DTEND:20270102T080000Z
+SUMMARY:MIDNIGHT TYRANNOSAURUS
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Lineup: Midnight Tyrannosaurus\nTags (guess): bass\, dubstep\nh
+ ttps://dice.fm/event/6b28f5762f252700010524b5\nhttps://edmtrain.com/fort-l
+ auderdale-fl/midnight-tyrannosaurus-562840
+URL:https://dice.fm/event/6b28f5762f252700010524b5
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b29b169df84170001da7018@kemistry.miami-calendars
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:0
+DTSTART:20270103T030000Z
+DTEND:20270103T080000Z
+SUMMARY:LATIN NIGHT
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b29b169df8
+ 4170001da7018
+URL:https://dice.fm/event/6b29b169df84170001da7018
 STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
@@ -272,16 +287,17 @@ CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b28f39a42d9430001980170@kemistry.miami-calendars
-DTSTAMP:20261221T221741Z
-LAST-MODIFIED:20261221T221741Z
-SEQUENCE:0
+DTSTAMP:20261222T041745Z
+LAST-MODIFIED:20261222T041745Z
+SEQUENCE:1
 DTSTART:20270228T030000Z
 DTEND:20270228T080000Z
 SUMMARY:CHUS & CEBALLOS
 LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
  312\, United States
-DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b28f39a42d
- 9430001980170
+DESCRIPTION:Lineup: Chus & Ceballos\nTags (guess): bass\, dubstep\nhttps://
+ dice.fm/event/6b28f39a42d9430001980170\nhttps://edmtrain.com/fort-lauderda
+ le-fl/chus-and-ceballos-562928
 URL:https://dice.fm/event/6b28f39a42d9430001980170
 STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
