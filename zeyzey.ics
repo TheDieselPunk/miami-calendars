@@ -368,16 +368,18 @@ CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-salsa-vs-perreo-29-jan@zeyzey.miami-calendars
-DTSTAMP:20261222T161742Z
-LAST-MODIFIED:20261222T161742Z
-SEQUENCE:0
+DTSTAMP:20261223T161743Z
+LAST-MODIFIED:20261223T161743Z
+SEQUENCE:1
 DTSTART:20270130T040000Z
 DTEND:20270130T080000Z
 SUMMARY:Salsa vs Perreo
 LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-29-jan
+DESCRIPTION:Tags: latin\nhttps://calendar.zeyzeymiami.com/shows/salsa-vs-pe
+ rreo-29-jan
 URL:https://calendar.zeyzeymiami.com/shows/salsa-vs-perreo-29-jan
 STATUS:CONFIRMED
+CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-nervous-records-30-jan@zeyzey.miami-calendars

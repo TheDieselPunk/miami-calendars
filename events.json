@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4452367-arielassault",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Ariel Assault",
-   "artists": [
-    "Ariel Assault"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-22",
@@ -22,35 +20,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://speakeasygo.com/event/EVE-1WCPJU",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/ariel-assault-545154"
-   ]
-  },
-  {
-   "id": "edmtrain:562965",
-   "source": "edmtrain",
-   "title": "Daniel Orpi",
-   "artists": [
-    "Daniel Orpi"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-22",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/eko3no?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/daniel-orpi-562965"
-   ]
+   "url": "https://speakeasygo.com/event/EVE-1WCPJU"
   },
   {
    "id": "shotgun:supermoon-party-2",
@@ -883,7 +853,7 @@
   {
    "id": "hardrock:207856",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Damaged Goods",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -899,7 +869,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207856",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4452736-soundsofrituals",
@@ -8463,7 +8433,9 @@
    "address": "",
    "ages": "",
    "price": "",
-   "genres": [],
+   "genres": [
+    "latin"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
