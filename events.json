@@ -28,26 +28,6 @@
    ]
   },
   {
-   "id": "shotgun:comedy-night-at-churchill-s-15",
-   "source": "shotgun",
-   "title": "Comedy Night At Churchill's",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-22",
-   "start": "2026-12-23T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-15"
-  },
-  {
    "id": "edmtrain:562965",
    "source": "edmtrain",
    "title": "Daniel Orpi",
@@ -71,6 +51,26 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/daniel-orpi-562965"
    ]
+  },
+  {
+   "id": "shotgun:supermoon-party-2",
+   "source": "shotgun",
+   "title": "Supermoon Party #2",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": "2026-12-24T00:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/supermoon-party-2"
   },
   {
    "id": "zeyzey:johnny-dread-dj-safe-stadick-free-entry-23-dec",
@@ -141,6 +141,54 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/black-chiney-sound-free-entry-24-dec",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:brian-presents-perineal-wednesday",
+   "source": "shotgun",
+   "title": "Brian Presents Perineal Wednesday",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": "2026-12-24T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "rock",
+    "alternative",
+    "punk"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/brian-presents-perineal-wednesday"
+  },
+  {
+   "id": "shotgun:open-mic-at-churchill-s-pub-22",
+   "source": "shotgun",
+   "title": "Open Mic : Every Wednesday",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-23",
+   "start": "2026-12-24T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "rock",
+    "indie",
+    "post-punk"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/open-mic-at-churchill-s-pub-22"
   },
   {
    "id": "shotgun:madradiomiami122326",
@@ -507,29 +555,6 @@
    ]
   },
   {
-   "id": "shotgun:mints-on-the-house-dec-25",
-   "source": "shotgun",
-   "title": "Mints On The House",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-25",
-   "start": "2026-12-26T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/mints-on-the-house-dec-25"
-  },
-  {
    "id": "dice:6b2497261ef6ac0001110be3",
    "source": "dice",
    "title": "CHRISTMAS RAVE",
@@ -614,9 +639,13 @@
   },
   {
    "id": "shotgun:bloom-m2-9",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
-   "artists": [],
+   "artists": [
+    "Ian Ace",
+    "Tiffany Romero",
+    "Leo Rojas"
+   ],
    "venue": "Club M2 Miami",
    "venue_slug": null,
    "date": "2026-12-25",
@@ -630,7 +659,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/bloom-m2-9"
+   "url": "https://shotgun.live/en/events/bloom-m2-9",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ctrl-room-ian-ace-563472"
+   ]
   },
   {
    "id": "hardrock:207839",
@@ -681,6 +713,29 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/sebastien-leger-547917"
    ]
+  },
+  {
+   "id": "shotgun:mints-on-the-house-dec-25",
+   "source": "shotgun",
+   "title": "Mints On The House",
+   "artists": [],
+   "venue": "EDGE Miami",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$22.70",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/mints-on-the-house-dec-25"
   },
   {
    "id": "19hz:4452664-naughtivityftjoe",
@@ -1418,6 +1473,30 @@
    "generic_title": false
   },
   {
+   "id": "shotgun:rock-steady-swap-meet-open-decks-car-bike-meetup",
+   "source": "shotgun",
+   "title": "Rock Steady Swap Meet, Open Decks, + Car & Bike Meetup",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-27T19:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "punk",
+    "ska",
+    "rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/rock-steady-swap-meet-open-decks-car-bike-meetup"
+  },
+  {
    "id": "19hz:4452828-static",
    "source": "19hz",
    "title": "Static",
@@ -1521,6 +1600,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557883"
    ]
+  },
+  {
+   "id": "shotgun:ambient-night-18",
+   "source": "shotgun",
+   "title": "Ambient Night #18",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-28T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "ambient",
+    "experimental",
+    "minimal synth"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/ambient-night-18"
   },
   {
    "id": "dice:6aea21d01652850001c84cb3",
@@ -3050,9 +3153,17 @@
   },
   {
    "id": "19hz:4453240-thepicklenye",
-   "source": "19hz",
+   "source": "19hz+edmtrain",
    "title": "The Pickle Nye",
-   "artists": [],
+   "artists": [
+    "Dan Ghenacia",
+    "Boo Williams",
+    "Reptant",
+    "Taimur",
+    "Terence Tabeau",
+    "San Dee",
+    "Kev Gee"
+   ],
    "venue": "The Pickle",
    "venue_slug": null,
    "date": "2026-12-31",
@@ -3069,7 +3180,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://ra.co/events/2528940"
+   "url": "https://ra.co/events/2528940",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/the-pickle-nye-dan-ghenacia-558772"
+   ]
   },
   {
    "id": "19hz:4453243-carlita",
@@ -3239,6 +3353,31 @@
    "url": "https://shotgun.live/en/events/galacticnye"
   },
   {
+   "id": "edmtrain:563396",
+   "source": "edmtrain",
+   "title": "Harry Romero",
+   "artists": [
+    "Harry Romero"
+   ],
+   "venue": "1111 Parrot Jungle Trail",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1111 Parrot Jungle Trail, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/nye-at-joia-beach-feat-harry-romero?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/harry-romero-563396"
+   ]
+  },
+  {
    "id": "edmtrain:562747",
    "source": "edmtrain",
    "title": "TULUM RITUAL: Pantoja, Reagan, Zander, Thalita Tailer, Lauro, The Giant",
@@ -3293,6 +3432,29 @@
    "url": "https://shotgun.live/events/churchill-s-pub-presents-new-year-s-eve-massacre?utm_source=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/guns-miss-michigan-562588"
+   ]
+  },
+  {
+   "id": "edmtrain:563602",
+   "source": "edmtrain",
+   "title": "New Year's Eve Rave",
+   "artists": [],
+   "venue": "Mazuma",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2411 N Miami Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/nye-miami?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/new-years-eve-rave-563602"
    ]
   },
   {
@@ -3631,6 +3793,30 @@
    ]
   },
   {
+   "id": "shotgun:soniqe-frqnc",
+   "source": "shotgun",
+   "title": "Soniqe × Frqnc",
+   "artists": [],
+   "venue": "EDGE Miami",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": "2027-01-02T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$15.00",
+   "genres": [
+    "afro house",
+    "indie dance",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/soniqe-frqnc"
+  },
+  {
    "id": "19hz:4453336-genesisbarker",
    "source": "19hz",
    "title": "Genesis: Barker",
@@ -3940,6 +4126,32 @@
    ]
   },
   {
+   "id": "edmtrain:563589",
+   "source": "edmtrain",
+   "title": "Meloko, Mejias",
+   "artists": [
+    "Meloko",
+    "Mejias"
+   ],
+   "venue": "Edge Miami",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/soniqe-frqnc?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/meloko-mejias-563589"
+   ]
+  },
+  {
    "id": "edmtrain:562958",
    "source": "edmtrain",
    "title": "Stephan Bodzin",
@@ -4083,6 +4295,33 @@
    "url": "https://www.tixr.com/pr/edmtrain/170476",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/dreamland-new-years-festival-523794"
+   ]
+  },
+  {
+   "id": "edmtrain:563386",
+   "source": "edmtrain",
+   "title": "IKONSANCHEZ, Lachies, Jakobi",
+   "artists": [
+    "IKONSANCHEZ",
+    "Lachies",
+    "Jakobi"
+   ],
+   "venue": "The Shorely At Marina Village",
+   "venue_slug": "festivals",
+   "date": "2027-01-02",
+   "start": "2027-01-02T20:00:00+00:00",
+   "end": "2027-01-03T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "849 Seabreeze Blvd, Fort Lauderdale, FL 33316, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/coffeeandbeats-x-the-shorely-new-years-weekend?u=nickwolfram255&_t=mxyw45x4&os=ios&src=event_page&t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/ikonsanchez-lachies-563386"
    ]
   },
   {
@@ -5455,6 +5694,30 @@
    ]
   },
   {
+   "id": "dice:6b2aef9242f9ed00016db795",
+   "source": "dice",
+   "title": "RAYBEN",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-01-09",
+   "start": "2027-01-10T03:00:00+00:00",
+   "end": "2027-01-10T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $13",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2aef9242f9ed00016db795",
+   "cancelled": false
+  },
+  {
    "id": "shotgun:meetmeinthebathroom",
    "source": "shotgun",
    "title": "Meetmeinthebathroom",
@@ -5724,7 +5987,9 @@
    "title": "Mood Child: Manda Moor & Sirus Hood",
    "artists": [
     "Manda Moor",
-    "Sirus Hood"
+    "Sirus Hood",
+    "Nicole Gallamini",
+    "Slugg"
    ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -5746,7 +6011,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/kx6baq-mood-child-manda-moor-sirus-hood-10th-jan-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/mood-child-manda-moor-559800"
+    "https://edmtrain.com/miami-fl/manda-moor-sirus-hood-559800"
    ]
   },
   {
@@ -6559,6 +6824,31 @@
    "description": "",
    "url": "https://tixr.com/e/212388",
    "generic_title": true
+  },
+  {
+   "id": "edmtrain:563538",
+   "source": "edmtrain",
+   "title": "Bakermat",
+   "artists": [
+    "Bakermat"
+   ],
+   "venue": "The Shorely At Marina Village",
+   "venue_slug": "festivals",
+   "date": "2027-01-17",
+   "start": "2027-01-17T20:00:00+00:00",
+   "end": "2027-01-18T07:00:00+00:00",
+   "time_estimated": true,
+   "address": "849 Seabreeze Blvd, Fort Lauderdale, FL 33316, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.eventbrite.com/e/2006925527277?aff=ebdimtedmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/bakermat-563538"
+   ]
   },
   {
    "id": "shotgun:stun-x-cfm-khold-1-17-27-the-creation",
@@ -8033,7 +8323,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $562",
+   "price": "From $20",
    "genres": [
     "bass",
     "dubstep"
@@ -9196,7 +9486,8 @@
    "source": "dice+edmtrain",
    "title": "Conducta",
    "artists": [
-    "Conducta"
+    "Conducta",
+    "v1fro"
    ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -9217,7 +9508,7 @@
    "url": "https://dice.fm/event/6b241954305e690001c25307",
    "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/conducta-562286"
+    "https://edmtrain.com/miami-fl/conducta-v1fro-562286"
    ]
   },
   {
@@ -10273,9 +10564,10 @@
   {
    "id": "edmtrain:562491",
    "source": "edmtrain",
-   "title": "Lehar",
+   "title": "Lehar, Lucas Zárate",
    "artists": [
-    "Lehar"
+    "Lehar",
+    "Lucas Zárate"
    ],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
@@ -10294,7 +10586,7 @@
    "description": "",
    "url": "https://dice.fm/event/8ver9r?pid=d6342b83",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/lehar-562491"
+    "https://edmtrain.com/miami-fl/lehar-lucas-zarate-562491"
    ]
   },
   {
@@ -10370,6 +10662,82 @@
    "url": "https://dice.fm/event/698523f74d472d0001196989"
   },
   {
+   "id": "edmtrain:563585",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-VDCUW1?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-563585"
+   ]
+  },
+  {
+   "id": "edmtrain:563586",
+   "source": "edmtrain",
+   "title": "Renn Mateos, Damaged Goods",
+   "artists": [
+    "Renn Mateos",
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-22",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-ZS1GMV?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/renn-mateos-damaged-goods-563586"
+   ]
+  },
+  {
+   "id": "edmtrain:563587",
+   "source": "edmtrain",
+   "title": "Crespo",
+   "artists": [
+    "Crespo"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-02-23",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-JNP8WQ?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/crespo-563587"
+   ]
+  },
+  {
    "id": "shotgun:afterlife-the-purgatory",
    "source": "shotgun",
    "title": "Afterlife (The Purgatory)",
@@ -10396,8 +10764,33 @@
   {
    "id": "edmtrain:496902",
    "source": "edmtrain",
-   "title": "We Belong Here - Miami",
-   "artists": [],
+   "title": "We Belong Here - Miami: Above & Beyond, Disco Lines, Eli Brown, PAWSA, SG Lewis, Eli & Fur, Airrica, Amour Propre, Avi Snow, Coastlines, Henri Bergmann, James Grant, Jody Wisternoff, Joseph Ray, Kitty Amor, Madison Kendall, Michael Anthony, Mont Rouge, Mr. Belt & Wezol, Nox Vahn, Pedroz, Simon Doty, Wassu, Benjamin Lloyd",
+   "artists": [
+    "Above & Beyond",
+    "Disco Lines",
+    "Eli Brown",
+    "PAWSA",
+    "SG Lewis",
+    "Eli & Fur",
+    "Airrica",
+    "Amour Propre",
+    "Avi Snow",
+    "Coastlines",
+    "Henri Bergmann",
+    "James Grant",
+    "Jody Wisternoff",
+    "Joseph Ray",
+    "Kitty Amor",
+    "Madison Kendall",
+    "Michael Anthony",
+    "Mont Rouge",
+    "Mr. Belt & Wezol",
+    "Nox Vahn",
+    "Pedroz",
+    "Simon Doty",
+    "Wassu",
+    "Benjamin Lloyd"
+   ],
    "venue": "Virginia Key Beach Park",
    "venue_slug": "festivals",
    "date": "2027-02-26",
@@ -10563,8 +10956,20 @@
   {
    "id": "edmtrain:496903",
    "source": "edmtrain",
-   "title": "We Belong Here - Miami",
-   "artists": [],
+   "title": "We Belong Here - Miami: Above & Beyond, Eli Brown, Michael Anthony, Avi Snow, Benjamin Lloyd, Coastlines, Simon Doty, Ty Sunderland, Naim Zarzour, Anne Louise, Jerac",
+   "artists": [
+    "Above & Beyond",
+    "Eli Brown",
+    "Michael Anthony",
+    "Avi Snow",
+    "Benjamin Lloyd",
+    "Coastlines",
+    "Simon Doty",
+    "Ty Sunderland",
+    "Naim Zarzour",
+    "Anne Louise",
+    "Jerac"
+   ],
    "venue": "Virginia Key Beach Park",
    "venue_slug": "festivals",
    "date": "2027-02-27",
@@ -10658,9 +11063,9 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "dice:6b28f39a42d9430001980170",
-   "source": "dice+edmtrain",
-   "title": "CHUS & CEBALLOS",
+   "id": "edmtrain:562928",
+   "source": "edmtrain",
+   "title": "Chus & Ceballos",
    "artists": [
     "Chus & Ceballos"
    ],
@@ -10668,11 +11073,11 @@
    "venue_slug": "kemistry",
    "date": "2027-02-27",
    "start": "2027-02-28T03:00:00+00:00",
-   "end": "2027-02-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "end": "2027-02-28T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
    "ages": "",
-   "price": "From $26",
+   "price": "",
    "genres": [
     "bass",
     "dubstep"
@@ -10680,8 +11085,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b28f39a42d9430001980170",
-   "cancelled": false,
+   "url": "https://dice.fm/event/qn277y?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928"
    ]
@@ -10770,8 +11174,24 @@
   {
    "id": "edmtrain:496904",
    "source": "edmtrain",
-   "title": "We Belong Here - Miami",
-   "artists": [],
+   "title": "We Belong Here - Miami: PAWSA, Henri Bergmann, Jody Wisternoff, Joseph Ray, Mont Rouge, Mr. Belt & Wezol, Nico Bernardini, Nox Vahn, Wassu, Inbal, Emily Bass, The Fellas, James Grant, Justin Dauman, Kitty",
+   "artists": [
+    "PAWSA",
+    "Henri Bergmann",
+    "Jody Wisternoff",
+    "Joseph Ray",
+    "Mont Rouge",
+    "Mr. Belt & Wezol",
+    "Nico Bernardini",
+    "Nox Vahn",
+    "Wassu",
+    "Inbal",
+    "Emily Bass",
+    "The Fellas",
+    "James Grant",
+    "Justin Dauman",
+    "Kitty"
+   ],
    "venue": "Virginia Key Beach Park",
    "venue_slug": "festivals",
    "date": "2027-02-28",
@@ -11664,6 +12084,31 @@
    "url": "https://fever.pxf.io/c/254533/1928078/16345?prodsku=665136&u=https%3A%2F%2Ffeverup.com%2Fm%2F665136&intsrc=APIG_15532",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/winter-music-conference-513567"
+   ]
+  },
+  {
+   "id": "edmtrain:563516",
+   "source": "edmtrain",
+   "title": "Cosmic Gate",
+   "artists": [
+    "Cosmic Gate"
+   ],
+   "venue": "South Beach Lady Yacht (Miami)",
+   "venue_slug": null,
+   "date": "2027-03-26",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "Miami, FL",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ra.co/events/2615048",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/cosmic-gate-563516"
    ]
   },
   {

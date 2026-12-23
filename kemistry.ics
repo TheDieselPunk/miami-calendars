@@ -111,6 +111,22 @@ STATUS:CONFIRMED
 CATEGORIES:dubstep,riddim
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b2aef9242f9ed00016db795@kemistry.miami-calendars
+DTSTAMP:20261223T041757Z
+LAST-MODIFIED:20261223T041757Z
+SEQUENCE:0
+DTSTART:20270110T030000Z
+DTEND:20270110T080000Z
+SUMMARY:RAYBEN
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
+DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b2aef9242f
+ 9ed00016db795
+URL:https://dice.fm/event/6b2aef9242f9ed00016db795
+STATUS:CONFIRMED
+CATEGORIES:bass,dubstep
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6af9273325a1a100013ad38c@kemistry.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z
@@ -286,19 +302,19 @@ STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
-UID:dice-6b28f39a42d9430001980170@kemistry.miami-calendars
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:1
+UID:edmtrain-562928@kemistry.miami-calendars
+DTSTAMP:20261223T041757Z
+LAST-MODIFIED:20261223T041757Z
+SEQUENCE:0
 DTSTART:20270228T030000Z
-DTEND:20270228T080000Z
-SUMMARY:CHUS & CEBALLOS
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
-DESCRIPTION:Lineup: Chus & Ceballos\nTags (guess): bass\, dubstep\nhttps://
- dice.fm/event/6b28f39a42d9430001980170\nhttps://edmtrain.com/fort-lauderda
- le-fl/chus-and-ceballos-562928
-URL:https://dice.fm/event/6b28f39a42d9430001980170
+DTEND:20270228T090000Z
+SUMMARY:Chus & Ceballos
+LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
+DESCRIPTION:Lineup: Chus & Ceballos\nTags (guess): bass\, dubstep\nTimes ar
+ e an estimate from Kemistry (Fort Lauderdale)'s usual hours - the listing 
+ has no start time yet. Check the link.\nhttps://dice.fm/event/qn277y?pid=d
+ 6342b83\nhttps://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928
+URL:https://dice.fm/event/qn277y?pid=d6342b83
 STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
