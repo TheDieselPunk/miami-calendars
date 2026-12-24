@@ -22,11 +22,9 @@
   },
   {
    "id": "19hz:4452468-israelsunshinefr",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Israel Sunshine & Friends",
-   "artists": [
-    "Israel Sunshine"
-   ],
+   "artists": [],
    "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-23",
@@ -44,18 +42,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami122326",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/israel-sunshine-559833"
-   ]
+   "url": "https://shotgun.live/en/events/madradiomiami122326"
   },
   {
    "id": "19hz:4452472-omertayarmarcono",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Omer Tayar, Marco Norma, Kamcoco, Jessy Nimni, Joc Cavana, Marina In Law",
-   "artists": [
-    "Omer Tayar"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-23",
@@ -71,33 +64,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b12e670bc7c930001827150",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/omer-tayar-558344"
-   ]
-  },
-  {
-   "id": "edmtrain:562646",
-   "source": "edmtrain",
-   "title": "The Night Before - The Night Before Christmas - 003",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-23",
-   "start": "2026-12-24T03:00:00+00:00",
-   "end": "2026-12-24T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/the-night-before-the-night-before-christmas-003?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/the-night-before-the-night-before-christmas-003-562646"
-   ]
+   "url": "https://dice.fm/event/6b12e670bc7c930001827150"
   },
   {
    "id": "19hz:4452478-jayv",
@@ -364,6 +331,30 @@
    ]
   },
   {
+   "id": "shotgun:after-christmas-dec-25",
+   "source": "shotgun",
+   "title": "After Christmas",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$22.70",
+   "genres": [
+    "progressive house",
+    "house",
+    "indie"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/after-christmas-dec-25"
+  },
+  {
    "id": "dice:6b2497261ef6ac0001110be3",
    "source": "dice",
    "title": "CHRISTMAS RAVE",
@@ -478,7 +469,7 @@
   {
    "id": "hardrock:207839",
    "source": "venue",
-   "title": "DAER Nightclub",
+   "title": "All Day K",
    "artists": [],
    "venue": "DAER Nightclub",
    "venue_slug": "daer",
@@ -494,7 +485,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207839",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4452664-sebastienlegersu",

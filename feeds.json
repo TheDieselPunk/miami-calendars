@@ -86,11 +86,10 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 5,
-  "estimated_times": 1,
-  "next": "2026-12-23",
+  "events": 4,
+  "estimated_times": 0,
+  "next": "2026-12-31",
   "sources": [
-   "edmtrain",
    "shotgun"
   ],
   "hours_note": "Observed on Shotgun: club nights 10 PM-4 AM; live/hardcore shows 6-11 PM."
