@@ -102,6 +102,22 @@ STATUS:CONFIRMED
 CATEGORIES:minimal,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b234a78372b6e00017e6f79@jolene.miami-calendars
+DTSTAMP:20261224T041818Z
+LAST-MODIFIED:20261224T041818Z
+SEQUENCE:0
+DTSTART:20270103T030000Z
+DTEND:20270103T090000Z
+SUMMARY:Shaun Reeves & Bort
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b234a7
+ 8372b6e00017e6f79
+URL:https://dice.fm/event/6b234a78372b6e00017e6f79
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b2437066f74740001ac3e12@jolene.miami-calendars
 DTSTAMP:20261218T221749Z
 LAST-MODIFIED:20261218T221749Z
@@ -148,6 +164,22 @@ DESCRIPTION:Lineup: INVT\, MARTE\nTags (guess): house\, tech house\nhttps:/
  /dice.fm/event/6b22e383d706360001144991\nhttps://edmtrain.com/miami-fl/inv
  t-marte-561717
 URL:https://dice.fm/event/6b22e383d706360001144991
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b2c4752d226ee0001b857fd@jolene.miami-calendars
+DTSTAMP:20261224T041818Z
+LAST-MODIFIED:20261224T041818Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T090000Z
+SUMMARY:Mai Iachetti\, Natalia Roth\, Jonny From Space\, & Danyelino
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b2c475
+ 2d226ee0001b857fd
+URL:https://dice.fm/event/6b2c4752d226ee0001b857fd
 STATUS:CONFIRMED
 CATEGORIES:house,tech house
 END:VEVENT

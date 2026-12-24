@@ -35,7 +35,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
@@ -852,9 +852,11 @@
   },
   {
    "id": "hardrock:207856",
-   "source": "venue",
+   "source": "edmtrain+venue",
    "title": "Damaged Goods",
-   "artists": [],
+   "artists": [
+    "Damaged Goods"
+   ],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-26",
@@ -869,7 +871,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207856",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/damaged-goods-563934"
+   ]
   },
   {
    "id": "19hz:4452736-soundsofrituals",
@@ -897,6 +902,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/sounds-of-rituals-552964"
    ]
+  },
+  {
+   "id": "dice:6b2c564ead1aa7000129152b",
+   "source": "dice",
+   "title": "Space Yoga",
+   "artists": [],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2026-12-26",
+   "start": "2026-12-26T21:20:00+00:00",
+   "end": "2026-12-26T22:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": " (sold out)",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2c564ead1aa7000129152b",
+   "cancelled": false
   },
   {
    "id": "19hz:4452751-leondis",
@@ -1262,6 +1291,29 @@
    ]
   },
   {
+   "id": "19hz:4452763-newyearsweekpass",
+   "source": "19hz",
+   "title": "New Years Week Pass 2026",
+   "artists": [],
+   "venue": "Club Space",
+   "venue_slug": "club-space",
+   "date": "2026-12-26",
+   "start": "2026-12-27T04:00:00+00:00",
+   "end": "2026-12-27T19:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$200+",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6ae3a8f91f749d0001df854b"
+  },
+  {
    "id": "dice:6aea21817426be0001f0121d",
    "source": "19hz+dice+edmtrain",
    "title": "WHYNOTUS: Nic Fanciulli + Malone Morez + Calussa + Tony Guerra",
@@ -1281,17 +1333,14 @@
    "ages": "21+",
    "price": "From $20",
    "genres": [
-    "house",
-    "tech house",
-    "techno"
+    "tech house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ae3a8f91f749d0001df854b",
+   "url": "https://dice.fm/event/6aea21817426be0001f0121d",
    "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/6ae3a8f91f749d0001df854b",
     "https://dice.fm/event/6aea21817426be0001f0121d",
     "https://edmtrain.com/miami-fl/whynotus-nic-fanciulli-549796"
    ]
@@ -1570,6 +1619,29 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557883"
    ]
+  },
+  {
+   "id": "shotgun:humans-alike-dec-27",
+   "source": "shotgun",
+   "title": "Humas Alike Sundays",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-28T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "tech house",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/humans-alike-dec-27"
   },
   {
    "id": "shotgun:ambient-night-18",
@@ -2456,34 +2528,13 @@
    "url": "https://shotgun.live/en/events/churchill-s-pub-presents-new-year-s-eve-massacre"
   },
   {
-   "id": "hardrock:207897",
-   "source": "venue",
-   "title": "Wiz Khalifa - New Year's Eve",
-   "artists": [],
-   "venue": "DAER Dayclub Afterdark",
-   "venue_slug": "daer",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": "2027-01-01T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207897",
-   "generic_title": false
-  },
-  {
    "id": "hardrock:207892",
    "source": "19hz+edmtrain+venue",
-   "title": "deadmau5 - New Year's Eve",
+   "title": "deadmau5 & Wiz Khalifa - New Year's Eve",
    "artists": [
     "deadmau5"
    ],
-   "venue": "DAER Nightclub",
+   "venue": "DAER South Florida",
    "venue_slug": "daer",
    "date": "2026-12-31",
    "start": "2027-01-01T02:00:00+00:00",
@@ -3122,6 +3173,34 @@
    "url": "https://www.facebook.com/events/1471232528518707/"
   },
   {
+   "id": "shotgun:new-years-eve-party",
+   "source": "shotgun",
+   "title": "New Years Eve Party",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-31",
+   "start": "2027-01-01T03:00:00+00:00",
+   "end": "2027-01-01T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "see you in '27. new years eve at the boombox doors 10pm 18+ 20$",
+   "url": "https://shotgun.live/en/events/new-years-eve-party",
+   "tickets": "GA $16.74",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-24T02:50:09.000Z"
+  },
+  {
    "id": "19hz:4453240-thepicklenye",
    "source": "19hz+edmtrain",
    "title": "The Pickle Nye",
@@ -3475,27 +3554,6 @@
    "url": "https://shotgun.live/en/events/lunasol-pres-sunrise-lesson-10"
   },
   {
-   "id": "hardrock:208377",
-   "source": "venue",
-   "title": "New Year's Day",
-   "artists": [],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2027-01-01",
-   "start": "2027-01-01T17:00:00+00:00",
-   "end": "2027-01-01T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/208377",
-   "generic_title": false
-  },
-  {
    "id": "edmtrain:523792",
    "source": "edmtrain",
    "title": "Dreamland New Years Festival",
@@ -3606,6 +3664,28 @@
     "https://partiful.com/e/phtFW9CGENiYrKFNBxSM",
     "https://edmtrain.com/miami-fl/dance-therapy-armen-miran-561540"
    ]
+  },
+  {
+   "id": "shotgun:gaeb-fulltime",
+   "source": "shotgun",
+   "title": "Gaeb, Mr. Fulltime, And More",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": "2027-01-02T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$22.70",
+   "genres": [
+    "afro house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/gaeb-fulltime"
   },
   {
    "id": "19hz:4453332-dreamland2026mea",
@@ -3775,7 +3855,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$17.03",
    "genres": [
     "afro house",
     "indie dance",
@@ -4460,6 +4540,37 @@
    ]
   },
   {
+   "id": "shotgun:madradiomiami010227",
+   "source": "shotgun",
+   "title": "Terrence Tabeau / Mutant Pete",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-02",
+   "start": "2027-01-03T02:00:00+00:00",
+   "end": "2027-01-03T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010227",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:23:24.000Z"
+  },
+  {
    "id": "19hz:4453428-kimonos",
    "source": "19hz+edmtrain",
    "title": "Kimonos",
@@ -4597,6 +4708,30 @@
     "https://dice.fm/event/r32wvy-charlotte-de-witte-2nd-jan-factory-town-miami-tickets",
     "https://edmtrain.com/miami-fl/charlotte-de-witte-553393"
    ]
+  },
+  {
+   "id": "dice:6b234a78372b6e00017e6f79",
+   "source": "dice",
+   "title": "Shaun Reeves & Bort",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-02",
+   "start": "2027-01-03T03:00:00+00:00",
+   "end": "2027-01-03T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $7",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b234a78372b6e00017e6f79",
+   "cancelled": false
   },
   {
    "id": "dice:6b29b169df84170001da7018",
@@ -5020,6 +5155,31 @@
    ]
   },
   {
+   "id": "edmtrain:563926",
+   "source": "edmtrain",
+   "title": "Luch",
+   "artists": [
+    "Luch"
+   ],
+   "venue": "Bagatelle Miami River",
+   "venue_slug": null,
+   "date": "2027-01-03",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "311 NW S River Dr, Miami, FL 33128, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-GKYIQ8?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/luch-563926"
+   ]
+  },
+  {
    "id": "edmtrain:562276",
    "source": "edmtrain",
    "title": "ANAYA",
@@ -5073,6 +5233,37 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/crespo-560036"
    ]
+  },
+  {
+   "id": "shotgun:madradiomiami010627",
+   "source": "shotgun",
+   "title": "Francula / Matchstick Men / Rami / Lugo",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-06",
+   "start": "2027-01-07T02:00:00+00:00",
+   "end": "2027-01-07T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010627",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:25:58.000Z"
   },
   {
    "id": "19hz:4453816-jessyfriendskike",
@@ -5129,6 +5320,37 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/renn-mateos-559335"
    ]
+  },
+  {
+   "id": "shotgun:madradiomiami010727",
+   "source": "shotgun",
+   "title": "Femme Frequency: Astara / Medley",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-07",
+   "start": "2027-01-08T02:00:00+00:00",
+   "end": "2027-01-08T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010727",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:27:53.000Z"
   },
   {
    "id": "19hz:4453912-secretthursdaysr",
@@ -5282,6 +5504,37 @@
    "organizer": "Afro Rituals",
    "description": "",
    "url": "https://shotgun.live/en/events/stuba-afro-rituals-jan-08"
+  },
+  {
+   "id": "shotgun:madradiomiami010827",
+   "source": "shotgun",
+   "title": "Gand Marchis / Amare",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-08",
+   "start": "2027-01-09T02:00:00+00:00",
+   "end": "2027-01-09T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010827",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:29:44.000Z"
   },
   {
    "id": "hardrock:212393",
@@ -5559,6 +5812,37 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/softspell-viloria-iiry-serviette-love"
+  },
+  {
+   "id": "shotgun:madradiomiami010927",
+   "source": "shotgun",
+   "title": "Weiss Night: Rimaye / Gigi Testa",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-09",
+   "start": "2027-01-10T02:00:00+00:00",
+   "end": "2027-01-10T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami010927",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:31:33.000Z"
   },
   {
    "id": "hardrock:212394",
@@ -5985,6 +6269,62 @@
    ]
   },
   {
+   "id": "edmtrain:563927",
+   "source": "edmtrain",
+   "title": "Sparrow",
+   "artists": [
+    "Sparrow"
+   ],
+   "venue": "Bagatelle Miami River",
+   "venue_slug": null,
+   "date": "2027-01-10",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "311 NW S River Dr, Miami, FL 33128, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-NV7FIX?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/sparrow-ch-563927"
+   ]
+  },
+  {
+   "id": "shotgun:madradiomiami011327",
+   "source": "shotgun",
+   "title": "Benny Revah",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-13",
+   "start": "2027-01-14T02:00:00+00:00",
+   "end": "2027-01-14T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami011327",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:35:21.000Z"
+  },
+  {
    "id": "edmtrain:559338",
    "source": "edmtrain",
    "title": "Rockwell",
@@ -6028,6 +6368,37 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/minotaur-booking-tx-dungeon-siege-pre-dungeon-fest-show"
+  },
+  {
+   "id": "shotgun:madradiomiami011427",
+   "source": "shotgun",
+   "title": "Femme Frequency: Carozilla / Milagros Espada",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-14",
+   "start": "2027-01-15T02:00:00+00:00",
+   "end": "2027-01-15T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami011427",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:37:52.000Z"
   },
   {
    "id": "19hz:4454584-nervousxnegronid",
@@ -6104,6 +6475,37 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami011527",
+   "source": "shotgun",
+   "title": "Derrik Muñoz (Bday Bash)",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-15",
+   "start": "2027-01-16T02:00:00+00:00",
+   "end": "2027-01-16T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami011527",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:39:38.000Z"
   },
   {
    "id": "hardrock:212395",
@@ -6796,6 +7198,30 @@
    "generic_title": true
   },
   {
+   "id": "dice:6b2accb4d9427100017c6663",
+   "source": "dice",
+   "title": "THE GATHERING",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-01-17",
+   "start": "2027-01-17T19:00:00+00:00",
+   "end": "2027-01-18T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $53",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2accb4d9427100017c6663",
+   "cancelled": false
+  },
+  {
    "id": "edmtrain:563538",
    "source": "edmtrain",
    "title": "Bakermat",
@@ -6923,6 +7349,31 @@
    ]
   },
   {
+   "id": "edmtrain:563928",
+   "source": "edmtrain",
+   "title": "Nico De Andrea",
+   "artists": [
+    "Nico De Andrea"
+   ],
+   "venue": "Bagatelle Miami River",
+   "venue_slug": null,
+   "date": "2027-01-17",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "311 NW S River Dr, Miami, FL 33128, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-AXCZ1S?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/nico-de-andrea-563928"
+   ]
+  },
+  {
    "id": "edmtrain:561704",
    "source": "edmtrain",
    "title": "Cedric Gervais",
@@ -6971,6 +7422,37 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/chizzle-561705"
    ]
+  },
+  {
+   "id": "shotgun:madradiomiami012027",
+   "source": "shotgun",
+   "title": "J Vinel",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-20",
+   "start": "2027-01-21T02:00:00+00:00",
+   "end": "2027-01-21T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012027",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:43:39.000Z"
   },
   {
    "id": "edmtrain:561224",
@@ -7044,6 +7526,37 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-21-jan",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami012127",
+   "source": "shotgun",
+   "title": "Femme Frequency: Larissa",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-21",
+   "start": "2027-01-22T02:00:00+00:00",
+   "end": "2027-01-22T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012127",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:46:15.000Z"
   },
   {
    "id": "edmtrain:561225",
@@ -7143,6 +7656,43 @@
    "cancelled": false
   },
   {
+   "id": "shotgun:madradiomiami012227",
+   "source": "edmtrain+shotgun",
+   "title": "Taimur & Astara",
+   "artists": [
+    "Taimur",
+    "Astara"
+   ],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-22",
+   "start": "2027-01-23T02:00:00+00:00",
+   "end": "2027-01-23T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012227",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:47:43.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/taimur-astara-563951"
+   ]
+  },
+  {
    "id": "hardrock:212397",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -7190,6 +7740,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/britta-arnold-548795"
    ]
+  },
+  {
+   "id": "dice:6b2c4752d226ee0001b857fd",
+   "source": "dice",
+   "title": "Mai Iachetti, Natalia Roth, Jonny From Space, & Danyelino",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-22",
+   "start": "2027-01-23T03:00:00+00:00",
+   "end": "2027-01-23T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2c4752d226ee0001b857fd",
+   "cancelled": false
   },
   {
    "id": "dice:6a95bdbd6ae28100012001f9",
@@ -7250,10 +7824,10 @@
   {
    "id": "dice:6b1b1457bd035000012eedcc",
    "source": "dice+edmtrain",
-   "title": "Mahmut Orhan + BAKKE",
+   "title": "Mahmut Orhan + Ape Drums",
    "artists": [
     "Mahmut Orhan",
-    "Bakke"
+    "Ape Drums"
    ],
    "venue": "Club Space Miami",
    "venue_slug": "club-space",
@@ -7274,7 +7848,7 @@
    "url": "https://dice.fm/event/6b1b1457bd035000012eedcc",
    "cancelled": false,
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/mahmut-orhan-bakke-560023"
+    "https://edmtrain.com/miami-fl/mahmut-orhan-ape-drums-560023"
    ]
   },
   {
@@ -7423,6 +7997,36 @@
    "cancelled": false
   },
   {
+   "id": "shotgun:caroline-s-collapse-oriena-more-the-boombox-1-23",
+   "source": "shotgun",
+   "title": "Coraline’S Collapse, Oriena & More @ The Boombox 1/23",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-01-23",
+   "start": "2027-01-23T23:00:00+00:00",
+   "end": "2027-01-24T03:30:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$17.03",
+   "genres": [
+    "metalcore"
+   ],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Twin Root x Equinox Presents Caroline’s Collapse Oriena The Shotgun Prodigy May We Cross in Dreams You’re a Star Archimedes $15 online / $20 door 6 PM All ages",
+   "url": "https://shotgun.live/en/events/caroline-s-collapse-oriena-more-the-boombox-1-23",
+   "tickets": "General Admission $15",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-23T23:52:49.000Z"
+  },
+  {
    "id": "zeyzey:ordinary-boys-09-jan-ccb5f",
    "source": "venue",
    "title": "Ordinary Boys (Free Entry)",
@@ -7444,6 +8048,42 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/ordinary-boys-09-jan-ccb5f",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami012327",
+   "source": "edmtrain+shotgun",
+   "title": "Israel Sunshine",
+   "artists": [
+    "Israel Sunshine"
+   ],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-23",
+   "start": "2027-01-24T02:00:00+00:00",
+   "end": "2027-01-24T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012327",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:49:26.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/israel-sunshine-563952"
+   ]
   },
   {
    "id": "hardrock:212399",
@@ -7961,6 +8601,37 @@
    ]
   },
   {
+   "id": "shotgun:madradiomiami012727",
+   "source": "shotgun",
+   "title": "Joaquin Bohmer",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-27",
+   "start": "2027-01-28T02:00:00+00:00",
+   "end": "2027-01-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012727",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:52:09.000Z"
+  },
+  {
    "id": "edmtrain:561226",
    "source": "edmtrain",
    "title": "Rockwell",
@@ -8030,6 +8701,37 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/alkaloides-free-entry-28-jan",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami012827",
+   "source": "shotgun",
+   "title": "Femme Frequency: Emma / Godisound / Daizy",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-28",
+   "start": "2027-01-29T02:00:00+00:00",
+   "end": "2027-01-29T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012827",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:53:41.000Z"
   },
   {
    "id": "19hz:4455931-chrisvalencia",
@@ -8128,6 +8830,37 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/salsa-z-29-jan",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:madradiomiami012927",
+   "source": "shotgun",
+   "title": "Anabelen (Bday Bash)",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-29",
+   "start": "2027-01-30T02:00:00+00:00",
+   "end": "2027-01-30T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami012927",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:55:47.000Z"
   },
   {
    "id": "zeyzey:gasolina-reggaeton-party-29-jan",
@@ -8564,6 +9297,37 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/the-midnight-masquerade"
+  },
+  {
+   "id": "shotgun:madradiomiami013027",
+   "source": "shotgun",
+   "title": "Idriss",
+   "artists": [],
+   "venue": "Mad Radio Miami",
+   "venue_slug": "mad-radio",
+   "date": "2027-01-30",
+   "start": "2027-01-31T02:00:00+00:00",
+   "end": "2027-01-31T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "ages": "",
+   "price": "$21.80",
+   "genres": [
+    "deep house",
+    "house"
+   ],
+   "genres_inferred": true,
+   "organizer": "Mad Radio Miami",
+   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "url": "https://shotgun.live/en/events/madradiomiami013027",
+   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.8462027,
+    "longitude": -80.1851332
+   },
+   "created": "2026-12-23T23:56:59.000Z"
   },
   {
    "id": "zeyzey:bianconero-30-jan",
@@ -9223,7 +9987,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "$34.99",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
@@ -9737,6 +10501,33 @@
    "generic_title": true
   },
   {
+   "id": "edmtrain:563949",
+   "source": "edmtrain",
+   "title": "Cara Elizabeth",
+   "artists": [
+    "Cara Elizabeth"
+   ],
+   "venue": "Domicile Miami",
+   "venue_slug": "domicile",
+   "date": "2027-02-12",
+   "start": "2027-02-13T03:00:00+00:00",
+   "end": "2027-02-13T10:00:00+00:00",
+   "time_estimated": true,
+   "address": "2900 NW 7th Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/nyvnel?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/cara-elizabeth-563949"
+   ]
+  },
+  {
    "id": "dice:6b197b05a3e65000017596d3",
    "source": "dice+edmtrain",
    "title": "DANNY AVILA",
@@ -9910,7 +10701,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$24.97",
+   "price": "$30.65",
    "genres": [
     "alternative",
     "indie dance",
@@ -9970,6 +10761,37 @@
    "description": "",
    "url": "https://tixr.com/e/214384",
    "generic_title": true
+  },
+  {
+   "id": "dice:6b2aba2442f9ed0001392c5a",
+   "source": "dice+edmtrain",
+   "title": "Ben Sterling's Birthday",
+   "artists": [
+    "Ben Sterling",
+    "Marsolo",
+    "Sapian"
+   ],
+   "venue": "Club Space Miami",
+   "venue_slug": "club-space",
+   "date": "2027-02-13",
+   "start": "2027-02-14T04:00:00+00:00",
+   "end": "2027-02-14T13:45:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "From $30",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2aba2442f9ed0001392c5a",
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ben-sterling-marsolo-563931"
+   ]
   },
   {
    "id": "dice:6af34d6308291100017f7af4",
@@ -11704,6 +12526,31 @@
    "alt_urls": [
     "https://shotgun.live/en/events/dream-land",
     "https://edmtrain.com/miami-fl/dreamland-557038"
+   ]
+  },
+  {
+   "id": "edmtrain:563937",
+   "source": "edmtrain",
+   "title": "Made In Miami: Oscar G",
+   "artists": [
+    "Oscar G"
+   ],
+   "venue": "National Hotel",
+   "venue_slug": null,
+   "date": "2027-03-20",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1677 Collins Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/dlkmrv?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/made-in-miami-oscar-g-563937"
    ]
   },
   {
