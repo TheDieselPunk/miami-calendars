@@ -9,18 +9,20 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:dice-6aea039753eca80001c88dc8@the-ground.miami-calendars
-DTSTAMP:20261218T221749Z
-LAST-MODIFIED:20261218T221749Z
-SEQUENCE:1
+DTSTAMP:20261224T101810Z
+LAST-MODIFIED:20261224T101810Z
+SEQUENCE:2
 DTSTART:20261227T040000Z
 DTEND:20261227T100000Z
 SUMMARY:Perreo Del Pasado
 LOCATION:The Ground Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6aea039753e
- ca80001c88dc8
-URL:https://dice.fm/event/6aea039753eca80001c88dc8
+DESCRIPTION:Tags: dembow\, latin club\, reggaeton\nAges: 18+\nhttps://dice.
+ fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?
+ lng=es
+URL:https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miam
+ i-miami-tickets?lng=es
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:dembow,latin club,reggaeton
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea03af8723ec00012e16cc@the-ground.miami-calendars

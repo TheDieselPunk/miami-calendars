@@ -8,39 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:zeyzey-johnny-dread-dj-safe-stadick-free-entry-23-dec@zeyzey.miami-cale
- ndars
-DTSTAMP:20261119T161817Z
-LAST-MODIFIED:20261119T161817Z
-SEQUENCE:0
-DTSTART:20261224T000000Z
-DTEND:20261224T060000Z
-SUMMARY:Johnny Dread (Free Entry)
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: reggae\nhttps://calendar.zeyzeymiami.com/shows/johnny-dre
- ad-dj-safe-stadick-free-entry-23-dec
-URL:https://calendar.zeyzeymiami.com/shows/johnny-dread-dj-safe-stadick-fre
- e-entry-23-dec
-STATUS:CONFIRMED
-CATEGORIES:reggae
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-black-chiney-sound-free-entry-24-dec@zeyzey.miami-calendars
-DTSTAMP:20261126T161804Z
-LAST-MODIFIED:20261126T161804Z
-SEQUENCE:0
-DTSTART:20261224T010000Z
-DTEND:20261224T060000Z
-SUMMARY:Black Chiney Sound (Free Entry)
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- black-chiney-sound-free-entry-24-dec
-URL:https://calendar.zeyzeymiami.com/shows/black-chiney-sound-free-entry-24
- -dec
-STATUS:CONFIRMED
-CATEGORIES:dance/electronic
-END:VEVENT
-BEGIN:VEVENT
 UID:tablelist-8e209a3f1c0ffbeb@zeyzey.miami-calendars
 DTSTAMP:20261201T041801Z
 LAST-MODIFIED:20261201T041801Z

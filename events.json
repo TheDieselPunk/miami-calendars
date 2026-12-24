@@ -1,236 +1,52 @@
 {
  "events": [
   {
-   "id": "19hz:4452367-arielassault",
+   "id": "19hz:4452463-zeus",
    "source": "19hz",
-   "title": "Ariel Assault",
+   "title": "Zeus",
    "artists": [],
    "venue": "E11even",
    "venue_slug": null,
-   "date": "2026-12-22",
-   "start": "2026-12-23T01:00:00+00:00",
-   "end": "2026-12-23T06:00:00+00:00",
+   "date": "2026-12-23",
+   "start": "2026-12-24T01:00:00+00:00",
+   "end": "2026-12-24T06:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "free w/rsvp / $12-23",
-   "genres": [
-    "pop edm"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-1WCPJU"
-  },
-  {
-   "id": "shotgun:supermoon-party-2",
-   "source": "shotgun",
-   "title": "Supermoon Party #2",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-23",
-   "start": "2026-12-24T00:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
    "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/supermoon-party-2"
+   "url": "https://spkeasy.com/e11even/zeus-at-e11even"
   },
   {
-   "id": "zeyzey:johnny-dread-dj-safe-stadick-free-entry-23-dec",
-   "source": "venue",
-   "title": "Johnny Dread (Free Entry)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-23",
-   "start": "2026-12-24T00:00:00+00:00",
-   "end": "2026-12-24T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "reggae"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/johnny-dread-dj-safe-stadick-free-entry-23-dec",
-   "cancelled": false
-  },
-  {
-   "id": "shotgun:melo-timeless-music-classics-flyguy-djabstru",
-   "source": "shotgun",
-   "title": "Melo:Timeless Music Classics W/ Fly Guy & Dj Abstru",
-   "artists": [],
-   "venue": "The Sylvester",
-   "venue_slug": null,
-   "date": "2026-12-23",
-   "start": "2026-12-24T01:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "hip hop",
-    "soul",
-    "r&b"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/melo-timeless-music-classics-flyguy-djabstru"
-  },
-  {
-   "id": "zeyzey:black-chiney-sound-free-entry-24-dec",
-   "source": "venue",
-   "title": "Black Chiney Sound (Free Entry)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-23",
-   "start": "2026-12-24T01:00:00+00:00",
-   "end": "2026-12-24T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/black-chiney-sound-free-entry-24-dec",
-   "cancelled": false
-  },
-  {
-   "id": "shotgun:brian-presents-perineal-wednesday",
-   "source": "shotgun",
-   "title": "Brian Presents Perineal Wednesday",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-23",
-   "start": "2026-12-24T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "rock",
-    "alternative",
-    "punk"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/brian-presents-perineal-wednesday"
-  },
-  {
-   "id": "shotgun:open-mic-at-churchill-s-pub-22",
-   "source": "shotgun",
-   "title": "Open Mic : Every Wednesday",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-23",
-   "start": "2026-12-24T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "rock",
-    "indie",
-    "post-punk"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/open-mic-at-churchill-s-pub-22"
-  },
-  {
-   "id": "shotgun:madradiomiami122326",
-   "source": "19hz+edmtrain+shotgun",
+   "id": "19hz:4452468-israelsunshinefr",
+   "source": "19hz+edmtrain",
    "title": "Israel Sunshine & Friends",
    "artists": [
     "Israel Sunshine"
    ],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-23",
    "start": "2026-12-24T02:00:00+00:00",
    "end": "2026-12-24T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "Free",
+   "price": "free w/rsvp",
    "genres": [
     "deep house",
     "progressive house",
     "tech house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "organizer": "",
+   "description": "",
    "url": "https://shotgun.live/en/events/madradiomiami122326",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-09T19:49:31.000Z",
    "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami122326",
     "https://edmtrain.com/miami-fl/israel-sunshine-559833"
-   ]
-  },
-  {
-   "id": "shotgun:the-night-before-the-night-before-christmas-003",
-   "source": "edmtrain+shotgun",
-   "title": "The Night Before - The Night Before Christmas : 003",
-   "artists": [],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2026-12-23",
-   "start": "2026-12-24T02:00:00+00:00",
-   "end": "2026-12-24T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "dark wave",
-    "electronica",
-    "synthwave"
-   ],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "Twas the night before-the night before Christmas, and The Boombox is back at it again with another holi-dazing function with an evening of dark, cold wave tunes. Lineup TBA ______________________________ Rain or Shine 21 & Over: Free Entry 18 & Over: $10 Cover All Sales Are Final Physical ID’s Only No Photos Of ID’s Will Be Accepted",
-   "url": "https://shotgun.live/en/events/the-night-before-the-night-before-christmas-003",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-12-18T18:30:11.000Z",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/the-night-before-the-night-before-christmas-003-562646"
    ]
   },
   {
@@ -261,6 +77,29 @@
    ]
   },
   {
+   "id": "edmtrain:562646",
+   "source": "edmtrain",
+   "title": "The Night Before - The Night Before Christmas - 003",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-23",
+   "start": "2026-12-24T03:00:00+00:00",
+   "end": "2026-12-24T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "4447 SW 75th Ave, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/the-night-before-the-night-before-christmas-003?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/the-night-before-the-night-before-christmas-003-562646"
+   ]
+  },
+  {
    "id": "19hz:4452478-jayv",
    "source": "19hz",
    "title": "Jay V",
@@ -279,6 +118,31 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
+  },
+  {
+   "id": "19hz:4452559-zeus",
+   "source": "19hz+edmtrain",
+   "title": "Zeus",
+   "artists": [
+    "Zeus Morillo"
+   ],
+   "venue": "E11even",
+   "venue_slug": null,
+   "date": "2026-12-24",
+   "start": "2026-12-25T01:00:00+00:00",
+   "end": "2026-12-25T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "Free w/RSVP b4 midnight / $23-34",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/e11even/zeus-at-e11even",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/zeus-morillo-559334"
+   ]
   },
   {
    "id": "shotgun:sydney-blu-dec-24",
@@ -446,31 +310,6 @@
    "url": "https://shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle"
   },
   {
-   "id": "edmtrain:559334",
-   "source": "edmtrain",
-   "title": "Zeus Morillo",
-   "artists": [
-    "Zeus Morillo"
-   ],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-DJ95AB?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/zeus-morillo-559334"
-   ]
-  },
-  {
    "id": "19hz:4452640-joezi",
    "source": "19hz",
    "title": "Joezi",
@@ -509,7 +348,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$23+",
+   "price": "Free w/RSVP b4 midnight / $23-34",
    "genres": [
     "hip-hop",
     "house",
@@ -519,7 +358,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-W8Z2K0",
+   "url": "https://spkeasy.com/e11even/am75-at-e11even",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/am75-555532"
    ]
@@ -550,7 +389,7 @@
   },
   {
    "id": "shotgun:madradiomiami122526",
-   "source": "edmtrain+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Lou Flores & Friends",
    "artists": [
     "Lou Flores"
@@ -562,13 +401,13 @@
    "end": "2026-12-26T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "$21.80",
    "genres": [
-    "deep house",
-    "house"
+    "tech house",
+    "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami122526",
@@ -581,6 +420,7 @@
    },
    "created": "2026-12-21T15:34:45.000Z",
    "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami122526",
     "https://edmtrain.com/miami-fl/lou-flores-562939"
    ]
   },
@@ -609,7 +449,7 @@
   },
   {
    "id": "shotgun:bloom-m2-9",
-   "source": "edmtrain+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
    "artists": [
     "Ian Ace",
@@ -620,10 +460,10 @@
    "venue_slug": null,
    "date": "2026-12-25",
    "start": "2026-12-26T03:00:00+00:00",
-   "end": null,
+   "end": "2026-12-26T09:00:00+00:00",
    "time_estimated": false,
    "address": "",
-   "ages": "",
+   "ages": "21+",
    "price": "$20.00",
    "genres": [],
    "genres_inferred": false,
@@ -631,6 +471,7 @@
    "description": "",
    "url": "https://shotgun.live/en/events/bloom-m2-9",
    "alt_urls": [
+    "https://shotgun.live/en/events/bloom-m2-9",
     "https://edmtrain.com/miami-fl/ctrl-room-ian-ace-563472"
    ]
   },
@@ -764,6 +605,26 @@
    ]
   },
   {
+   "id": "19hz:4452664-nickzehl",
+   "source": "19hz",
+   "title": "Nick Zehl",
+   "artists": [],
+   "venue": "Lion's Den at Fooqs",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T03:00:00+00:00",
+   "end": "2026-12-26T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 11pm",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.therumor.com/p/nick"
+  },
+  {
    "id": "19hz:4452664-thepickle",
    "source": "19hz",
    "title": "The Pickle",
@@ -784,6 +645,29 @@
    "organizer": "",
    "description": "",
    "url": "https://ra.co/events/2528936"
+  },
+  {
+   "id": "19hz:4452667-thechristmasafte",
+   "source": "19hz",
+   "title": "The Christmas After",
+   "artists": [],
+   "venue": "La Otra Wynwood",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T04:00:00+00:00",
+   "end": "2026-12-26T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 12:30am ladies / $12-23",
+   "genres": [
+    "house",
+    "latin beats"
+   ],
+   "genres_inferred": false,
+   "organizer": "La Otra",
+   "description": "",
+   "url": "https://posh.vip/e/the-xmas-after-at-la-otra-"
   },
   {
    "id": "19hz:4452670-axelbeca",
@@ -852,7 +736,7 @@
   },
   {
    "id": "hardrock:207856",
-   "source": "edmtrain+venue",
+   "source": "19hz+edmtrain+venue",
    "title": "Damaged Goods",
    "artists": [
     "Damaged Goods"
@@ -864,15 +748,19 @@
    "end": "2026-12-26T23:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "ages": "21+",
+   "price": "free w/rsvp b4 2 ladies / $37+",
+   "genres": [
+    "hip-hop",
+    "trap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207856",
    "generic_title": false,
    "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856",
     "https://edmtrain.com/fort-lauderdale-fl/damaged-goods-563934"
    ]
   },
@@ -942,14 +830,14 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$23+",
+   "price": "Free w/RSVP b4 midnight / $23-34",
    "genres": [
     "pop edm"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://speakeasygo.com/event/EVE-RJVBFX",
+   "url": "https://spkeasy.com/e11even/leondis-at-e11even",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/leondis-550542"
    ]
@@ -1045,6 +933,9 @@
    "ages": "25+",
    "price": "$21.80",
    "genres": [
+    "acid",
+    "club music",
+    "electro",
     "house"
    ],
    "genres_inferred": false,
@@ -1060,6 +951,7 @@
    },
    "created": "2026-12-09T19:52:01.000Z",
    "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami122626",
     "https://shotgun.live/en/events/madradiomiami122626",
     "https://edmtrain.com/miami-fl/dj-ray-ez-dee-562940"
    ]
@@ -1291,6 +1183,26 @@
    ]
   },
   {
+   "id": "19hz:4452760-siegelscottysobe",
+   "source": "19hz",
+   "title": "Siegel, Scotty Sobek, Ferny",
+   "artists": [],
+   "venue": "Lion's Den at Fooqs",
+   "venue_slug": null,
+   "date": "2026-12-26",
+   "start": "2026-12-27T03:00:00+00:00",
+   "end": "2026-12-27T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 11pm",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.therumor.com/p/siegelferny"
+  },
+  {
    "id": "19hz:4452763-newyearsweekpass",
    "source": "19hz",
    "title": "New Years Week Pass 2026",
@@ -1378,8 +1290,31 @@
    ]
   },
   {
+   "id": "19hz:4452763-eldiadespues",
+   "source": "19hz",
+   "title": "El Dia Despues",
+   "artists": [],
+   "venue": "La Otra Wynwood",
+   "venue_slug": null,
+   "date": "2026-12-26",
+   "start": "2026-12-27T04:00:00+00:00",
+   "end": "2026-12-27T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 12:30am ladies / $12-23",
+   "genres": [
+    "house",
+    "latin beats"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/saturday-at-la-otra--8?a=marianeal243"
+  },
+  {
    "id": "dice:6aea039753eca80001c88dc8",
-   "source": "dice",
+   "source": "19hz+dice",
    "title": "Perreo Del Pasado",
    "artists": [],
    "venue": "The Ground Miami",
@@ -1389,17 +1324,21 @@
    "end": "2026-12-27T10:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "18+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "dembow",
+    "latin club",
+    "reggaeton"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea039753eca80001c88dc8",
-   "cancelled": false
+   "url": "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es",
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es"
+   ]
   },
   {
    "id": "19hz:4452766-joezi",
@@ -1472,7 +1411,7 @@
   },
   {
    "id": "hardrock:207857",
-   "source": "venue",
+   "source": "19hz+venue",
    "title": "Sunkiss Sunday",
    "artists": [],
    "venue": "DAER Dayclub",
@@ -1482,14 +1421,17 @@
    "end": "2026-12-27T23:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 2 / $36.51",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207857",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunkiss-sunday-daer-dayclub-207857"
+   ]
   },
   {
    "id": "shotgun:rock-steady-swap-meet-open-decks-car-bike-meetup",
@@ -1562,6 +1504,26 @@
    "alt_urls": [
     "https://ra.co/events/2609036"
    ]
+  },
+  {
+   "id": "19hz:4452835-chillinngrillinm",
+   "source": "19hz",
+   "title": "Chillin N Grillin: Marcus Fairfax, Jagr Monet",
+   "artists": [],
+   "venue": "Lion's Den at Fooqs",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-27T22:00:00+00:00",
+   "end": "2026-12-28T03:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.therumor.com/p/jagr"
   },
   {
    "id": "19hz:4452840-guygerber",
@@ -1666,6 +1628,29 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/ambient-night-18"
+  },
+  {
+   "id": "19hz:4452852-synthcityblackic",
+   "source": "19hz",
+   "title": "Synth City: Black Ice - Scoota, Gabo Escalona, Cj3K, Grue5Ome B2B Duality",
+   "artists": [],
+   "venue": "Las Rosas",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-28T02:00:00+00:00",
+   "end": "2026-12-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "free",
+   "genres": [
+    "club",
+    "ghetto tech"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ra.co/events/2611006"
   },
   {
    "id": "dice:6aea21d01652850001c84cb3",
@@ -1883,6 +1868,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/maxi-meraki-559130"
    ]
+  },
+  {
+   "id": "19hz:4453039-roxyferrari",
+   "source": "19hz",
+   "title": "Roxy Ferrari",
+   "artists": [],
+   "venue": "E11even",
+   "venue_slug": null,
+   "date": "2026-12-29",
+   "start": "2026-12-30T01:00:00+00:00",
+   "end": "2026-12-30T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "",
+   "genres": [
+    "edm",
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/e11even/roxy-ferrari-at-e11even"
   },
   {
    "id": "shotgun:comedy-night-at-churchill-s-16",
@@ -2122,7 +2131,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "progressive house",
     "tech house"
@@ -3201,18 +3210,10 @@
    "created": "2026-12-24T02:50:09.000Z"
   },
   {
-   "id": "19hz:4453240-thepicklenye",
-   "source": "19hz+edmtrain",
-   "title": "The Pickle Nye",
-   "artists": [
-    "Dan Ghenacia",
-    "Boo Williams",
-    "Reptant",
-    "Taimur",
-    "Terence Tabeau",
-    "San Dee",
-    "Kev Gee"
-   ],
+   "id": "19hz:4453240-danghenaciaboowi",
+   "source": "19hz",
+   "title": "Dan Ghenacia, Boo Williams, Reptant(live), Taimur, Andrew James, Gustav, Terence Tabeau, San Dee, Kev Gee, Astara, Francula, Harrison Davis & Rhaff, Jess, Mastrapa & Gal4ga, Saul MJ, Willo",
+   "artists": [],
    "venue": "The Pickle",
    "venue_slug": null,
    "date": "2026-12-31",
@@ -3220,8 +3221,8 @@
    "end": "2027-01-01T13:00:00+00:00",
    "time_estimated": false,
    "address": "",
-   "ages": "",
-   "price": "$11.20-22.35",
+   "ages": "21+",
+   "price": "$11.20-90",
    "genres": [
     "house",
     "techno"
@@ -3229,10 +3230,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://ra.co/events/2528940",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/the-pickle-nye-dan-ghenacia-558772"
-   ]
+   "url": "https://ra.co/events/2528940"
   },
   {
    "id": "19hz:4453243-carlita",
@@ -3424,6 +3422,37 @@
    "url": "https://posh.vip/e/nye-at-joia-beach-feat-harry-romero?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/harry-romero-563396"
+   ]
+  },
+  {
+   "id": "edmtrain:558772",
+   "source": "edmtrain",
+   "title": "The Pickle NYE: Dan Ghenacia, Boo Williams, Reptant, Taimur, Terence Tabeau, San Dee, Kev Gee",
+   "artists": [
+    "Dan Ghenacia",
+    "Boo Williams",
+    "Reptant",
+    "Taimur",
+    "Terence Tabeau",
+    "San Dee",
+    "Kev Gee"
+   ],
+   "venue": "1395 NW 57th Ave",
+   "venue_slug": null,
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1395 NW 57th Ave, Miami, FL 33126, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ra.co/events/2528940",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/the-pickle-nye-dan-ghenacia-558772"
    ]
   },
   {
@@ -4695,7 +4724,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $60",
+   "price": "From $63",
    "genres": [
     "techno"
    ],
@@ -4756,30 +4785,6 @@
    "description": "",
    "url": "https://dice.fm/event/6b29b169df84170001da7018",
    "cancelled": false
-  },
-  {
-   "id": "19hz:4453432-camelphat",
-   "source": "19hz",
-   "title": "Camelphat",
-   "artists": [],
-   "venue": "M2",
-   "venue_slug": null,
-   "date": "2027-01-02",
-   "start": "2027-01-03T03:00:00+00:00",
-   "end": "2027-01-03T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$50+",
-   "genres": [
-    "deep house",
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://resistancemiami.com/tickets/january-2-camelphat/"
   },
   {
    "id": "19hz:4453432-camelphat",
@@ -5282,7 +5287,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "deep house",
     "progressive house",
@@ -5355,7 +5360,7 @@
   {
    "id": "19hz:4453912-secretthursdaysr",
    "source": "19hz+edmtrain",
-   "title": "Secret Thursdays: Reydel , Abuekev, Bobby Ray, Jakobi, Jesse Fernandez, Sh*T Happens, Tom Maulini",
+   "title": "Secret Thursdays: Reydel, Abuekev, Bobby Ray, Jakobi, Jesse Fernandez, Sh*T Happens, Tom Maulini",
    "artists": [
     "Reydel"
    ],
@@ -5367,7 +5372,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "house"
    ],
@@ -5495,7 +5500,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $20+",
+   "price": "free w/rsvp b4 midnight ladies / $20+",
    "genres": [
     "afro house",
     "live drums"
