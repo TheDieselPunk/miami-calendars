@@ -265,7 +265,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$22.70",
+   "price": "$28.38",
    "genres": [
     "indie dance",
     "tech house",
@@ -1056,6 +1056,36 @@
    "url": "https://dice.fm/event/6ad747334276240001e35b4b",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/dee-montero-lucas-zarate-546503"
+   ]
+  },
+  {
+   "id": "edmtrain:564146",
+   "source": "edmtrain",
+   "title": "Åre:gone, Daizy, Rimaye, Grant Sabadash",
+   "artists": [
+    "Åre:gone",
+    "Daizy",
+    "Rimaye",
+    "Grant Sabadash"
+   ],
+   "venue": "Domicile Miami",
+   "venue_slug": "domicile",
+   "date": "2026-12-26",
+   "start": "2026-12-27T03:00:00+00:00",
+   "end": "2026-12-27T10:00:00+00:00",
+   "time_estimated": true,
+   "address": "2900 NW 7th Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://ra.co/events/2616163",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/are-gone-daizy-564146"
    ]
   },
   {
@@ -2591,7 +2621,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$20.00",
+   "price": "$30.00",
    "genres": [
     "house",
     "tech house"
@@ -12154,6 +12184,31 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/bayonne-07-mar",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:564147",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-03-07",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-2Q91VA?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-564147"
+   ]
   },
   {
    "id": "zeyzey:passion-pit-09-mar",
