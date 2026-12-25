@@ -935,7 +935,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$25.00",
+   "price": "$30.00",
    "genres": [
     "house",
     "tech house"
@@ -1283,6 +1283,28 @@
    "alt_urls": [
     "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunkiss-sunday-daer-dayclub-207857"
    ]
+  },
+  {
+   "id": "shotgun:bingo-bailable",
+   "source": "shotgun",
+   "title": "Bingo Bailable",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-27T18:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/bingo-bailable"
   },
   {
    "id": "shotgun:rock-steady-swap-meet-open-decks-car-bike-meetup",
@@ -2456,7 +2478,10 @@
    "address": "",
    "ages": "",
    "price": "$347.75",
-   "genres": [],
+   "genres": [
+    "house",
+    "disco"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
