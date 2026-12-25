@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452468-israelsunshinefr@mad-radio.miami-calendars
-DTSTAMP:20261224T161810Z
-LAST-MODIFIED:20261224T161810Z
-SEQUENCE:1
-DTSTART:20261224T020000Z
-DTEND:20261224T080000Z
-SUMMARY:Israel Sunshine & Friends
-LOCATION:Mad Radio
-DESCRIPTION:Tags: deep house\, progressive house\, tech house\nAges: 25+\nh
- ttps://shotgun.live/en/events/madradiomiami122326
-URL:https://shotgun.live/en/events/madradiomiami122326
-STATUS:CONFIRMED
-CATEGORIES:deep house,progressive house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:madradiomiami122526@shotgun.live
 DTSTAMP:20261224T101810Z
 LAST-MODIFIED:20261224T101810Z
