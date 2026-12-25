@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4452559-zeus",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Zeus",
-   "artists": [
-    "Zeus Morillo"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-24",
@@ -20,20 +18,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/e11even/zeus-at-e11even",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/zeus-morillo-559334"
-   ]
+   "url": "https://spkeasy.com/e11even/zeus-at-e11even"
   },
   {
    "id": "19hz:4452564-sydneybluelladar",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sydney Blu Ella Darr, Mori, Inaya, Mish",
-   "artists": [
-    "Sydney Blu",
-    "Ella Darr",
-    "Inaya"
-   ],
+   "artists": [],
    "venue": "Aire",
    "venue_slug": null,
    "date": "2026-12-24",
@@ -50,14 +41,11 @@
    "genres_inferred": false,
    "organizer": "Pitchpark Events, Aire Miami",
    "description": "",
-   "url": "https://shotgun.live/en/events/sydney-blu-dec-24",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sydney-blu-ella-darr-562262"
-   ]
+   "url": "https://shotgun.live/en/events/sydney-blu-dec-24"
   },
   {
    "id": "19hz:4452568-secretthursdaysf",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Secret Thursdays: Facee, Rsa, Lamak, Santos, Luidanzi + Spyridon, Reydel, Twoj",
    "artists": [],
    "venue": "Do Not Sit On The Furniture",
@@ -76,10 +64,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://ra.co/events/2604224",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/secret-thursdays-559323"
-   ]
+   "url": "https://ra.co/events/2604224"
   },
   {
    "id": "19hz:4452574-berin",
@@ -120,30 +105,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "shotgun:xmas-x-the-hall-x-shyft-x-circle",
-   "source": "shotgun",
-   "title": "Xmas X The Hall X Shyft X Circle",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-24",
-   "start": "2026-12-25T04:59:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$45.40",
-   "genres": [
-    "indie dance",
-    "tech house",
-    "melodic house & techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/xmas-x-the-hall-x-shyft-x-circle"
   },
   {
    "id": "19hz:4452640-joezi",
@@ -1414,6 +1375,30 @@
    "organizer": "",
    "description": "",
    "url": "https://www.therumor.com/p/jagr"
+  },
+  {
+   "id": "shotgun:tingz-soundsystem-global-sounds",
+   "source": "shotgun",
+   "title": "Tingz Soundsystem : Global Sounds",
+   "artists": [],
+   "venue": "West Palm Beach",
+   "venue_slug": null,
+   "date": "2026-12-27",
+   "start": "2026-12-27T22:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "house",
+    "jersey club",
+    "drum & bass"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/tingz-soundsystem-global-sounds"
   },
   {
    "id": "19hz:4452840-guygerber",
@@ -2986,7 +2971,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $20",
+   "price": "From $30",
    "genres": [
     "progressive house",
     "tech house"
