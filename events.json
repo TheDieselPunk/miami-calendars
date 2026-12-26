@@ -396,7 +396,7 @@
   {
    "id": "dice:6af7760bfd864c0001b6da48",
    "source": "19hz+dice+edmtrain",
-   "title": "DJ Three b2b Öona Dahl",
+   "title": "Differ b2b Milagros Espada (All Night Long)",
    "artists": [
     "DJ Three",
     "Öona Dahl",
@@ -1052,6 +1052,34 @@
    "organizer": "",
    "description": "",
    "url": "https://www.therumor.com/p/siegelferny"
+  },
+  {
+   "id": "shotgun:the-night-after",
+   "source": "shotgun",
+   "title": "The Night After",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2026-12-26",
+   "start": "2026-12-27T03:00:00+00:00",
+   "end": "2026-12-27T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "Surprise Christmas gift 10$ for 18+ Free for 21+ Must Bring Physical ID",
+   "url": "https://shotgun.live/en/events/the-night-after",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2026-12-25T22:43:12.000Z"
   },
   {
    "id": "19hz:4452763-newyearsweekpass",

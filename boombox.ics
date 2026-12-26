@@ -8,6 +8,23 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
+UID:the-night-after@shotgun.live
+DTSTAMP:20261226T041812Z
+LAST-MODIFIED:20261226T041812Z
+SEQUENCE:0
+DTSTART:20261227T030000Z
+DTEND:20261227T090000Z
+SUMMARY:The Night After
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Surprise Christmas gift 10$ for 18+ Free for 21+ Must Bring Phy
+ sical ID\nTickets: RSVP Free\nhttps://shotgun.live/en/events/the-night-aft
+ er
+URL:https://shotgun.live/en/events/the-night-after
+STATUS:CONFIRMED
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
 UID:new-years-eve-party@shotgun.live
 DTSTAMP:20261224T041818Z
 LAST-MODIFIED:20261224T041818Z
