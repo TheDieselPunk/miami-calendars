@@ -1,112 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4452559-zeus",
-   "source": "19hz",
-   "title": "Zeus",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": "2026-12-25T01:00:00+00:00",
-   "end": "2026-12-25T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "Free w/RSVP b4 midnight / $23-34",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/e11even/zeus-at-e11even"
-  },
-  {
-   "id": "19hz:4452564-sydneybluelladar",
-   "source": "19hz",
-   "title": "Sydney Blu Ella Darr, Mori, Inaya, Mish",
-   "artists": [],
-   "venue": "Aire",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": "2026-12-25T02:00:00+00:00",
-   "end": "2026-12-25T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp b4 midnight / $20+",
-   "genres": [
-    "afro house",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Pitchpark Events, Aire Miami",
-   "description": "",
-   "url": "https://shotgun.live/en/events/sydney-blu-dec-24"
-  },
-  {
-   "id": "19hz:4452568-secretthursdaysf",
-   "source": "19hz",
-   "title": "Secret Thursdays: Facee, Rsa, Lamak, Santos, Luidanzi + Spyridon, Reydel, Twoj",
-   "artists": [],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": "2026-12-25T03:00:00+00:00",
-   "end": "2026-12-25T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "free w/rsvp b4 midnight ladies / $18-30",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2604224"
-  },
-  {
-   "id": "19hz:4452574-berin",
-   "source": "19hz",
-   "title": "Berin",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": "2026-12-25T04:30:00+00:00",
-   "end": "2026-12-25T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "19hz:4452574-onoma",
-   "source": "19hz",
-   "title": "Onoma",
-   "artists": [],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-12-24",
-   "start": "2026-12-25T04:30:00+00:00",
-   "end": "2026-12-25T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/"
-  },
-  {
    "id": "19hz:4452640-joezi",
    "source": "19hz",
    "title": "Joezi",
@@ -161,30 +55,6 @@
    ]
   },
   {
-   "id": "shotgun:after-christmas-dec-25",
-   "source": "shotgun",
-   "title": "After Christmas",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-25",
-   "start": "2026-12-26T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "progressive house",
-    "house",
-    "indie"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/after-christmas-dec-25"
-  },
-  {
    "id": "dice:6b2497261ef6ac0001110be3",
    "source": "dice",
    "title": "CHRISTMAS RAVE",
@@ -209,39 +79,30 @@
    "cancelled": false
   },
   {
-   "id": "shotgun:madradiomiami122526",
-   "source": "19hz+edmtrain+shotgun",
+   "id": "19hz:4452660-loufloresfriends",
+   "source": "19hz+edmtrain",
    "title": "Lou Flores & Friends",
    "artists": [
     "Lou Flores"
    ],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-25",
    "start": "2026-12-26T02:00:00+00:00",
    "end": "2026-12-26T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "21+",
-   "price": "$21.80",
+   "price": "Free w/RSVP b4 midnight ladies / $22",
    "genres": [
     "tech house",
     "techno"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
+   "organizer": "",
+   "description": "",
    "url": "https://shotgun.live/en/events/madradiomiami122526",
-   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-21T15:34:45.000Z",
    "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami122526",
     "https://edmtrain.com/miami-fl/lou-flores-562939"
    ]
   },
@@ -267,55 +128,6 @@
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/gamer-rave-555574"
    ]
-  },
-  {
-   "id": "shotgun:bloom-m2-9",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
-   "artists": [
-    "Ian Ace",
-    "Tiffany Romero",
-    "Leo Rojas"
-   ],
-   "venue": "Club M2 Miami",
-   "venue_slug": null,
-   "date": "2026-12-25",
-   "start": "2026-12-26T03:00:00+00:00",
-   "end": "2026-12-26T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$20.00",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/bloom-m2-9",
-   "alt_urls": [
-    "https://shotgun.live/en/events/bloom-m2-9",
-    "https://edmtrain.com/miami-fl/ctrl-room-ian-ace-563472"
-   ]
-  },
-  {
-   "id": "hardrock:207839",
-   "source": "venue",
-   "title": "All Day K",
-   "artists": [],
-   "venue": "DAER Nightclub",
-   "venue_slug": "daer",
-   "date": "2026-12-25",
-   "start": "2026-12-26T03:00:00+00:00",
-   "end": "2026-12-26T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207839",
-   "generic_title": false
   },
   {
    "id": "19hz:4452664-sebastienlegersu",
@@ -345,29 +157,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/sebastien-leger-547917"
    ]
-  },
-  {
-   "id": "shotgun:mints-on-the-house-dec-25",
-   "source": "shotgun",
-   "title": "Mints On The House",
-   "artists": [],
-   "venue": "EDGE Miami",
-   "venue_slug": null,
-   "date": "2026-12-25",
-   "start": "2026-12-26T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$22.70",
-   "genres": [
-    "house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/mints-on-the-house-dec-25"
   },
   {
    "id": "19hz:4452664-naughtivityftjoe",
@@ -444,6 +233,33 @@
    "organizer": "",
    "description": "",
    "url": "https://www.therumor.com/p/nick"
+  },
+  {
+   "id": "19hz:4452664-ctrlroomianaceti",
+   "source": "19hz+edmtrain",
+   "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
+   "artists": [
+    "Ian Ace",
+    "Tiffany Romero",
+    "Leo Rojas"
+   ],
+   "venue": "M2",
+   "venue_slug": null,
+   "date": "2026-12-25",
+   "start": "2026-12-26T03:00:00+00:00",
+   "end": "2026-12-26T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "Free w/RSVP b4 midnight / $20",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "Pitchpark Events",
+   "description": "",
+   "url": "https://shotgun.live/en/events/bloom-m2-9",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ctrl-room-ian-ace-563472"
+   ]
   },
   {
    "id": "19hz:4452664-thepickle",
@@ -1122,7 +938,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $20",
+   "price": "From $25",
    "genres": [
     "tech house"
    ],
