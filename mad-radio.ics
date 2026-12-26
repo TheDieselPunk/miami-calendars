@@ -9,16 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452660-loufloresfriends@mad-radio.miami-calendars
-DTSTAMP:20261226T101807Z
-LAST-MODIFIED:20261226T101807Z
-SEQUENCE:0
+DTSTAMP:20261226T161834Z
+LAST-MODIFIED:20261226T161834Z
+SEQUENCE:1
 DTSTART:20261226T020000Z
 DTEND:20261226T080000Z
 SUMMARY:Lou Flores & Friends
 LOCATION:Mad Radio
-DESCRIPTION:Lineup: Lou Flores\nTags: tech house\, techno\nAges: 21+\nhttps
- ://shotgun.live/en/events/madradiomiami122526\nhttps://edmtrain.com/miami-
- fl/lou-flores-562939
+DESCRIPTION:Tags: tech house\, techno\nAges: 21+\nhttps://shotgun.live/en/e
+ vents/madradiomiami122526
 URL:https://shotgun.live/en/events/madradiomiami122526
 STATUS:CONFIRMED
 CATEGORIES:tech house,techno

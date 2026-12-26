@@ -26,11 +26,9 @@
   },
   {
    "id": "19hz:4452655-am75",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Am75",
-   "artists": [
-    "AM75"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-25",
@@ -49,42 +47,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/e11even/am75-at-e11even",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/am75-555532"
-   ]
-  },
-  {
-   "id": "dice:6b2497261ef6ac0001110be3",
-   "source": "dice",
-   "title": "CHRISTMAS RAVE",
-   "artists": [],
-   "venue": "Kemistry",
-   "venue_slug": "kemistry",
-   "date": "2026-12-25",
-   "start": "2026-12-26T02:00:00+00:00",
-   "end": "2026-12-26T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "bass",
-    "dubstep"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b2497261ef6ac0001110be3",
-   "cancelled": false
+   "url": "https://spkeasy.com/e11even/am75-at-e11even"
   },
   {
    "id": "19hz:4452660-loufloresfriends",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Lou Flores & Friends",
-   "artists": [
-    "Lou Flores"
-   ],
+   "artists": [],
    "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-25",
@@ -101,14 +70,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami122526",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lou-flores-562939"
-   ]
+   "url": "https://shotgun.live/en/events/madradiomiami122526"
   },
   {
    "id": "19hz:4452660-gamerravenightma",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Gamer Rave | Nightmare On Christmas",
    "artists": [],
    "venue": "Munchie's Pizza Club",
@@ -124,18 +90,13 @@
    "genres_inferred": false,
    "organizer": "Munchie's Pizza Club",
    "description": "",
-   "url": "https://www.eventbrite.com/e/1225-gamer-rave-nightmare-on-christmas-munchies-fort-lauderdale-tickets-2005222555643",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/gamer-rave-555574"
-   ]
+   "url": "https://www.eventbrite.com/e/1225-gamer-rave-nightmare-on-christmas-munchies-fort-lauderdale-tickets-2005222555643"
   },
   {
    "id": "19hz:4452664-sebastienlegersu",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sebastien Leger, Surreal Flight, Lucas Zarate",
-   "artists": [
-    "Sébastien Léger"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-25",
@@ -153,10 +114,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/nvrp53-sbastien-lger-lost-miracle-25th-dec-do-not-sit-on-the-furniture-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sebastien-leger-547917"
-   ]
+   "url": "https://dice.fm/event/nvrp53-sbastien-lger-lost-miracle-25th-dec-do-not-sit-on-the-furniture-miami-beach-tickets"
   },
   {
    "id": "19hz:4452664-naughtivityftjoe",
@@ -183,23 +141,19 @@
    "url": "https://dice.fm/event/ekoky2-naughtivity-ft-joe-pacheco-25th-dec-eagle-wilton-manors-wilton-manors-tickets"
   },
   {
-   "id": "dice:6af7760bfd864c0001b6da48",
-   "source": "19hz+dice+edmtrain",
-   "title": "Differ b2b Milagros Espada (All Night Long)",
-   "artists": [
-    "DJ Three",
-    "Öona Dahl",
-    "DIFFER"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "id": "19hz:4452664-djthreeb2boonada",
+   "source": "19hz",
+   "title": "DJ Three b2b Oona Dahl, Differ",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-25",
    "start": "2026-12-26T03:00:00+00:00",
    "end": "2026-12-26T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
-   "price": "From $7",
+   "price": "$7+",
    "genres": [
     "deep house",
     "funky house"
@@ -207,12 +161,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-sound-room-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/dj-three-oona-dahl-552859"
-   ]
+   "url": "https://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-sound-room-miami-miami-tickets"
   },
   {
    "id": "19hz:4452664-nickzehl",
@@ -236,13 +185,9 @@
   },
   {
    "id": "19hz:4452664-ctrlroomianaceti",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Ctrl Room: Ian Ace, Tiffany Romero, Leo Rojas",
-   "artists": [
-    "Ian Ace",
-    "Tiffany Romero",
-    "Leo Rojas"
-   ],
+   "artists": [],
    "venue": "M2",
    "venue_slug": null,
    "date": "2026-12-25",
@@ -256,10 +201,7 @@
    "genres_inferred": false,
    "organizer": "Pitchpark Events",
    "description": "",
-   "url": "https://shotgun.live/en/events/bloom-m2-9",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/ctrl-room-ian-ace-563472"
-   ]
+   "url": "https://shotgun.live/en/events/bloom-m2-9"
   },
   {
    "id": "19hz:4452664-thepickle",
@@ -345,31 +287,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:558176",
-   "source": "edmtrain",
-   "title": "Joe Pacheco",
-   "artists": [
-    "Joe Pacheco"
-   ],
-   "venue": "Eagle Wilton Manors",
-   "venue_slug": null,
-   "date": "2026-12-25",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/ekoky2?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/joe-pacheco-558176"
-   ]
   },
   {
    "id": "hardrock:207856",
@@ -13131,6 +13048,30 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/meldrop-15-apr",
    "cancelled": false
+  },
+  {
+   "id": "shotgun:vanished-dance",
+   "source": "shotgun",
+   "title": "Vanished & Dance",
+   "artists": [],
+   "venue": "Miami, United States 🇺🇸",
+   "venue_slug": null,
+   "date": "2027-04-16",
+   "start": "2027-04-17T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$7.00",
+   "genres": [
+    "dance",
+    "indie dance",
+    "electro"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/vanished-dance"
   },
   {
    "id": "zeyzey:rehash-24-apr",
