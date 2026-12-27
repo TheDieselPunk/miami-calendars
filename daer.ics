@@ -9,17 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452720-damagedgoods@daer.miami-calendars
-DTSTAMP:20261227T101812Z
-LAST-MODIFIED:20261227T101812Z
-SEQUENCE:0
+DTSTAMP:20261227T161805Z
+LAST-MODIFIED:20261227T161805Z
+SEQUENCE:1
 DTSTART:20261226T170000Z
 DTEND:20261227T000000Z
 SUMMARY:Damaged Goods
 LOCATION:Daer Dayclub\, Hollywood
-DESCRIPTION:Lineup: Damaged Goods\nTags: hip-hop\, trap\nAges: 21+\nhttps:/
- /www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th
- -daer-dayclub-207856\nhttps://edmtrain.com/fort-lauderdale-fl/damaged-good
- s-563934
+DESCRIPTION:Tags: hip-hop\, trap\nAges: 21+\nhttps://www.tixr.com/groups/da
+ erdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856
 URL:https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-dec
  ember-26th-daer-dayclub-207856
 STATUS:CONFIRMED

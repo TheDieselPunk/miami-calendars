@@ -8,21 +8,51 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea21817426be0001f0121d@club-space.miami-calendars
-DTSTAMP:20261227T041815Z
-LAST-MODIFIED:20261227T041815Z
-SEQUENCE:7
+UID:19hz-4452763-newyearsweekpass@club-space.miami-calendars
+DTSTAMP:20261227T161805Z
+LAST-MODIFIED:20261227T161805Z
+SEQUENCE:0
 DTSTART:20261227T040000Z
-DTEND:20261227T200000Z
-SUMMARY:WHYNOTUS: Nic Fanciulli + Malone Morez + Calussa + Tony Guerra
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Nic Fanciulli\, Malóne Morez\, Calussa\, Tony Guerra\n
- Tags: dembow\, house\, latin club\, reggaeton\, tech house\, techno\nAges:
-  21+\nhttps://dice.fm/event/6ae3a8f91f749d0001df854b\nhttps://edmtrain.com
- /miami-fl/whynotus-nic-fanciulli-549796
+DTEND:20261227T190000Z
+SUMMARY:New Years Week Pass 2026
+LOCATION:Club Space
+DESCRIPTION:Tags: house\, techno\nAges: 21+\nhttps://dice.fm/event/6ae3a8f9
+ 1f749d0001df854b
 URL:https://dice.fm/event/6ae3a8f91f749d0001df854b
 STATUS:CONFIRMED
-CATEGORIES:dembow,house,latin club,reggaeton,tech house,techno
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4452763-nicfanciullimalo@club-space.miami-calendars
+DTSTAMP:20261227T161805Z
+LAST-MODIFIED:20261227T161805Z
+SEQUENCE:0
+DTSTART:20261227T040000Z
+DTEND:20261227T200000Z
+SUMMARY:Nic Fanciulli\, Malone Morez\, Calussa
+LOCATION:Club Space
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/6aea21817426
+ be0001f0121d
+URL:https://dice.fm/event/6aea21817426be0001f0121d
+STATUS:CONFIRMED
+CATEGORIES:tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4452763-perreodelpasadoc@club-space.miami-calendars
+DTSTAMP:20261227T161805Z
+LAST-MODIFIED:20261227T161805Z
+SEQUENCE:0
+DTSTART:20261227T040000Z
+DTEND:20261227T110000Z
+SUMMARY:Perreo Del Pasado: Capricorn Christmas
+LOCATION:The Ground At Club Space
+DESCRIPTION:Tags: dembow\, latin club\, reggaeton\nAges: 18+\nhttps://dice.
+ fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?
+ lng=es
+URL:https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miam
+ i-miami-tickets?lng=es
+STATUS:CONFIRMED
+CATEGORIES:dembow,latin club,reggaeton
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aea21d01652850001c84cb3@club-space.miami-calendars

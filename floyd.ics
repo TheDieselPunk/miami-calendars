@@ -9,17 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452763-reflectbestehira@floyd.miami-calendars
-DTSTAMP:20261227T101812Z
-LAST-MODIFIED:20261227T101812Z
-SEQUENCE:0
+DTSTAMP:20261227T161805Z
+LAST-MODIFIED:20261227T161805Z
+SEQUENCE:1
 DTSTART:20261227T040000Z
 DTEND:20261227T100000Z
 SUMMARY:RE:FLECT: Beste Hira\, Max Stern & Shir Miya
 LOCATION:Floyd Miami
-DESCRIPTION:Lineup: Beste Hira\, Max Stern\, Shir Miya\nTags: progressive h
- ouse\, tech house\nAges: 21+\nhttps://dice.fm/event/yy28op-reflect-beste-h
- ira-max-stern-shir-miya-26th-dec-floyd-miami-miami-tickets\nhttps://edmtra
- in.com/miami-fl/re-flect-beste-hira-549831
+DESCRIPTION:Tags: progressive house\, tech house\nAges: 21+\nhttps://dice.f
+ m/event/yy28op-reflect-beste-hira-max-stern-shir-miya-26th-dec-floyd-miami
+ -miami-tickets
 URL:https://dice.fm/event/yy28op-reflect-beste-hira-max-stern-shir-miya-26t
  h-dec-floyd-miami-miami-tickets
 STATUS:CONFIRMED

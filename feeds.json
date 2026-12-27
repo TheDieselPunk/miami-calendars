@@ -3,7 +3,7 @@
   "slug": "club-space",
   "name": "Club Space",
   "file": "club-space.ics",
-  "events": 20,
+  "events": 22,
   "estimated_times": 0,
   "next": "2026-12-26",
   "sources": [
@@ -45,9 +45,9 @@
   "slug": "domicile",
   "name": "Domicile",
   "file": "domicile.ics",
-  "events": 10,
-  "estimated_times": 2,
-  "next": "2026-12-26",
+  "events": 9,
+  "estimated_times": 1,
+  "next": "2026-12-27",
   "sources": [
    "19hz",
    "edmtrain"
@@ -73,7 +73,7 @@
   "name": "Kemistry (Fort Lauderdale)",
   "file": "kemistry.ics",
   "events": 20,
-  "estimated_times": 4,
+  "estimated_times": 3,
   "next": "2026-12-26",
   "sources": [
    "19hz",
@@ -115,8 +115,8 @@
   "slug": "mad-radio",
   "name": "Mad Radio Miami",
   "file": "mad-radio.ics",
-  "events": 22,
-  "estimated_times": 1,
+  "events": 21,
+  "estimated_times": 0,
   "next": "2026-12-26",
   "sources": [
    "19hz",

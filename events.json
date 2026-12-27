@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4452720-damagedgoods",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Damaged Goods",
-   "artists": [
-    "Damaged Goods"
-   ],
+   "artists": [],
    "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-26",
@@ -23,18 +21,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856",
-   "alt_urls": [
-    "https://edmtrain.com/fort-lauderdale-fl/damaged-goods-563934"
-   ]
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856"
   },
   {
    "id": "19hz:4452736-soundsofrituals",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Sounds Of Rituals",
-   "artists": [
-    "Sounds of Rituals"
-   ],
+   "artists": [],
    "venue": "Palm Tree Club",
    "venue_slug": null,
    "date": "2026-12-26",
@@ -50,18 +43,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://posh.vip/e/sounds-of-rituals-presented-by-palm-tree-club-miami-1",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/sounds-of-rituals-552964"
-   ]
+   "url": "https://posh.vip/e/sounds-of-rituals-presented-by-palm-tree-club-miami-1"
   },
   {
    "id": "19hz:4452751-leondis",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Leondis",
-   "artists": [
-    "Leondis"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-26",
@@ -77,10 +65,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/e11even/leondis-at-e11even",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/leondis-550542"
-   ]
+   "url": "https://spkeasy.com/e11even/leondis-at-e11even"
   },
   {
    "id": "19hz:4452756-sambaronihannale",
@@ -153,41 +138,10 @@
    "url": "https://shotgun.live/en/events/madradiomiami122626"
   },
   {
-   "id": "edmtrain:562940",
-   "source": "edmtrain",
-   "title": "DJ ray, EZ Dee",
-   "artists": [
-    "DJ ray",
-    "EZ Dee"
-   ],
-   "venue": "Mad Radio Miami",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-26",
-   "start": "2026-12-27T02:00:00+00:00",
-   "end": "2026-12-27T08:00:00+00:00",
-   "time_estimated": true,
-   "address": "7700 Biscayne Blvd, Miami, FL 33138, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "deep house",
-    "house"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/madradiomiami122626?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dj-ray-ez-dee-562940"
-   ]
-  },
-  {
    "id": "19hz:4452756-guymantzur",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Guy Mantzur",
-   "artists": [
-    "Guy Mantzur"
-   ],
+   "artists": [],
    "venue": "Upside",
    "venue_slug": null,
    "date": "2026-12-26",
@@ -205,19 +159,13 @@
    "genres_inferred": false,
    "organizer": "Apex",
    "description": "",
-   "url": "https://dice.fm/event/m2by9k-guy-mantzur-26th-dec-upside-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/guy-mantzur-556783"
-   ]
+   "url": "https://dice.fm/event/m2by9k-guy-mantzur-26th-dec-upside-miami-tickets"
   },
   {
    "id": "tablelist:8e209a3f1c0ffbeb",
-   "source": "19hz+edmtrain+tablelist",
+   "source": "19hz+tablelist",
    "title": "Danny Kravit",
-   "artists": [
-    "Danny Krivit",
-    "Roy Davis Jr."
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-26",
@@ -237,18 +185,14 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/8e209a3f1c0ffbeb",
    "alt_urls": [
-    "https://app.opendate.io/e/danny-krivit-roy-davis-jr-free-entry-december-26-2026-722229?default_theme=true",
-    "https://edmtrain.com/miami-fl/danny-krivit-roy-davis-jr-550631"
+    "https://app.opendate.io/e/danny-krivit-roy-davis-jr-free-entry-december-26-2026-722229?default_theme=true"
    ]
   },
   {
    "id": "19hz:4452760-deemonterosurrea",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Dee Montero, Surreal Flight",
-   "artists": [
-    "Dee Montero",
-    "Lucas Zárate"
-   ],
+   "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
    "date": "2026-12-26",
@@ -265,40 +209,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ad747334276240001e35b4b",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dee-montero-lucas-zarate-546503"
-   ]
-  },
-  {
-   "id": "edmtrain:564146",
-   "source": "edmtrain",
-   "title": "Åre:gone, Daizy, Rimaye, Grant Sabadash",
-   "artists": [
-    "Åre:gone",
-    "Daizy",
-    "Rimaye",
-    "Grant Sabadash"
-   ],
-   "venue": "Domicile Miami",
-   "venue_slug": "domicile",
-   "date": "2026-12-26",
-   "start": "2026-12-27T03:00:00+00:00",
-   "end": "2026-12-27T10:00:00+00:00",
-   "time_estimated": true,
-   "address": "2900 NW 7th Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "techno"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2616163",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/are-gone-daizy-564146"
-   ]
+   "url": "https://dice.fm/event/6ad747334276240001e35b4b"
   },
   {
    "id": "19hz:4452760-oscarg",
@@ -323,20 +234,17 @@
    "url": "https://dice.fm/event/bvldgm-oscar-g-26th-dec-edge-miami-miami-tickets"
   },
   {
-   "id": "dice:6b19d1bea979d7000159a8a0",
-   "source": "19hz+dice+edmtrain",
+   "id": "19hz:4452760-klaudiealezsandr",
+   "source": "19hz",
    "title": "Klaudie & Alezsandro",
-   "artists": [
-    "Klaudie",
-    "Alezsandro"
-   ],
-   "venue": "Jolene Sound Room Miami",
+   "artists": [],
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-26",
    "start": "2026-12-27T03:00:00+00:00",
    "end": "2026-12-27T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
    "price": "$10",
    "genres": [
@@ -345,32 +253,22 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/vv3m26-klaudie-alezsandro-26th-dec-jolene-sound-room-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/vv3m26-klaudie-alezsandro-26th-dec-jolene-sound-room-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/klaudie-alezsandro-559823"
-   ]
+   "url": "https://dice.fm/event/vv3m26-klaudie-alezsandro-26th-dec-jolene-sound-room-miami-miami-tickets"
   },
   {
-   "id": "dice:6a60e5e3f0b16700018157d5",
-   "source": "19hz+dice+edmtrain",
-   "title": "AVELLO",
-   "artists": [
-    "AVELLO",
-    "Foundsound",
-    "Afterhrz",
-    "Vipete"
-   ],
+   "id": "19hz:4452760-avello",
+   "source": "19hz",
+   "title": "Avello",
+   "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
    "date": "2026-12-26",
    "start": "2026-12-27T03:00:00+00:00",
    "end": "2026-12-27T09:00:00+00:00",
    "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "address": "Fort Lauderdale",
    "ages": "18+",
-   "price": "From $46",
+   "price": "$39.67",
    "genres": [
     "bass music",
     "dubstep"
@@ -378,12 +276,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/53m9ew-avello-26th-dec-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/53m9ew-avello-26th-dec-kemistry-fort-lauderdale-tickets",
-    "https://edmtrain.com/fort-lauderdale-fl/avello-foundsound-524557"
-   ]
+   "url": "https://dice.fm/event/53m9ew-avello-26th-dec-kemistry-fort-lauderdale-tickets"
   },
   {
    "id": "19hz:4452760-siegelscottysobe",
@@ -406,53 +299,55 @@
    "url": "https://www.therumor.com/p/siegelferny"
   },
   {
-   "id": "dice:6aea21817426be0001f0121d",
-   "source": "19hz+dice+edmtrain",
-   "title": "WHYNOTUS: Nic Fanciulli + Malone Morez + Calussa + Tony Guerra",
-   "artists": [
-    "Nic Fanciulli",
-    "Malóne Morez",
-    "Calussa",
-    "Tony Guerra"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4452763-newyearsweekpass",
+   "source": "19hz",
+   "title": "New Years Week Pass 2026",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-26",
    "start": "2026-12-27T04:00:00+00:00",
-   "end": "2026-12-27T20:00:00+00:00",
+   "end": "2026-12-27T19:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $30",
+   "price": "$200+",
    "genres": [
-    "dembow",
     "house",
-    "latin club",
-    "reggaeton",
-    "tech house",
     "techno"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6ae3a8f91f749d0001df854b",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6ae3a8f91f749d0001df854b",
-    "https://dice.fm/event/6aea21817426be0001f0121d",
-    "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es",
-    "https://edmtrain.com/miami-fl/whynotus-nic-fanciulli-549796"
-   ]
+   "url": "https://dice.fm/event/6ae3a8f91f749d0001df854b"
+  },
+  {
+   "id": "19hz:4452763-nicfanciullimalo",
+   "source": "19hz",
+   "title": "Nic Fanciulli, Malone Morez, Calussa",
+   "artists": [],
+   "venue": "Club Space",
+   "venue_slug": "club-space",
+   "date": "2026-12-26",
+   "start": "2026-12-27T04:00:00+00:00",
+   "end": "2026-12-27T20:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$20+",
+   "genres": [
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6aea21817426be0001f0121d"
   },
   {
    "id": "19hz:4452763-reflectbestehira",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "RE:FLECT: Beste Hira, Max Stern & Shir Miya",
-   "artists": [
-    "Beste Hira",
-    "Max Stern",
-    "Shir Miya"
-   ],
+   "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2026-12-26",
@@ -469,10 +364,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/yy28op-reflect-beste-hira-max-stern-shir-miya-26th-dec-floyd-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/re-flect-beste-hira-549831"
-   ]
+   "url": "https://dice.fm/event/yy28op-reflect-beste-hira-max-stern-shir-miya-26th-dec-floyd-miami-miami-tickets"
   },
   {
    "id": "19hz:4452763-eldiadespues",
@@ -496,6 +388,30 @@
    "organizer": "",
    "description": "",
    "url": "https://posh.vip/e/saturday-at-la-otra--8?a=marianeal243"
+  },
+  {
+   "id": "19hz:4452763-perreodelpasadoc",
+   "source": "19hz",
+   "title": "Perreo Del Pasado: Capricorn Christmas",
+   "artists": [],
+   "venue": "The Ground At Club Space",
+   "venue_slug": "club-space",
+   "date": "2026-12-26",
+   "start": "2026-12-27T04:00:00+00:00",
+   "end": "2026-12-27T11:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$15+",
+   "genres": [
+    "dembow",
+    "latin club",
+    "reggaeton"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es"
   },
   {
    "id": "19hz:4452766-joezi",
@@ -542,82 +458,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:560790",
-   "source": "edmtrain",
-   "title": "by Mantra: Sam Baroni, MR.FULLTIM€",
-   "artists": [
-    "Sam Baroni",
-    "MR.FULLTIM€"
-   ],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2026-12-26",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "111 NE 20th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://posh.vip/e/sam-baroni-by-mantra?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/by-mantra-sam-baroni-560790"
-   ]
-  },
-  {
-   "id": "edmtrain:551895",
-   "source": "edmtrain",
-   "title": "Oscar G, Oozzaa, SVP",
-   "artists": [
-    "Oscar G",
-    "Oozzaa",
-    "SVP"
-   ],
-   "venue": "Edge Miami",
-   "venue_slug": null,
-   "date": "2026-12-26",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/bvldgm?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/oscar-g-oozzaa-551895"
-   ]
-  },
-  {
-   "id": "edmtrain:555201",
-   "source": "edmtrain",
-   "title": "Skihouse",
-   "artists": [],
-   "venue": "Treehouse Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-26",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "323 23rd St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://www.etix.com/ticket/p/53885326",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/skihouse-555201"
-   ]
   },
   {
    "id": "hardrock:207857",
@@ -11603,9 +11443,9 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "edmtrain:562928",
-   "source": "edmtrain",
-   "title": "Chus & Ceballos",
+   "id": "dice:6b28f39a42d9430001980170",
+   "source": "dice+edmtrain",
+   "title": "CHUS & CEBALLOS",
    "artists": [
     "Chus & Ceballos"
    ],
@@ -11613,11 +11453,11 @@
    "venue_slug": "kemistry",
    "date": "2027-02-27",
    "start": "2027-02-28T03:00:00+00:00",
-   "end": "2027-02-28T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
+   "end": "2027-02-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "",
+   "price": "From $26",
    "genres": [
     "bass",
     "dubstep"
@@ -11625,7 +11465,8 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/qn277y?pid=d6342b83",
+   "url": "https://dice.fm/event/6b28f39a42d9430001980170",
+   "cancelled": false,
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928"
    ]
