@@ -289,36 +289,6 @@
    "url": "https://music.mila-miami.com/"
   },
   {
-   "id": "hardrock:207856",
-   "source": "19hz+edmtrain+venue",
-   "title": "Damaged Goods",
-   "artists": [
-    "Damaged Goods"
-   ],
-   "venue": "DAER Dayclub",
-   "venue_slug": "daer",
-   "date": "2026-12-26",
-   "start": "2026-12-26T17:00:00+00:00",
-   "end": "2026-12-26T23:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "21+",
-   "price": "free w/rsvp b4 2 ladies / $37+",
-   "genres": [
-    "hip-hop",
-    "trap"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/207856",
-   "generic_title": false,
-   "alt_urls": [
-    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856",
-    "https://edmtrain.com/fort-lauderdale-fl/damaged-goods-563934"
-   ]
-  },
-  {
    "id": "19hz:4452736-soundsofrituals",
    "source": "19hz+edmtrain",
    "title": "Sounds Of Rituals",
@@ -549,9 +519,11 @@
   },
   {
    "id": "hardrock:207840",
-   "source": "venue",
+   "source": "19hz+edmtrain+venue",
    "title": "Alex Sensation",
-   "artists": [],
+   "artists": [
+    "Damaged Goods"
+   ],
    "venue": "DAER Nightclub",
    "venue_slug": "daer",
    "date": "2026-12-26",
@@ -559,14 +531,21 @@
    "end": "2026-12-27T09:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "ages": "21+",
+   "price": "free w/rsvp b4 2 ladies / $37+",
+   "genres": [
+    "hip-hop",
+    "trap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/207840",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/saturday-december-26th-daer-dayclub-207856",
+    "https://edmtrain.com/fort-lauderdale-fl/damaged-goods-563934"
+   ]
   },
   {
    "id": "19hz:4452760-deemonterosurrea",
@@ -644,7 +623,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$30.00",
+   "price": "$40.00",
    "genres": [
     "house",
     "tech house"
@@ -695,7 +674,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10",
    "genres": [
     "house"
    ],
@@ -727,7 +706,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $40",
+   "price": "From $46",
    "genres": [
     "bass music",
     "dubstep"
@@ -810,7 +789,10 @@
    "ages": "21+",
    "price": "From $25",
    "genres": [
+    "dembow",
     "house",
+    "latin club",
+    "reggaeton",
     "tech house",
     "techno"
    ],
@@ -822,6 +804,7 @@
    "alt_urls": [
     "https://dice.fm/event/6ae3a8f91f749d0001df854b",
     "https://dice.fm/event/6aea21817426be0001f0121d",
+    "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es",
     "https://edmtrain.com/miami-fl/whynotus-nic-fanciulli-549796"
    ]
   },
@@ -879,34 +862,6 @@
    "organizer": "",
    "description": "",
    "url": "https://posh.vip/e/saturday-at-la-otra--8?a=marianeal243"
-  },
-  {
-   "id": "dice:6aea039753eca80001c88dc8",
-   "source": "19hz+dice",
-   "title": "Perreo Del Pasado",
-   "artists": [],
-   "venue": "The Ground Miami",
-   "venue_slug": "the-ground",
-   "date": "2026-12-26",
-   "start": "2026-12-27T04:00:00+00:00",
-   "end": "2026-12-27T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "18+",
-   "price": "From $15",
-   "genres": [
-    "dembow",
-    "latin club",
-    "reggaeton"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/pgomyl-perreo-del-pasado-26th-dec-the-ground-miami-miami-tickets?lng=es"
-   ]
   },
   {
    "id": "19hz:4452766-joezi",
@@ -6726,6 +6681,29 @@
    ]
   },
   {
+   "id": "edmtrain:564407",
+   "source": "edmtrain",
+   "title": "Sad Rave",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": null,
+   "date": "2027-01-16",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/sad-rave?utm_source=ig&utm_medium=social&utm_content=link_in_bio&t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/sad-rave-564407"
+   ]
+  },
+  {
    "id": "edmtrain:562628",
    "source": "edmtrain",
    "title": "DANSYN",
@@ -7926,6 +7904,38 @@
    "url": "https://posh.vip/e/xandra-presented-by-palm-tree-club-miami-1?t=edmtrain",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/xandra-562367"
+   ]
+  },
+  {
+   "id": "edmtrain:564410",
+   "source": "edmtrain",
+   "title": "FAMILY GUY VS SOUTH PARK VS AMERICAN DAD: jwelset, sossnoah, Serotone, SoundGuy, Wor$t Girl In Miami, alexveil, DJ Rednxte, Bellö",
+   "artists": [
+    "jwelset",
+    "sossnoah",
+    "Serotone",
+    "SoundGuy",
+    "Wor$t Girl In Miami",
+    "alexveil",
+    "DJ Rednxte",
+    "Bellö"
+   ],
+   "venue": "Stage Miami",
+   "venue_slug": null,
+   "date": "2027-01-23",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "7551 W 4th Ave, Hialeah, FL 33014, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/kandi-world?u=djdollvoid&_t=mwd7aeuw&os=ios&src=event_page&t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/family-guy-vs-south-park-vs-american-dad-jwelset-564410"
    ]
   },
   {
@@ -9822,6 +9832,29 @@
    ]
   },
   {
+   "id": "edmtrain:564408",
+   "source": "edmtrain",
+   "title": "Cringecore",
+   "artists": [],
+   "venue": "Miami",
+   "venue_slug": null,
+   "date": "2027-02-06",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "Miami, FL, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/cringecore-fest?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/cringecore-564408"
+   ]
+  },
+  {
    "id": "hardrock:214373",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -11539,6 +11572,42 @@
    "alt_urls": [
     "https://dice.fm/event/bvbpmk-aerea-27th-feb-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/aerea-558963"
+   ]
+  },
+  {
+   "id": "edmtrain:564409",
+   "source": "edmtrain",
+   "title": "Furry Rave: jwelset, Tech Papi, cherubimm, $ixx$aint, SLVR, Alec Trilogy, Serotone, Dead Lotus, dep4rted, Gated Kix, ILovePuppies, Carot.Brat",
+   "artists": [
+    "jwelset",
+    "Tech Papi",
+    "cherubimm",
+    "$ixx$aint",
+    "SLVR",
+    "Alec Trilogy",
+    "Serotone",
+    "Dead Lotus",
+    "dep4rted",
+    "Gated Kix",
+    "ILovePuppies",
+    "Carot.Brat"
+   ],
+   "venue": "Stage Miami",
+   "venue_slug": null,
+   "date": "2027-02-27",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "7551 W 4th Ave, Hialeah, FL 33014, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/furry-rave?sg-share=cover&sg-channel=copyLink&uhandle=boyslikeumademesick&utm_campaign=share_event&utm_term=boyslikeumademesick&utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/furry-rave-jwelset-564409"
    ]
   },
   {
