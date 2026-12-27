@@ -121,6 +121,23 @@ URL:https://www.tixr.com/pr/edmtrain/170476
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:19hz-4453387-coffeeandbeatsxt@festivals.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270102T160000Z
+DTEND:20270102T200000Z
+SUMMARY:Coffeeandbeats X The Shorely: Ikonsanchez\, lachies\, Jakobi
+LOCATION:The Shorely At Marina Village\, Fort Lauderdale
+DESCRIPTION:Lineup: IKONSANCHEZ\, Lachies\, Jakobi\nTags: house\nPresented 
+ by: Coffeeandbeats\, The Shorely\nAges: 21+\nhttps://posh.vip/e/coffeeandb
+ eats-x-the-shorely-new-years-weekend\nhttps://edmtrain.com/fort-lauderdale
+ -fl/ikonsanchez-lachies-563386
+URL:https://posh.vip/e/coffeeandbeats-x-the-shorely-new-years-weekend
+STATUS:CONFIRMED
+CATEGORIES:house
+END:VEVENT
+BEGIN:VEVENT
 UID:edmtrain-523794@festivals.miami-calendars
 DTSTAMP:20260922T005009Z
 LAST-MODIFIED:20260922T005009Z
@@ -137,57 +154,39 @@ URL:https://www.tixr.com/pr/edmtrain/170476
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-563386@festivals.miami-calendars
-DTSTAMP:20261223T041757Z
-LAST-MODIFIED:20261223T041757Z
+UID:19hz-4454736-noraenpure@festivals.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
-DTSTART:20270102T200000Z
-DTEND:20270103T070000Z
-SUMMARY:IKONSANCHEZ\, Lachies\, Jakobi
-LOCATION:The Shorely At Marina Village\, 849 Seabreeze Blvd\, Fort Lauderda
- le\, FL 33316\, USA
-DESCRIPTION:Lineup: IKONSANCHEZ\, Lachies\, Jakobi\nTimes are an estimate f
- rom Festivals & one-offs's usual hours - the listing has no start time yet
- . Check the link.\nhttps://posh.vip/e/coffeeandbeats-x-the-shorely-new-yea
- rs-weekend?u=nickwolfram255&_t=mxyw45x4&os=ios&src=event_page&t=edmtrain\n
- https://edmtrain.com/fort-lauderdale-fl/ikonsanchez-lachies-563386
-URL:https://posh.vip/e/coffeeandbeats-x-the-shorely-new-years-weekend?u=nic
- kwolfram255&_t=mxyw45x4&os=ios&src=event_page&t=edmtrain
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:edmtrain-562659@festivals.miami-calendars
-DTSTAMP:20261219T101745Z
-LAST-MODIFIED:20261219T101745Z
-SEQUENCE:0
-DTSTART:20270116T200000Z
+DTSTART:20270116T170000Z
 DTEND:20270117T070000Z
 SUMMARY:Nora En Pure
-LOCATION:The Shorely At Marina Village\, 849 Seabreeze Blvd\, Fort Lauderda
- le\, FL 33316\, USA
-DESCRIPTION:Lineup: Nora En Pure\nTimes are an estimate from Festivals & on
- e-offs's usual hours - the listing has no start time yet. Check the link.
- \nhttps://www.eventbrite.com/e/2006559637892?aff=ebdimtedmtrain\nhttps://e
- dmtrain.com/fort-lauderdale-fl/nora-en-pure-562659
-URL:https://www.eventbrite.com/e/2006559637892?aff=ebdimtedmtrain
+LOCATION:The Shorely At Marina Village\, Fort Lauderdale
+DESCRIPTION:Lineup: Nora En Pure\nTags: progressive house\nAges: 21+\nhttps
+ ://www.eventbrite.com/e/nora-en-pure-the-shorely-at-marina-village-tickets
+ -2006559637892\nhttps://edmtrain.com/fort-lauderdale-fl/nora-en-pure-56265
+ 9
+URL:https://www.eventbrite.com/e/nora-en-pure-the-shorely-at-marina-village
+ -tickets-2006559637892
 STATUS:CONFIRMED
+CATEGORIES:progressive house
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-563538@festivals.miami-calendars
-DTSTAMP:20261223T041757Z
-LAST-MODIFIED:20261223T041757Z
+UID:19hz-4454832-bakermat@festivals.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
-DTSTART:20270117T200000Z
-DTEND:20270118T070000Z
+DTSTART:20270117T170000Z
+DTEND:20270118T030000Z
 SUMMARY:Bakermat
-LOCATION:The Shorely At Marina Village\, 849 Seabreeze Blvd\, Fort Lauderda
- le\, FL 33316\, USA
-DESCRIPTION:Lineup: Bakermat\nTimes are an estimate from Festivals & one-of
- fs's usual hours - the listing has no start time yet. Check the link.\nhtt
- ps://www.eventbrite.com/e/2006925527277?aff=ebdimtedmtrain\nhttps://edmtra
- in.com/fort-lauderdale-fl/bakermat-563538
-URL:https://www.eventbrite.com/e/2006925527277?aff=ebdimtedmtrain
+LOCATION:The Shorely At Marina Village\, Fort Lauderdale
+DESCRIPTION:Lineup: Bakermat\nTags: deep house\nAges: 21+\nhttps://www.even
+ tbrite.com/e/bakermat-the-shorely-at-marina-village-tickets-2006925527277
+ \nhttps://edmtrain.com/fort-lauderdale-fl/bakermat-563538
+URL:https://www.eventbrite.com/e/bakermat-the-shorely-at-marina-village-tic
+ kets-2006925527277
 STATUS:CONFIRMED
+CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4455235-groovecruise@festivals.miami-calendars
@@ -218,6 +217,21 @@ DESCRIPTION:Times are an estimate from Festivals & one-offs's usual hours -
  ise.com/\nhttps://edmtrain.com/miami-fl/groove-cruise-miami-458944
 URL:https://www.groovecruise.com/
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4455340-blackroomthirdan@festivals.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270123T000000Z
+DTEND:20270123T080000Z
+SUMMARY:Black Room Third Anniversary Fest
+LOCATION:Casa Nube Wynwood
+DESCRIPTION:Tags: hard bounce\, hard groove\, hard techno\, house\, latin c
+ lub\nAges: 18+\nhttps://ra.co/events/2604465
+URL:https://ra.co/events/2604465
+STATUS:CONFIRMED
+CATEGORIES:hard bounce,hard groove,hard techno,house,latin club
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-458945@festivals.miami-calendars

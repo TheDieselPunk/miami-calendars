@@ -55,38 +55,97 @@ STATUS:CONFIRMED
 CATEGORIES:hard techno,schranz
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-560035@domicile.miami-calendars
-DTSTAMP:20261211T041803Z
-LAST-MODIFIED:20261211T041803Z
+UID:19hz-4453336-function@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
-DTSTART:20270124T030000Z
-DTEND:20270124T100000Z
-SUMMARY:Cera Khin\, Anxhela
-LOCATION:Domicile Miami\, 2900 NW 7th Ave\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: Cera Khin\, Anxhela\nTags (guess): techno\nTimes are an
-  estimate from Domicile's usual hours - the listing has no start time yet.
-  Check the link.\nhttps://dice.fm/event/ekol92?pid=d6342b83\nhttps://edmtr
- ain.com/miami-fl/cera-khin-anxhela-560035
-URL:https://dice.fm/event/ekol92?pid=d6342b83
+DTSTART:20270102T030000Z
+DTEND:20270102T100000Z
+SUMMARY:Function
+LOCATION:Domicile
+DESCRIPTION:Tags: techno\nAges: 18+\nhttps://dice.fm/event/6b2306d91ef92600
+ 01385eb6
+URL:https://dice.fm/event/6b2306d91ef9260001385eb6
 STATUS:CONFIRMED
 CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-561649@domicile.miami-calendars
-DTSTAMP:20261217T041754Z
-LAST-MODIFIED:20261217T041754Z
+UID:19hz-4454104-infinitusjaytole@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270110T030000Z
+DTEND:20270110T100000Z
+SUMMARY:Infinitus: Jay Toledo\, GNVR\, X13F
+LOCATION:Domicile
+DESCRIPTION:Tags: hard dance\, hard techno\nAges: 18+\nhttps://dice.fm/even
+ t/6b2457064c01ce0001183981
+URL:https://dice.fm/event/6b2457064c01ce0001183981
+STATUS:CONFIRMED
+CATEGORIES:hard dance,hard techno
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4455352-palinaladivabarb@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T100000Z
+SUMMARY:Palina La Diva & Barbara Lago
+LOCATION:Domicile
+DESCRIPTION:Tags: hard techno\, trance\nAges: 18+\nhttps://dice.fm/event/6b
+ 284414e9c9a30001b9102a
+URL:https://dice.fm/event/6b284414e9c9a30001b9102a
+STATUS:CONFIRMED
+CATEGORIES:hard techno,trance
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4455448-cerakhinanxhela@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270124T030000Z
+DTEND:20270124T100000Z
+SUMMARY:Cera Khin\, Anxhela
+LOCATION:Domicile
+DESCRIPTION:Lineup: Cera Khin\, Anxhela\nTags: hard techno\nAges: 18+\nhttp
+ s://dice.fm/event/6b1a0fa7899a4600013b7a4e\nhttps://edmtrain.com/miami-fl/
+ cera-khin-anxhela-560035
+URL:https://dice.fm/event/6b1a0fa7899a4600013b7a4e
+STATUS:CONFIRMED
+CATEGORIES:hard techno
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4456024-kxchrantimatterv@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
+DTSTART:20270130T030000Z
+DTEND:20270130T100000Z
+SUMMARY:Kx Chr\, Antimatter\, Vic1ous\, Oektta222
+LOCATION:Domicile
+DESCRIPTION:Tags: hard dance\, hard techno\nAges: 18+\nhttps://dice.fm/even
+ t/6b215e80313b770001b786ad
+URL:https://dice.fm/event/6b215e80313b770001b786ad
+STATUS:CONFIRMED
+CATEGORIES:hard dance,hard techno
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4456120-essencedjtryco3v@domicile.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
 DTSTART:20270131T030000Z
 DTEND:20270131T100000Z
-SUMMARY:essence: DJ TRY\, Co3vality\, Suzy Solar\, Tatiana
-LOCATION:Domicile Miami\, 2900 NW 7th Ave\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: DJ TRY\, Co3vality\, Suzy Solar\, Tatiana\nTags (guess)
- : techno\nTimes are an estimate from Domicile's usual hours - the listing 
- has no start time yet. Check the link.\nhttps://dice.fm/event/g75g2p?pid=d
- 6342b83\nhttps://edmtrain.com/miami-fl/essence-dj-try-561649
-URL:https://dice.fm/event/g75g2p?pid=d6342b83
+SUMMARY:Essence: DJ Try\, Co3vality\, Suzy Solar\, Tatiana
+LOCATION:Domicile
+DESCRIPTION:Lineup: DJ TRY\, Co3vality\, Suzy Solar\, Tatiana\nTags: tech t
+ rance\, trance\nPresented by: Corridor3\nAges: 18+\nhttps://dice.fm/event/
+ 6b1956f22553ad00013c29a3\nhttps://edmtrain.com/miami-fl/essence-dj-try-561
+ 649
+URL:https://dice.fm/event/6b1956f22553ad00013c29a3
 STATUS:CONFIRMED
-CATEGORIES:techno
+CATEGORIES:tech trance,trance
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-563949@domicile.miami-calendars

@@ -4,7 +4,7 @@
   "name": "Club Space",
   "file": "club-space.ics",
   "events": 20,
-  "estimated_times": 1,
+  "estimated_times": 0,
   "next": "2026-12-26",
   "sources": [
    "19hz",
@@ -45,8 +45,8 @@
   "slug": "domicile",
   "name": "Domicile",
   "file": "domicile.ics",
-  "events": 6,
-  "estimated_times": 4,
+  "events": 10,
+  "estimated_times": 2,
   "next": "2026-12-26",
   "sources": [
    "19hz",
@@ -86,9 +86,9 @@
   "slug": "boombox",
   "name": "The Boombox Miami",
   "file": "boombox.ics",
-  "events": 5,
+  "events": 4,
   "estimated_times": 0,
-  "next": "2026-12-26",
+  "next": "2026-12-31",
   "sources": [
    "shotgun"
   ],
@@ -115,9 +115,9 @@
   "slug": "mad-radio",
   "name": "Mad Radio Miami",
   "file": "mad-radio.ics",
-  "events": 21,
-  "estimated_times": 0,
-  "next": "2026-12-25",
+  "events": 22,
+  "estimated_times": 1,
+  "next": "2026-12-26",
   "sources": [
    "19hz",
    "edmtrain",
@@ -143,9 +143,9 @@
   "slug": "jolene",
   "name": "Jolene Sound Room",
   "file": "jolene.ics",
-  "events": 14,
+  "events": 13,
   "estimated_times": 0,
-  "next": "2026-12-25",
+  "next": "2026-12-26",
   "sources": [
    "19hz",
    "dice",
@@ -158,7 +158,7 @@
   "name": "Midline",
   "file": "midline.ics",
   "events": 9,
-  "estimated_times": 4,
+  "estimated_times": 1,
   "next": "2026-12-31",
   "sources": [
    "19hz",
@@ -170,8 +170,8 @@
   "slug": "festivals",
   "name": "Festivals & one-offs",
   "file": "festivals.ics",
-  "events": 47,
-  "estimated_times": 27,
+  "events": 48,
+  "estimated_times": 24,
   "next": "2026-12-27",
   "sources": [
    "19hz",

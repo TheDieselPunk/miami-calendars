@@ -41,21 +41,21 @@ URL:https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEyOT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559838@midline.miami-calendars
-DTSTAMP:20261210T041805Z
-LAST-MODIFIED:20261210T041805Z
+UID:19hz-4455352-shalloudjset@midline.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
 DTSTART:20270123T030000Z
 DTEND:20270123T080000Z
-SUMMARY:Shallou
-LOCATION:Midline Miami\, 2221 NW Miami Ct\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: Shallou\nTimes are an estimate from Midline's usual hou
- rs - the listing has no start time yet. Check the link.\nhttps://prod-nts-
- api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEzNzIwOjc=/clickthru\nht
- tps://edmtrain.com/miami-fl/shallou-559838
-URL:https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEzNz
- IwOjc=/clickthru
+SUMMARY:Shallou (DJ Set)
+LOCATION:Midline
+DESCRIPTION:Lineup: Shallou\nTags: downtempo\, house\, indie dance\nAges: 1
+ 8+\nhttps://wl.eventim.us/event/shallou-dj-set-midline-miami/713720?afflky
+ =Midline\nhttps://edmtrain.com/miami-fl/shallou-559838
+URL:https://wl.eventim.us/event/shallou-dj-set-midline-miami/713720?afflky=
+ Midline
 STATUS:CONFIRMED
+CATEGORIES:downtempo,house,indie dance
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4456024-heyz@midline.miami-calendars
@@ -74,38 +74,36 @@ STATUS:CONFIRMED
 CATEGORIES:bass music,dubstep,trap
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559650@midline.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
+UID:19hz-4458040-aheebrainstormto@midline.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
 DTSTART:20270220T030000Z
 DTEND:20270220T080000Z
-SUMMARY:AHEE\, Stylust
-LOCATION:Midline Miami\, 2221 NW Miami Ct\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: AHEE\, Stylust\nTimes are an estimate from Midline's us
- ual hours - the listing has no start time yet. Check the link.\nhttps://la
- ylo.com/ahee/m/bNCx1C?utm_source=ig&utm_medium=social&utm_content=link_in_
- bio&utm_id=97760_v0_s00_e0_tv3\nhttps://edmtrain.com/miami-fl/ahee-stylust
- -559650
-URL:https://laylo.com/ahee/m/bNCx1C?utm_source=ig&utm_medium=social&utm_con
- tent=link_in_bio&utm_id=97760_v0_s00_e0_tv3
+SUMMARY:Ahee: Brainstorm Tour
+LOCATION:Midline
+DESCRIPTION:Lineup: AHEE\, Stylust\nTags: bass music\, dubstep\, glitch-hop
+ \, trap\nAges: 18+\nhttps://wl.eventim.us/event/ahee-midline-miami/714012?
+ afflky=Midline\nhttps://edmtrain.com/miami-fl/ahee-stylust-559650
+URL:https://wl.eventim.us/event/ahee-midline-miami/714012?afflky=Midline
 STATUS:CONFIRMED
+CATEGORIES:bass music,dubstep,glitch-hop,trap
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-559715@midline.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
+UID:19hz-4458136-beauz@midline.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
 SEQUENCE:0
 DTSTART:20270221T030000Z
 DTEND:20270221T080000Z
-SUMMARY:BEAUZ
-LOCATION:Midline Miami\, 2221 NW Miami Ct\, Miami\, FL 33127\, USA
-DESCRIPTION:Lineup: BEAUZ\nTimes are an estimate from Midline's usual hours
-  - the listing has no start time yet. Check the link.\nhttps://wl.eventim.
- us/event/beauz-midline-miami/713719?afflky=Midline\nhttps://edmtrain.com/m
- iami-fl/beauz-559715
+SUMMARY:Beauz
+LOCATION:Midline
+DESCRIPTION:Lineup: BEAUZ\nTags: future bass\nAges: 18+\nhttps://wl.eventim
+ .us/event/beauz-midline-miami/713719?afflky=Midline\nhttps://edmtrain.com/
+ miami-fl/beauz-559715
 URL:https://wl.eventim.us/event/beauz-midline-miami/713719?afflky=Midline
 STATUS:CONFIRMED
+CATEGORIES:future bass
 END:VEVENT
 BEGIN:VEVENT
 UID:19hz-4458808-barelyaliveprese@midline.miami-calendars

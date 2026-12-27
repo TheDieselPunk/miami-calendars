@@ -8,14 +8,14 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea03471652850001b13939@floyd.miami-calendars
-DTSTAMP:20261221T101737Z
-LAST-MODIFIED:20261221T101737Z
-SEQUENCE:5
+UID:19hz-4452763-reflectbestehira@floyd.miami-calendars
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:0
 DTSTART:20261227T040000Z
 DTEND:20261227T100000Z
 SUMMARY:RE:FLECT: Beste Hira\, Max Stern & Shir Miya
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+LOCATION:Floyd Miami
 DESCRIPTION:Lineup: Beste Hira\, Max Stern\, Shir Miya\nTags: progressive h
  ouse\, tech house\nAges: 21+\nhttps://dice.fm/event/yy28op-reflect-beste-h
  ira-max-stern-shir-miya-26th-dec-floyd-miami-miami-tickets\nhttps://edmtra
@@ -108,19 +108,20 @@ CATEGORIES:house,minimal,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b19bda215c45600019a39dc@floyd.miami-calendars
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:2
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:3
 DTSTART:20270110T040000Z
 DTEND:20270110T100000Z
 SUMMARY:ODD: DJ Python + Ciel (Live)
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: DJ Python\, Ciel\nTags (guess): house\, techno\nhttps:/
- /dice.fm/event/6b19bda215c45600019a39dc\nhttps://edmtrain.com/miami-fl/dj-
- python-ciel-562911
-URL:https://dice.fm/event/6b19bda215c45600019a39dc
+DESCRIPTION:Lineup: DJ Python\, Ciel\nTags: deep house\nAges: 21+\nhttps://
+ dice.fm/event/r3yxdr-odd-dj-python-ciel-live-9th-jan-floyd-miami-miami-tic
+ kets\nhttps://edmtrain.com/miami-fl/dj-python-ciel-562911
+URL:https://dice.fm/event/r3yxdr-odd-dj-python-ciel-live-9th-jan-floyd-miam
+ i-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:deep house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b198cdc1fac9800011c6c6c@floyd.miami-calendars
@@ -223,19 +224,20 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b180f889c4b82000191d137@floyd.miami-calendars
-DTSTAMP:20261209T101751Z
-LAST-MODIFIED:20261209T101751Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270130T040000Z
 DTEND:20270130T100000Z
 SUMMARY:Bushbaby
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Bushbaby\nTags (guess): house\, techno\nhttps://dice.fm
- /event/6b180f889c4b82000191d137\nhttps://edmtrain.com/miami-fl/bushbaby-55
- 9363
-URL:https://dice.fm/event/6b180f889c4b82000191d137
+DESCRIPTION:Lineup: Bushbaby\nTags: uk bass\, uk garage\nAges: 21+\nhttps:/
+ /dice.fm/event/vv368d-bushbaby-29th-jan-floyd-miami-miami-tickets\nhttps:/
+ /edmtrain.com/miami-fl/bushbaby-559363
+URL:https://dice.fm/event/vv368d-bushbaby-29th-jan-floyd-miami-miami-ticket
+ s
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:uk bass,uk garage
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1811b23a5c0600012b3ff9@floyd.miami-calendars
@@ -269,19 +271,19 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b241954305e690001c25307@floyd.miami-calendars
-DTSTAMP:20261223T041757Z
-LAST-MODIFIED:20261223T041757Z
-SEQUENCE:2
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:3
 DTSTART:20270207T040000Z
 DTEND:20270207T100000Z
 SUMMARY:Conducta
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Conducta\, v1fro\nTags (guess): house\, techno\nhttps:/
- /dice.fm/event/6b241954305e690001c25307\nhttps://edmtrain.com/miami-fl/con
- ducta-v1fro-562286
-URL:https://dice.fm/event/6b241954305e690001c25307
+DESCRIPTION:Lineup: Conducta\, v1fro\nTags: uk garage\nAges: 21+\nhttps://d
+ ice.fm/event/3konpv-conducta-6th-feb-floyd-miami-miami-tickets\nhttps://ed
+ mtrain.com/miami-fl/conducta-v1fro-562286
+URL:https://dice.fm/event/3konpv-conducta-6th-feb-floyd-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:uk garage
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af34d6308291100017f7af4@floyd.miami-calendars
@@ -302,19 +304,20 @@ CATEGORIES:idm,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b22f6b2372b6e00019020df@floyd.miami-calendars
-DTSTAMP:20261217T041754Z
-LAST-MODIFIED:20261217T041754Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270221T040000Z
 DTEND:20270221T100000Z
 SUMMARY:Chris Liebing
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Chris Liebing\nTags (guess): house\, techno\nhttps://di
- ce.fm/event/6b22f6b2372b6e00019020df\nhttps://edmtrain.com/miami-fl/chris-
- liebing-561710
-URL:https://dice.fm/event/6b22f6b2372b6e00019020df
+DESCRIPTION:Lineup: Chris Liebing\nTags: techno\nAges: 21+\nhttps://dice.fm
+ /event/yyog8v-chris-liebing-20th-feb-floyd-miami-miami-tickets\nhttps://ed
+ mtrain.com/miami-fl/chris-liebing-561710
+URL:https://dice.fm/event/yyog8v-chris-liebing-20th-feb-floyd-miami-miami-t
+ ickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b296d9ffbbfe400015b5d27@floyd.miami-calendars

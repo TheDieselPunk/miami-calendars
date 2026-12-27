@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452664-djthreeb2boonada@jolene.miami-calendars
-DTSTAMP:20261226T161834Z
-LAST-MODIFIED:20261226T161834Z
-SEQUENCE:0
-DTSTART:20261226T030000Z
-DTEND:20261226T090000Z
-SUMMARY:DJ Three b2b Oona Dahl\, Differ
-LOCATION:Jolene Downtown
-DESCRIPTION:Tags: deep house\, funky house\nAges: 21+\nhttps://dice.fm/even
- t/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-sound-room-miami-miami-tick
- ets
-URL:https://dice.fm/event/ekgab6-dj-three-b2b-ona-dahl-25th-dec-jolene-soun
- d-room-miami-miami-tickets
-STATUS:CONFIRMED
-CATEGORIES:deep house,funky house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b19d1bea979d7000159a8a0@jolene.miami-calendars
 DTSTAMP:20261221T101737Z
 LAST-MODIFIED:20261221T101737Z
@@ -101,36 +84,36 @@ CATEGORIES:minimal,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b234a78372b6e00017e6f79@jolene.miami-calendars
-DTSTAMP:20261226T221809Z
-LAST-MODIFIED:20261226T221809Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270103T030000Z
 DTEND:20270103T090000Z
 SUMMARY:Shaun Reeves & Bort
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: Shaun Reeves\nTags (guess): house\, tech house\nhttps:/
- /dice.fm/event/6b234a78372b6e00017e6f79\nhttps://edmtrain.com/miami-fl/sha
- un-reeves-564388
+DESCRIPTION:Lineup: Shaun Reeves\nTags: minimal\, tech house\, techno\nAges
+ : 21+\nhttps://dice.fm/event/6b234a78372b6e00017e6f79\nhttps://edmtrain.co
+ m/miami-fl/shaun-reeves-564388
 URL:https://dice.fm/event/6b234a78372b6e00017e6f79
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:minimal,tech house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2437066f74740001ac3e12@jolene.miami-calendars
-DTSTAMP:20261218T221749Z
-LAST-MODIFIED:20261218T221749Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270108T030000Z
 DTEND:20270108T090000Z
 SUMMARY:CALL TO ACTION: Into the Jungle
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b24370
- 66f74740001ac3e12
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/6b2437066f7474000
+ 1ac3e12
 URL:https://dice.fm/event/6b2437066f74740001ac3e12
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1c3880bd03500001a1ee37@jolene.miami-calendars
@@ -151,20 +134,20 @@ CATEGORIES:progressive house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b22e383d706360001144991@jolene.miami-calendars
-DTSTAMP:20261217T041754Z
-LAST-MODIFIED:20261217T041754Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270110T030000Z
 DTEND:20270110T090000Z
 SUMMARY:INVT
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: INVT\, MARTE\nTags (guess): house\, tech house\nhttps:/
- /dice.fm/event/6b22e383d706360001144991\nhttps://edmtrain.com/miami-fl/inv
- t-marte-561717
+DESCRIPTION:Lineup: INVT\, MARTE\nTags: drum and bass\, footwork\, juke\nAg
+ es: 21+\nhttps://dice.fm/event/6b22e383d706360001144991\nhttps://edmtrain.
+ com/miami-fl/invt-marte-561717
 URL:https://dice.fm/event/6b22e383d706360001144991
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:drum and bass,footwork,juke
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2c4752d226ee0001b857fd@jolene.miami-calendars
@@ -184,37 +167,38 @@ CATEGORIES:house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b234b69f2592c0001b68b8b@jolene.miami-calendars
-DTSTAMP:20261218T041757Z
-LAST-MODIFIED:20261218T041757Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270124T030000Z
 DTEND:20270124T090000Z
 SUMMARY:Vlada
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: Vlada\, Alezsandro\nTags (guess): house\, tech house\nh
- ttps://dice.fm/event/6b234b69f2592c0001b68b8b\nhttps://edmtrain.com/miami-
- fl/vlada-alezsandro-562292
+DESCRIPTION:Lineup: Vlada\, Alezsandro\nTags: deep house\, electro\, funky 
+ house\, techno\nAges: 21+\nhttps://dice.fm/event/6b234b69f2592c0001b68b8b
+ \nhttps://edmtrain.com/miami-fl/vlada-alezsandro-562292
 URL:https://dice.fm/event/6b234b69f2592c0001b68b8b
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:deep house,electro,funky house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b24387e83d6a000011dc526@jolene.miami-calendars
-DTSTAMP:20261218T041757Z
-LAST-MODIFIED:20261218T041757Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270130T030000Z
 DTEND:20270130T090000Z
 SUMMARY:Eli Escobar (All Night Long)
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: Eli Escobar\nTags (guess): house\, tech house\nhttps://
- dice.fm/event/6b24387e83d6a000011dc526\nhttps://edmtrain.com/miami-fl/eli-
- escobar-562293
-URL:https://dice.fm/event/6b24387e83d6a000011dc526
+DESCRIPTION:Lineup: Eli Escobar\nTags: disco\, house\nAges: 21+\nhttps://di
+ ce.fm/event/5w38el-eli-escobar-all-night-long-29th-jan-jolene-sound-room-m
+ iami-miami-tickets\nhttps://edmtrain.com/miami-fl/eli-escobar-562293
+URL:https://dice.fm/event/5w38el-eli-escobar-all-night-long-29th-jan-jolene
+ -sound-room-miami-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:disco,house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af3854e0c25ed00014a7b8a@jolene.miami-calendars
@@ -236,19 +220,19 @@ CATEGORIES:club music,footwork,juke
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2184dbd81c4e000148bd8e@jolene.miami-calendars
-DTSTAMP:20261216T101817Z
-LAST-MODIFIED:20261216T101817Z
-SEQUENCE:1
+DTSTAMP:20261227T101812Z
+LAST-MODIFIED:20261227T101812Z
+SEQUENCE:2
 DTSTART:20270221T030000Z
 DTEND:20270221T090000Z
 SUMMARY:Chaos in the CBD
 LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
  a 33131\, United States
-DESCRIPTION:Lineup: Chaos In The CBD\nTags (guess): house\, tech house\nhtt
- ps://dice.fm/event/6b2184dbd81c4e000148bd8e\nhttps://edmtrain.com/miami-fl
- /chaos-in-the-cbd-561269
+DESCRIPTION:Lineup: Chaos In The CBD\nTags: deep house\, funky house\nAges:
+  21+\nhttps://dice.fm/event/6b2184dbd81c4e000148bd8e\nhttps://edmtrain.com
+ /miami-fl/chaos-in-the-cbd-561269
 URL:https://dice.fm/event/6b2184dbd81c4e000148bd8e
 STATUS:CONFIRMED
-CATEGORIES:house,tech house
+CATEGORIES:deep house,funky house
 END:VEVENT
 END:VCALENDAR
