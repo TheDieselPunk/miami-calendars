@@ -273,11 +273,9 @@
   },
   {
    "id": "19hz:4452958-darmon",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Darmon",
-   "artists": [
-    "Darmon"
-   ],
+   "artists": [],
    "venue": "Casa Neos",
    "venue_slug": null,
    "date": "2026-12-28",
@@ -291,10 +289,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/darmon-559125"
-   ]
+   "url": "https://music.casa-neos.com/"
   },
   {
    "id": "19hz:4452958-maximeraki",
@@ -516,6 +511,30 @@
    ]
   },
   {
+   "id": "shotgun:melo-timeless-music-classics-androz-djabstru",
+   "source": "shotgun",
+   "title": "Timeless Music Classics W/ Androz & Dj Abstru",
+   "artists": [],
+   "venue": "The Sylvester",
+   "venue_slug": null,
+   "date": "2026-12-30",
+   "start": "2026-12-31T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "soul",
+    "r&b",
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/melo-timeless-music-classics-androz-djabstru"
+  },
+  {
    "id": "tablelist:d3bdf83622dcd089",
    "source": "19hz+edmtrain+tablelist+venue",
    "title": "Chromeo (DJ Set)",
@@ -619,7 +638,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "From $12",
    "genres": [
     "house",
     "techno"
@@ -1259,7 +1278,7 @@
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
    "ages": "25+",
-   "price": "Free",
+   "price": "$32.70",
    "genres": [
     "house"
    ],
@@ -1267,7 +1286,7 @@
    "organizer": "Mad Radio Miami",
    "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami123126",
-   "tickets": "RSVP Free",
+   "tickets": "RSVP EARLY BIRD Free (sold out), AFTER 10 PM $30, FREE LADIES ALL NIGHT RSVP Free",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1746,7 +1765,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $48",
+   "price": "From $48 (sold out)",
    "genres": [
     "deep house",
     "tech house"
@@ -2835,7 +2854,7 @@
   {
    "id": "hardrock:210867",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Chris Valencia",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -2851,7 +2870,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/210867",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "edmtrain:523794",
@@ -3067,7 +3086,7 @@
   {
    "id": "shotgun:madradiomiami010227",
    "source": "19hz+shotgun",
-   "title": "Terrence Tabeau / Mutant Pete",
+   "title": "Terence Tabeau / Mutant Pete",
    "artists": [],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
@@ -3224,7 +3243,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $63",
+   "price": "From $70",
    "genres": [
     "techno"
    ],
@@ -3537,7 +3556,7 @@
   {
    "id": "hardrock:210868",
    "source": "venue",
-   "title": "DAER Dayclub",
+   "title": "Sunkiss Sunday",
    "artists": [],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
@@ -3553,7 +3572,7 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/210868",
-   "generic_title": true
+   "generic_title": false
   },
   {
    "id": "19hz:4453504-kazjames",
@@ -4603,7 +4622,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [
     "indie",
     "indie pop",
@@ -8854,7 +8873,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$34.99",
+   "price": "$40.00",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
@@ -11063,6 +11082,27 @@
    ]
   },
   {
+   "id": "hardrock:220143",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-05",
+   "start": "2027-03-06T03:00:00+00:00",
+   "end": "2027-03-06T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220143",
+   "generic_title": true
+  },
+  {
    "id": "19hz:4459384-effinpresentshea",
    "source": "19hz+edmtrain",
    "title": "Effin Presents: Heartbeats Tour w/Nikita, the Wicked, AYCH",
@@ -11122,6 +11162,27 @@
    ]
   },
   {
+   "id": "hardrock:220129",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-06",
+   "start": "2027-03-06T17:00:00+00:00",
+   "end": "2027-03-06T23:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220129",
+   "generic_title": true
+  },
+  {
    "id": "hardrock:219234",
    "source": "edmtrain+venue",
    "title": "DJ Pauly D",
@@ -11171,6 +11232,27 @@
    "cancelled": false
   },
   {
+   "id": "hardrock:220144",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-06",
+   "start": "2027-03-07T03:00:00+00:00",
+   "end": "2027-03-07T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220144",
+   "generic_title": true
+  },
+  {
    "id": "dice:6af1e273ced8d2000112e434",
    "source": "dice",
    "title": "Miss Bashful",
@@ -11193,6 +11275,27 @@
    "description": "",
    "url": "https://dice.fm/event/6af1e273ced8d2000112e434",
    "cancelled": false
+  },
+  {
+   "id": "hardrock:220130",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-07",
+   "start": "2027-03-07T17:00:00+00:00",
+   "end": "2027-03-07T23:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220130",
+   "generic_title": true
   },
   {
    "id": "zeyzey:bayonne-07-mar",
@@ -11327,6 +11430,27 @@
    ]
   },
   {
+   "id": "hardrock:220145",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-12",
+   "start": "2027-03-13T03:00:00+00:00",
+   "end": "2027-03-13T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220145",
+   "generic_title": true
+  },
+  {
    "id": "edmtrain:556841",
    "source": "edmtrain",
    "title": "SIDEQUEST",
@@ -11409,6 +11533,27 @@
    ]
   },
   {
+   "id": "hardrock:220131",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-13",
+   "start": "2027-03-13T17:00:00+00:00",
+   "end": "2027-03-13T23:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220131",
+   "generic_title": true
+  },
+  {
    "id": "shotgun:scattered-remnants-fl-debut",
    "source": "shotgun",
    "title": "Scattered Remnants Exclusive Fl Debut",
@@ -11430,6 +11575,27 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/scattered-remnants-fl-debut"
+  },
+  {
+   "id": "hardrock:220147",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-13",
+   "start": "2027-03-14T03:00:00+00:00",
+   "end": "2027-03-14T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220147",
+   "generic_title": true
   },
   {
    "id": "edmtrain:556842",
@@ -11510,6 +11676,27 @@
    ]
   },
   {
+   "id": "hardrock:220132",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-14",
+   "start": "2027-03-14T16:00:00+00:00",
+   "end": "2027-03-14T22:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220132",
+   "generic_title": true
+  },
+  {
    "id": "zeyzey:alex-sampson-14-mar",
    "source": "venue",
    "title": "Alex Sampson",
@@ -11581,6 +11768,27 @@
    ]
   },
   {
+   "id": "hardrock:220148",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-19",
+   "start": "2027-03-20T02:00:00+00:00",
+   "end": "2027-03-20T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220148",
+   "generic_title": true
+  },
+  {
    "id": "19hz:4460728-djhabibeats",
    "source": "19hz+edmtrain",
    "title": "DJ Habibeats",
@@ -11630,6 +11838,48 @@
    "description": "",
    "url": "https://dice.fm/event/6b296f8d50832f0001bd3ffb",
    "cancelled": false
+  },
+  {
+   "id": "hardrock:220133",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-20",
+   "start": "2027-03-20T16:00:00+00:00",
+   "end": "2027-03-20T22:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220133",
+   "generic_title": true
+  },
+  {
+   "id": "hardrock:220149",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-20",
+   "start": "2027-03-21T02:00:00+00:00",
+   "end": "2027-03-21T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220149",
+   "generic_title": true
   },
   {
    "id": "shotgun:dream-land",
@@ -11685,6 +11935,27 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/made-in-miami-oscar-g-563937"
    ]
+  },
+  {
+   "id": "hardrock:220134",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-21",
+   "start": "2027-03-21T16:00:00+00:00",
+   "end": "2027-03-21T22:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220134",
+   "generic_title": true
   },
   {
    "id": "19hz:4461172-wintermusicconfe",
@@ -11996,6 +12267,27 @@
    ]
   },
   {
+   "id": "hardrock:220150",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-26",
+   "start": "2027-03-27T02:00:00+00:00",
+   "end": "2027-03-27T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220150",
+   "generic_title": true
+  },
+  {
    "id": "shotgun:mmw-2027-friday",
    "source": "shotgun",
    "title": "Mmw 2027: Friday",
@@ -12062,6 +12354,27 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/cosmic-gate-563516"
    ]
+  },
+  {
+   "id": "hardrock:220136",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-27",
+   "start": "2027-03-27T16:00:00+00:00",
+   "end": "2027-03-27T22:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220136",
+   "generic_title": true
   },
   {
    "id": "edmtrain:492062",
@@ -12136,6 +12449,27 @@
    ]
   },
   {
+   "id": "hardrock:220151",
+   "source": "venue",
+   "title": "DAER Nightclub",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-03-27",
+   "start": "2027-03-28T02:00:00+00:00",
+   "end": "2027-03-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220151",
+   "generic_title": true
+  },
+  {
    "id": "shotgun:mmw-2027-saturday",
    "source": "shotgun",
    "title": "Mmw 2027: Saturday",
@@ -12154,6 +12488,27 @@
    "organizer": "",
    "description": "",
    "url": "https://shotgun.live/en/events/mmw-2027-saturday"
+  },
+  {
+   "id": "hardrock:220137",
+   "source": "venue",
+   "title": "DAER Dayclub",
+   "artists": [],
+   "venue": "DAER Dayclub",
+   "venue_slug": "daer",
+   "date": "2027-03-28",
+   "start": "2027-03-28T16:00:00+00:00",
+   "end": "2027-03-28T22:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/220137",
+   "generic_title": true
   },
   {
    "id": "edmtrain:492063",
@@ -12533,6 +12888,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/fruit-bats-29-apr",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b3296c1e855c400019f7b3f",
+   "source": "dice",
+   "title": "ODD: Eris Drew & Octo Octa",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-04-30",
+   "start": "2027-05-01T03:00:00+00:00",
+   "end": "2027-05-01T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b3296c1e855c400019f7b3f",
    "cancelled": false
   },
   {
