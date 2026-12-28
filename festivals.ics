@@ -8,21 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:glimpse-miami-on-display@shotgun.live
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:0
-DTSTART:20261227T210000Z
-DTEND:20261228T030000Z
-SUMMARY:Glimpse: Miami On Display
-LOCATION:Miami
-DESCRIPTION:Tags: disco\, house\nAges: All ages\nhttps://shotgun.live/en/ev
- ents/glimpse-miami-on-display\nhttps://ra.co/events/2609036
-URL:https://shotgun.live/en/events/glimpse-miami-on-display
-STATUS:CONFIRMED
-CATEGORIES:disco,house
-END:VEVENT
-BEGIN:VEVENT
 UID:19hz-4453168-castawaysunriseb@festivals.miami-calendars
 DTSTAMP:20261222T041745Z
 LAST-MODIFIED:20261222T041745Z

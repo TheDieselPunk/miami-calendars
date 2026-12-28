@@ -460,74 +460,24 @@
    "url": "https://music.mila-miami.com/"
   },
   {
-   "id": "hardrock:207857",
-   "source": "19hz+venue",
+   "id": "19hz:4452816-sunkisssunday",
+   "source": "19hz",
    "title": "Sunkiss Sunday",
    "artists": [],
-   "venue": "DAER Dayclub",
+   "venue": "Daer Dayclub",
    "venue_slug": "daer",
    "date": "2026-12-27",
    "start": "2026-12-27T17:00:00+00:00",
-   "end": "2026-12-27T23:00:00+00:00",
+   "end": "2026-12-28T00:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
    "price": "free w/rsvp b4 2 / $36.51",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/207857",
-   "generic_title": false,
-   "alt_urls": [
-    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunkiss-sunday-daer-dayclub-207857"
-   ]
-  },
-  {
-   "id": "shotgun:bingo-bailable",
-   "source": "shotgun",
-   "title": "Bingo Bailable",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": null,
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$10.00",
-   "genres": [
-    "latin"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/bingo-bailable"
-  },
-  {
-   "id": "shotgun:rock-steady-swap-meet-open-decks-car-bike-meetup",
-   "source": "shotgun",
-   "title": "Rock Steady Swap Meet, Open Decks, + Car & Bike Meetup",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-27",
-   "start": "2026-12-27T19:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "punk",
-    "ska",
-    "rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/rock-steady-swap-meet-open-decks-car-bike-meetup"
+   "url": "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunkiss-sunday-daer-dayclub-207857"
   },
   {
    "id": "19hz:4452828-static",
@@ -552,30 +502,27 @@
    "url": "https://dice.fm/event/6b06468271f0700001abeb18"
   },
   {
-   "id": "shotgun:glimpse-miami-on-display",
-   "source": "19hz+shotgun",
+   "id": "19hz:4452832-glimpsemiamiondi",
+   "source": "19hz",
    "title": "Glimpse: Miami On Display",
    "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
+   "venue": "El Fresco Calle Ocho",
+   "venue_slug": null,
    "date": "2026-12-27",
    "start": "2026-12-27T21:00:00+00:00",
    "end": "2026-12-28T03:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "All ages",
-   "price": "Free",
+   "price": "free",
    "genres": [
     "disco",
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "",
+   "organizer": "Record Behavior",
    "description": "",
-   "url": "https://shotgun.live/en/events/glimpse-miami-on-display",
-   "alt_urls": [
-    "https://ra.co/events/2609036"
-   ]
+   "url": "https://ra.co/events/2609036"
   },
   {
    "id": "19hz:4452835-chillinngrillinm",
@@ -596,30 +543,6 @@
    "organizer": "",
    "description": "",
    "url": "https://www.therumor.com/p/jagr"
-  },
-  {
-   "id": "shotgun:tingz-soundsystem-global-sounds",
-   "source": "shotgun",
-   "title": "Tingz Soundsystem : Global Sounds",
-   "artists": [],
-   "venue": "West Palm Beach",
-   "venue_slug": null,
-   "date": "2026-12-27",
-   "start": "2026-12-27T22:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "house",
-    "jersey club",
-    "drum & bass"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/tingz-soundsystem-global-sounds"
   },
   {
    "id": "19hz:4452840-guygerber",
@@ -754,7 +677,7 @@
    "title": "Sara Landry",
    "artists": [
     "Sara Landry",
-    "ØTTA",
+    "x3butterfly",
     "Coffintexts",
     "Sister System"
    ],
@@ -779,28 +702,28 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/6aea21d01652850001c84cb3",
-    "https://edmtrain.com/miami-fl/sara-landry-otta-549795"
+    "https://edmtrain.com/miami-fl/sara-landry-x3butterfly-549795"
    ]
   },
   {
-   "id": "dice:6aea03af8723ec00012e16cc",
-   "source": "19hz+dice+edmtrain",
-   "title": "Groovers Only: Chico Rose, Crewcutz, Jeff Sorkowitz & More",
+   "id": "19hz:4452859-chicorosecrewcut",
+   "source": "19hz+edmtrain",
+   "title": "Chico Rose, Crewcutz, Jeff Sorkowitz, Bryan Softwell b2b Swifi",
    "artists": [
     "Chico Rose",
     "Jeff Sorkowitz",
     "Bryan Softwell",
     "Swifi"
    ],
-   "venue": "The Ground Miami",
+   "venue": "The Ground",
    "venue_slug": "the-ground",
    "date": "2026-12-27",
    "start": "2026-12-28T04:00:00+00:00",
    "end": "2026-12-28T12:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $15",
+   "price": "$15+",
    "genres": [
     "tech house"
    ],
@@ -808,9 +731,7 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-miami-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/chico-rose-jeff-sorkowitz-556097"
    ]
   },
@@ -967,9 +888,11 @@
   },
   {
    "id": "19hz:4453039-roxyferrari",
-   "source": "19hz",
+   "source": "19hz+edmtrain",
    "title": "Roxy Ferrari",
-   "artists": [],
+   "artists": [
+    "Roxy Ferrari"
+   ],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-29",
@@ -987,7 +910,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/e11even/roxy-ferrari-at-e11even"
+   "url": "https://spkeasy.com/e11even/roxy-ferrari-at-e11even",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/roxy-ferrari-564519"
+   ]
   },
   {
    "id": "shotgun:comedy-night-at-churchill-s-16",
@@ -2522,7 +2448,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$28.38",
+   "price": "",
    "genres": [
     "afro house",
     "reggaeton",
@@ -3680,6 +3606,26 @@
    ]
   },
   {
+   "id": "shotgun:nights-in-necropolis-presents-vampiros-en-la-habana",
+   "source": "shotgun",
+   "title": "Nights In Necropolis Presents: Vampiros En La Habana",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2027-01-02",
+   "start": "2027-01-03T02:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$11.25",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/nights-in-necropolis-presents-vampiros-en-la-habana"
+  },
+  {
    "id": "shotgun:madradiomiami010227",
    "source": "19hz+shotgun",
    "title": "Terrence Tabeau / Mutant Pete",
@@ -3974,7 +3920,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $30",
+   "price": "From $40",
    "genres": [
     "tech house"
    ],
@@ -4122,6 +4068,31 @@
    "url": "https://resistancemiami.com/tickets/january-2-camelphat/",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/camelphat-dreya-v-562124"
+   ]
+  },
+  {
+   "id": "edmtrain:564494",
+   "source": "edmtrain",
+   "title": "DUB POOL PARTY: the feds",
+   "artists": [
+    "the feds"
+   ],
+   "venue": "Moxy South Beach",
+   "venue_slug": null,
+   "date": "2027-01-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "915 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dubmiami.com/e/dub-pool-party-jan-2/the-feds",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dub-pool-party-the-feds-564494"
    ]
   },
   {
@@ -11628,6 +11599,31 @@
    ]
   },
   {
+   "id": "edmtrain:564510",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-03-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-1II2W5?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-564510"
+   ]
+  },
+  {
    "id": "19hz:4459384-effinpresentshea",
    "source": "19hz+edmtrain",
    "title": "Effin Presents: Heartbeats Tour w/Nikita, the Wicked, AYCH",
@@ -12094,6 +12090,56 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/alex-sampson-14-mar",
    "cancelled": false
+  },
+  {
+   "id": "edmtrain:564511",
+   "source": "edmtrain",
+   "title": "Lucky Lou",
+   "artists": [
+    "Lucky Lou"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-03-14",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-2UCKOX?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lucky-lou-564511"
+   ]
+  },
+  {
+   "id": "edmtrain:564512",
+   "source": "edmtrain",
+   "title": "Damaged Goods",
+   "artists": [
+    "Damaged Goods"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-03-18",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-KR92KB?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/damaged-goods-564512"
+   ]
   },
   {
    "id": "19hz:4460728-djhabibeats",
@@ -13005,29 +13051,6 @@
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/meldrop-15-apr",
    "cancelled": false
-  },
-  {
-   "id": "edmtrain:564374",
-   "source": "edmtrain",
-   "title": "Vanished & Dance",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": null,
-   "date": "2027-04-16",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "Miami, FL, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/events/vanished-dance?utm_source=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/vanished-and-dance-564374"
-   ]
   },
   {
    "id": "zeyzey:rehash-24-apr",
