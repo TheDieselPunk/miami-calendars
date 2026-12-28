@@ -9,17 +9,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:19hz-4452859-chicorosecrewcut@the-ground.miami-calendars
-DTSTAMP:20261228T041808Z
-LAST-MODIFIED:20261228T041808Z
-SEQUENCE:0
+DTSTAMP:20261228T161806Z
+LAST-MODIFIED:20261228T161806Z
+SEQUENCE:1
 DTSTART:20261228T040000Z
 DTEND:20261228T120000Z
 SUMMARY:Chico Rose\, Crewcutz\, Jeff Sorkowitz\, Bryan Softwell b2b Swifi
 LOCATION:The Ground
-DESCRIPTION:Lineup: Chico Rose\, Jeff Sorkowitz\, Bryan Softwell\, Swifi\nT
- ags: tech house\nAges: 21+\nhttps://dice.fm/event/qnx52y-groovers-only-27t
- h-dec-the-ground-miami-miami-tickets\nhttps://edmtrain.com/miami-fl/chico-
- rose-jeff-sorkowitz-556097
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/qnx52y-groov
+ ers-only-27th-dec-the-ground-miami-miami-tickets
 URL:https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-mi
  ami-tickets
 STATUS:CONFIRMED

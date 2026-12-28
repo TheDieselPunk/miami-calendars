@@ -87,11 +87,9 @@
   },
   {
    "id": "19hz:4452840-guygerber",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Guy Gerber",
-   "artists": [
-    "Guy Gerber"
-   ],
+   "artists": [],
    "venue": "Bagatelle Miami River",
    "venue_slug": null,
    "date": "2026-12-27",
@@ -108,20 +106,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-2DGUW8",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/guy-gerber-556617"
-   ]
+   "url": "https://spkeasy.com/event/EVE-2DGUW8"
   },
   {
    "id": "19hz:4452847-lazarocasanovani",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Lazaro Casanova, Nicole Fiallo, Techmendzz",
-   "artists": [
-    "Lazaro Casanova",
-    "Nicole Fiallo",
-    "TechMendzz"
-   ],
+   "artists": [],
    "venue": "1-800-Lucky",
    "venue_slug": null,
    "date": "2026-12-27",
@@ -137,10 +128,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/yyoo5r-sundays-lazaro-casanova-nicole-fiallo-techmendzz-27th-dec-1-800-lucky-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/lazaro-casanova-nicole-fiallo-557883"
-   ]
+   "url": "https://dice.fm/event/yyoo5r-sundays-lazaro-casanova-nicole-fiallo-techmendzz-27th-dec-1-800-lucky-miami-tickets"
   },
   {
    "id": "19hz:4452852-synthcityblackic",
@@ -166,24 +154,19 @@
    "url": "https://ra.co/events/2611006"
   },
   {
-   "id": "dice:6aea21d01652850001c84cb3",
-   "source": "19hz+dice+edmtrain",
-   "title": "Sara Landry",
-   "artists": [
-    "Sara Landry",
-    "x3butterfly",
-    "Coffintexts",
-    "Sister System"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4452859-saralandryottaco",
+   "source": "19hz",
+   "title": "Sara Landry, Otta, Coffintexts, Sister System",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-27",
    "start": "2026-12-28T04:00:00+00:00",
    "end": "2026-12-28T20:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $40",
+   "price": "$40+",
    "genres": [
     "hard techno",
     "techno",
@@ -192,23 +175,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea21d01652850001c84cb3",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea21d01652850001c84cb3",
-    "https://edmtrain.com/miami-fl/sara-landry-x3butterfly-549795"
-   ]
+   "url": "https://dice.fm/event/6aea21d01652850001c84cb3"
   },
   {
    "id": "19hz:4452859-chicorosecrewcut",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Chico Rose, Crewcutz, Jeff Sorkowitz, Bryan Softwell b2b Swifi",
-   "artists": [
-    "Chico Rose",
-    "Jeff Sorkowitz",
-    "Bryan Softwell",
-    "Swifi"
-   ],
+   "artists": [],
    "venue": "The Ground",
    "venue_slug": "the-ground",
    "date": "2026-12-27",
@@ -224,10 +197,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/chico-rose-jeff-sorkowitz-556097"
-   ]
+   "url": "https://dice.fm/event/qnx52y-groovers-only-27th-dec-the-ground-miami-miami-tickets"
   },
   {
    "id": "19hz:4452862-satori",
@@ -270,31 +240,6 @@
    "organizer": "",
    "description": "",
    "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "edmtrain:554514",
-   "source": "edmtrain",
-   "title": "Emkay",
-   "artists": [
-    "Emkay"
-   ],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2026-12-27",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-Z2N8PP?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/emkay-554514"
-   ]
   },
   {
    "id": "19hz:4452943-atrain",
@@ -1942,7 +1887,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "$40.00",
    "genres": [
     "afro house",
     "reggaeton",
@@ -8097,7 +8042,7 @@
   {
    "id": "zeyzey:salsa-vs-perreo-29-jan",
    "source": "venue",
-   "title": "Salsa vs Perreo",
+   "title": "Salsa vs Perreo (Free Entry)",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
@@ -8107,7 +8052,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "Free",
    "genres": [
     "latin"
    ],
