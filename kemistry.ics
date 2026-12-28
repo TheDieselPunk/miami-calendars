@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452760-avello@kemistry.miami-calendars
-DTSTAMP:20261227T161805Z
-LAST-MODIFIED:20261227T161805Z
-SEQUENCE:0
-DTSTART:20261227T030000Z
-DTEND:20261227T090000Z
-SUMMARY:Avello
-LOCATION:Kemistry\, Fort Lauderdale
-DESCRIPTION:Tags: bass music\, dubstep\nAges: 18+\nhttps://dice.fm/event/53
- m9ew-avello-26th-dec-kemistry-fort-lauderdale-tickets
-URL:https://dice.fm/event/53m9ew-avello-26th-dec-kemistry-fort-lauderdale-t
- ickets
-STATUS:CONFIRMED
-CATEGORIES:bass music,dubstep
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6ae2d8728294f200017be159@kemistry.miami-calendars
 DTSTAMP:20261110T041823Z
 LAST-MODIFIED:20261110T041823Z

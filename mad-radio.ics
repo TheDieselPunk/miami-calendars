@@ -8,36 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4452756-djray@mad-radio.miami-calendars
-DTSTAMP:20261227T101812Z
-LAST-MODIFIED:20261227T101812Z
-SEQUENCE:0
-DTSTART:20261227T020000Z
-DTEND:20261227T080000Z
-SUMMARY:DJ Ray
-LOCATION:Mad Radio
-DESCRIPTION:Tags: house\nAges: 25+\nhttps://shotgun.live/en/events/madradio
- miami122626
-URL:https://shotgun.live/en/events/madradiomiami122626
-STATUS:CONFIRMED
-CATEGORIES:house
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4452756-djrayezdeeallnig@mad-radio.miami-calendars
-DTSTAMP:20261227T101812Z
-LAST-MODIFIED:20261227T101812Z
-SEQUENCE:0
-DTSTART:20261227T020000Z
-DTEND:20261227T080000Z
-SUMMARY:DJ Ray & Ez Dee (All Night Long)
-LOCATION:Mad Radio
-DESCRIPTION:Tags: acid\, club music\, electro\, house\nAges: 21+\nhttps://s
- hotgun.live/en/events/madradiomiami122626
-URL:https://shotgun.live/en/events/madradiomiami122626
-STATUS:CONFIRMED
-CATEGORIES:acid,club music,electro,house
-END:VEVENT
-BEGIN:VEVENT
 UID:madradiomiami123026@shotgun.live
 DTSTAMP:20261222T041745Z
 LAST-MODIFIED:20261222T041745Z
