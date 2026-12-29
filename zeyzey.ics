@@ -362,6 +362,19 @@ STATUS:CONFIRMED
 CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
+UID:zeyzey-zeyzey-juniors-31-jan@zeyzey.miami-calendars
+DTSTAMP:20261229T161804Z
+LAST-MODIFIED:20261229T161804Z
+SEQUENCE:0
+DTSTART:20270131T170000Z
+DTEND:20270201T060000Z
+SUMMARY:ZeyZey Juniors
+LOCATION:ZeyZey Miami
+DESCRIPTION:https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan
+URL:https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
 DTSTAMP:20261127T161803Z
 LAST-MODIFIED:20261127T161803Z
