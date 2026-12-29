@@ -24,6 +24,26 @@ STATUS:CONFIRMED
 GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
+UID:day-one-the-box@shotgun.live
+DTSTAMP:20261229T221816Z
+LAST-MODIFIED:20261229T221816Z
+SEQUENCE:0
+DTSTART:20270102T010000Z
+DTEND:20270102T070000Z
+SUMMARY:Day One @ The Box
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:JANUARY 1st 8pm til Close Start the new year off right! Live se
+ ts Black Nimbus & FOOM! + friends / Boombox All Stars 21+ | Free 18+ | $10
+  Cover Must bring physical ID for entry\, No photos of IDs will be accepte
+ d.\nLineup: Foom!\nTags: jazz\, hip hop\, house\nTickets: RSVP Free\nhttps
+ ://shotgun.live/en/events/day-one-the-box
+URL:https://shotgun.live/en/events/day-one-the-box
+STATUS:CONFIRMED
+CATEGORIES:jazz,hip hop,house
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
 UID:caroline-s-collapse-oriena-more-the-boombox-1-23@shotgun.live
 DTSTAMP:20261224T041818Z
 LAST-MODIFIED:20261224T041818Z
