@@ -486,6 +486,31 @@
    ]
   },
   {
+   "id": "edmtrain:564626",
+   "source": "edmtrain",
+   "title": "Andy Martinez",
+   "artists": [
+    "Andy Martinez"
+   ],
+   "venue": "Sable Miami",
+   "venue_slug": null,
+   "date": "2026-12-29",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/69dkx2?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/andy-martinez-564626"
+   ]
+  },
+  {
    "id": "19hz:4453120-dixon",
    "source": "19hz+edmtrain",
    "title": "Dixon",
@@ -2853,9 +2878,11 @@
   },
   {
    "id": "hardrock:210867",
-   "source": "venue",
+   "source": "edmtrain+venue",
    "title": "Chris Valencia",
-   "artists": [],
+   "artists": [
+    "Chris Valencia"
+   ],
    "venue": "DAER Dayclub",
    "venue_slug": "daer",
    "date": "2027-01-02",
@@ -2870,7 +2897,10 @@
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/210867",
-   "generic_title": false
+   "generic_title": false,
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/chris-valencia-564592"
+   ]
   },
   {
    "id": "edmtrain:523794",
@@ -3085,9 +3115,12 @@
   },
   {
    "id": "shotgun:madradiomiami010227",
-   "source": "19hz+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Terence Tabeau / Mutant Pete",
-   "artists": [],
+   "artists": [
+    "Terence Tabeau",
+    "Mutant Pete"
+   ],
    "venue": "Mad Radio Miami",
    "venue_slug": "mad-radio",
    "date": "2027-01-02",
@@ -3115,7 +3148,8 @@
    },
    "created": "2026-12-23T23:23:24.000Z",
    "alt_urls": [
-    "https://shotgun.live/events/madradiomiami010227"
+    "https://shotgun.live/events/madradiomiami010227",
+    "https://edmtrain.com/miami-fl/terence-tabeau-mutant-pete-564613"
    ]
   },
   {
@@ -3554,6 +3588,32 @@
    ]
   },
   {
+   "id": "edmtrain:564693",
+   "source": "edmtrain",
+   "title": "Jay Crusoe, M.A.K",
+   "artists": [
+    "Jay Crusoe",
+    "M.A.K"
+   ],
+   "venue": "The Trip",
+   "venue_slug": null,
+   "date": "2027-01-02",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "28 NE 14th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/okedqg?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/jay-crusoe-m-a-k-564693"
+   ]
+  },
+  {
    "id": "hardrock:210868",
    "source": "venue",
    "title": "Sunkiss Sunday",
@@ -3967,6 +4027,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/6b2437066f74740001ac3e12"
+   ]
+  },
+  {
+   "id": "edmtrain:559336",
+   "source": "edmtrain",
+   "title": "Mister Gray",
+   "artists": [
+    "Mister Gray"
+   ],
+   "venue": "E11EVEN",
+   "venue_slug": null,
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "29 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-FHXFBK?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/mister-gray-559336"
    ]
   },
   {
@@ -4622,7 +4707,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "Free",
    "genres": [
     "indie",
     "indie pop",
@@ -5067,6 +5152,31 @@
    "url": "https://ra.co/events/2609985",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/mike-nervous-561341"
+   ]
+  },
+  {
+   "id": "edmtrain:564595",
+   "source": "edmtrain",
+   "title": "Secret Thursdays",
+   "artists": [],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-14",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/qn2vyx?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/secret-thursdays-564595"
    ]
   },
   {
@@ -5891,6 +6001,32 @@
    ]
   },
   {
+   "id": "edmtrain:564625",
+   "source": "edmtrain",
+   "title": "Rooftop Sessions x Discoluminati: Moon Boots, MGR Mike",
+   "artists": [
+    "Moon Boots",
+    "MGR Mike"
+   ],
+   "venue": "Rooftop @1WLO",
+   "venue_slug": null,
+   "date": "2027-01-16",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1 W Las Olas Blvd #700, Fort Lauderdale, FL 33301, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/rooftop-sessions-x-discoluminati-tba?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/rooftop-sessions-x-discoluminati-moon-boots-564625"
+   ]
+  },
+  {
    "id": "hardrock:212388",
    "source": "venue",
    "title": "DAER Dayclub",
@@ -6689,9 +6825,14 @@
   },
   {
    "id": "dice:6b185dfc40cf0400015a8dbf",
-   "source": "dice",
-   "title": "SAY TECH AND SMILE",
-   "artists": [],
+   "source": "dice+edmtrain",
+   "title": "SAY TECH AND SMILE: SUZY SHEER",
+   "artists": [
+    "Suzy Sheer",
+    "dep4rted",
+    "znx",
+    "Angelina Bello"
+   ],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
    "date": "2027-01-22",
@@ -6709,7 +6850,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b185dfc40cf0400015a8dbf",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/suzy-sheer-dep4rted-564644"
+   ]
   },
   {
    "id": "hardrock:212389",
@@ -8009,7 +8153,8 @@
    "source": "19hz+dice+edmtrain",
    "title": "Bushbaby",
    "artists": [
-    "Bushbaby"
+    "Bushbaby",
+    "Will Buck"
    ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -8031,7 +8176,7 @@
    "cancelled": false,
    "alt_urls": [
     "https://dice.fm/event/vv368d-bushbaby-29th-jan-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/bushbaby-559363"
+    "https://edmtrain.com/miami-fl/bushbaby-will-buck-559363"
    ]
   },
   {
@@ -8837,6 +8982,31 @@
    "alt_urls": [
     "https://dice.fm/event/6b21aabdf427950001fac980",
     "https://edmtrain.com/miami-fl/interplanetary-criminal-silva-bumpa-561700"
+   ]
+  },
+  {
+   "id": "edmtrain:564684",
+   "source": "edmtrain",
+   "title": "DJ Mednas",
+   "artists": [
+    "DJ Mednas"
+   ],
+   "venue": "Milā",
+   "venue_slug": null,
+   "date": "2027-02-05",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1636 Meridian Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/mednas-at-mila?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-mednas-564684"
    ]
   },
   {
@@ -9684,30 +9854,6 @@
    ]
   },
   {
-   "id": "19hz:4457461-valentinesweeken",
-   "source": "19hz",
-   "title": "Valentine's Weekend Launch",
-   "artists": [],
-   "venue": "1401 S Andrews Ave",
-   "venue_slug": null,
-   "date": "2027-02-13",
-   "start": "2027-02-14T02:30:00+00:00",
-   "end": "2027-02-14T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "Fort Lauderdale",
-   "ages": "21+",
-   "price": "$50-110",
-   "genres": [
-    "edm",
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "Unicorn Prism Events",
-   "description": "",
-   "url": "https://www.eventbrite.com/e/unicorn-prism-events-valentines-weekend-launch-tickets-2007697043904?aff=19hz"
-  },
-  {
    "id": "hardrock:214384",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -10129,29 +10275,6 @@
    "alt_urls": [
     "https://dice.fm/event/ekov8d-spf-infini-miami-tdj-cult-member-more-19th-feb-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/tdj-cult-member-559884"
-   ]
-  },
-  {
-   "id": "edmtrain:564354",
-   "source": "edmtrain",
-   "title": "Roots of Bass",
-   "artists": [],
-   "venue": "MAD Club",
-   "venue_slug": null,
-   "date": "2027-02-19",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "55 NE 24th St, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/nyv9a5?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/roots-of-bass-564354"
    ]
   },
   {
@@ -12892,9 +13015,12 @@
   },
   {
    "id": "dice:6b3296c1e855c400019f7b3f",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "ODD: Eris Drew & Octo Octa",
-   "artists": [],
+   "artists": [
+    "Eris Drew",
+    "Octo Octa"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-04-30",
@@ -12903,7 +13029,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "",
+   "price": "From $15",
    "genres": [
     "house",
     "techno"
@@ -12912,7 +13038,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b3296c1e855c400019f7b3f",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/eris-drew-octo-octa-564603"
+   ]
   },
   {
    "id": "dice:6b0e2a37a5003900014fc3fa",
