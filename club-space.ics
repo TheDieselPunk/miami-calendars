@@ -8,17 +8,17 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea47528723ec0001205ac2@club-space.miami-calendars
-DTSTAMP:20261204T101752Z
-LAST-MODIFIED:20261204T101752Z
-SEQUENCE:2
+UID:19hz-4453051-polopanteedtiffy@club-space.miami-calendars
+DTSTAMP:20261230T161805Z
+LAST-MODIFIED:20261230T161805Z
+SEQUENCE:0
 DTSTART:20261230T040000Z
 DTEND:20261230T170000Z
-SUMMARY:Polo & Pan
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Polo & Pan\nTags: electro\, house\, synthpop\nAges: 21+
- \nhttps://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-ti
- ckets\nhttps://edmtrain.com/miami-fl/polo-and-pan-556281
+SUMMARY:Polo & Pan\, Teed\, Tiffy Vera\, Bort\, Generous B\, Cami di Marzo
+ \, Nat Siriani
+LOCATION:Club Space
+DESCRIPTION:Tags: electro\, house\, synthpop\nAges: 21+\nhttps://dice.fm/ev
+ ent/8v33yr-polo-pan-29th-dec-club-space-miami-miami-tickets
 URL:https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-t
  ickets
 STATUS:CONFIRMED

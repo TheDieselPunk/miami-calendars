@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4453039-roxyferrari",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Roxy Ferrari",
-   "artists": [
-    "Roxy Ferrari"
-   ],
+   "artists": [],
    "venue": "E11even",
    "venue_slug": null,
    "date": "2026-12-29",
@@ -24,27 +22,22 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/e11even/roxy-ferrari-at-e11even",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/roxy-ferrari-564519"
-   ]
+   "url": "https://spkeasy.com/e11even/roxy-ferrari-at-e11even"
   },
   {
-   "id": "dice:6aea47528723ec0001205ac2",
-   "source": "19hz+dice+edmtrain",
-   "title": "Polo & Pan",
-   "artists": [
-    "Polo & Pan"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4453051-polopanteedtiffy",
+   "source": "19hz",
+   "title": "Polo & Pan, Teed, Tiffy Vera, Bort, Generous B, Cami di Marzo, Nat Siriani",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-29",
    "start": "2026-12-30T04:00:00+00:00",
    "end": "2026-12-30T17:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $20",
+   "price": "$20+",
    "genres": [
     "electro",
     "house",
@@ -53,20 +46,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/polo-and-pan-556281"
-   ]
+   "url": "https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-tickets"
   },
   {
    "id": "19hz:4453054-ameme",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Ameme",
-   "artists": [
-    "AMÉMÉ"
-   ],
+   "artists": [],
    "venue": "Casa Neos",
    "venue_slug": null,
    "date": "2026-12-29",
@@ -83,18 +69,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/ameme-559126"
-   ]
+   "url": "https://music.casa-neos.com/"
   },
   {
    "id": "19hz:4453054-tiesto",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Tiesto",
-   "artists": [
-    "Tiësto"
-   ],
+   "artists": [],
    "venue": "Liv Nightclub",
    "venue_slug": null,
    "date": "2026-12-29",
@@ -111,18 +92,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261229/ti-sto/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/tiesto-552082"
-   ]
+   "url": "https://www.livnightclub.com/miami/event/EVE112156200020261229/ti-sto/"
   },
   {
    "id": "19hz:4453054-nicodeandrea",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Nico De Andrea",
-   "artists": [
-    "Nico De Andrea"
-   ],
+   "artists": [],
    "venue": "Mila Lounge",
    "venue_slug": null,
    "date": "2026-12-29",
@@ -140,35 +116,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.mila-miami.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/nico-de-andrea-559131"
-   ]
-  },
-  {
-   "id": "edmtrain:564626",
-   "source": "edmtrain",
-   "title": "Andy Martinez",
-   "artists": [
-    "Andy Martinez"
-   ],
-   "venue": "Sable Miami",
-   "venue_slug": null,
-   "date": "2026-12-29",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "2219 NW 2nd Ave, Miami, FL 33127, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/69dkx2?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/andy-martinez-564626"
-   ]
+   "url": "https://music.mila-miami.com/"
   },
   {
    "id": "19hz:4453120-dixon",
@@ -9836,7 +9784,7 @@
   {
    "id": "dice:6b33f86f66a7dd0001b52f6e",
    "source": "dice",
-   "title": "Fumi",
+   "title": "fumi",
    "artists": [],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
@@ -10067,7 +10015,7 @@
   {
    "id": "dice:6b33f8f687889a0001e2b145",
    "source": "dice",
-   "title": "Suero",
+   "title": "suero",
    "artists": [],
    "venue": "The Ground Miami",
    "venue_slug": "the-ground",
