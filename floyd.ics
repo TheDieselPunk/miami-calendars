@@ -176,15 +176,16 @@ CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1993918ab33e000187248d@floyd.miami-calendars
-DTSTAMP:20261230T101807Z
-LAST-MODIFIED:20261230T101807Z
-SEQUENCE:1
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:2
 DTSTART:20270124T040000Z
 DTEND:20270124T100000Z
 SUMMARY:Knight Club
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1993918ab
- 33e000187248d
+DESCRIPTION:Lineup: Cole Knight\nTags (guess): house\, techno\nhttps://dice
+ .fm/event/6b1993918ab33e000187248d\nhttps://edmtrain.com/miami-fl/knight-c
+ lub-cole-knight-565019
 URL:https://dice.fm/event/6b1993918ab33e000187248d
 STATUS:CONFIRMED
 CATEGORIES:house,techno
@@ -252,6 +253,21 @@ STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b342a8736c3300001ebbd9e@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270206T040000Z
+DTEND:20270206T100000Z
+SUMMARY:INSULATE
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b342a8736c
+ 3300001ebbd9e
+URL:https://dice.fm/event/6b342a8736c3300001ebbd9e
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b241954305e690001c25307@floyd.miami-calendars
 DTSTAMP:20261227T101812Z
 LAST-MODIFIED:20261227T101812Z
@@ -266,6 +282,21 @@ DESCRIPTION:Lineup: Conducta\, v1fro\nTags: uk garage\nAges: 21+\nhttps://d
 URL:https://dice.fm/event/3konpv-conducta-6th-feb-floyd-miami-miami-tickets
 STATUS:CONFIRMED
 CATEGORIES:uk garage
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b342e1a87889a0001a92ac8@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270208T040000Z
+DTEND:20270208T100000Z
+SUMMARY:Rooléh
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b342e1a878
+ 89a0001a92ac8
+URL:https://dice.fm/event/6b342e1a87889a0001a92ac8
+STATUS:CONFIRMED
+CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b33f4da66a7dd000188543f@floyd.miami-calendars
@@ -301,6 +332,36 @@ STATUS:CONFIRMED
 CATEGORIES:idm,techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b342f724330d30001ff733f@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270215T040000Z
+DTEND:20270215T100000Z
+SUMMARY:Anthony Rother + Danny Daze
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b342f72433
+ 0d30001ff733f
+URL:https://dice.fm/event/6b342f724330d30001ff733f
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b34396c3c4a010001918fb1@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270220T040000Z
+DTEND:20270220T100000Z
+SUMMARY:Escape Room
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b34396c3c4
+ a010001918fb1
+URL:https://dice.fm/event/6b34396c3c4a010001918fb1
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b22f6b2372b6e00019020df@floyd.miami-calendars
 DTSTAMP:20261227T101812Z
 LAST-MODIFIED:20261227T101812Z
@@ -318,6 +379,21 @@ STATUS:CONFIRMED
 CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b343aa13c4a0100015f2d8f@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270222T040000Z
+DTEND:20270222T100000Z
+SUMMARY:TBA
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b343aa13c4
+ a0100015f2d8f
+URL:https://dice.fm/event/6b343aa13c4a0100015f2d8f
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b296d9ffbbfe400015b5d27@floyd.miami-calendars
 DTSTAMP:20261222T041745Z
 LAST-MODIFIED:20261222T041745Z
@@ -330,6 +406,36 @@ DESCRIPTION:Lineup: Donato Dozzy\nTags (guess): house\, techno\nhttps://dic
  e.fm/event/6b296d9ffbbfe400015b5d27\nhttps://edmtrain.com/miami-fl/donato-
  dozzy-562912
 URL:https://dice.fm/event/6b296d9ffbbfe400015b5d27
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b343c0e87889a0001c5c5e0@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270228T040000Z
+DTEND:20270228T100000Z
+SUMMARY:Alchemista Showcase
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b343c0e878
+ 89a0001c5c5e0
+URL:https://dice.fm/event/6b343c0e87889a0001c5c5e0
+STATUS:CONFIRMED
+CATEGORIES:house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b343c973c4a0100019281b5@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
+DTSTART:20270301T040000Z
+DTEND:20270301T100000Z
+SUMMARY:Joshwa
+LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b343c973c4
+ a0100019281b5
+URL:https://dice.fm/event/6b343c973c4a0100019281b5
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
@@ -364,18 +470,19 @@ STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
-UID:dice-6b3296c1e855c400019f7b3f@floyd.miami-calendars
-DTSTAMP:20261229T041810Z
-LAST-MODIFIED:20261229T041810Z
-SEQUENCE:1
+UID:edmtrain-564603@floyd.miami-calendars
+DTSTAMP:20261230T221809Z
+LAST-MODIFIED:20261230T221809Z
+SEQUENCE:0
 DTSTART:20270501T030000Z
 DTEND:20270501T090000Z
-SUMMARY:ODD: Eris Drew & Octo Octa
-LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Eris Drew\, Octo Octa\nTags (guess): house\, techno\nht
- tps://dice.fm/event/6b3296c1e855c400019f7b3f\nhttps://edmtrain.com/miami-f
- l/eris-drew-octo-octa-564603
-URL:https://dice.fm/event/6b3296c1e855c400019f7b3f
+SUMMARY:Eris Drew\, Octo Octa
+LOCATION:Floyd\, 34 NE 11th St\, Miami\, FL 33132\, USA
+DESCRIPTION:Lineup: Eris Drew\, Octo Octa\nTags (guess): house\, techno\nTi
+ mes are an estimate from Floyd's usual hours - the listing has no start ti
+ me yet. Check the link.\nhttps://dice.fm/event/r3ydpy?pid=d6342b83\nhttps:
+ //edmtrain.com/miami-fl/eris-drew-octo-octa-564603
+URL:https://dice.fm/event/r3ydpy?pid=d6342b83
 STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT

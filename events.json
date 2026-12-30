@@ -565,7 +565,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$30.00",
+   "price": "$25.00",
    "genres": [
     "deep house",
     "house",
@@ -720,7 +720,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$40.00",
+   "price": "$25.00",
    "genres": [
     "house",
     "tech house"
@@ -2387,6 +2387,29 @@
    ]
   },
   {
+   "id": "edmtrain:564995",
+   "source": "edmtrain",
+   "title": "Picante X Naia Nye Afterparty",
+   "artists": [],
+   "venue": "AIRE Miami",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "111 NE 20th St, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/picante-x-naia-nye-afterparty?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/picante-x-naia-nye-afterparty-564995"
+   ]
+  },
+  {
    "id": "edmtrain:558350",
    "source": "edmtrain",
    "title": "Barker",
@@ -2958,7 +2981,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $73",
+   "price": "From $70",
    "genres": [
     "techno"
    ],
@@ -3969,7 +3992,7 @@
   },
   {
    "id": "shotgun:something-chill-jan-08",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Something Chill",
    "artists": [],
    "venue": "EDGE MIAMI",
@@ -3988,7 +4011,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/something-chill-jan-08"
+   "url": "https://shotgun.live/en/events/something-chill-jan-08",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/something-chill-565017"
+   ]
   },
   {
    "id": "dice:6b1c3880bd03500001a1ee37",
@@ -5854,6 +5880,31 @@
    ]
   },
   {
+   "id": "edmtrain:565016",
+   "source": "edmtrain",
+   "title": "Pagano",
+   "artists": [
+    "Pagano"
+   ],
+   "venue": "Eagle Wilton Manors",
+   "venue_slug": null,
+   "date": "2027-01-16",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "2209 Wilton Dr, Wilton Manors, FL 33305, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/yyowv2?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/fort-lauderdale-fl/pagano-565016"
+   ]
+  },
+  {
    "id": "edmtrain:564407",
    "source": "edmtrain",
    "title": "Sad Rave",
@@ -7162,9 +7213,11 @@
   },
   {
    "id": "dice:6b1993918ab33e000187248d",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Knight Club",
-   "artists": [],
+   "artists": [
+    "Cole Knight"
+   ],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-01-23",
@@ -7182,7 +7235,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b1993918ab33e000187248d",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/knight-club-cole-knight-565019"
+   ]
   },
   {
    "id": "19hz:4455454-laytongiordanijo",
@@ -8957,6 +9013,30 @@
    ]
   },
   {
+   "id": "dice:6b342a8736c3300001ebbd9e",
+   "source": "dice",
+   "title": "INSULATE",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-05",
+   "start": "2027-02-06T04:00:00+00:00",
+   "end": "2027-02-06T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b342a8736c3300001ebbd9e",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b33fa5b66a7dd00016dd3bd",
    "source": "dice",
    "title": "OTHERWORLD",
@@ -9419,6 +9499,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/mister-gray-pharro-562766"
    ]
+  },
+  {
+   "id": "dice:6b342e1a87889a0001a92ac8",
+   "source": "dice",
+   "title": "Rooléh",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-07",
+   "start": "2027-02-08T04:00:00+00:00",
+   "end": "2027-02-08T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b342e1a87889a0001a92ac8",
+   "cancelled": false
   },
   {
    "id": "edmtrain:562194",
@@ -10083,6 +10187,30 @@
    "generic_title": true
   },
   {
+   "id": "dice:6b342f724330d30001ff733f",
+   "source": "dice",
+   "title": "Anthony Rother + Danny Daze",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-14",
+   "start": "2027-02-15T04:00:00+00:00",
+   "end": "2027-02-15T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b342f724330d30001ff733f",
+   "cancelled": false
+  },
+  {
    "id": "edmtrain:550775",
    "source": "edmtrain",
    "title": "Bassnectar",
@@ -10314,6 +10442,30 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/carlos-willengton-19-feb",
+   "cancelled": false
+  },
+  {
+   "id": "dice:6b34396c3c4a010001918fb1",
+   "source": "dice",
+   "title": "Escape Room",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-19",
+   "start": "2027-02-20T04:00:00+00:00",
+   "end": "2027-02-20T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b34396c3c4a010001918fb1",
    "cancelled": false
   },
   {
@@ -10692,6 +10844,30 @@
    "organizer": "The Playlist",
    "description": "",
    "url": "https://dice.fm/event/698523f74d472d0001196989"
+  },
+  {
+   "id": "dice:6b343aa13c4a0100015f2d8f",
+   "source": "dice",
+   "title": "TBA",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-21",
+   "start": "2027-02-22T04:00:00+00:00",
+   "end": "2027-02-22T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b343aa13c4a0100015f2d8f",
+   "cancelled": false
   },
   {
    "id": "edmtrain:563585",
@@ -11179,6 +11355,30 @@
    ]
   },
   {
+   "id": "dice:6b343c0e87889a0001c5c5e0",
+   "source": "dice",
+   "title": "Alchemista Showcase",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-27",
+   "start": "2027-02-28T04:00:00+00:00",
+   "end": "2027-02-28T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b343c0e87889a0001c5c5e0",
+   "cancelled": false
+  },
+  {
    "id": "dice:6b16ef5338a3270001a60d60",
    "source": "19hz+dice+edmtrain",
    "title": "AEREA",
@@ -11304,6 +11504,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/we-belong-here-miami-496904"
    ]
+  },
+  {
+   "id": "dice:6b343c973c4a0100019281b5",
+   "source": "dice",
+   "title": "Joshwa",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2027-02-28",
+   "start": "2027-03-01T04:00:00+00:00",
+   "end": "2027-03-01T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b343c973c4a0100019281b5",
+   "cancelled": false
   },
   {
    "id": "edmtrain:564510",
@@ -13168,22 +13392,22 @@
    "cancelled": false
   },
   {
-   "id": "dice:6b3296c1e855c400019f7b3f",
-   "source": "dice+edmtrain",
-   "title": "ODD: Eris Drew & Octo Octa",
+   "id": "edmtrain:564603",
+   "source": "edmtrain",
+   "title": "Eris Drew, Octo Octa",
    "artists": [
     "Eris Drew",
     "Octo Octa"
    ],
-   "venue": "Floyd Miami",
+   "venue": "Floyd",
    "venue_slug": "floyd",
    "date": "2027-04-30",
    "start": "2027-05-01T03:00:00+00:00",
    "end": "2027-05-01T09:00:00+00:00",
-   "time_estimated": false,
+   "time_estimated": true,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "From $15",
+   "price": "",
    "genres": [
     "house",
     "techno"
@@ -13191,8 +13415,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b3296c1e855c400019f7b3f",
-   "cancelled": false,
+   "url": "https://dice.fm/event/r3ydpy?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/eris-drew-octo-octa-564603"
    ]
