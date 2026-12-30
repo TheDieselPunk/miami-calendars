@@ -1,75 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4452943-atrain",
-   "source": "19hz",
-   "title": "A-Train",
-   "artists": [],
-   "venue": "E11even",
-   "venue_slug": null,
-   "date": "2026-12-28",
-   "start": "2026-12-29T01:00:00+00:00",
-   "end": "2026-12-29T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free w/rsvp / $12-23",
-   "genres": [
-    "big room",
-    "electro house",
-    "pop edm",
-    "trap"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://speakeasygo.com/event/EVE-5NRMXW"
-  },
-  {
-   "id": "19hz:4452958-darmon",
-   "source": "19hz",
-   "title": "Darmon",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-28",
-   "start": "2026-12-29T04:30:00+00:00",
-   "end": "2026-12-29T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "19hz:4452958-maximeraki",
-   "source": "19hz",
-   "title": "Maxi Meraki",
-   "artists": [],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-12-28",
-   "start": "2026-12-29T04:30:00+00:00",
-   "end": "2026-12-29T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "afro house",
-    "indie dance",
-    "progressive house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/"
-  },
-  {
    "id": "19hz:4453039-roxyferrari",
    "source": "19hz+edmtrain",
    "title": "Roxy Ferrari",
@@ -97,26 +28,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/roxy-ferrari-564519"
    ]
-  },
-  {
-   "id": "shotgun:comedy-night-at-churchill-s-16",
-   "source": "shotgun",
-   "title": "Comedy Night At Churchill's",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-29",
-   "start": "2026-12-30T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/comedy-night-at-churchill-s-16"
   },
   {
    "id": "dice:6aea47528723ec0001205ac2",
@@ -861,7 +772,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$30.00",
+   "price": "$40.00",
    "genres": [
     "house",
     "tech house"
@@ -1303,7 +1214,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $20",
+   "price": "From $24",
    "genres": [
     "minimal",
     "tech house"
@@ -2179,7 +2090,7 @@
    "ages": "",
    "price": "$17.03",
    "genres": [
-    "afro house",
+    "melodic house & techno",
     "indie dance",
     "house"
    ],
@@ -3099,7 +3010,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $70",
+   "price": "From $73",
    "genres": [
     "techno"
    ],
@@ -4513,6 +4424,40 @@
    "url": "https://dice.fm/event/6b2457064c01ce0001183981"
   },
   {
+   "id": "shotgun:tim-green-jan-09",
+   "source": "edmtrain+shotgun",
+   "title": "Tim Green & More",
+   "artists": [
+    "Tim Green",
+    "Conosur",
+    "Damian",
+    "Syros",
+    "Jacob Quintero",
+    "Ryan Santelises",
+    "Valentin Moreno"
+   ],
+   "venue": "EDGE MIAMI",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": "2027-01-10T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$20.00",
+   "genres": [
+    "house",
+    "progressive house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/tim-green-jan-09",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/tim-green-conosur-564824"
+   ]
+  },
+  {
    "id": "dice:6b22e383d706360001144991",
    "source": "19hz+dice+edmtrain",
    "title": "INVT",
@@ -4726,7 +4671,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "",
-   "price": "From $30",
+   "price": "From $35",
    "genres": [
     "house",
     "techno"
@@ -4759,37 +4704,6 @@
    "organizer": "",
    "description": "",
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020270109/saturday/"
-  },
-  {
-   "id": "edmtrain:564824",
-   "source": "edmtrain",
-   "title": "Tim Green, Conosur, Damian, Syros, Jacob Quintero, Ryan Santelises, Valentin Moreno",
-   "artists": [
-    "Tim Green",
-    "Conosur",
-    "Damian",
-    "Syros",
-    "Jacob Quintero",
-    "Ryan Santelises",
-    "Valentin Moreno"
-   ],
-   "venue": "Edge Miami",
-   "venue_slug": null,
-   "date": "2027-01-09",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/2ow6a7?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/tim-green-conosur-564824"
-   ]
   },
   {
    "id": "edmtrain:539079",
@@ -5261,7 +5175,7 @@
   {
    "id": "dice:6b3411cb66a7dd0001ea16b9",
    "source": "dice+edmtrain",
-   "title": "Stacey Pullen",
+   "title": "Stacey Pullen, Idriss D, & Bakke",
    "artists": [
     "Stacey Pullen",
     "Idriss D",
@@ -5459,6 +5373,30 @@
     "https://www.tixr.com/groups/daerdayclubsouthflorida/events/subtronics-daer-dayclub-212387",
     "https://edmtrain.com/fort-lauderdale-fl/subtronics-560822"
    ]
+  },
+  {
+   "id": "dice:6b343c3966a7dd0001f16948",
+   "source": "dice",
+   "title": "RABBITHOLE: THE NEXT DESCENT",
+   "artists": [],
+   "venue": "Kemistry",
+   "venue_slug": "kemistry",
+   "date": "2027-01-16",
+   "start": "2027-01-16T17:00:00+00:00",
+   "end": "2027-01-16T21:00:00+00:00",
+   "time_estimated": false,
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "ages": "",
+   "price": "From $33",
+   "genres": [
+    "bass",
+    "dubstep"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b343c3966a7dd0001f16948",
+   "cancelled": false
   },
   {
    "id": "19hz:4454736-noraenpure",
@@ -7277,7 +7215,7 @@
   {
    "id": "dice:6b1993918ab33e000187248d",
    "source": "dice",
-   "title": "TBA",
+   "title": "Knight Club",
    "artists": [],
    "venue": "Floyd Miami",
    "venue_slug": "floyd",
@@ -11236,9 +11174,9 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "dice:6b28f39a42d9430001980170",
-   "source": "dice+edmtrain",
-   "title": "CHUS & CEBALLOS",
+   "id": "edmtrain:562928",
+   "source": "edmtrain",
+   "title": "Chus & Ceballos",
    "artists": [
     "Chus & Ceballos"
    ],
@@ -11246,11 +11184,11 @@
    "venue_slug": "kemistry",
    "date": "2027-02-27",
    "start": "2027-02-28T03:00:00+00:00",
-   "end": "2027-02-28T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "end": "2027-02-28T09:00:00+00:00",
+   "time_estimated": true,
+   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
    "ages": "",
-   "price": "From $26",
+   "price": "",
    "genres": [
     "bass",
     "dubstep"
@@ -11258,8 +11196,7 @@
    "genres_inferred": true,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b28f39a42d9430001980170",
-   "cancelled": false,
+   "url": "https://dice.fm/event/qn277y?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928"
    ]
