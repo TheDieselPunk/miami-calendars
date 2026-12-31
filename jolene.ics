@@ -148,6 +148,22 @@ STATUS:CONFIRMED
 CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
+UID:dice-6b36c08946b1520001c57e4e@jolene.miami-calendars
+DTSTAMP:20261231T221805Z
+LAST-MODIFIED:20261231T221805Z
+SEQUENCE:0
+DTSTART:20270117T030000Z
+DTEND:20270117T090000Z
+SUMMARY:Âme DJ
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b36c08
+ 946b1520001c57e4e
+URL:https://dice.fm/event/6b36c08946b1520001c57e4e
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b2c4752d226ee0001b857fd@jolene.miami-calendars
 DTSTAMP:20261224T041818Z
 LAST-MODIFIED:20261224T041818Z
@@ -179,6 +195,22 @@ DESCRIPTION:Lineup: Vlada\, Alezsandro\nTags: deep house\, electro\, funky
 URL:https://dice.fm/event/6b234b69f2592c0001b68b8b
 STATUS:CONFIRMED
 CATEGORIES:deep house,electro,funky house,techno
+END:VEVENT
+BEGIN:VEVENT
+UID:dice-6b36bc6ad92bd10001ccdbf9@jolene.miami-calendars
+DTSTAMP:20261231T221805Z
+LAST-MODIFIED:20261231T221805Z
+SEQUENCE:0
+DTSTART:20270129T030000Z
+DTEND:20270129T090000Z
+SUMMARY:Euphoricstacy: Shankz
+LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
+ a 33131\, United States
+DESCRIPTION:Tags (guess): house\, tech house\nhttps://dice.fm/event/6b36bc6
+ ad92bd10001ccdbf9
+URL:https://dice.fm/event/6b36bc6ad92bd10001ccdbf9
+STATUS:CONFIRMED
+CATEGORIES:house,tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b24387e83d6a000011dc526@jolene.miami-calendars

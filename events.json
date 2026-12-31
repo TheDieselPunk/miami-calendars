@@ -376,7 +376,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$25+",
+   "price": "$100.00",
    "genres": [
     "deep house",
     "house",
@@ -508,7 +508,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$422.65",
+   "price": "",
    "genres": [
     "house",
     "disco"
@@ -750,7 +750,7 @@
    "organizer": "Mad Radio Miami",
    "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami123126",
-   "tickets": "RSVP EARLY BIRD Free (sold out), AFTER 10 PM $30, FREE LADIES ALL NIGHT RSVP Free",
+   "tickets": "RSVP EARLY BIRD Free (sold out), AFTER 10 PM $30, FREE LADIES ALL NIGHT RSVP Free (sold out)",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -896,7 +896,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$29.99",
+   "price": "$39.99",
    "genres": [
     "house"
    ],
@@ -1169,13 +1169,13 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "18+",
-   "price": "$20.00",
+   "price": "$25.00",
    "genres": [],
    "genres_inferred": false,
    "organizer": "The Boombox Miami",
    "description": "see you in '27. new years eve at the boombox doors 10pm 18+ 20$",
    "url": "https://shotgun.live/en/events/new-years-eve-party",
-   "tickets": "GA $16.74",
+   "tickets": "GA $16.74 (sold out), BEFORE 12 (LAST CHANCE) $20.92",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",
@@ -1395,7 +1395,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$40.00",
+   "price": "$51.08",
    "genres": [
     "afro house",
     "reggaeton",
@@ -1525,7 +1525,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$34.05",
+   "price": "$39.73",
    "genres": [
     "house",
     "deep house",
@@ -2020,7 +2020,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $63",
+   "price": "From $80",
    "genres": [
     "bass music",
     "dubstep"
@@ -2686,27 +2686,6 @@
    "url": "https://dice.fm/event/xe82rm-loud-luxury-new-years-weekend-miami-2nd-jan-bronco-miami-tickets"
   },
   {
-   "id": "hardrock:211191",
-   "source": "venue",
-   "title": "Bad Bunny Tribute Party",
-   "artists": [],
-   "venue": "DAER Nightclub",
-   "venue_slug": "daer",
-   "date": "2027-01-02",
-   "start": "2027-01-03T01:00:00+00:00",
-   "end": "2027-01-03T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/211191",
-   "generic_title": false
-  },
-  {
    "id": "19hz:4453423-gordo",
    "source": "19hz+edmtrain",
    "title": "Gordo",
@@ -2930,6 +2909,27 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/the-kimonos-556785"
    ]
+  },
+  {
+   "id": "hardrock:211191",
+   "source": "venue",
+   "title": "Bad Bunny Tribute Party",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-01-02",
+   "start": "2027-01-03T03:00:00+00:00",
+   "end": "2027-01-03T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/211191",
+   "generic_title": false
   },
   {
    "id": "19hz:4453432-romilux",
@@ -4511,37 +4511,9 @@
    "generic_title": true
   },
   {
-   "id": "19hz:4454104-santiagogarcia",
-   "source": "19hz+edmtrain",
-   "title": "Santiago Garcia",
-   "artists": [
-    "Santiago Garcia"
-   ],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2027-01-09",
-   "start": "2027-01-10T03:00:00+00:00",
-   "end": "2027-01-10T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "$18+",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/5woyk8-santiago-garcia-innervisions-9th-jan-do-not-sit-on-the-furniture-miami-beach-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/santiago-garcia-552434"
-   ]
-  },
-  {
-   "id": "19hz:4454104-talfussman",
+   "id": "19hz:4454104-marianocheydiasu",
    "source": "19hz",
-   "title": "Tal Fussman",
+   "title": "Maria Nocheydia, Surreal Flight",
    "artists": [],
    "venue": "Do Not Sit On The Furniture",
    "venue_slug": null,
@@ -4551,16 +4523,15 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "$18 b4 12 / $30",
+   "price": "$24+",
    "genres": [
-    "deep house",
-    "house",
+    "progressive house",
     "tech house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/5woyk8-tal-fussman-9th-jan-do-not-sit-on-the-furniture-miami-beach-tickets"
+   "url": "https://dice.fm/event/5woyk8-santiago-garcia-innervisions-9th-jan-do-not-sit-on-the-furniture-miami-beach-tickets"
   },
   {
    "id": "19hz:4454104-infinitusjaytole",
@@ -4890,6 +4861,33 @@
    "organizer": "",
    "description": "",
    "url": "https://www.livnightclub.com/miami/event/EVE112156200020270109/saturday/"
+  },
+  {
+   "id": "edmtrain:552434",
+   "source": "edmtrain",
+   "title": "Santiago Garcia",
+   "artists": [
+    "Santiago Garcia"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "423 16th St, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "deep house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/5woyk8?pid=d6342b83",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/santiago-garcia-552434"
+   ]
   },
   {
    "id": "edmtrain:539079",
@@ -5736,7 +5734,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$22.5",
+   "price": "$22.50",
    "genres": [
     "afrohouse",
     "progressive house",
@@ -5996,6 +5994,30 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/jasper-james-jessy-nimni-548794"
    ]
+  },
+  {
+   "id": "dice:6b36c08946b1520001c57e4e",
+   "source": "dice",
+   "title": "Âme DJ",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-16",
+   "start": "2027-01-17T03:00:00+00:00",
+   "end": "2027-01-17T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $10",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b36c08946b1520001c57e4e",
+   "cancelled": false
   },
   {
    "id": "dice:6a17a579b4fd860001a0bd2e",
@@ -6858,6 +6880,29 @@
    "organizer": "Dubplates & Dragons",
    "description": "",
    "url": "https://app.hi.events/event/12929/koncrete-jungle-miami"
+  },
+  {
+   "id": "zeyzey:beta-free-entry-22-jan",
+   "source": "venue",
+   "title": "BETA (Free Entry)",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-22",
+   "start": "2027-01-23T02:00:00+00:00",
+   "end": "2027-01-23T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "Free",
+   "genres": [
+    "dance/electronic"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan",
+   "cancelled": false
   },
   {
    "id": "hardrock:212397",
@@ -8040,6 +8085,30 @@
    "created": "2026-12-23T23:53:41.000Z"
   },
   {
+   "id": "dice:6b36bc6ad92bd10001ccdbf9",
+   "source": "dice",
+   "title": "Euphoricstacy: Shankz",
+   "artists": [],
+   "venue": "Jolene Sound Room Miami",
+   "venue_slug": "jolene",
+   "date": "2027-01-28",
+   "start": "2027-01-29T03:00:00+00:00",
+   "end": "2027-01-29T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "ages": "",
+   "price": "From $7",
+   "genres": [
+    "house",
+    "tech house"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b36bc6ad92bd10001ccdbf9",
+   "cancelled": false
+  },
+  {
    "id": "19hz:4455931-chrisvalencia",
    "source": "19hz+edmtrain",
    "title": "Chris Valencia",
@@ -8578,6 +8647,30 @@
    "description": "",
    "url": "https://tixr.com/e/212391",
    "generic_title": true
+  },
+  {
+   "id": "shotgun:heart-break-hotel",
+   "source": "shotgun",
+   "title": "Heart Break Hotel",
+   "artists": [],
+   "venue": "Kill Your Idol",
+   "venue_slug": null,
+   "date": "2027-01-30",
+   "start": "2027-01-31T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$11.35",
+   "genres": [
+    "rock",
+    "pop rock",
+    "indie rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/heart-break-hotel"
   },
   {
    "id": "zeyzey:nervous-records-30-jan",
