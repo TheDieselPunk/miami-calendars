@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453051-polopanteedtiffy@club-space.miami-calendars
-DTSTAMP:20261230T161805Z
-LAST-MODIFIED:20261230T161805Z
-SEQUENCE:0
-DTSTART:20261230T040000Z
-DTEND:20261230T170000Z
-SUMMARY:Polo & Pan\, Teed\, Tiffy Vera\, Bort\, Generous B\, Cami di Marzo
- \, Nat Siriani
-LOCATION:Club Space
-DESCRIPTION:Tags: electro\, house\, synthpop\nAges: 21+\nhttps://dice.fm/ev
- ent/8v33yr-polo-pan-29th-dec-club-space-miami-miami-tickets
-URL:https://dice.fm/event/8v33yr-polo-pan-29th-dec-club-space-miami-miami-t
- ickets
-STATUS:CONFIRMED
-CATEGORIES:electro,house,synthpop
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6aea28be1652850001aa993f@club-space.miami-calendars
 DTSTAMP:20261113T101829Z
 LAST-MODIFIED:20261113T101829Z

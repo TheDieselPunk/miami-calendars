@@ -9,16 +9,17 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:new-years-eve-party@shotgun.live
-DTSTAMP:20261224T041818Z
-LAST-MODIFIED:20261224T041818Z
-SEQUENCE:0
+DTSTAMP:20261231T041806Z
+LAST-MODIFIED:20261231T041806Z
+SEQUENCE:1
 DTSTART:20270101T030000Z
 DTEND:20270101T090000Z
 SUMMARY:New Years Eve Party
 LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
  \, USA
 DESCRIPTION:see you in '27. new years eve at the boombox doors 10pm 18+ 20$
- \nTickets: GA $16.74\nhttps://shotgun.live/en/events/new-years-eve-party
+ \nTickets: GA $16.74\nAges: 18+\nhttps://shotgun.live/en/events/new-years-
+ eve-party
 URL:https://shotgun.live/en/events/new-years-eve-party
 STATUS:CONFIRMED
 GEO:25.7287781;-80.3169309

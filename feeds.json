@@ -3,9 +3,9 @@
   "slug": "club-space",
   "name": "Club Space",
   "file": "club-space.ics",
-  "events": 18,
+  "events": 17,
   "estimated_times": 0,
-  "next": "2026-12-29",
+  "next": "2026-12-30",
   "sources": [
    "19hz",
    "dice",
@@ -90,6 +90,7 @@
   "estimated_times": 0,
   "next": "2026-12-31",
   "sources": [
+   "19hz",
    "shotgun"
   ],
   "hours_note": "Observed on Shotgun: club nights 10 PM-4 AM; live/hardcore shows 6-11 PM."
