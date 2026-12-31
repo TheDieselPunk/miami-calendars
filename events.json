@@ -2,11 +2,9 @@
  "events": [
   {
    "id": "19hz:4453120-dixon",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Dixon",
-   "artists": [
-    "Dixon"
-   ],
+   "artists": [],
    "venue": "Casa Neos",
    "venue_slug": null,
    "date": "2026-12-30",
@@ -20,18 +18,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dixon-559121"
-   ]
+   "url": "https://music.casa-neos.com/"
   },
   {
    "id": "tablelist:d3bdf83622dcd089",
-   "source": "19hz+edmtrain+tablelist",
+   "source": "19hz+tablelist",
    "title": "Chromeo (DJ Set)",
-   "artists": [
-    "Chromeo"
-   ],
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2026-12-30",
@@ -51,8 +44,7 @@
    "description": "",
    "url": "https://buy.tablelist.com/e/d3bdf83622dcd089",
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec",
-    "https://edmtrain.com/miami-fl/chromeo-549475"
+    "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec"
    ]
   },
   {
@@ -102,13 +94,9 @@
   },
   {
    "id": "19hz:4453144-benufo",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Ben Ufo",
-   "artists": [
-    "Ben UFO",
-    "Jonny From Space",
-    "Milo Ziro"
-   ],
+   "artists": [],
    "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-30",
@@ -125,26 +113,20 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/2olx77-ben-ufo-30th-dec-jolene-sound-room-miami-miami-tickets",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/ben-ufo-jonny-from-space-552860"
-   ]
+   "url": "https://dice.fm/event/2olx77-ben-ufo-30th-dec-jolene-sound-room-miami-miami-tickets"
   },
   {
-   "id": "dice:6aea28be1652850001aa993f",
-   "source": "19hz+dice+edmtrain",
-   "title": "Jamie xx + Avalon Emerson",
-   "artists": [
-    "Jamie xx",
-    "Avalon Emerson"
-   ],
-   "venue": "Club Space Miami",
+   "id": "19hz:4453147-jamiexxavaloneme",
+   "source": "19hz",
+   "title": "Jamie XX + Avalon Emerson",
+   "artists": [],
+   "venue": "Club Space",
    "venue_slug": "club-space",
    "date": "2026-12-30",
    "start": "2026-12-31T04:00:00+00:00",
    "end": "2026-12-31T17:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
    "price": "$30+",
    "genres": [
@@ -156,20 +138,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6aea28be1652850001aa993f",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/6aea28be1652850001aa993f",
-    "https://edmtrain.com/miami-fl/jamie-xx-avalon-emerson-549797"
-   ]
+   "url": "https://dice.fm/event/6aea28be1652850001aa993f"
   },
   {
    "id": "19hz:4453150-moojo",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Moojo",
-   "artists": [
-    "Moojo"
-   ],
+   "artists": [],
    "venue": "Casa Neos",
    "venue_slug": null,
    "date": "2026-12-30",
@@ -186,18 +161,13 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.casa-neos.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/moojo-559127"
-   ]
+   "url": "https://music.casa-neos.com/"
   },
   {
    "id": "19hz:4453150-bensterling",
-   "source": "19hz+edmtrain",
+   "source": "19hz",
    "title": "Ben Sterling",
-   "artists": [
-    "Ben Sterling"
-   ],
+   "artists": [],
    "venue": "Mila Lounge",
    "venue_slug": null,
    "date": "2026-12-30",
@@ -213,10 +183,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://music.mila-miami.com/",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/ben-sterling-559132"
-   ]
+   "url": "https://music.mila-miami.com/"
   },
   {
    "id": "19hz:4453168-castawaysunriseb",
@@ -808,7 +775,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$107.40",
+   "price": "$126.08",
    "genres": [
     "house",
     "dance",
@@ -2719,6 +2686,27 @@
    "url": "https://dice.fm/event/xe82rm-loud-luxury-new-years-weekend-miami-2nd-jan-bronco-miami-tickets"
   },
   {
+   "id": "hardrock:211191",
+   "source": "venue",
+   "title": "Bad Bunny Tribute Party",
+   "artists": [],
+   "venue": "DAER Nightclub",
+   "venue_slug": "daer",
+   "date": "2027-01-02",
+   "start": "2027-01-03T01:00:00+00:00",
+   "end": "2027-01-03T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://tixr.com/e/211191",
+   "generic_title": false
+  },
+  {
    "id": "19hz:4453423-gordo",
    "source": "19hz+edmtrain",
    "title": "Gordo",
@@ -2944,19 +2932,19 @@
    ]
   },
   {
-   "id": "hardrock:208379",
-   "source": "19hz+edmtrain+venue",
+   "id": "19hz:4453432-romilux",
+   "source": "19hz+edmtrain",
    "title": "Romi Lux",
    "artists": [
     "Romi Lux"
    ],
-   "venue": "DAER Nightclub",
+   "venue": "Daer Nightclub",
    "venue_slug": "daer",
    "date": "2027-01-02",
    "start": "2027-01-03T03:00:00+00:00",
    "end": "2027-01-03T09:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
    "price": "$36.51",
    "genres": [
@@ -2966,10 +2954,8 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/208379",
-   "generic_title": false,
+   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/romi-lux-daer-nightclub-208379",
    "alt_urls": [
-    "https://www.tixr.com/groups/daernightclubsouthflorida/events/romi-lux-daer-nightclub-208379",
     "https://edmtrain.com/fort-lauderdale-fl/romi-lux-564758"
    ]
   },

@@ -55,19 +55,32 @@ STATUS:CONFIRMED
 CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
-UID:hardrock-208379@daer.miami-calendars
-DTSTAMP:20261231T041806Z
-LAST-MODIFIED:20261231T041806Z
-SEQUENCE:2
+UID:hardrock-211191@daer.miami-calendars
+DTSTAMP:20261231T161805Z
+LAST-MODIFIED:20261231T161805Z
+SEQUENCE:0
+DTSTART:20270103T010000Z
+DTEND:20270103T090000Z
+SUMMARY:Bad Bunny Tribute Party
+LOCATION:DAER Nightclub\, 1 Seminole Way\, Hollywood\, FL 33314
+DESCRIPTION:https://tixr.com/e/211191
+URL:https://tixr.com/e/211191
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4453432-romilux@daer.miami-calendars
+DTSTAMP:20261231T161805Z
+LAST-MODIFIED:20261231T161805Z
+SEQUENCE:0
 DTSTART:20270103T030000Z
 DTEND:20270103T090000Z
 SUMMARY:Romi Lux
-LOCATION:DAER Nightclub\, 1 Seminole Way\, Hollywood\, FL 33314
+LOCATION:Daer Nightclub\, Hollywood
 DESCRIPTION:Lineup: Romi Lux\nTags: bass house\, tech house\nAges: 21+\nhtt
- ps://tixr.com/e/208379\nhttps://edmtrain.com/fort-lauderdale-fl/romi-lux-5
- 64758\nhttps://www.tixr.com/groups/daernightclubsouthflorida/events/romi-l
- ux-daer-nightclub-208379
-URL:https://tixr.com/e/208379
+ ps://www.tixr.com/groups/daernightclubsouthflorida/events/romi-lux-daer-ni
+ ghtclub-208379\nhttps://edmtrain.com/fort-lauderdale-fl/romi-lux-564758
+URL:https://www.tixr.com/groups/daernightclubsouthflorida/events/romi-lux-d
+ aer-nightclub-208379
 STATUS:CONFIRMED
 CATEGORIES:bass house,tech house
 END:VEVENT

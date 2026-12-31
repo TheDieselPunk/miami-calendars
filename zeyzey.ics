@@ -9,17 +9,16 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:tablelist-d3bdf83622dcd089@zeyzey.miami-calendars
-DTSTAMP:20261201T041801Z
-LAST-MODIFIED:20261201T041801Z
-SEQUENCE:0
+DTSTAMP:20261231T161805Z
+LAST-MODIFIED:20261231T161805Z
+SEQUENCE:1
 DTSTART:20261231T010000Z
 DTEND:20261231T070000Z
 SUMMARY:Chromeo (DJ Set)
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Chromeo\nTags: electrofunk\, house\, synthpop\nAges: 18
- +\nhttps://buy.tablelist.com/e/d3bdf83622dcd089\nhttps://calendar.zeyzeymi
- ami.com/shows/chromeo-dj-set-30-dec\nhttps://edmtrain.com/miami-fl/chromeo
- -549475
+DESCRIPTION:Tags: electrofunk\, house\, synthpop\nAges: 18+\nhttps://buy.ta
+ blelist.com/e/d3bdf83622dcd089\nhttps://calendar.zeyzeymiami.com/shows/chr
+ omeo-dj-set-30-dec
 URL:https://buy.tablelist.com/e/d3bdf83622dcd089
 STATUS:CONFIRMED
 CATEGORIES:electrofunk,house,synthpop
