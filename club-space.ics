@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6aea29511b1d7a0001fad588@club-space.miami-calendars
-DTSTAMP:20261113T101829Z
-LAST-MODIFIED:20261113T101829Z
-SEQUENCE:2
-DTSTART:20270101T040000Z
-DTEND:20270101T230000Z
-SUMMARY:NYE: Dennis Cruz + DJ Harvey + The Martinez Brothers
-LOCATION:Club Space Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Dennis Cruz\, DJ Harvey\, The Martinez Brothers\nTags: 
- deep house\, tech house\nAges: 21+\nhttps://dice.fm/event/6aea29511b1d7a00
- 01fad588\nhttps://edmtrain.com/miami-fl/dennis-cruz-dj-harvey-549798
-URL:https://dice.fm/event/6aea29511b1d7a0001fad588
-STATUS:CONFIRMED
-CATEGORIES:deep house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b1af4d6296fdc0001a1a8fc@club-space.miami-calendars
 DTSTAMP:20261222T041745Z
 LAST-MODIFIED:20261222T041745Z

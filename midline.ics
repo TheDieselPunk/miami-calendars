@@ -8,22 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453236-dreamland2026mai@midline.miami-calendars
-DTSTAMP:20260921T214009Z
-LAST-MODIFIED:20260921T214009Z
-SEQUENCE:0
-DTSTART:20270101T020000Z
-DTEND:20270101T080000Z
-SUMMARY:Dreamland 2026 Main Event
-LOCATION:Midline
-DESCRIPTION:Tags: edm\, house\nhttps://www.tixr.com/groups/dreamlandnye/eve
- nts/dreamland-new-years-festival-170476
-URL:https://www.tixr.com/groups/dreamlandnye/events/dreamland-new-years-fes
- tival-170476
-STATUS:CONFIRMED
-CATEGORIES:edm,house
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-561329@midline.miami-calendars
 DTSTAMP:20261216T101817Z
 LAST-MODIFIED:20261216T101817Z

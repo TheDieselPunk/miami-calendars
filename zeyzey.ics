@@ -8,39 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453231-dabeull@zeyzey.miami-calendars
-DTSTAMP:20270101T101758Z
-LAST-MODIFIED:20270101T101758Z
-SEQUENCE:0
-DTSTART:20270101T010000Z
-DTEND:20270101T060000Z
-SUMMARY:Dabeull
-LOCATION:Zeyzey
-DESCRIPTION:Lineup: Dabeull\nTags: disco\, funk\nAges: 21+\nhttps://calenda
- r.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec\nhttps://
- edmtrain.com/miami-fl/dabeull-549476
-URL:https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-se
- t-31-dec
-STATUS:CONFIRMED
-CATEGORIES:disco,funk
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4453231-feder@zeyzey.miami-calendars
-DTSTAMP:20270101T101758Z
-LAST-MODIFIED:20270101T101758Z
-SEQUENCE:0
-DTSTART:20270101T010000Z
-DTEND:20270101T060000Z
-SUMMARY:Feder
-LOCATION:Zeyzey
-DESCRIPTION:Lineup: Feder\nAges: 18+\nhttps://app.opendate.io/e/feder-decem
- ber-31-2026-805047?default_theme=true\nhttps://edmtrain.com/miami-fl/feder
- -556137
-URL:https://app.opendate.io/e/feder-december-31-2026-805047?default_theme=t
- rue
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b218c4089ab2100012975ec@zeyzey.miami-calendars
 DTSTAMP:20270101T041807Z
 LAST-MODIFIED:20270101T041807Z

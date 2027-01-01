@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453243-lisaskickback@floyd.miami-calendars
-DTSTAMP:20270101T101758Z
-LAST-MODIFIED:20270101T101758Z
-SEQUENCE:0
-DTSTART:20270101T040000Z
-DTEND:20270101T100000Z
-SUMMARY:Lisa's Kickback
-LOCATION:Floyd Miami
-DESCRIPTION:Tags: minimal\, tech house\nAges: 21+\nhttps://dice.fm/event/99
- eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets\nhttps://edmtra
- in.com/miami-fl/lisas-kickback-549832
-URL:https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-mi
- ami-tickets
-STATUS:CONFIRMED
-CATEGORIES:minimal,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b198970771ba700012eb4ba@floyd.miami-calendars
 DTSTAMP:20261231T041806Z
 LAST-MODIFIED:20261231T041806Z

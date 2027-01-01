@@ -8,41 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:edmtrain-523791@festivals.miami-calendars
-DTSTAMP:20261103T041809Z
-LAST-MODIFIED:20261103T041809Z
-SEQUENCE:3
-DTSTART:20261231T200000Z
-DTEND:20270101T070000Z
-SUMMARY:Dreamland New Years Festival: Matt Suave\, Ryan McClure
-LOCATION:Miami Beach\, Miami Beach\, FL\, USA
-DESCRIPTION:Lineup: Matt Suave\, Ryan McClure\nTimes are an estimate from F
- estivals & one-offs's usual hours - the listing has no start time yet. Che
- ck the link.\nhttps://www.tixr.com/pr/edmtrain/170476\nhttps://edmtrain.co
- m/miami-fl/dreamland-new-years-festival-523791
-URL:https://www.tixr.com/pr/edmtrain/170476
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:19hz-4453219-thecountdownmiam@festivals.miami-calendars
-DTSTAMP:20270101T101758Z
-LAST-MODIFIED:20270101T101758Z
-SEQUENCE:0
-DTSTART:20261231T220000Z
-DTEND:20270101T070000Z
-SUMMARY:The Countdown Miami: Afrojack\, Sean Paul\, Mario\, Oscar D'Leon\, 
- Wilfrido Vargas
-LOCATION:Bayfront Park
-DESCRIPTION:Lineup: AFROJACK\, Sean Paul\nTags: edm\, hip-hop\, house\, lat
- in\, pop\, r&b\, reggae\nAges: All ages\nhttps://shotgun.live/en/events/th
- e-countdown-miami-at-bayfront-park-2026\nhttps://edmtrain.com/miami-fl/the
- -countdown-miami-afrojack-553958
-URL:https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-202
- 6
-STATUS:CONFIRMED
-CATEGORIES:edm,hip-hop,house,latin,pop,r&b,reggae
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-523792@festivals.miami-calendars
 DTSTAMP:20260922T005009Z
 LAST-MODIFIED:20260922T005009Z

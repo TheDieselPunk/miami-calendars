@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6ae37fbe8bf64200012df1ae@factory-town.miami-calendars
-DTSTAMP:20261229T161804Z
-LAST-MODIFIED:20261229T161804Z
-SEQUENCE:2
-DTSTART:20270101T020000Z
-DTEND:20270101T100000Z
-SUMMARY:DOM DOLLA PRESENTS GOOD FORTUNE
-LOCATION:Factory Town\, 4800 NW 37th Ave\, Miami\, FL 33142\, USA
-DESCRIPTION:Lineup: Dom Dolla\, SG Lewis\, Fcukers\, Cole Knight\nTags: tec
- h house\nAges: 18+\nhttps://dice.fm/event/6ae37fbe8bf64200012df1ae\nhttps:
- //drop.cobrand.com/d/domdollaupdates/good-fortune-miami\nhttps://edmtrain.
- com/miami-fl/dom-dolla-sg-lewis-549632
-URL:https://dice.fm/event/6ae37fbe8bf64200012df1ae
-STATUS:CONFIRMED
-CATEGORIES:tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6afb73773dae3000018cf76d@factory-town.miami-calendars
 DTSTAMP:20261121T161803Z
 LAST-MODIFIED:20261121T161803Z

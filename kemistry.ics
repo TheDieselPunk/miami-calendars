@@ -8,23 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453236-morsexcode@kemistry.miami-calendars
-DTSTAMP:20270101T101758Z
-LAST-MODIFIED:20270101T101758Z
-SEQUENCE:0
-DTSTART:20270101T020000Z
-DTEND:20270101T090000Z
-SUMMARY:Morse X Code
-LOCATION:Kemistry\, Fort Lauderdale
-DESCRIPTION:Lineup: Morse X Code\nTags: hard techno\nAges: 18+\nhttps://dic
- e.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemistry-fort-laude
- rdale-tickets\nhttps://edmtrain.com/fort-lauderdale-fl/morse-x-code-548828
-URL:https://dice.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemis
- try-fort-lauderdale-tickets
-STATUS:CONFIRMED
-CATEGORIES:hard techno
-END:VEVENT
-BEGIN:VEVENT
 UID:dice-6b28f5762f252700010524b5@kemistry.miami-calendars
 DTSTAMP:20261227T101812Z
 LAST-MODIFIED:20261227T101812Z
