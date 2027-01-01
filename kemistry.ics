@@ -8,15 +8,14 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6ae2d8728294f200017be159@kemistry.miami-calendars
-DTSTAMP:20261110T041823Z
-LAST-MODIFIED:20261110T041823Z
-SEQUENCE:2
+UID:19hz-4453236-morsexcode@kemistry.miami-calendars
+DTSTAMP:20270101T101758Z
+LAST-MODIFIED:20270101T101758Z
+SEQUENCE:0
 DTSTART:20270101T020000Z
 DTEND:20270101T090000Z
-SUMMARY:REACT NYE 2027: MORSE X CODE
-LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
- 312\, United States
+SUMMARY:Morse X Code
+LOCATION:Kemistry\, Fort Lauderdale
 DESCRIPTION:Lineup: Morse X Code\nTags: hard techno\nAges: 18+\nhttps://dic
  e.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemistry-fort-laude
  rdale-tickets\nhttps://edmtrain.com/fort-lauderdale-fl/morse-x-code-548828
@@ -304,14 +303,15 @@ STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
-UID:19hz-4458808-chusceballos@kemistry.miami-calendars
-DTSTAMP:20270101T041807Z
-LAST-MODIFIED:20270101T041807Z
+UID:dice-6b28f39a42d9430001980170@kemistry.miami-calendars
+DTSTAMP:20270101T101758Z
+LAST-MODIFIED:20270101T101758Z
 SEQUENCE:0
 DTSTART:20270228T030000Z
 DTEND:20270228T080000Z
-SUMMARY:Chus & Ceballos
-LOCATION:Kemistry\, Fort Lauderdale
+SUMMARY:CHUS & CEBALLOS
+LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
+ 312\, United States
 DESCRIPTION:Lineup: Chus & Ceballos\nTags: deep house\, tech house\, techno
  \nAges: 18+\nhttps://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-
  fort-lauderdale-tickets\nhttps://edmtrain.com/fort-lauderdale-fl/chus-and-

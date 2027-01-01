@@ -8,15 +8,14 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:dice-6acea6ba0671d7000182aa7e@jolene.miami-calendars
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:3
+UID:19hz-4453240-generousbpresent@jolene.miami-calendars
+DTSTAMP:20270101T101758Z
+LAST-MODIFIED:20270101T101758Z
+SEQUENCE:0
 DTSTART:20270101T030000Z
 DTEND:20270101T090000Z
-SUMMARY:New Year's Eve: Generous B Presents
-LOCATION:Jolene Sound Room Miami\, 200 East Flagler Street\, Miami\, Florid
- a 33131\, United States
+SUMMARY:Generous B presents: Ambrxse\, 9lives\, Jonah Elvis
+LOCATION:Jolene Downtown
 DESCRIPTION:Lineup: Ambrxse\, 9lives\, Generous B\nTags: progressive house
  \, tech house\nAges: 21+\nhttps://dice.fm/event/nvr7k3-new-years-eve-gener
  ous-b-presents-31st-dec-jolene-sound-room-miami-miami-tickets\nhttps://edm
@@ -25,6 +24,19 @@ URL:https://dice.fm/event/nvr7k3-new-years-eve-generous-b-presents-31st-dec
  -jolene-sound-room-miami-miami-tickets
 STATUS:CONFIRMED
 CATEGORIES:progressive house,tech house
+END:VEVENT
+BEGIN:VEVENT
+UID:19hz-4453240-jolenenye@jolene.miami-calendars
+DTSTAMP:20270101T101758Z
+LAST-MODIFIED:20270101T101758Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+DTEND:20270101T090000Z
+SUMMARY:Jolene NYE
+LOCATION:Jolene Downtown
+DESCRIPTION:Ages: 21+\nhttps://dice.fm/event/6acea6ba0671d7000182aa7e
+URL:https://dice.fm/event/6acea6ba0671d7000182aa7e
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b04d0492faee500018de7be@jolene.miami-calendars

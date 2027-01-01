@@ -27,9 +27,9 @@
    ]
   },
   {
-   "id": "shotgun:the-countdown-miami-at-bayfront-park-2026",
-   "source": "19hz+edmtrain+shotgun",
-   "title": "The Countdown Miami At Bayfront Park",
+   "id": "19hz:4453219-thecountdownmiam",
+   "source": "19hz+edmtrain",
+   "title": "The Countdown Miami: Afrojack, Sean Paul, Mario, Oscar D'Leon, Wilfrido Vargas",
    "artists": [
     "AFROJACK",
     "Sean Paul"
@@ -42,10 +42,9 @@
    "time_estimated": false,
    "address": "",
    "ages": "All ages",
-   "price": "$106.86",
+   "price": "free",
    "genres": [
     "edm",
-    "hip hop",
     "hip-hop",
     "house",
     "latin",
@@ -58,7 +57,6 @@
    "description": "",
    "url": "https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-2026",
    "alt_urls": [
-    "https://shotgun.live/en/events/the-countdown-miami-at-bayfront-park-2026",
     "https://edmtrain.com/miami-fl/the-countdown-miami-afrojack-553958"
    ]
   },
@@ -119,42 +117,13 @@
    ]
   },
   {
-   "id": "zeyzey:feder-31-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "Feder",
-   "artists": [
-    "Feder"
-   ],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00:00+00:00",
-   "end": "2027-01-01T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$46-70",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/feder-31-dec",
-   "cancelled": false,
-   "alt_urls": [
-    "https://app.opendate.io/e/feder-december-31-2026-805047?default_theme=true",
-    "https://edmtrain.com/miami-fl/feder-556137"
-   ]
-  },
-  {
-   "id": "zeyzey:new-years-eve-with-dabuell-dj-set-31-dec",
-   "source": "19hz+edmtrain+venue",
-   "title": "New Years Eve with Dabeull (DJ Set)",
+   "id": "19hz:4453231-dabeull",
+   "source": "19hz+edmtrain",
+   "title": "Dabeull",
    "artists": [
     "Dabeull"
    ],
-   "venue": "ZeyZey Miami",
+   "venue": "Zeyzey",
    "venue_slug": "zeyzey",
    "date": "2026-12-31",
    "start": "2027-01-01T01:00:00+00:00",
@@ -171,10 +140,33 @@
    "organizer": "",
    "description": "",
    "url": "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
-   "cancelled": false,
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
     "https://edmtrain.com/miami-fl/dabeull-549476"
+   ]
+  },
+  {
+   "id": "19hz:4453231-feder",
+   "source": "19hz+edmtrain",
+   "title": "Feder",
+   "artists": [
+    "Feder"
+   ],
+   "venue": "Zeyzey",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-31",
+   "start": "2027-01-01T01:00:00+00:00",
+   "end": "2027-01-01T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$46-70",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://app.opendate.io/e/feder-december-31-2026-805047?default_theme=true",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/feder-556137"
    ]
   },
   {
@@ -194,7 +186,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "21+",
-   "price": "$100.00",
+   "price": "$25+",
    "genres": [
     "deep house",
     "house",
@@ -259,43 +251,19 @@
    "url": "https://ra.co/events/2594229"
   },
   {
-   "id": "shotgun:churchill-s-pub-presents-new-year-s-eve-massacre",
-   "source": "shotgun",
-   "title": "Churchill's Pub Presents New Year's Eve Massacre",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.55",
-   "genres": [
-    "rock",
-    "punk",
-    "thrash metal"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/churchill-s-pub-presents-new-year-s-eve-massacre"
-  },
-  {
-   "id": "hardrock:207892",
-   "source": "19hz+edmtrain+venue",
-   "title": "deadmau5 & Wiz Khalifa - New Year's Eve",
+   "id": "19hz:4453236-deadmau5",
+   "source": "19hz+edmtrain",
+   "title": "Deadmau5",
    "artists": [
     "deadmau5"
    ],
-   "venue": "DAER South Florida",
+   "venue": "Daer Nightclub",
    "venue_slug": "daer",
    "date": "2026-12-31",
    "start": "2027-01-01T02:00:00+00:00",
    "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
+   "address": "Hollywood",
    "ages": "21+",
    "price": "$60-130",
    "genres": [
@@ -306,35 +274,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://tixr.com/e/207892",
-   "generic_title": false,
+   "url": "https://www.tixr.com/groups/daernightclubsouthflorida/events/deadmau5-new-year-s-eve-daer-nightclub-207892",
    "alt_urls": [
-    "https://www.tixr.com/groups/daernightclubsouthflorida/events/deadmau5-new-year-s-eve-daer-nightclub-207892",
     "https://edmtrain.com/fort-lauderdale-fl/deadmau5-554293"
    ]
-  },
-  {
-   "id": "shotgun:midnight-in-miami-new-year-s-eve-at-delano-miami-beach",
-   "source": "shotgun",
-   "title": "Midnight In Miami | New Year's Eve At Delano Miami Beach",
-   "artists": [],
-   "venue": "Delano Miami Beach",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "house",
-    "disco"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/midnight-in-miami-new-year-s-eve-at-delano-miami-beach"
   },
   {
    "id": "shotgun:new-years-eve-2027-edge",
@@ -349,7 +292,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$60.00",
+   "price": "",
    "genres": [
     "house",
     "tech house"
@@ -448,9 +391,9 @@
    ]
   },
   {
-   "id": "dice:6ae2d8728294f200017be159",
-   "source": "19hz+dice+edmtrain",
-   "title": "REACT NYE 2027: MORSE X CODE",
+   "id": "19hz:4453236-morsexcode",
+   "source": "19hz+edmtrain",
+   "title": "Morse X Code",
    "artists": [
     "Morse X Code"
    ],
@@ -460,9 +403,9 @@
    "start": "2027-01-01T02:00:00+00:00",
    "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
+   "address": "Fort Lauderdale",
    "ages": "18+",
-   "price": "From $26",
+   "price": "free w/rsvp b4 11pm / $26+",
    "genres": [
     "hard techno"
    ],
@@ -470,9 +413,7 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemistry-fort-lauderdale-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/2ollv6-react-nye-2027-morse-x-code-31st-dec-kemistry-fort-lauderdale-tickets",
     "https://edmtrain.com/fort-lauderdale-fl/morse-x-code-548828"
    ]
   },
@@ -498,26 +439,6 @@
    "organizer": "La Otra",
    "description": "",
    "url": "https://ra.co/events/2611474"
-  },
-  {
-   "id": "shotgun:playroom-nye-at-lenox-room",
-   "source": "shotgun",
-   "title": "Playroom Nye At Lenox Room",
-   "artists": [],
-   "venue": "Lenox Room",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$113.50",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/playroom-nye-at-lenox-room"
   },
   {
    "id": "19hz:4453236-devault",
@@ -548,61 +469,26 @@
    ]
   },
   {
-   "id": "shotgun:madradiomiami123126",
-   "source": "19hz+shotgun",
-   "title": "New Year At Mad: Pantha / La Combi / Milaq",
+   "id": "19hz:4453236-panthalacombimil",
+   "source": "19hz",
+   "title": "Pantha / La Combi / Milaq",
    "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2026-12-31",
    "start": "2027-01-01T02:00:00+00:00",
    "end": "2027-01-01T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "$32.70",
+   "price": "free",
    "genres": [
     "house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami123126",
-   "tickets": "RSVP EARLY BIRD Free (sold out), AFTER 10 PM $30, FREE LADIES ALL NIGHT RSVP Free (sold out)",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-21T15:39:21.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami123126"
-   ]
-  },
-  {
-   "id": "shotgun:nye-yaya",
-   "source": "shotgun",
-   "title": "Nye @ Yaya Hosted By The Dreamers",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$126.08",
-   "genres": [
-    "house",
-    "dance",
-    "pop"
-   ],
-   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/nye-yaya"
+   "url": "https://shotgun.live/en/events/madradiomiami123126"
   },
   {
    "id": "19hz:4453236-dreamland2026mai",
@@ -702,28 +588,6 @@
    ]
   },
   {
-   "id": "shotgun:miami-new-year-s-eve-at-the-rooftop-at-the-goodtime-hotel",
-   "source": "shotgun",
-   "title": "Miami New Year's Eve At The Rooftop At The Goodtime Hotel",
-   "artists": [],
-   "venue": "the goodtime hotel, Miami Beach, a Tribute Portfolio Hotel",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$49.99",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/miami-new-year-s-eve-at-the-rooftop-at-the-goodtime-hotel"
-  },
-  {
    "id": "19hz:4453240-danghenaciaboowi",
    "source": "19hz",
    "title": "Dan Ghenacia, Boo Williams, Reptant",
@@ -799,75 +663,23 @@
    "url": "https://dice.fm/event/6b0f318d2e1d0e0001fd0c19"
   },
   {
-   "id": "dice:6aea036373dd35000163f300",
-   "source": "19hz+dice+edmtrain",
-   "title": "NYE: Lisa's Kickback",
-   "artists": [],
-   "venue": "Floyd Miami",
-   "venue_slug": "floyd",
-   "date": "2026-12-31",
-   "start": "2027-01-01T03:00:00+00:00",
-   "end": "2027-01-01T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "21+",
-   "price": "From $24 (sold out)",
-   "genres": [
-    "minimal",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
-    "https://edmtrain.com/miami-fl/lisas-kickback-549832"
-   ]
-  },
-  {
-   "id": "shotgun:hoy-como-ayer-present-nye-w-ayme-canto",
-   "source": "shotgun",
-   "title": "Hoy Como Ayer Present: Nye W/ Ayme Canto",
-   "artists": [],
-   "venue": "Hoy Como Ayer",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$50.00",
-   "genres": [
-    "afro",
-    "r&b",
-    "latin"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/hoy-como-ayer-present-nye-w-ayme-canto"
-  },
-  {
-   "id": "dice:6acea6ba0671d7000182aa7e",
-   "source": "19hz+dice+edmtrain",
-   "title": "New Year's Eve: Generous B Presents",
+   "id": "19hz:4453240-generousbpresent",
+   "source": "19hz+edmtrain",
+   "title": "Generous B presents: Ambrxse, 9lives, Jonah Elvis",
    "artists": [
     "Ambrxse",
     "9lives",
     "Generous B"
    ],
-   "venue": "Jolene Sound Room Miami",
+   "venue": "Jolene Downtown",
    "venue_slug": "jolene",
    "date": "2026-12-31",
    "start": "2027-01-01T03:00:00+00:00",
    "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "200 East Flagler Street, Miami, Florida 33131, United States",
+   "address": "",
    "ages": "21+",
-   "price": "From $32 (sold out)",
+   "price": "$20+",
    "genres": [
     "progressive house",
     "tech house"
@@ -876,57 +688,29 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/nvr7k3-new-years-eve-generous-b-presents-31st-dec-jolene-sound-room-miami-miami-tickets",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/nvr7k3-new-years-eve-generous-b-presents-31st-dec-jolene-sound-room-miami-miami-tickets",
-    "https://dice.fm/event/6acea6ba0671d7000182aa7e",
     "https://edmtrain.com/miami-fl/generous-b-presents-ambrxse-560859"
    ]
   },
   {
-   "id": "shotgun:lost-lakes-new-years-celebration",
-   "source": "shotgun",
-   "title": "Lost Lakes New Years Celebration",
+   "id": "19hz:4453240-jolenenye",
+   "source": "19hz",
+   "title": "Jolene NYE",
    "artists": [],
-   "venue": "Kava Daddy",
-   "venue_slug": null,
+   "venue": "Jolene Downtown",
+   "venue_slug": "jolene",
    "date": "2026-12-31",
    "start": "2027-01-01T03:00:00+00:00",
-   "end": null,
+   "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
    "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "house",
-    "edm"
-   ],
+   "ages": "21+",
+   "price": "$20.01",
+   "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/en/events/lost-lakes-new-years-celebration"
-  },
-  {
-   "id": "shotgun:kava-point-new-year-celebration",
-   "source": "shotgun",
-   "title": "Kava Point New Year Celebration",
-   "artists": [],
-   "venue": "Kava Point Kava Bar & Smoke Shop",
-   "venue_slug": null,
-   "date": "2026-12-31",
-   "start": "2027-01-01T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/kava-point-new-year-celebration"
+   "url": "https://dice.fm/event/6acea6ba0671d7000182aa7e"
   },
   {
    "id": "19hz:4453240-heimlichknullerm",
@@ -975,35 +759,24 @@
    "url": "https://www.facebook.com/events/1471232528518707/"
   },
   {
-   "id": "shotgun:new-years-eve-party",
-   "source": "19hz+shotgun",
+   "id": "19hz:4453240-newyearseveparty",
+   "source": "19hz",
    "title": "New Years Eve Party",
    "artists": [],
-   "venue": "The Boombox Miami",
+   "venue": "The Boombox",
    "venue_slug": "boombox",
    "date": "2026-12-31",
    "start": "2027-01-01T03:00:00+00:00",
    "end": "2027-01-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "address": "",
    "ages": "18+",
-   "price": "$25.00",
+   "price": "$16.74",
    "genres": [],
    "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "see you in '27. new years eve at the boombox doors 10pm 18+ 20$",
-   "url": "https://shotgun.live/en/events/new-years-eve-party",
-   "tickets": "GA $16.74 (sold out), BEFORE 12 (LAST CHANCE) $20.92",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-12-24T02:50:09.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/new-years-eve-party"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/new-years-eve-party"
   },
   {
    "id": "19hz:4453240-danghenaciaboowi",
@@ -1085,6 +858,32 @@
    "alt_urls": [
     "https://dice.fm/event/6aea29511b1d7a0001fad588",
     "https://edmtrain.com/miami-fl/dennis-cruz-dj-harvey-549798"
+   ]
+  },
+  {
+   "id": "19hz:4453243-lisaskickback",
+   "source": "19hz+edmtrain",
+   "title": "Lisa's Kickback",
+   "artists": [],
+   "venue": "Floyd Miami",
+   "venue_slug": "floyd",
+   "date": "2026-12-31",
+   "start": "2027-01-01T04:00:00+00:00",
+   "end": "2027-01-01T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$14.99",
+   "genres": [
+    "minimal",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/99eb26-nye-lisas-kickback-31st-dec-floyd-miami-miami-tickets",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/lisas-kickback-549832"
    ]
   },
   {
@@ -1199,30 +998,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/marten-lou-559133"
    ]
-  },
-  {
-   "id": "shotgun:galacticnye",
-   "source": "shotgun",
-   "title": "Galacticnye",
-   "artists": [],
-   "venue": "Miami",
-   "venue_slug": "festivals",
-   "date": "2026-12-31",
-   "start": "2027-01-01T04:59:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$68.10",
-   "genres": [
-    "afro house",
-    "reggaeton",
-    "latin house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/galacticnye"
   },
   {
    "id": "edmtrain:563396",
@@ -1343,7 +1118,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$39.73",
+   "price": "$56.75",
    "genres": [
     "house",
     "deep house",
@@ -1635,7 +1410,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$15.00",
+   "price": "$20.00",
    "genres": [
     "punk",
     "post-punk",
@@ -4531,7 +4306,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "Free",
    "genres": [
     "indie",
     "indie pop",
@@ -5513,7 +5288,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $33",
+   "price": "From $40",
    "genres": [
     "bass",
     "dubstep"
@@ -5942,7 +5717,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "From $26",
+   "price": "From $27",
    "genres": [
     "electro house",
     "glitch",
@@ -11190,7 +10965,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "",
-   "price": "From $26",
+   "price": "From $27",
    "genres": [
     "bass",
     "dubstep"
@@ -11893,9 +11668,9 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "19hz:4458808-chusceballos",
-   "source": "19hz+edmtrain",
-   "title": "Chus & Ceballos",
+   "id": "dice:6b28f39a42d9430001980170",
+   "source": "19hz+dice+edmtrain",
+   "title": "CHUS & CEBALLOS",
    "artists": [
     "Chus & Ceballos"
    ],
@@ -11905,9 +11680,9 @@
    "start": "2027-02-28T03:00:00+00:00",
    "end": "2027-02-28T08:00:00+00:00",
    "time_estimated": false,
-   "address": "Fort Lauderdale",
+   "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "$26.45",
+   "price": "From $27",
    "genres": [
     "deep house",
     "tech house",
@@ -11917,7 +11692,9 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-fort-lauderdale-tickets",
+   "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-fort-lauderdale-tickets",
     "https://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928"
    ]
   },
@@ -14029,9 +13806,9 @@
    "cancelled": false
   },
   {
-   "id": "19hz:4464763-erisdrewoctoocta",
-   "source": "19hz+edmtrain",
-   "title": "Eris Drew, Octo Octa",
+   "id": "dice:6b3296c1e855c400019f7b3f",
+   "source": "19hz+dice+edmtrain",
+   "title": "ODD: Eris Drew & Octo Octa",
    "artists": [
     "Eris Drew",
     "Octo Octa"
@@ -14042,9 +13819,9 @@
    "start": "2027-05-01T03:00:00+00:00",
    "end": "2027-05-01T09:00:00+00:00",
    "time_estimated": false,
-   "address": "",
+   "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "$14.99",
+   "price": "From $15",
    "genres": [
     "breaks",
     "house"
@@ -14053,7 +13830,9 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/r3ydpy-odd-eris-drew-octo-octa-30th-apr-floyd-miami-miami-tickets",
+   "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/r3ydpy-odd-eris-drew-octo-octa-30th-apr-floyd-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/eris-drew-octo-octa-564603"
    ]
   },
