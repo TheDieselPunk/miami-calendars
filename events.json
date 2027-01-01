@@ -1,214 +1,6 @@
 {
  "events": [
   {
-   "id": "19hz:4453120-dixon",
-   "source": "19hz",
-   "title": "Dixon",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-30",
-   "start": "2026-12-30T21:00:00+00:00",
-   "end": "2026-12-31T01:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "tablelist:d3bdf83622dcd089",
-   "source": "19hz+tablelist",
-   "title": "Chromeo (DJ Set)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2026-12-30",
-   "start": "2026-12-31T01:00:00+00:00",
-   "end": "2026-12-31T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "18+",
-   "price": "$29-75",
-   "genres": [
-    "electrofunk",
-    "house",
-    "synthpop"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://buy.tablelist.com/e/d3bdf83622dcd089",
-   "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/chromeo-dj-set-30-dec"
-   ]
-  },
-  {
-   "id": "19hz:4453140-cristobalondemen",
-   "source": "19hz",
-   "title": "Cristobal On / Demenz",
-   "artists": [],
-   "venue": "Mad Radio",
-   "venue_slug": "mad-radio",
-   "date": "2026-12-30",
-   "start": "2026-12-31T02:00:00+00:00",
-   "end": "2026-12-31T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "free",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/madradiomiami123026"
-  },
-  {
-   "id": "19hz:4453144-jessyfriendszoal",
-   "source": "19hz",
-   "title": "Jessy & Friends: Zo, Alan Epps, Holze, Ignacio, Ayjay, Jessy Nimni, Kevin Bertoli",
-   "artists": [],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2026-12-30",
-   "start": "2026-12-31T03:00:00+00:00",
-   "end": "2026-12-31T10:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "free w/rsvp b4 midnight ladies / $18-30",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6b192c957901380001a0ea2b"
-  },
-  {
-   "id": "19hz:4453144-benufo",
-   "source": "19hz",
-   "title": "Ben Ufo",
-   "artists": [],
-   "venue": "Jolene Downtown",
-   "venue_slug": "jolene",
-   "date": "2026-12-30",
-   "start": "2026-12-31T03:00:00+00:00",
-   "end": "2026-12-31T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$10+",
-   "genres": [
-    "house",
-    "techno"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/2olx77-ben-ufo-30th-dec-jolene-sound-room-miami-miami-tickets"
-  },
-  {
-   "id": "19hz:4453147-jamiexxavaloneme",
-   "source": "19hz",
-   "title": "Jamie XX + Avalon Emerson",
-   "artists": [],
-   "venue": "Club Space",
-   "venue_slug": "club-space",
-   "date": "2026-12-30",
-   "start": "2026-12-31T04:00:00+00:00",
-   "end": "2026-12-31T17:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$30+",
-   "genres": [
-    "dancehall",
-    "downtempo",
-    "house",
-    "uk garage"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/6aea28be1652850001aa993f"
-  },
-  {
-   "id": "19hz:4453150-moojo",
-   "source": "19hz",
-   "title": "Moojo",
-   "artists": [],
-   "venue": "Casa Neos",
-   "venue_slug": null,
-   "date": "2026-12-30",
-   "start": "2026-12-31T04:30:00+00:00",
-   "end": "2026-12-31T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "progressive house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.casa-neos.com/"
-  },
-  {
-   "id": "19hz:4453150-bensterling",
-   "source": "19hz",
-   "title": "Ben Sterling",
-   "artists": [],
-   "venue": "Mila Lounge",
-   "venue_slug": null,
-   "date": "2026-12-30",
-   "start": "2026-12-31T04:30:00+00:00",
-   "end": "2026-12-31T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "Miami Beach",
-   "ages": "21+",
-   "price": "",
-   "genres": [
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://music.mila-miami.com/"
-  },
-  {
-   "id": "19hz:4453168-castawaysunriseb",
-   "source": "19hz",
-   "title": "Castaway Sunrise Boat Party: Kike Roldan, Atomyard, Marco Norma, Penny Lane, Havi",
-   "artists": [],
-   "venue": "1075 Biscayne Blvd",
-   "venue_slug": "festivals",
-   "date": "2026-12-31",
-   "start": "2026-12-31T09:00:00+00:00",
-   "end": "2026-12-31T14:30:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "21+",
-   "price": "$100",
-   "genres": [
-    "deep house",
-    "tech house"
-   ],
-   "genres_inferred": false,
-   "organizer": "Speakerbox Productions, Werk",
-   "description": "",
-   "url": "https://electronicgroove.com/event/new-year-new-sun-castaways-sunrise-boat-party/"
-  },
-  {
    "id": "edmtrain:523791",
    "source": "edmtrain",
    "title": "Dreamland New Years Festival: Matt Suave, Ryan McClure",
@@ -327,9 +119,38 @@
    ]
   },
   {
-   "id": "tablelist:056afff492e2700b",
-   "source": "19hz+edmtrain+tablelist+venue",
-   "title": "New Years Eve with Dabeull",
+   "id": "zeyzey:feder-31-dec",
+   "source": "19hz+edmtrain+venue",
+   "title": "Feder",
+   "artists": [
+    "Feder"
+   ],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2026-12-31",
+   "start": "2027-01-01T01:00:00+00:00",
+   "end": "2027-01-01T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$46-70",
+   "genres": [
+    "dance/electronic"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://calendar.zeyzeymiami.com/shows/feder-31-dec",
+   "cancelled": false,
+   "alt_urls": [
+    "https://app.opendate.io/e/feder-december-31-2026-805047?default_theme=true",
+    "https://edmtrain.com/miami-fl/feder-556137"
+   ]
+  },
+  {
+   "id": "zeyzey:new-years-eve-with-dabuell-dj-set-31-dec",
+   "source": "19hz+edmtrain+venue",
+   "title": "New Years Eve with Dabeull (DJ Set)",
    "artists": [
     "Dabeull"
    ],
@@ -337,7 +158,7 @@
    "venue_slug": "zeyzey",
    "date": "2026-12-31",
    "start": "2027-01-01T01:00:00+00:00",
-   "end": "2027-01-01T08:00:00+00:00",
+   "end": "2027-01-01T06:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "21+",
@@ -349,14 +170,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://buy.tablelist.com/e/056afff492e2700b",
+   "url": "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
+   "cancelled": false,
    "alt_urls": [
-    "https://calendar.zeyzeymiami.com/shows/feder-31-dec",
     "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
-    "https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec",
-    "https://app.opendate.io/e/feder-december-31-2026-805047?default_theme=true",
-    "https://edmtrain.com/miami-fl/dabeull-549476",
-    "https://edmtrain.com/miami-fl/feder-556137"
+    "https://edmtrain.com/miami-fl/dabeull-549476"
    ]
   },
   {
@@ -531,7 +349,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$30.00",
+   "price": "$60.00",
    "genres": [
     "house",
     "tech house"
@@ -644,7 +462,7 @@
    "time_estimated": false,
    "address": "307 Southwest 2nd Street, Fort Lauderdale, Florida 33312, United States",
    "ages": "18+",
-   "price": "free w/rsvp b4 11pm / $26+",
+   "price": "From $26",
    "genres": [
     "hard techno"
    ],
@@ -896,7 +714,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$39.99",
+   "price": "$49.99",
    "genres": [
     "house"
    ],
@@ -1049,7 +867,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $30",
+   "price": "From $32 (sold out)",
    "genres": [
     "progressive house",
     "tech house"
@@ -1395,7 +1213,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$51.08",
+   "price": "$68.10",
    "genres": [
     "afro house",
     "reggaeton",
@@ -1549,7 +1367,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$68.40",
+   "price": "$91.20",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
@@ -1671,7 +1489,7 @@
   },
   {
    "id": "dice:6b218c4089ab2100012975ec",
-   "source": "19hz+dice+edmtrain+venue",
+   "source": "19hz+dice+edmtrain+tablelist+venue",
    "title": "Dance Therapy Presents: Armen Miran @ ZeyZey",
    "artists": [
     "Armen Miran",
@@ -1697,6 +1515,7 @@
    "url": "https://dice.fm/event/6b218c4089ab2100012975ec",
    "cancelled": false,
    "alt_urls": [
+    "https://buy.tablelist.com/e/cf708f34d3e79458",
     "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan",
     "https://partiful.com/e/phtFW9CGENiYrKFNBxSM",
     "https://edmtrain.com/miami-fl/dance-therapy-armen-miran-561540"
@@ -2714,8 +2533,8 @@
    ]
   },
   {
-   "id": "zeyzey:party-pupils-02-jan",
-   "source": "19hz+edmtrain+venue",
+   "id": "tablelist:7e40769474b41104",
+   "source": "19hz+edmtrain+tablelist+venue",
    "title": "Party Pupils",
    "artists": [
     "Party Pupils"
@@ -2724,7 +2543,7 @@
    "venue_slug": "zeyzey",
    "date": "2027-01-02",
    "start": "2027-01-03T01:00:00+00:00",
-   "end": "2027-01-03T06:00:00+00:00",
+   "end": "2027-01-03T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -2736,9 +2555,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/party-pupils-02-jan",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/7e40769474b41104",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/party-pupils-02-jan",
     "https://app.opendate.io/e/party-pupils-january-02-2027-798385?default_theme=true",
     "https://edmtrain.com/miami-fl/party-pupils-554268"
    ]
@@ -3517,15 +3336,15 @@
    ]
   },
   {
-   "id": "zeyzey:uma-galera-03-jan",
-   "source": "venue",
+   "id": "tablelist:c4cc772782996174",
+   "source": "tablelist+venue",
    "title": "Uma Galera",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-03",
    "start": "2027-01-04T00:00:00+00:00",
-   "end": "2027-01-04T06:00:00+00:00",
+   "end": "2027-01-04T05:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -3536,8 +3355,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/c4cc772782996174",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan"
+   ]
   },
   {
    "id": "shotgun:humans-alike-jan-03",
@@ -3991,15 +3812,15 @@
    ]
   },
   {
-   "id": "zeyzey:y2kill-08-jan",
-   "source": "venue",
-   "title": "Y2KILL (Free Entry)",
+   "id": "tablelist:cd2d92692dcc64de",
+   "source": "tablelist+venue",
+   "title": "Y2KILL",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-08",
    "start": "2027-01-09T01:00:00+00:00",
-   "end": "2027-01-09T08:00:00+00:00",
+   "end": "2027-01-09T06:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -4010,8 +3831,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/y2kill-08-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/cd2d92692dcc64de",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/y2kill-08-jan"
+   ]
   },
   {
    "id": "shotgun:stuba-afro-rituals-jan-08",
@@ -4649,7 +4472,7 @@
   {
    "id": "dice:6b2aef9242f9ed00016db795",
    "source": "dice",
-   "title": "RAYBEN",
+   "title": "RAYBEN: TECHNOMAMI",
    "artists": [],
    "venue": "Kemistry",
    "venue_slug": "kemistry",
@@ -4708,7 +4531,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "Free",
+   "price": "",
    "genres": [
     "indie",
     "indie pop",
@@ -4720,9 +4543,9 @@
    "url": "https://shotgun.live/en/events/meetmeinthebathroom"
   },
   {
-   "id": "zeyzey:omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan",
-   "source": "19hz+edmtrain+venue",
-   "title": "Black Rave Culture, Shekdash, Sky Jetta (Free Entry)",
+   "id": "tablelist:b18253bdd987318c",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "Black Rave Culture, Skekdash, Sky Jetta",
    "artists": [
     "Black Rave Culture",
     "shekdash",
@@ -4732,7 +4555,7 @@
    "venue_slug": "zeyzey",
    "date": "2027-01-09",
    "start": "2027-01-10T03:00:00+00:00",
-   "end": "2027-01-10T06:00:00+00:00",
+   "end": "2027-01-10T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
@@ -4748,9 +4571,9 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/b18253bdd987318c",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan",
     "https://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-jan#tickets",
     "https://edmtrain.com/miami-fl/black-rave-culture-shekdash-549482"
    ]
@@ -5099,7 +4922,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "progressive house"
    ],
@@ -5230,7 +5053,7 @@
    "time_estimated": false,
    "address": "Miami Beach",
    "ages": "21+",
-   "price": "Free w/RSVP b4 midnight ladies / $18-30",
+   "price": "free w/rsvp b4 midnight ladies / $18-30",
    "genres": [
     "progressive house",
     "tech house"
@@ -5294,15 +5117,15 @@
    ]
   },
   {
-   "id": "zeyzey:lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan",
-   "source": "venue",
-   "title": "Lemon City Trio, Electric Kif, Anemoia & more! (Free Entry)",
+   "id": "tablelist:563f8d8df98921ef",
+   "source": "tablelist+venue",
+   "title": "Lemon CIty Trio, Electric Kif, Anemoia & More!",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-15",
    "start": "2027-01-16T01:00:00+00:00",
-   "end": "2027-01-16T08:00:00+00:00",
+   "end": "2027-01-16T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -5313,8 +5136,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/563f8d8df98921ef",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan"
+   ]
   },
   {
    "id": "shotgun:madradiomiami011527",
@@ -5439,6 +5264,36 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b32656da54468000137b41b"
+  },
+  {
+   "id": "shotgun:stefano-noferini-jan-15",
+   "source": "edmtrain+shotgun",
+   "title": "Stefano Noferini & More",
+   "artists": [
+    "Stefano Noferini",
+    "Vampire Sex"
+   ],
+   "venue": "EDGE MIAMI",
+   "venue_slug": null,
+   "date": "2027-01-15",
+   "start": "2027-01-16T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$15.00",
+   "genres": [
+    "house",
+    "tech house",
+    "techno"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/stefano-noferini-jan-15",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/stefano-noferini-vampire-sex-565256"
+   ]
   },
   {
    "id": "dice:6b3411cb66a7dd0001ea16b9",
@@ -5697,27 +5552,30 @@
    ]
   },
   {
-   "id": "zeyzey:doctor-calavera-16-jan",
-   "source": "venue",
-   "title": "Doctor Calavera",
-   "artists": [],
+   "id": "edmtrain:551111",
+   "source": "edmtrain",
+   "title": "Iban Mendoza, Romain Garcia",
+   "artists": [
+    "Iban Mendoza",
+    "Romain Garcia"
+   ],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-16",
    "start": "2027-01-17T00:00:00+00:00",
    "end": "2027-01-17T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
+   "time_estimated": true,
+   "address": "353 NE 61st St, Miami, FL 33137, USA",
    "ages": "",
    "price": "",
-   "genres": [
-    "latin"
-   ],
+   "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/doctor-calavera-16-jan",
-   "cancelled": false
+   "url": "https://ra.co/events/2601457",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/iban-mendoza-romain-garcia-551111"
+   ]
   },
   {
    "id": "19hz:4454767-joezi",
@@ -5769,6 +5627,54 @@
    "organizer": "Gigatonegroup",
    "description": "",
    "url": "https://ra.co/events/2614024"
+  },
+  {
+   "id": "tablelist:f41945651a6f0732",
+   "source": "tablelist+venue",
+   "title": "Doctor Calavera",
+   "artists": [],
+   "venue": "ZeyZey Miami",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-16",
+   "start": "2027-01-17T01:00:00+00:00",
+   "end": "2027-01-17T07:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "latin"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://buy.tablelist.com/e/f41945651a6f0732",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/doctor-calavera-16-jan"
+   ]
+  },
+  {
+   "id": "19hz:4454767-romaingarcia",
+   "source": "19hz",
+   "title": "Romain Garcia",
+   "artists": [],
+   "venue": "Zeyzey",
+   "venue_slug": "zeyzey",
+   "date": "2027-01-16",
+   "start": "2027-01-17T01:00:00+00:00",
+   "end": "2027-01-17T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$25",
+   "genres": [
+    "melodic techno",
+    "progressive house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://app.opendate.io/e/romain-garcia-january-16-2027-794190?default_theme=true"
   },
   {
    "id": "shotgun:nights-in-necropolis-presents-grave-rave-w-k-3-y-p-4-rty",
@@ -5913,36 +5819,29 @@
    ]
   },
   {
-   "id": "zeyzey:romain-garcia-16-jan",
-   "source": "19hz+edmtrain+venue",
-   "title": "Iban Mendoza + Romain Garcia",
-   "artists": [
-    "Iban Mendoza",
-    "Romain Garcia"
-   ],
+   "id": "tablelist:b8c31d0d68985f1a",
+   "source": "19hz+tablelist+venue",
+   "title": "Iban Mendoza",
+   "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-16",
    "start": "2027-01-17T02:00:00+00:00",
-   "end": "2027-01-17T06:00:00+00:00",
+   "end": "2027-01-17T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "18+",
-   "price": "$25",
+   "price": "$23-35",
    "genres": [
-    "house",
-    "melodic techno",
-    "progressive house"
+    "house"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/romain-garcia-16-jan",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/b8c31d0d68985f1a",
    "alt_urls": [
-    "https://app.opendate.io/e/romain-garcia-january-16-2027-794190?default_theme=true",
-    "https://ra.co/events/2601457",
-    "https://edmtrain.com/miami-fl/iban-mendoza-romain-garcia-551111"
+    "https://calendar.zeyzeymiami.com/shows/romain-garcia-16-jan",
+    "https://ra.co/events/2601457"
    ]
   },
   {
@@ -5997,9 +5896,12 @@
   },
   {
    "id": "dice:6b36c08946b1520001c57e4e",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Âme DJ",
-   "artists": [],
+   "artists": [
+    "Âme",
+    "Max Stern"
+   ],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2027-01-16",
@@ -6017,7 +5919,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b36c08946b1520001c57e4e",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/ame-max-stern-565260"
+   ]
   },
   {
    "id": "dice:6a17a579b4fd860001a0bd2e",
@@ -6564,7 +6469,7 @@
   },
   {
    "id": "shotgun:madradiomiami012027",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "J Vinel",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -6574,13 +6479,13 @@
    "end": "2027-01-21T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "25+",
    "price": "Free",
    "genres": [
     "deep house",
-    "house"
+    "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012027",
@@ -6591,7 +6496,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:43:39.000Z"
+   "created": "2026-12-23T23:43:39.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012027"
+   ]
   },
   {
    "id": "19hz:4455235-groovecruise",
@@ -6619,8 +6527,8 @@
    ]
   },
   {
-   "id": "zeyzey:the-unofficial-end-cruise-party-21-jan",
-   "source": "venue",
+   "id": "tablelist:2f345f79dc8bdf9e",
+   "source": "tablelist+venue",
    "title": "The Unofficial END Cruise Party",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -6638,8 +6546,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-21-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/2f345f79dc8bdf9e",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-21-jan"
+   ]
   },
   {
    "id": "19hz:4455247-damagedgoods",
@@ -6668,7 +6578,7 @@
   },
   {
    "id": "shotgun:madradiomiami012127",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Femme Frequency: Larissa",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -6678,13 +6588,12 @@
    "end": "2027-01-22T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "25+",
    "price": "Free",
    "genres": [
-    "deep house",
     "house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012127",
@@ -6695,7 +6604,33 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:46:15.000Z"
+   "created": "2026-12-23T23:46:15.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012127"
+   ]
+  },
+  {
+   "id": "19hz:4455256-cnovagianderekjo",
+   "source": "19hz",
+   "title": "C-nova, Gian Derek, JON.Z, Ledo, Mike James, Reydel, Techn0yogi",
+   "artists": [],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-21",
+   "start": "2027-01-22T03:00:00+00:00",
+   "end": "2027-01-22T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "Miami Beach",
+   "ages": "21+",
+   "price": "Free w/RSVP b4 midnight / $18-30",
+   "genres": [
+    "progressive house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/g75xqp-secret-thursdays-21st-jan-do-not-sit-on-the-furniture-miami-beach-tickets"
   },
   {
    "id": "edmtrain:564763",
@@ -6772,27 +6707,30 @@
    ]
   },
   {
-   "id": "zeyzey:danay-suarez-22-jan",
-   "source": "venue",
+   "id": "tablelist:948d14ef546dea64",
+   "source": "tablelist+venue",
    "title": "Danay Suarez",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-22",
    "start": "2027-01-22T23:00:00+00:00",
-   "end": "2027-01-23T08:00:00+00:00",
+   "end": "2027-01-23T03:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "",
+   "price": "Free",
    "genres": [
     "hip-hop/rap"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/danay-suarez-22-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/948d14ef546dea64",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan",
+    "https://calendar.zeyzeymiami.com/shows/danay-suarez-22-jan"
+   ]
   },
   {
    "id": "19hz:4455340-blackroomthirdan",
@@ -6822,7 +6760,7 @@
   },
   {
    "id": "shotgun:madradiomiami012227",
-   "source": "edmtrain+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Taimur & Astara",
    "artists": [
     "Taimur",
@@ -6835,13 +6773,14 @@
    "end": "2027-01-23T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "$21.80",
    "genres": [
     "deep house",
-    "house"
+    "tech house",
+    "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012227",
@@ -6854,6 +6793,7 @@
    },
    "created": "2026-12-23T23:47:43.000Z",
    "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012227",
     "https://edmtrain.com/miami-fl/taimur-astara-563951"
    ]
   },
@@ -6880,29 +6820,6 @@
    "organizer": "Dubplates & Dragons",
    "description": "",
    "url": "https://app.hi.events/event/12929/koncrete-jungle-miami"
-  },
-  {
-   "id": "zeyzey:beta-free-entry-22-jan",
-   "source": "venue",
-   "title": "BETA (Free Entry)",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-01-22",
-   "start": "2027-01-23T02:00:00+00:00",
-   "end": "2027-01-23T08:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan",
-   "cancelled": false
   },
   {
    "id": "hardrock:212397",
@@ -6978,7 +6895,7 @@
   },
   {
    "id": "dice:6b2c4752d226ee0001b857fd",
-   "source": "dice",
+   "source": "19hz+dice",
    "title": "Mai Iachetti, Natalia Roth, Jonny From Space, & Danyelino",
    "artists": [],
    "venue": "Jolene Sound Room Miami",
@@ -6988,17 +6905,20 @@
    "end": "2027-01-23T09:00:00+00:00",
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
-   "ages": "",
+   "ages": "21+",
    "price": "From $10",
    "genres": [
-    "house",
+    "progressive house",
     "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b2c4752d226ee0001b857fd",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://dice.fm/event/6b2c4752d226ee0001b857fd"
+   ]
   },
   {
    "id": "dice:6a95bdbd6ae28100012001f9",
@@ -7123,7 +7043,7 @@
   },
   {
    "id": "dice:6b185dfc40cf0400015a8dbf",
-   "source": "dice+edmtrain",
+   "source": "19hz+dice+edmtrain",
    "title": "SAY TECH AND SMILE: SUZY SHEER",
    "artists": [
     "Suzy Sheer",
@@ -7138,18 +7058,21 @@
    "end": "2027-01-23T12:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "18+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "electroclash",
+    "electropop",
+    "synthpop",
+    "synthwave"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b185dfc40cf0400015a8dbf",
+   "url": "https://dice.fm/event/lq8vbl-say-tech-and-smile-suzy-sheer-22nd-jan-the-ground-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/lq8vbl-say-tech-and-smile-suzy-sheer-22nd-jan-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/suzy-sheer-dep4rted-564644"
    ]
   },
@@ -7330,15 +7253,15 @@
    "created": "2026-12-23T23:52:49.000Z"
   },
   {
-   "id": "zeyzey:ordinary-boys-09-jan-ccb5f",
-   "source": "venue",
-   "title": "Ordinary Boys (Free Entry)",
+   "id": "tablelist:1f2e5d2e440434b2",
+   "source": "tablelist+venue",
+   "title": "Ordinary Boys",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-23",
    "start": "2027-01-24T01:00:00+00:00",
-   "end": "2027-01-24T06:00:00+00:00",
+   "end": "2027-01-24T04:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -7349,12 +7272,14 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/ordinary-boys-09-jan-ccb5f",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/1f2e5d2e440434b2",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/ordinary-boys-09-jan-ccb5f"
+   ]
   },
   {
    "id": "shotgun:madradiomiami012327",
-   "source": "edmtrain+shotgun",
+   "source": "19hz+edmtrain+shotgun",
    "title": "Israel Sunshine",
    "artists": [
     "Israel Sunshine"
@@ -7366,13 +7291,14 @@
    "end": "2027-01-24T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "$21.80",
    "genres": [
     "deep house",
-    "house"
+    "progressive house",
+    "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012327",
@@ -7385,8 +7311,35 @@
    },
    "created": "2026-12-23T23:49:26.000Z",
    "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012327",
     "https://edmtrain.com/miami-fl/israel-sunshine-563952"
    ]
+  },
+  {
+   "id": "19hz:4455444-lunaversetursi",
+   "source": "19hz",
+   "title": "Lunaverse, Tursi",
+   "artists": [],
+   "venue": "Minibar",
+   "venue_slug": null,
+   "date": "2027-01-23",
+   "start": "2027-01-24T02:00:00+00:00",
+   "end": "2027-01-24T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$10-15",
+   "genres": [
+    "baile funk",
+    "deep house",
+    "latin house",
+    "minimal",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "Dub Miami",
+   "description": "",
+   "url": "https://ra.co/events/2618356"
   },
   {
    "id": "hardrock:212399",
@@ -7554,6 +7507,26 @@
    ]
   },
   {
+   "id": "19hz:4455448-jwelsetsossnoahs",
+   "source": "19hz",
+   "title": "Jwelset, Sossnoah Seretone, Soundguy Wor$T Girl In Miami, Alexveil DJ Rednxte, Bello Aliengirl14",
+   "artists": [],
+   "venue": "Stage",
+   "venue_slug": null,
+   "date": "2027-01-23",
+   "start": "2027-01-24T03:00:00+00:00",
+   "end": "2027-01-24T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$6.50+",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "Talk Less. Just Dance.",
+   "description": "",
+   "url": "https://posh.vip/e/kandi-world"
+  },
+  {
    "id": "dice:6ae0b22eeeeae40001c1bdce",
    "source": "19hz+dice+edmtrain",
    "title": "Nicole Moudaber Birthday Celebration",
@@ -7641,6 +7614,33 @@
    ]
   },
   {
+   "id": "edmtrain:565257",
+   "source": "edmtrain",
+   "title": "Rodrigo Vieira, Ramonis, Conosur",
+   "artists": [
+    "Rodrigo Vieira",
+    "Ramonis",
+    "Conosur"
+   ],
+   "venue": "Edge Miami",
+   "venue_slug": null,
+   "date": "2027-01-23",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "ages": "",
+   "price": "",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://posh.vip/e/rodrigo-vieira-ketryn-goetten-ramonis-conosur-1?t=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/rodrigo-vieira-ramonis-565257"
+   ]
+  },
+  {
    "id": "edmtrain:564410",
    "source": "edmtrain",
    "title": "FAMILY GUY VS SOUTH PARK VS AMERICAN DAD: jwelset, sossnoah, Serotone, SoundGuy, Wor$t Girl In Miami, alexveil, DJ Rednxte, Bellö",
@@ -7694,27 +7694,30 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:disco-domingo-volume-8-24-jan",
-   "source": "venue",
+   "id": "tablelist:ad4015ad19706be9",
+   "source": "19hz+tablelist+venue",
    "title": "Disco Domingo, Volume 8",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-24",
    "start": "2027-01-24T19:00:00+00:00",
-   "end": "2027-01-25T06:00:00+00:00",
+   "end": "2027-01-25T01:00:00+00:00",
    "time_estimated": false,
    "address": "",
-   "ages": "",
-   "price": "",
+   "ages": "18+",
+   "price": "$22",
    "genres": [
-    "dance/electronic"
+    "disco"
    ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/disco-domingo-volume-8-24-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/ad4015ad19706be9",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/disco-domingo-volume-8-24-jan",
+    "https://ra.co/events/2619442"
+   ]
   },
   {
    "id": "edmtrain:458946",
@@ -7768,7 +7771,7 @@
   },
   {
    "id": "dice:6b1994cb899a460001d13524",
-   "source": "dice",
+   "source": "19hz+dice",
    "title": "RTA Sounds: Marian + Mellizos",
    "artists": [],
    "venue": "Floyd Miami",
@@ -7778,17 +7781,19 @@
    "end": "2027-01-25T10:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b1994cb899a460001d13524",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://link.dice.fm/jan24rta"
+   ]
   },
   {
    "id": "edmtrain:458947",
@@ -7925,7 +7930,7 @@
   },
   {
    "id": "shotgun:madradiomiami012727",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Joaquin Bohmer",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -7935,13 +7940,13 @@
    "end": "2027-01-28T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "25+",
    "price": "Free",
    "genres": [
-    "deep house",
-    "house"
+    "house",
+    "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY 25+ YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012727",
@@ -7952,7 +7957,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:52:09.000Z"
+   "created": "2026-12-23T23:52:09.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012727"
+   ]
   },
   {
    "id": "edmtrain:561226",
@@ -8003,15 +8011,15 @@
    ]
   },
   {
-   "id": "zeyzey:alkaloides-free-entry-28-jan",
-   "source": "venue",
-   "title": "Alkaloides (Free Entry)",
+   "id": "tablelist:d4b2ef0a286833d7",
+   "source": "tablelist+venue",
+   "title": "Alkaloides",
    "artists": [],
    "venue": "ZeyZey Miami",
    "venue_slug": "zeyzey",
    "date": "2027-01-28",
    "start": "2027-01-29T00:00:00+00:00",
-   "end": "2027-01-29T06:00:00+00:00",
+   "end": "2027-01-29T05:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "",
@@ -8022,8 +8030,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/alkaloides-free-entry-28-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/d4b2ef0a286833d7",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/alkaloides-free-entry-28-jan"
+   ]
   },
   {
    "id": "19hz:4455919-joemaz",
@@ -8055,7 +8065,7 @@
   },
   {
    "id": "shotgun:madradiomiami012827",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Femme Frequency: Emma / Godisound / Daizy",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -8065,13 +8075,14 @@
    "end": "2027-01-29T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "25+",
    "price": "Free",
    "genres": [
-    "deep house",
-    "house"
+    "electro",
+    "minimal",
+    "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"FEMME FREQUENCY™ is MAD® cultural platform placing women at the center of the music scene, featuring local, international, and emerging DJs, the stories behind the music, culture, talent, and community. A safe space to discover, play, and belong. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012827",
@@ -8082,13 +8093,41 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:53:41.000Z"
+   "created": "2026-12-23T23:53:41.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012827"
+   ]
+  },
+  {
+   "id": "19hz:4455928-antoneeblakelove",
+   "source": "19hz",
+   "title": "Antonee, Blakelovescake, BlondeBeats, dBasch, Heidi, Jimmy Trane, Reydel",
+   "artists": [],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-01-28",
+   "start": "2027-01-29T03:00:00+00:00",
+   "end": "2027-01-29T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "Miami Beach",
+   "ages": "21+",
+   "price": "Free w/RSVP b4 midnight / $18-30",
+   "genres": [
+    "progressive house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/nyvd6q-secret-thursdays-28th-jan-do-not-sit-on-the-furniture-miami-beach-tickets"
   },
   {
    "id": "dice:6b36bc6ad92bd10001ccdbf9",
-   "source": "dice",
+   "source": "dice+edmtrain",
    "title": "Euphoricstacy: Shankz",
-   "artists": [],
+   "artists": [
+    "Shankz"
+   ],
    "venue": "Jolene Sound Room Miami",
    "venue_slug": "jolene",
    "date": "2027-01-28",
@@ -8106,7 +8145,10 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b36bc6ad92bd10001ccdbf9",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/shankz-565261"
+   ]
   },
   {
    "id": "19hz:4455931-chrisvalencia",
@@ -8236,7 +8278,7 @@
   },
   {
    "id": "shotgun:madradiomiami012927",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Anabelen (Bday Bash)",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -8246,13 +8288,12 @@
    "end": "2027-01-30T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "$21.80",
    "genres": [
-    "deep house",
     "house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami012927",
@@ -8263,7 +8304,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:55:47.000Z"
+   "created": "2026-12-23T23:55:47.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami012927"
+   ]
   },
   {
    "id": "zeyzey:gasolina-reggaeton-party-29-jan",
@@ -8649,6 +8693,35 @@
    "generic_title": true
   },
   {
+   "id": "19hz:4456092-blondish",
+   "source": "19hz+edmtrain",
+   "title": "Blond:Ish",
+   "artists": [
+    "Blond:ish"
+   ],
+   "venue": "Casadonna",
+   "venue_slug": null,
+   "date": "2027-01-30",
+   "start": "2027-01-30T20:00:00+00:00",
+   "end": "2027-01-31T01:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$58+",
+   "genres": [
+    "minimal",
+    "progressive house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-I6CXIU",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/blond-ish-564750"
+   ]
+  },
+  {
    "id": "shotgun:heart-break-hotel",
    "source": "shotgun",
    "title": "Heart Break Hotel",
@@ -8673,9 +8746,9 @@
    "url": "https://shotgun.live/en/events/heart-break-hotel"
   },
   {
-   "id": "zeyzey:nervous-records-30-jan",
-   "source": "19hz+edmtrain+venue",
-   "title": "DJ Minx + DJ Holographic (Free Entry)",
+   "id": "tablelist:a563fcfb47b96d46",
+   "source": "19hz+edmtrain+tablelist+venue",
+   "title": "DJ Minx + DJ Holographic",
    "artists": [
     "DJ Minx",
     "DJ Holographic"
@@ -8684,7 +8757,7 @@
    "venue_slug": "zeyzey",
    "date": "2027-01-30",
    "start": "2027-01-31T01:00:00+00:00",
-   "end": "2027-01-31T06:00:00+00:00",
+   "end": "2027-01-31T07:00:00+00:00",
    "time_estimated": false,
    "address": "",
    "ages": "21+",
@@ -8695,9 +8768,10 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan",
-   "cancelled": false,
+   "url": "https://buy.tablelist.com/e/a563fcfb47b96d46",
    "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/bianconero-30-jan",
+    "https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan",
     "https://app.opendate.io/e/dj-minx-dj-holographic-free-entry-january-30-2027-753835?default_theme=true",
     "https://edmtrain.com/miami-fl/dj-minx-dj-holographic-553298"
    ]
@@ -8728,7 +8802,7 @@
   },
   {
    "id": "shotgun:madradiomiami013027",
-   "source": "shotgun",
+   "source": "19hz+shotgun",
    "title": "Idriss",
    "artists": [],
    "venue": "Mad Radio Miami",
@@ -8738,13 +8812,13 @@
    "end": "2027-01-31T08:00:00+00:00",
    "time_estimated": false,
    "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
-   "ages": "",
+   "ages": "25+",
    "price": "$21.80",
    "genres": [
-    "deep house",
-    "house"
+    "house",
+    "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "Mad Radio Miami",
    "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT + 25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
    "url": "https://shotgun.live/en/events/madradiomiami013027",
@@ -8755,30 +8829,10 @@
     "latitude": 25.8462027,
     "longitude": -80.1851332
    },
-   "created": "2026-12-23T23:56:59.000Z"
-  },
-  {
-   "id": "zeyzey:bianconero-30-jan",
-   "source": "venue",
-   "title": "Bianconero ft. Abraham, Santelises & Karim b2b Jöshua Ritmö",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-01-30",
-   "start": "2027-01-31T02:00:00+00:00",
-   "end": "2027-01-31T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "dance/electronic"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/bianconero-30-jan",
-   "cancelled": false
+   "created": "2026-12-23T23:56:59.000Z",
+   "alt_urls": [
+    "https://shotgun.live/en/events/madradiomiami013027"
+   ]
   },
   {
    "id": "hardrock:212401",
@@ -8985,7 +9039,7 @@
   },
   {
    "id": "dice:6b1811b23a5c0600012b3ff9",
-   "source": "dice",
+   "source": "19hz+dice",
    "title": "Club Ratss: Gabss",
    "artists": [],
    "venue": "Floyd Miami",
@@ -8995,17 +9049,19 @@
    "end": "2027-01-31T10:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "From $10",
    "genres": [
-    "house",
-    "techno"
+    "house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b1811b23a5c0600012b3ff9",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://link.dice.fm/jan30clubrats"
+   ]
   },
   {
    "id": "19hz:4456123-moska",
@@ -9061,31 +9117,6 @@
    ]
   },
   {
-   "id": "edmtrain:564750",
-   "source": "edmtrain",
-   "title": "Blond:ish",
-   "artists": [
-    "Blond:ish"
-   ],
-   "venue": "Casadonna",
-   "venue_slug": null,
-   "date": "2027-01-30",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1737 N Bayshore Dr, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-I6CXIU?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/blond-ish-564750"
-   ]
-  },
-  {
    "id": "edmtrain:557136",
    "source": "edmtrain",
    "title": "EDSea",
@@ -9130,27 +9161,6 @@
    "generic_title": true
   },
   {
-   "id": "zeyzey:zeyzey-juniors-31-jan",
-   "source": "venue",
-   "title": "ZeyZey Juniors",
-   "artists": [],
-   "venue": "ZeyZey Miami",
-   "venue_slug": "zeyzey",
-   "date": "2027-01-31",
-   "start": "2027-01-31T17:00:00+00:00",
-   "end": "2027-02-01T06:00:00+00:00",
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan",
-   "cancelled": false
-  },
-  {
    "id": "19hz:4456192-sundancenoxvahn",
    "source": "19hz+edmtrain",
    "title": "Sundance: Nox Vahn",
@@ -9179,8 +9189,8 @@
    ]
   },
   {
-   "id": "zeyzey:puzzle-31-jan",
-   "source": "venue",
+   "id": "tablelist:5bab88385be50e52",
+   "source": "tablelist+venue",
    "title": "Puzzle",
    "artists": [],
    "venue": "ZeyZey Miami",
@@ -9198,8 +9208,11 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://calendar.zeyzeymiami.com/shows/puzzle-31-jan",
-   "cancelled": false
+   "url": "https://buy.tablelist.com/e/5bab88385be50e52",
+   "alt_urls": [
+    "https://calendar.zeyzeymiami.com/shows/puzzle-31-jan",
+    "https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan"
+   ]
   },
   {
    "id": "dice:6b1816d88bfcab0001f106bd",
@@ -9320,6 +9333,30 @@
    "cancelled": false
   },
   {
+   "id": "19hz:4456696-alongthewaytheop",
+   "source": "19hz",
+   "title": "Along The Way: Theo Parrish, Egyptian Lover, Titonton Duvante, DJ Assault, A Guy Called Gerald, Dyed Soundorom , Kai Alce , Tau Car, natebytheway, Emma, Akarsh",
+   "artists": [],
+   "venue": "94th Aero Squadron",
+   "venue_slug": null,
+   "date": "2027-02-05",
+   "start": "2027-02-06T03:00:00+00:00",
+   "end": "2027-02-06T15:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$61+",
+   "genres": [
+    "electro",
+    "house",
+    "techno"
+   ],
+   "genres_inferred": false,
+   "organizer": "Sarahtonin305",
+   "description": "",
+   "url": "https://dice.fm/event/ekoao2-along-the-way-5th-feb-94th-aero-squadron-miami-tickets?lng=en-US"
+  },
+  {
    "id": "hardrock:214381",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -9369,6 +9406,28 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/igor-marijuan-lucas-zarate-558680"
    ]
+  },
+  {
+   "id": "19hz:4456696-cleric",
+   "source": "19hz",
+   "title": "Cleric",
+   "artists": [],
+   "venue": "Domicile",
+   "venue_slug": "domicile",
+   "date": "2027-02-05",
+   "start": "2027-02-06T03:00:00+00:00",
+   "end": "2027-02-06T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$15",
+   "genres": [
+    "techno"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2c617ca1b9a00001bbaa1a"
   },
   {
    "id": "dice:6ada0ef330a6130001bb2b30",
@@ -9481,26 +9540,28 @@
    "cancelled": false
   },
   {
-   "id": "edmtrain:564684",
-   "source": "edmtrain",
-   "title": "DJ Mednas",
+   "id": "19hz:4456702-mednas",
+   "source": "19hz+edmtrain",
+   "title": "Mednas",
    "artists": [
     "DJ Mednas"
    ],
-   "venue": "Milā",
+   "venue": "Mila",
    "venue_slug": null,
    "date": "2027-02-05",
-   "start": null,
-   "end": null,
+   "start": "2027-02-06T04:30:00+00:00",
+   "end": "2027-02-06T08:00:00+00:00",
    "time_estimated": false,
-   "address": "1636 Meridian Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
+   "address": "",
+   "ages": "21+",
    "price": "",
-   "genres": [],
+   "genres": [
+    "house"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://posh.vip/e/mednas-at-mila?t=edmtrain",
+   "url": "https://posh.vip/e/mednas-at-mila",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/dj-mednas-564684"
    ]
@@ -9738,6 +9799,26 @@
    "organizer": "Wynwood Pride",
    "description": "",
    "url": "https://dice.fm/event/6977b93ad6ac2c00016ea58d"
+  },
+  {
+   "id": "19hz:4456792-cringecorefest",
+   "source": "19hz",
+   "title": "Cringecore Fest",
+   "artists": [],
+   "venue": "TBA",
+   "venue_slug": null,
+   "date": "2027-02-06",
+   "start": "2027-02-07T03:00:00+00:00",
+   "end": "2027-02-07T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$6.50",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "Talk Less. Just Dance.",
+   "description": "",
+   "url": "https://posh.vip/e/cringecore-fest"
   },
   {
    "id": "zeyzey:icee-red-06-feb",
@@ -11205,7 +11286,7 @@
   },
   {
    "id": "dice:6b33f98787889a0001455692",
-   "source": "dice+edmtrain",
+   "source": "19hz+dice+edmtrain",
    "title": "Lisa's Kickback",
    "artists": [],
    "venue": "The Ground Miami",
@@ -11215,18 +11296,19 @@
    "end": "2027-02-21T12:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "minimal",
+    "tech house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b33f98787889a0001455692",
+   "url": "https://dice.fm/event/qn2vda-lisas-kickback-20th-feb-the-ground-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/qn2vda-lisas-kickback-20th-feb-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/lisas-kickback-564936"
    ]
   },
@@ -11352,52 +11434,61 @@
    ]
   },
   {
-   "id": "edmtrain:563586",
-   "source": "edmtrain",
-   "title": "Renn Mateos, Damaged Goods",
+   "id": "19hz:4458319-rennmateos",
+   "source": "19hz+edmtrain",
+   "title": "Renn Mateos",
    "artists": [
     "Renn Mateos",
     "Damaged Goods"
    ],
-   "venue": "E11EVEN",
+   "venue": "E11even",
    "venue_slug": null,
    "date": "2027-02-22",
-   "start": null,
-   "end": null,
+   "start": "2027-02-23T01:00:00+00:00",
+   "end": "2027-02-23T06:00:00+00:00",
    "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "address": "",
+   "ages": "21+",
    "price": "",
-   "genres": [],
+   "genres": [
+    "afro house",
+    "edm",
+    "tech house"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-ZS1GMV?t=edmtrain",
+   "url": "https://spkeasy.com/event/EVE-ZS1GMV",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/renn-mateos-damaged-goods-563586"
    ]
   },
   {
-   "id": "edmtrain:563587",
-   "source": "edmtrain",
+   "id": "19hz:4458415-crespo",
+   "source": "19hz+edmtrain",
    "title": "Crespo",
    "artists": [
     "Crespo"
    ],
-   "venue": "E11EVEN",
+   "venue": "E11even",
    "venue_slug": null,
    "date": "2027-02-23",
-   "start": null,
-   "end": null,
+   "start": "2027-02-24T01:00:00+00:00",
+   "end": "2027-02-24T06:00:00+00:00",
    "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "address": "",
+   "ages": "21+",
    "price": "",
-   "genres": [],
+   "genres": [
+    "dubstep",
+    "electro house",
+    "pop edm",
+    "trap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-JNP8WQ?t=edmtrain",
+   "url": "https://spkeasy.com/event/EVE-JNP8WQ",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/crespo-563587"
    ]
@@ -11427,9 +11518,9 @@
    "url": "https://shotgun.live/en/events/afterlife-the-purgatory"
   },
   {
-   "id": "edmtrain:496902",
-   "source": "edmtrain",
-   "title": "We Belong Here - Miami: Above & Beyond, Disco Lines, Eli Brown, PAWSA, SG Lewis, Eli & Fur, Airrica, Amour Propre, Avi Snow, Coastlines, Henri Bergmann, James Grant, Jody Wisternoff, Joseph Ray, Kitty Amor, Madison Kendall, Michael Anthony, Mont Rouge, Mr. Belt & Wezol, Nox Vahn, Pedroz, Simon Doty, Wassu, Benjamin Lloyd",
+   "id": "19hz:4458688-webelongheremiam",
+   "source": "19hz+edmtrain",
+   "title": "We Belong Here: Miami 2027 - Disco Lines, SG Lewis, Eli & Fur, STYRO, Madison Kendall, Above & Beyond, Alok, Eli Brown, Michael Anthony, PAWSA, Inbal, More",
    "artists": [
     "Above & Beyond",
     "Disco Lines",
@@ -11456,20 +11547,26 @@
     "Wassu",
     "Benjamin Lloyd"
    ],
-   "venue": "Virginia Key Beach Park",
+   "venue": "Historic Virginia Key Beach Park",
    "venue_slug": "festivals",
    "date": "2027-02-26",
-   "start": "2027-02-26T20:00:00+00:00",
-   "end": "2027-02-27T07:00:00+00:00",
-   "time_estimated": true,
-   "address": "4020 Virginia Beach Dr, Miami, FL 33149, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "start": "2027-02-26T21:00:00+00:00",
+   "end": "2027-02-27T05:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$90+",
+   "genres": [
+    "big room edm",
+    "disco",
+    "progressive house",
+    "tech house",
+    "trance"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://www.webelonghere.world/miami/",
+   "url": "https://posh.vip/e/we-belong-here-miami-2027",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/we-belong-here-miami-496902"
    ]
@@ -11542,8 +11639,36 @@
    "generic_title": true
   },
   {
+   "id": "19hz:4458712-mantisurrealflig",
+   "source": "19hz+edmtrain",
+   "title": "Manti, Surreal Flight",
+   "artists": [
+    "MANTi"
+   ],
+   "venue": "Do Not Sit On The Furniture",
+   "venue_slug": null,
+   "date": "2027-02-26",
+   "start": "2027-02-27T03:00:00+00:00",
+   "end": "2027-02-27T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "Miami Beach",
+   "ages": "21+",
+   "price": "$24.25",
+   "genres": [
+    "progressive house",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/6b2565f04bc6d20001e11f27",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/manti-562492"
+   ]
+  },
+  {
    "id": "dice:6b296d9ffbbfe400015b5d27",
-   "source": "dice+edmtrain",
+   "source": "19hz+dice+edmtrain",
    "title": "ODD: Donato Dozzy",
    "artists": [
     "Donato Dozzy"
@@ -11555,46 +11680,19 @@
    "end": "2027-02-27T10:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "From $15",
    "genres": [
-    "house",
     "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b296d9ffbbfe400015b5d27",
+   "url": "https://dice.fm/event/78dp97-odd-donato-dozzy-26th-feb-floyd-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/78dp97-odd-donato-dozzy-26th-feb-floyd-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/donato-dozzy-562912"
-   ]
-  },
-  {
-   "id": "edmtrain:562492",
-   "source": "edmtrain",
-   "title": "MANTi",
-   "artists": [
-    "MANTi"
-   ],
-   "venue": "Do Not Sit On The Furniture",
-   "venue_slug": null,
-   "date": "2027-02-26",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "423 16th St, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "deep house"
-   ],
-   "genres_inferred": true,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/69dwg7?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/manti-562492"
    ]
   },
   {
@@ -11683,6 +11781,46 @@
    ]
   },
   {
+   "id": "19hz:4458808-furryravejwelset",
+   "source": "19hz+edmtrain",
+   "title": "Furry Rave: Jwelset, Tech Papi, Cherubimm X Sixxsaint, Slvr, Wsguuudj, Soundguy, Alec Trilogy, Serotone, Dead Lotus, Gated Kix, Ilovepuppies, Carot.Brat",
+   "artists": [
+    "jwelset",
+    "Tech Papi",
+    "cherubimm",
+    "$ixx$aint",
+    "SLVR",
+    "Alec Trilogy",
+    "Serotone",
+    "Dead Lotus",
+    "dep4rted",
+    "Gated Kix",
+    "ILovePuppies",
+    "Carot.Brat"
+   ],
+   "venue": "7551 West 4th Avenue",
+   "venue_slug": null,
+   "date": "2027-02-27",
+   "start": "2027-02-28T03:00:00+00:00",
+   "end": "2027-02-28T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "Hialeah",
+   "ages": "18+",
+   "price": "$5 21+ / $10 21",
+   "genres": [
+    "hardcore",
+    "hardstyle",
+    "hyperpop"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/furry-rave?sg-share=cover&sg-channel=copyLink&uhandle=boyslikeumademesick&utm_campaign=share_event&utm_term=boyslikeumademesick&utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/furry-rave-jwelset-564409"
+   ]
+  },
+  {
    "id": "hardrock:214388",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -11755,8 +11893,8 @@
    "url": "https://shotgun.live/en/events/furry-rave"
   },
   {
-   "id": "edmtrain:562928",
-   "source": "edmtrain",
+   "id": "19hz:4458808-chusceballos",
+   "source": "19hz+edmtrain",
    "title": "Chus & Ceballos",
    "artists": [
     "Chus & Ceballos"
@@ -11765,19 +11903,20 @@
    "venue_slug": "kemistry",
    "date": "2027-02-27",
    "start": "2027-02-28T03:00:00+00:00",
-   "end": "2027-02-28T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
-   "ages": "",
-   "price": "",
+   "end": "2027-02-28T08:00:00+00:00",
+   "time_estimated": false,
+   "address": "Fort Lauderdale",
+   "ages": "18+",
+   "price": "$26.45",
    "genres": [
-    "bass",
-    "dubstep"
+    "deep house",
+    "tech house",
+    "techno"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/qn277y?pid=d6342b83",
+   "url": "https://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-fort-lauderdale-tickets",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928"
    ]
@@ -11867,39 +12006,28 @@
    ]
   },
   {
-   "id": "edmtrain:564409",
+   "id": "edmtrain:565258",
    "source": "edmtrain",
-   "title": "Furry Rave: jwelset, Tech Papi, cherubimm, $ixx$aint, SLVR, Alec Trilogy, Serotone, Dead Lotus, dep4rted, Gated Kix, ILovePuppies, Carot.Brat",
+   "title": "Oscar G",
    "artists": [
-    "jwelset",
-    "Tech Papi",
-    "cherubimm",
-    "$ixx$aint",
-    "SLVR",
-    "Alec Trilogy",
-    "Serotone",
-    "Dead Lotus",
-    "dep4rted",
-    "Gated Kix",
-    "ILovePuppies",
-    "Carot.Brat"
+    "Oscar G"
    ],
-   "venue": "Stage Miami",
+   "venue": "Edge Miami",
    "venue_slug": null,
    "date": "2027-02-27",
    "start": null,
    "end": null,
    "time_estimated": false,
-   "address": "7551 W 4th Ave, Hialeah, FL 33014, USA",
+   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
    "ages": "",
    "price": "",
    "genres": [],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://shotgun.live/events/furry-rave?sg-share=cover&sg-channel=copyLink&uhandle=boyslikeumademesick&utm_campaign=share_event&utm_term=boyslikeumademesick&utm_source=edmtrain",
+   "url": "https://dice.fm/event/dlkpqq?pid=d6342b83",
    "alt_urls": [
-    "https://edmtrain.com/miami-fl/furry-rave-jwelset-564409"
+    "https://edmtrain.com/miami-fl/oscar-g-565258"
    ]
   },
   {
@@ -12119,7 +12247,7 @@
   },
   {
    "id": "hardrock:219234",
-   "source": "edmtrain+venue",
+   "source": "19hz+edmtrain+venue",
    "title": "DJ Pauly D",
    "artists": [
     "DJ Pauly D"
@@ -12131,15 +12259,18 @@
    "end": "2027-03-06T23:00:00+00:00",
    "time_estimated": false,
    "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "ages": "21+",
+   "price": "$36.51",
+   "genres": [
+    "pop edm"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://tixr.com/e/219234",
    "generic_title": false,
    "alt_urls": [
+    "https://www.tixr.com/groups/daerdayclubsouthflorida/events/dj-pauly-d-daer-dayclub-219234",
     "https://edmtrain.com/fort-lauderdale-fl/dj-pauly-d-561701"
    ]
   },
@@ -12189,7 +12320,7 @@
   },
   {
    "id": "dice:6af1e273ced8d2000112e434",
-   "source": "dice",
+   "source": "19hz+dice",
    "title": "Miss Bashful",
    "artists": [],
    "venue": "The Ground Miami",
@@ -12199,17 +12330,23 @@
    "end": "2027-03-07T12:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "21+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "electroclash",
+    "eurodance",
+    "pop",
+    "techno",
+    "trance"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6af1e273ced8d2000112e434",
-   "cancelled": false
+   "cancelled": false,
+   "alt_urls": [
+    "https://link.dice.fm/missbashful2027"
+   ]
   },
   {
    "id": "hardrock:220130",
@@ -12256,26 +12393,29 @@
    "cancelled": false
   },
   {
-   "id": "edmtrain:564147",
-   "source": "edmtrain",
+   "id": "19hz:4459567-damagedgoods",
+   "source": "19hz+edmtrain",
    "title": "Damaged Goods",
    "artists": [
     "Damaged Goods"
    ],
-   "venue": "E11EVEN",
+   "venue": "E11even",
    "venue_slug": null,
    "date": "2027-03-07",
-   "start": null,
-   "end": null,
+   "start": "2027-03-08T01:00:00+00:00",
+   "end": "2027-03-08T06:00:00+00:00",
    "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "address": "",
+   "ages": "21+",
+   "price": "free w/rsvp b4 1/  $23-34",
+   "genres": [
+    "hip-hop",
+    "trap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-2Q91VA?t=edmtrain",
+   "url": "https://spkeasy.com/event/EVE-2Q91VA",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/damaged-goods-564147"
    ]
@@ -12415,7 +12555,7 @@
   },
   {
    "id": "dice:6b229cd826e63e0001f85def",
-   "source": "dice+edmtrain",
+   "source": "19hz+dice+edmtrain",
    "title": "yaego",
    "artists": [
     "Yaego"
@@ -12427,18 +12567,18 @@
    "end": "2027-03-13T10:00:00+00:00",
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
+   "ages": "18+",
    "price": "From $15",
    "genres": [
-    "house",
-    "techno"
+    "progressive house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b229cd826e63e0001f85def",
+   "url": "https://dice.fm/event/m2xp79-yaego-12th-mar-the-ground-miami-miami-tickets",
    "cancelled": false,
    "alt_urls": [
+    "https://dice.fm/event/m2xp79-yaego-12th-mar-the-ground-miami-miami-tickets",
     "https://edmtrain.com/miami-fl/yaego-561768"
    ]
   },
@@ -12512,6 +12652,33 @@
    "url": "https://shotgun.live/en/events/scattered-remnants-fl-debut"
   },
   {
+   "id": "19hz:4460143-djpaulyd",
+   "source": "19hz+edmtrain",
+   "title": "DJ Pauly D",
+   "artists": [
+    "DJ Pauly D"
+   ],
+   "venue": "E11even",
+   "venue_slug": null,
+   "date": "2027-03-13",
+   "start": "2027-03-14T01:00:00+00:00",
+   "end": "2027-03-14T06:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$45+",
+   "genres": [
+    "pop edm"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://spkeasy.com/event/EVE-FMLBJM",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-pauly-d-562277"
+   ]
+  },
+  {
    "id": "hardrock:220147",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -12561,51 +12728,28 @@
    ]
   },
   {
-   "id": "edmtrain:562277",
-   "source": "edmtrain",
-   "title": "DJ Pauly D",
-   "artists": [
-    "DJ Pauly D"
-   ],
-   "venue": "E11EVEN",
-   "venue_slug": null,
-   "date": "2027-03-13",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://spkeasy.com/event/EVE-FMLBJM?t=edmtrain",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/dj-pauly-d-562277"
-   ]
-  },
-  {
-   "id": "edmtrain:561298",
-   "source": "edmtrain",
+   "id": "19hz:4460158-matroda",
+   "source": "19hz+edmtrain",
    "title": "Matroda",
    "artists": [
     "Matroda"
    ],
-   "venue": "LIV Miami",
+   "venue": "Liv Nightclub",
    "venue_slug": null,
    "date": "2027-03-13",
-   "start": null,
-   "end": null,
+   "start": "2027-03-14T04:30:00+00:00",
+   "end": "2027-03-14T09:30:00+00:00",
    "time_estimated": false,
-   "address": "4441 Collins Ave, Miami Beach, FL 33140, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "address": "",
+   "ages": "21+",
+   "price": "$62+",
+   "genres": [
+    "bass house"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://ticketmaster.evyy.net/c/254533/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fid%2F15117033",
+   "url": "https://www.ticketweb.com/event/id/15117033",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/matroda-561298"
    ]
@@ -12678,26 +12822,52 @@
    ]
   },
   {
-   "id": "edmtrain:564512",
-   "source": "edmtrain",
+   "id": "19hz:4460542-twinsick",
+   "source": "19hz",
+   "title": "Twinsick",
+   "artists": [],
+   "venue": "Liv Nightclub",
+   "venue_slug": null,
+   "date": "2027-03-17",
+   "start": "2027-03-18T03:30:00+00:00",
+   "end": "2027-03-18T09:30:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$62+",
+   "genres": [
+    "pop edm",
+    "tech house"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://www.ticketweb.com/event/id/15117053"
+  },
+  {
+   "id": "19hz:4460623-damagedgoods",
+   "source": "19hz+edmtrain",
    "title": "Damaged Goods",
    "artists": [
     "Damaged Goods"
    ],
-   "venue": "E11EVEN",
+   "venue": "E11even",
    "venue_slug": null,
    "date": "2027-03-18",
-   "start": null,
-   "end": null,
+   "start": "2027-03-19T00:00:00+00:00",
+   "end": "2027-03-19T05:00:00+00:00",
    "time_estimated": false,
-   "address": "29 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
+   "address": "",
+   "ages": "21+",
+   "price": "Free w/RSVP b4 midnight / $23-34",
+   "genres": [
+    "hip-hop",
+    "trap"
+   ],
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://spkeasy.com/event/EVE-KR92KB?t=edmtrain",
+   "url": "https://spkeasy.com/event/EVE-KR92KB",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/damaged-goods-564512"
    ]
@@ -12796,6 +12966,33 @@
    "generic_title": true
   },
   {
+   "id": "19hz:4460788-madeinmiamioscar",
+   "source": "19hz+edmtrain",
+   "title": "Made in Miami: Oscar G + Friends",
+   "artists": [
+    "Oscar G"
+   ],
+   "venue": "National Hotel",
+   "venue_slug": null,
+   "date": "2027-03-20",
+   "start": "2027-03-20T17:00:00+00:00",
+   "end": "2027-03-21T04:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$24 b4 3 / $36+",
+   "genres": [
+    "house"
+   ],
+   "genres_inferred": false,
+   "organizer": "Nervous, Groove Society",
+   "description": "",
+   "url": "https://dice.fm/event/dlkmrv-made-in-miami-oscar-g-friends-20th-mar-national-hotel-miami-tickets",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/made-in-miami-oscar-g-563937"
+   ]
+  },
+  {
    "id": "hardrock:220149",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -12844,31 +13041,6 @@
    "alt_urls": [
     "https://shotgun.live/en/events/dream-land",
     "https://edmtrain.com/miami-fl/dreamland-557038"
-   ]
-  },
-  {
-   "id": "edmtrain:563937",
-   "source": "edmtrain",
-   "title": "Made In Miami: Oscar G",
-   "artists": [
-    "Oscar G"
-   ],
-   "venue": "National Hotel",
-   "venue_slug": null,
-   "date": "2027-03-20",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "1677 Collins Ave, Miami Beach, FL 33139, USA",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/dlkmrv?pid=d6342b83",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/made-in-miami-oscar-g-563937"
    ]
   },
   {
@@ -13153,6 +13325,35 @@
    ]
   },
   {
+   "id": "19hz:4461372-cosmicgatesunset",
+   "source": "19hz+edmtrain",
+   "title": "Cosmic Gate Sunset Cruise",
+   "artists": [
+    "Cosmic Gate"
+   ],
+   "venue": "South Beach Lady Yacht",
+   "venue_slug": null,
+   "date": "2027-03-26",
+   "start": "2027-03-26T19:00:00+00:00",
+   "end": "2027-03-27T00:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$142",
+   "genres": [
+    "big room house",
+    "progressive house",
+    "trance"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://ra.co/events/2615048",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/cosmic-gate-563516"
+   ]
+  },
+  {
    "id": "shotgun:aire-mmw2027-friday",
    "source": "shotgun",
    "title": "Mmw 2027 - Friday",
@@ -13263,31 +13464,6 @@
    "url": "https://fever.pxf.io/c/254533/1928078/16345?prodsku=665136&u=https%3A%2F%2Ffeverup.com%2Fm%2F665136&intsrc=APIG_15532",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/winter-music-conference-513567"
-   ]
-  },
-  {
-   "id": "edmtrain:563516",
-   "source": "edmtrain",
-   "title": "Cosmic Gate",
-   "artists": [
-    "Cosmic Gate"
-   ],
-   "venue": "South Beach Lady Yacht (Miami)",
-   "venue_slug": null,
-   "date": "2027-03-26",
-   "start": null,
-   "end": null,
-   "time_estimated": false,
-   "address": "Miami, FL",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://ra.co/events/2615048",
-   "alt_urls": [
-    "https://edmtrain.com/miami-fl/cosmic-gate-563516"
    ]
   },
   {
@@ -13736,8 +13912,8 @@
    "cancelled": false
   },
   {
-   "id": "edmtrain:564828",
-   "source": "edmtrain",
+   "id": "19hz:4462840-yosuf",
+   "source": "19hz+edmtrain",
    "title": "Yosuf",
    "artists": [
     "Yosuf"
@@ -13746,19 +13922,18 @@
    "venue_slug": "kemistry",
    "date": "2027-04-10",
    "start": "2027-04-11T02:00:00+00:00",
-   "end": "2027-04-11T08:00:00+00:00",
-   "time_estimated": true,
-   "address": "307 SW 2nd St, Fort Lauderdale, FL 33312, USA",
-   "ages": "",
-   "price": "",
+   "end": "2027-04-11T07:00:00+00:00",
+   "time_estimated": false,
+   "address": "Fort Lauderdale",
+   "ages": "18+",
+   "price": "$13.22",
    "genres": [
-    "bass",
-    "dubstep"
+    "hardstyle"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/vv3dyd?pid=d6342b83",
+   "url": "https://dice.fm/event/vv3dyd-yosuf-10th-apr-kemistry-fort-lauderdale-tickets",
    "alt_urls": [
     "https://edmtrain.com/fort-lauderdale-fl/yosuf-564828"
    ]
@@ -13854,30 +14029,30 @@
    "cancelled": false
   },
   {
-   "id": "edmtrain:564603",
-   "source": "edmtrain",
+   "id": "19hz:4464763-erisdrewoctoocta",
+   "source": "19hz+edmtrain",
    "title": "Eris Drew, Octo Octa",
    "artists": [
     "Eris Drew",
     "Octo Octa"
    ],
-   "venue": "Floyd",
+   "venue": "Floyd Miami",
    "venue_slug": "floyd",
    "date": "2027-04-30",
    "start": "2027-05-01T03:00:00+00:00",
    "end": "2027-05-01T09:00:00+00:00",
-   "time_estimated": true,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
-   "ages": "",
-   "price": "",
+   "time_estimated": false,
+   "address": "",
+   "ages": "21+",
+   "price": "$14.99",
    "genres": [
-    "house",
-    "techno"
+    "breaks",
+    "house"
    ],
-   "genres_inferred": true,
+   "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/r3ydpy?pid=d6342b83",
+   "url": "https://dice.fm/event/r3ydpy-odd-eris-drew-octo-octa-30th-apr-floyd-miami-miami-tickets",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/eris-drew-octo-octa-564603"
    ]

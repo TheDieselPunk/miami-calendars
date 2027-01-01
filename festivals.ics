@@ -8,24 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:19hz-4453168-castawaysunriseb@festivals.miami-calendars
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:0
-DTSTART:20261231T090000Z
-DTEND:20261231T143000Z
-SUMMARY:Castaway Sunrise Boat Party: Kike Roldan\, Atomyard\, Marco Norma\,
-  Penny Lane\, Havi
-LOCATION:1075 Biscayne Blvd
-DESCRIPTION:Tags: deep house\, tech house\nPresented by: Speakerbox Product
- ions\, Werk\nAges: 21+\nhttps://electronicgroove.com/event/new-year-new-su
- n-castaways-sunrise-boat-party/
-URL:https://electronicgroove.com/event/new-year-new-sun-castaways-sunrise-b
- oat-party/
-STATUS:CONFIRMED
-CATEGORIES:deep house,tech house
-END:VEVENT
-BEGIN:VEVENT
 UID:edmtrain-523791@festivals.miami-calendars
 DTSTAMP:20261103T041809Z
 LAST-MODIFIED:20261103T041809Z
@@ -310,29 +292,27 @@ URL:https://shotgun.live/en/events/cafe-grooves
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-496902@festivals.miami-calendars
-DTSTAMP:20261223T041757Z
-LAST-MODIFIED:20261223T041757Z
-SEQUENCE:3
-DTSTART:20270226T200000Z
-DTEND:20270227T070000Z
-SUMMARY:We Belong Here - Miami: Above & Beyond\, Disco Lines\, Eli Brown\, 
- PAWSA\, SG Lewis\, Eli & Fur\, Airrica\, Amour Propre\, Avi Snow\, Coastli
- nes\, Henri Bergmann\, James Grant\, Jody Wisternoff\, Joseph Ray\, Kitty 
- Amor\, Madison Kendall\, Michael Anthony\, Mont Rouge\, Mr. Belt & Wezol\,
-  Nox Vahn\, Pedroz\, Simon Doty\, Wassu\, Benjamin Lloyd
-LOCATION:Virginia Key Beach Park\, 4020 Virginia Beach Dr\, Miami\, FL 3314
- 9\, USA
+UID:19hz-4458688-webelongheremiam@festivals.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
+DTSTART:20270226T210000Z
+DTEND:20270227T050000Z
+SUMMARY:We Belong Here: Miami 2027 - Disco Lines\, SG Lewis\, Eli & Fur\, S
+ TYRO\, Madison Kendall\, Above & Beyond\, Alok\, Eli Brown\, Michael Antho
+ ny\, PAWSA\, Inbal\, More
+LOCATION:Historic Virginia Key Beach Park
 DESCRIPTION:Lineup: Above & Beyond\, Disco Lines\, Eli Brown\, PAWSA\, SG L
  ewis\, Eli & Fur\, Airrica\, Amour Propre\, Avi Snow\, Coastlines\, Henri 
  Bergmann\, James Grant\, Jody Wisternoff\, Joseph Ray\, Kitty Amor\, Madis
  on Kendall\, Michael Anthony\, Mont Rouge\, Mr. Belt & Wezol\, Nox Vahn\, 
- Pedroz\, Simon Doty\, Wassu\, Benjamin Lloyd\nTimes are an estimate from F
- estivals & one-offs's usual hours - the listing has no start time yet. Che
- ck the link.\nhttps://www.webelonghere.world/miami/\nhttps://edmtrain.com/
- miami-fl/we-belong-here-miami-496902
-URL:https://www.webelonghere.world/miami/
+ Pedroz\, Simon Doty\, Wassu\, Benjamin Lloyd\nTags: big room edm\, disco\,
+  progressive house\, tech house\, trance\nAges: 21+\nhttps://posh.vip/e/we
+ -belong-here-miami-2027\nhttps://edmtrain.com/miami-fl/we-belong-here-miam
+ i-496902
+URL:https://posh.vip/e/we-belong-here-miami-2027
 STATUS:CONFIRMED
+CATEGORIES:big room edm,disco,progressive house,tech house,trance
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-496903@festivals.miami-calendars

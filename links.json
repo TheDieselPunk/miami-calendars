@@ -27,10 +27,6 @@
   "url": "https://ultramusicfestival.com/tickets/miami-2027",
   "checked": "2026-09-21"
  },
- "496902": {
-  "url": "https://www.webelonghere.world/miami/",
-  "checked": "2026-09-21"
- },
  "496903": {
   "url": "https://www.webelonghere.world/miami/",
   "checked": "2026-09-21"
@@ -78,6 +74,10 @@
  "550775": {
   "url": "https://www.tixr.com/pr/edmtrain/213717",
   "checked": "2026-11-06"
+ },
+ "551111": {
+  "url": "https://ra.co/events/2601457",
+  "checked": "2026-12-31"
  },
  "552434": {
   "url": "https://dice.fm/event/5woyk8?pid=d6342b83",
@@ -171,10 +171,6 @@
   "url": "https://ticketmaster.evyy.net/c/254533/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fid%2F15117053",
   "checked": "2026-12-16"
  },
- "561298": {
-  "url": "https://ticketmaster.evyy.net/c/254533/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fid%2F15117033",
-  "checked": "2026-12-16"
- },
  "561329": {
   "url": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzEyOTQ5Ojc=/clickthru",
   "checked": "2026-12-16"
@@ -211,14 +207,6 @@
   "url": "https://factory-town.hive-pages.com/ftmw2027",
   "checked": "2026-12-17"
  },
- "562277": {
-  "url": "https://spkeasy.com/event/EVE-FMLBJM?t=edmtrain",
-  "checked": "2026-12-17"
- },
- "562492": {
-  "url": "https://dice.fm/event/69dwg7?pid=d6342b83",
-  "checked": "2026-12-18"
- },
  "562501": {
   "url": "https://spkeasy.com/event/EVE-1XMQQE?t=edmtrain",
   "checked": "2026-12-18"
@@ -235,10 +223,6 @@
   "url": "https://spkeasy.com/event/EVE-U7GLDP?t=edmtrain",
   "checked": "2026-12-20"
  },
- "562928": {
-  "url": "https://dice.fm/event/qn277y?pid=d6342b83",
-  "checked": "2026-12-30"
- },
  "562966": {
   "url": "https://dice.fm/event/w8wrkr?pid=d6342b83",
   "checked": "2026-12-21"
@@ -247,44 +231,20 @@
   "url": "https://posh.vip/e/nye-at-joia-beach-feat-harry-romero?t=edmtrain",
   "checked": "2026-12-22"
  },
- "563516": {
-  "url": "https://ra.co/events/2615048",
-  "checked": "2026-12-22"
- },
  "563585": {
   "url": "https://spkeasy.com/event/EVE-VDCUW1?t=edmtrain",
-  "checked": "2026-12-22"
- },
- "563586": {
-  "url": "https://spkeasy.com/event/EVE-ZS1GMV?t=edmtrain",
-  "checked": "2026-12-22"
- },
- "563587": {
-  "url": "https://spkeasy.com/event/EVE-JNP8WQ?t=edmtrain",
   "checked": "2026-12-22"
  },
  "563602": {
   "url": "https://posh.vip/e/nye-miami?t=edmtrain",
   "checked": "2026-12-22"
  },
- "563937": {
-  "url": "https://dice.fm/event/dlkmrv?pid=d6342b83",
-  "checked": "2026-12-23"
- },
  "563949": {
   "url": "https://dice.fm/event/nyvnel?pid=d6342b83",
   "checked": "2026-12-23"
  },
- "564147": {
-  "url": "https://spkeasy.com/event/EVE-2Q91VA?t=edmtrain",
-  "checked": "2026-12-24"
- },
  "564408": {
   "url": "https://posh.vip/e/cringecore-fest?t=edmtrain",
-  "checked": "2026-12-26"
- },
- "564409": {
-  "url": "https://shotgun.live/events/furry-rave?sg-share=cover&sg-channel=copyLink&uhandle=boyslikeumademesick&utm_campaign=share_event&utm_term=boyslikeumademesick&utm_source=edmtrain",
   "checked": "2026-12-26"
  },
  "564410": {
@@ -299,20 +259,8 @@
   "url": "https://spkeasy.com/event/EVE-2UCKOX?t=edmtrain",
   "checked": "2026-12-27"
  },
- "564512": {
-  "url": "https://spkeasy.com/event/EVE-KR92KB?t=edmtrain",
-  "checked": "2026-12-27"
- },
  "564595": {
   "url": "https://dice.fm/event/qn2vyx?pid=d6342b83",
-  "checked": "2026-12-28"
- },
- "564603": {
-  "url": "https://dice.fm/event/r3ydpy?pid=d6342b83",
-  "checked": "2026-12-30"
- },
- "564684": {
-  "url": "https://posh.vip/e/mednas-at-mila?t=edmtrain",
   "checked": "2026-12-28"
  },
  "564693": {
@@ -323,20 +271,12 @@
   "url": "https://dice.fm/event/pyw25l?pid=d6342b83",
   "checked": "2026-12-29"
  },
- "564750": {
-  "url": "https://spkeasy.com/event/EVE-I6CXIU?t=edmtrain",
-  "checked": "2026-12-29"
- },
  "564763": {
   "url": "https://dice.fm/event/g75xqp?pid=d6342b83",
   "checked": "2026-12-29"
  },
  "564764": {
   "url": "https://dice.fm/event/nyvd6q?pid=d6342b83",
-  "checked": "2026-12-29"
- },
- "564828": {
-  "url": "https://dice.fm/event/vv3dyd?pid=d6342b83",
   "checked": "2026-12-29"
  },
  "564832": {
@@ -361,6 +301,14 @@
  },
  "565198": {
   "url": "https://dice.fm/event/r3ykbv?pid=d6342b83",
+  "checked": "2026-12-31"
+ },
+ "565257": {
+  "url": "https://posh.vip/e/rodrigo-vieira-ketryn-goetten-ramonis-conosur-1?t=edmtrain",
+  "checked": "2026-12-31"
+ },
+ "565258": {
+  "url": "https://dice.fm/event/dlkpqq?pid=d6342b83",
   "checked": "2026-12-31"
  }
 }

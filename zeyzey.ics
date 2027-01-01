@@ -8,45 +8,44 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tablelist-d3bdf83622dcd089@zeyzey.miami-calendars
-DTSTAMP:20261231T161805Z
-LAST-MODIFIED:20261231T161805Z
-SEQUENCE:1
-DTSTART:20261231T010000Z
-DTEND:20261231T070000Z
-SUMMARY:Chromeo (DJ Set)
+UID:zeyzey-feder-31-dec@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
+DTSTART:20270101T010000Z
+DTEND:20270101T060000Z
+SUMMARY:Feder
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: electrofunk\, house\, synthpop\nAges: 18+\nhttps://buy.ta
- blelist.com/e/d3bdf83622dcd089\nhttps://calendar.zeyzeymiami.com/shows/chr
- omeo-dj-set-30-dec
-URL:https://buy.tablelist.com/e/d3bdf83622dcd089
+DESCRIPTION:Lineup: Feder\nTags: dance/electronic\nAges: 18+\nhttps://calen
+ dar.zeyzeymiami.com/shows/feder-31-dec\nhttps://app.opendate.io/e/feder-de
+ cember-31-2026-805047?default_theme=true\nhttps://edmtrain.com/miami-fl/fe
+ der-556137
+URL:https://calendar.zeyzeymiami.com/shows/feder-31-dec
 STATUS:CONFIRMED
-CATEGORIES:electrofunk,house,synthpop
+CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
-UID:tablelist-056afff492e2700b@zeyzey.miami-calendars
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:1
+UID:zeyzey-new-years-eve-with-dabuell-dj-set-31-dec@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270101T010000Z
-DTEND:20270101T080000Z
-SUMMARY:New Years Eve with Dabeull
+DTEND:20270101T060000Z
+SUMMARY:New Years Eve with Dabeull (DJ Set)
 LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Dabeull\nTags: disco\, funk\nAges: 21+\nhttps://buy.tab
- lelist.com/e/056afff492e2700b\nhttps://app.opendate.io/e/feder-december-31
- -2026-805047?default_theme=true\nhttps://calendar.zeyzeymiami.com/shows/fe
- der-31-dec\nhttps://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabu
- ell-dj-set-31-dec\nhttps://edmtrain.com/miami-fl/dabeull-549476\nhttps://e
- dmtrain.com/miami-fl/feder-556137
-URL:https://buy.tablelist.com/e/056afff492e2700b
+DESCRIPTION:Lineup: Dabeull\nTags: disco\, funk\nAges: 21+\nhttps://calenda
+ r.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-set-31-dec\nhttps://
+ edmtrain.com/miami-fl/dabeull-549476
+URL:https://calendar.zeyzeymiami.com/shows/new-years-eve-with-dabuell-dj-se
+ t-31-dec
 STATUS:CONFIRMED
 CATEGORIES:disco,funk
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b218c4089ab2100012975ec@zeyzey.miami-calendars
-DTSTAMP:20261217T101745Z
-LAST-MODIFIED:20261217T101745Z
-SEQUENCE:2
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:3
 DTSTART:20270102T010000Z
 DTEND:20270102T070000Z
 SUMMARY:Dance Therapy Presents: Armen Miran @ ZeyZey
@@ -54,129 +53,159 @@ LOCATION:ZeyZey\, 353 Northeast 61st Street\, Miami\, Florida 33137\, Unite
  d States
 DESCRIPTION:Lineup: Armen Miran\, MindGazm\, Ro Rousseau\nTags: deep house
  \, progressive house\nAges: 18+\nhttps://dice.fm/event/6b218c4089ab2100012
- 975ec\nhttps://calendar.zeyzeymiami.com/shows/armen-miran-01-jan\nhttps://
- edmtrain.com/miami-fl/dance-therapy-armen-miran-561540\nhttps://partiful.c
- om/e/phtFW9CGENiYrKFNBxSM
+ 975ec\nhttps://buy.tablelist.com/e/cf708f34d3e79458\nhttps://calendar.zeyz
+ eymiami.com/shows/armen-miran-01-jan\nhttps://edmtrain.com/miami-fl/dance-
+ therapy-armen-miran-561540\nhttps://partiful.com/e/phtFW9CGENiYrKFNBxSM
 URL:https://dice.fm/event/6b218c4089ab2100012975ec
 STATUS:CONFIRMED
 CATEGORIES:deep house,progressive house
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-party-pupils-02-jan@zeyzey.miami-calendars
-DTSTAMP:20261203T221800Z
-LAST-MODIFIED:20261203T221800Z
-SEQUENCE:3
+UID:tablelist-7e40769474b41104@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270103T010000Z
-DTEND:20270103T060000Z
+DTEND:20270103T070000Z
 SUMMARY:Party Pupils
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: Party Pupils\nTags: future funk\, house\nAges: 18+\nhtt
- ps://calendar.zeyzeymiami.com/shows/party-pupils-02-jan\nhttps://app.opend
- ate.io/e/party-pupils-january-02-2027-798385?default_theme=true\nhttps://e
- dmtrain.com/miami-fl/party-pupils-554268
-URL:https://calendar.zeyzeymiami.com/shows/party-pupils-02-jan
+ ps://buy.tablelist.com/e/7e40769474b41104\nhttps://app.opendate.io/e/party
+ -pupils-january-02-2027-798385?default_theme=true\nhttps://calendar.zeyzey
+ miami.com/shows/party-pupils-02-jan\nhttps://edmtrain.com/miami-fl/party-p
+ upils-554268
+URL:https://buy.tablelist.com/e/7e40769474b41104
 STATUS:CONFIRMED
 CATEGORIES:future funk,house
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-uma-galera-03-jan@zeyzey.miami-calendars
-DTSTAMP:20261113T221820Z
-LAST-MODIFIED:20261113T221820Z
-SEQUENCE:1
+UID:tablelist-c4cc772782996174@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270104T000000Z
-DTEND:20270104T060000Z
+DTEND:20270104T050000Z
 SUMMARY:Uma Galera
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: reggae\nhttps://calendar.zeyzeymiami.com/shows/uma-galera
- -03-jan
-URL:https://calendar.zeyzeymiami.com/shows/uma-galera-03-jan
+DESCRIPTION:Tags: reggae\nhttps://buy.tablelist.com/e/c4cc772782996174\nhtt
+ ps://calendar.zeyzeymiami.com/shows/uma-galera-03-jan
+URL:https://buy.tablelist.com/e/c4cc772782996174
 STATUS:CONFIRMED
 CATEGORIES:reggae
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-y2kill-08-jan@zeyzey.miami-calendars
-DTSTAMP:20261218T161744Z
-LAST-MODIFIED:20261218T161744Z
-SEQUENCE:1
+UID:tablelist-cd2d92692dcc64de@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270109T010000Z
-DTEND:20270109T080000Z
-SUMMARY:Y2KILL (Free Entry)
+DTEND:20270109T060000Z
+SUMMARY:Y2KILL
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- y2kill-08-jan
-URL:https://calendar.zeyzeymiami.com/shows/y2kill-08-jan
+DESCRIPTION:Tags: dance/electronic\nhttps://buy.tablelist.com/e/cd2d92692dc
+ c64de\nhttps://calendar.zeyzeymiami.com/shows/y2kill-08-jan
+URL:https://buy.tablelist.com/e/cd2d92692dcc64de
 STATUS:CONFIRMED
 CATEGORIES:dance/electronic
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-0
- 9-jan@zeyzey.miami-calendars
-DTSTAMP:20261117T221813Z
-LAST-MODIFIED:20261117T221813Z
-SEQUENCE:5
+UID:tablelist-b18253bdd987318c@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270110T030000Z
-DTEND:20270110T060000Z
-SUMMARY:Black Rave Culture\, Shekdash\, Sky Jetta (Free Entry)
+DTEND:20270110T070000Z
+SUMMARY:Black Rave Culture\, Skekdash\, Sky Jetta
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: Black Rave Culture\, shekdash\, SKY JETTA\nTags: baile 
  funk\, club music\, footwork\, house\, techno\, uk garage\nAges: 18+\nhttp
- s://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-rave-cul
- ture-shekdash-sky-jetta-09-jan\nhttps://edmtrain.com/miami-fl/black-rave-c
- ulture-shekdash-549482
-URL:https://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-r
- ave-culture-shekdash-sky-jetta-09-jan
+ s://buy.tablelist.com/e/b18253bdd987318c\nhttps://calendar.zeyzeymiami.com
+ /shows/omni-soundspace-presents-black-rave-culture-shekdash-sky-jetta-09-j
+ an\nhttps://calendar.zeyzeymiami.com/shows/omni-soundspace-presents-black-
+ rave-culture-shekdash-sky-jetta-09-jan#tickets\nhttps://edmtrain.com/miami
+ -fl/black-rave-culture-shekdash-549482
+URL:https://buy.tablelist.com/e/b18253bdd987318c
 STATUS:CONFIRMED
 CATEGORIES:baile funk,club music,footwork,house,techno,uk garage
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-lemon-city-trio-electric-kif-anemoia-more-free-entry-15-jan@zeyz
- ey.miami-calendars
-DTSTAMP:20261127T161803Z
-LAST-MODIFIED:20261127T161803Z
-SEQUENCE:1
+UID:tablelist-563f8d8df98921ef@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270116T010000Z
-DTEND:20270116T080000Z
-SUMMARY:Lemon City Trio\, Electric Kif\, Anemoia & more! (Free Entry)
+DTEND:20270116T070000Z
+SUMMARY:Lemon CIty Trio\, Electric Kif\, Anemoia & More!
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: rock\nhttps://calendar.zeyzeymiami.com/shows/lemon-city-t
- rio-electric-kif-anemoia-more-free-entry-15-jan
-URL:https://calendar.zeyzeymiami.com/shows/lemon-city-trio-electric-kif-ane
- moia-more-free-entry-15-jan
+DESCRIPTION:Tags: rock\nhttps://buy.tablelist.com/e/563f8d8df98921ef\nhttps
+ ://calendar.zeyzeymiami.com/shows/lemon-city-trio-electric-kif-anemoia-mor
+ e-free-entry-15-jan
+URL:https://buy.tablelist.com/e/563f8d8df98921ef
 STATUS:CONFIRMED
 CATEGORIES:rock
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-doctor-calavera-16-jan@zeyzey.miami-calendars
-DTSTAMP:20261221T041742Z
-LAST-MODIFIED:20261221T041742Z
-SEQUENCE:2
+UID:edmtrain-551111@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270117T000000Z
 DTEND:20270117T060000Z
+SUMMARY:Iban Mendoza\, Romain Garcia
+LOCATION:ZeyZey Miami\, 353 NE 61st St\, Miami\, FL 33137\, USA
+DESCRIPTION:Lineup: Iban Mendoza\, Romain Garcia\nTimes are an estimate fro
+ m ZeyZey Miami's usual hours - the listing has no start time yet. Check th
+ e link.\nhttps://ra.co/events/2601457\nhttps://edmtrain.com/miami-fl/iban-
+ mendoza-romain-garcia-551111
+URL:https://ra.co/events/2601457
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tablelist-f41945651a6f0732@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
+DTSTART:20270117T010000Z
+DTEND:20270117T070000Z
 SUMMARY:Doctor Calavera
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: latin\nhttps://calendar.zeyzeymiami.com/shows/doctor-cala
- vera-16-jan
-URL:https://calendar.zeyzeymiami.com/shows/doctor-calavera-16-jan
+DESCRIPTION:Tags: latin\nhttps://buy.tablelist.com/e/f41945651a6f0732\nhttp
+ s://calendar.zeyzeymiami.com/shows/doctor-calavera-16-jan
+URL:https://buy.tablelist.com/e/f41945651a6f0732
 STATUS:CONFIRMED
 CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-romain-garcia-16-jan@zeyzey.miami-calendars
-DTSTAMP:20261231T101808Z
-LAST-MODIFIED:20261231T101808Z
-SEQUENCE:5
-DTSTART:20270117T020000Z
+UID:19hz-4454767-romaingarcia@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
+DTSTART:20270117T010000Z
 DTEND:20270117T060000Z
-SUMMARY:Iban Mendoza + Romain Garcia
-LOCATION:ZeyZey Miami
-DESCRIPTION:Lineup: Iban Mendoza\, Romain Garcia\nTags: house\, melodic tec
- hno\, progressive house\nAges: 18+\nhttps://calendar.zeyzeymiami.com/shows
- /romain-garcia-16-jan\nhttps://app.opendate.io/e/romain-garcia-january-16-
- 2027-794190?default_theme=true\nhttps://edmtrain.com/miami-fl/iban-mendoza
- -romain-garcia-551111\nhttps://ra.co/events/2601457
-URL:https://calendar.zeyzeymiami.com/shows/romain-garcia-16-jan
+SUMMARY:Romain Garcia
+LOCATION:Zeyzey
+DESCRIPTION:Tags: melodic techno\, progressive house\nAges: 18+\nhttps://ap
+ p.opendate.io/e/romain-garcia-january-16-2027-794190?default_theme=true
+URL:https://app.opendate.io/e/romain-garcia-january-16-2027-794190?default_
+ theme=true
 STATUS:CONFIRMED
-CATEGORIES:house,melodic techno,progressive house
+CATEGORIES:melodic techno,progressive house
+END:VEVENT
+BEGIN:VEVENT
+UID:tablelist-b8c31d0d68985f1a@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
+DTSTART:20270117T020000Z
+DTEND:20270117T070000Z
+SUMMARY:Iban Mendoza
+LOCATION:ZeyZey Miami
+DESCRIPTION:Tags: house\nAges: 18+\nhttps://buy.tablelist.com/e/b8c31d0d689
+ 85f1a\nhttps://calendar.zeyzeymiami.com/shows/romain-garcia-16-jan\nhttps:
+ //ra.co/events/2601457
+URL:https://buy.tablelist.com/e/b8c31d0d68985f1a
+STATUS:CONFIRMED
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:zeyzey-haitian-vinyl-night-17-jan@zeyzey.miami-calendars
@@ -194,93 +223,80 @@ STATUS:CONFIRMED
 CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-the-unofficial-end-cruise-party-21-jan@zeyzey.miami-calendars
-DTSTAMP:20260921T200140Z
-LAST-MODIFIED:20260921T200140Z
+UID:tablelist-2f345f79dc8bdf9e@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270121T230000Z
 DTEND:20270122T060000Z
 SUMMARY:The Unofficial END Cruise Party
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: emo\nhttps://calendar.zeyzeymiami.com/shows/the-unofficia
- l-end-cruise-party-21-jan
-URL:https://calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-
- 21-jan
+DESCRIPTION:Tags: emo\nhttps://buy.tablelist.com/e/2f345f79dc8bdf9e\nhttps:
+ //calendar.zeyzeymiami.com/shows/the-unofficial-end-cruise-party-21-jan
+URL:https://buy.tablelist.com/e/2f345f79dc8bdf9e
 STATUS:CONFIRMED
 CATEGORIES:emo
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-danay-suarez-22-jan@zeyzey.miami-calendars
-DTSTAMP:20261127T161803Z
-LAST-MODIFIED:20261127T161803Z
-SEQUENCE:1
+UID:tablelist-948d14ef546dea64@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270122T230000Z
-DTEND:20270123T080000Z
+DTEND:20270123T030000Z
 SUMMARY:Danay Suarez
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: hip-hop/rap\nhttps://calendar.zeyzeymiami.com/shows/danay
- -suarez-22-jan
-URL:https://calendar.zeyzeymiami.com/shows/danay-suarez-22-jan
+DESCRIPTION:Tags: hip-hop/rap\nhttps://buy.tablelist.com/e/948d14ef546dea64
+ \nhttps://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan\nhttps://c
+ alendar.zeyzeymiami.com/shows/danay-suarez-22-jan
+URL:https://buy.tablelist.com/e/948d14ef546dea64
 STATUS:CONFIRMED
 CATEGORIES:hip-hop/rap
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-beta-free-entry-22-jan@zeyzey.miami-calendars
-DTSTAMP:20261231T221805Z
-LAST-MODIFIED:20261231T221805Z
-SEQUENCE:0
-DTSTART:20270123T020000Z
-DTEND:20270123T080000Z
-SUMMARY:BETA (Free Entry)
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- beta-free-entry-22-jan
-URL:https://calendar.zeyzeymiami.com/shows/beta-free-entry-22-jan
-STATUS:CONFIRMED
-CATEGORIES:dance/electronic
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-ordinary-boys-09-jan-ccb5f@zeyzey.miami-calendars
-DTSTAMP:20261106T161826Z
-LAST-MODIFIED:20261106T161826Z
+UID:tablelist-1f2e5d2e440434b2@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270124T010000Z
-DTEND:20270124T060000Z
-SUMMARY:Ordinary Boys (Free Entry)
+DTEND:20270124T040000Z
+SUMMARY:Ordinary Boys
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: punk\nhttps://calendar.zeyzeymiami.com/shows/ordinary-boy
- s-09-jan-ccb5f
-URL:https://calendar.zeyzeymiami.com/shows/ordinary-boys-09-jan-ccb5f
+DESCRIPTION:Tags: punk\nhttps://buy.tablelist.com/e/1f2e5d2e440434b2\nhttps
+ ://calendar.zeyzeymiami.com/shows/ordinary-boys-09-jan-ccb5f
+URL:https://buy.tablelist.com/e/1f2e5d2e440434b2
 STATUS:CONFIRMED
 CATEGORIES:punk
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-disco-domingo-volume-8-24-jan@zeyzey.miami-calendars
-DTSTAMP:20261215T161752Z
-LAST-MODIFIED:20261215T161752Z
-SEQUENCE:1
+UID:tablelist-ad4015ad19706be9@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270124T190000Z
-DTEND:20270125T060000Z
+DTEND:20270125T010000Z
 SUMMARY:Disco Domingo\, Volume 8
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- disco-domingo-volume-8-24-jan
-URL:https://calendar.zeyzeymiami.com/shows/disco-domingo-volume-8-24-jan
+DESCRIPTION:Tags: disco\nAges: 18+\nhttps://buy.tablelist.com/e/ad4015ad197
+ 06be9\nhttps://calendar.zeyzeymiami.com/shows/disco-domingo-volume-8-24-ja
+ n\nhttps://ra.co/events/2619442
+URL:https://buy.tablelist.com/e/ad4015ad19706be9
 STATUS:CONFIRMED
-CATEGORIES:dance/electronic
+CATEGORIES:disco
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-alkaloides-free-entry-28-jan@zeyzey.miami-calendars
-DTSTAMP:20261110T221824Z
-LAST-MODIFIED:20261110T221824Z
+UID:tablelist-d4b2ef0a286833d7@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270129T000000Z
-DTEND:20270129T060000Z
-SUMMARY:Alkaloides (Free Entry)
+DTEND:20270129T050000Z
+SUMMARY:Alkaloides
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: indie/alternative\nhttps://calendar.zeyzeymiami.com/shows
- /alkaloides-free-entry-28-jan
-URL:https://calendar.zeyzeymiami.com/shows/alkaloides-free-entry-28-jan
+DESCRIPTION:Tags: indie/alternative\nhttps://buy.tablelist.com/e/d4b2ef0a28
+ 6833d7\nhttps://calendar.zeyzeymiami.com/shows/alkaloides-free-entry-28-ja
+ n
+URL:https://buy.tablelist.com/e/d4b2ef0a286833d7
 STATUS:CONFIRMED
 CATEGORIES:indie/alternative
 END:VEVENT
@@ -345,62 +361,37 @@ STATUS:CONFIRMED
 CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-nervous-records-30-jan@zeyzey.miami-calendars
-DTSTAMP:20261121T161803Z
-LAST-MODIFIED:20261121T161803Z
-SEQUENCE:2
+UID:tablelist-a563fcfb47b96d46@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:0
 DTSTART:20270131T010000Z
-DTEND:20270131T060000Z
-SUMMARY:DJ Minx + DJ Holographic (Free Entry)
+DTEND:20270131T070000Z
+SUMMARY:DJ Minx + DJ Holographic
 LOCATION:ZeyZey Miami
 DESCRIPTION:Lineup: DJ Minx\, DJ Holographic\nTags: house\nAges: 21+\nhttps
- ://calendar.zeyzeymiami.com/shows/nervous-records-30-jan\nhttps://app.open
- date.io/e/dj-minx-dj-holographic-free-entry-january-30-2027-753835?default
- _theme=true\nhttps://edmtrain.com/miami-fl/dj-minx-dj-holographic-553298
-URL:https://calendar.zeyzeymiami.com/shows/nervous-records-30-jan
+ ://buy.tablelist.com/e/a563fcfb47b96d46\nhttps://app.opendate.io/e/dj-minx
+ -dj-holographic-free-entry-january-30-2027-753835?default_theme=true\nhttp
+ s://calendar.zeyzeymiami.com/shows/bianconero-30-jan\nhttps://calendar.zey
+ zeymiami.com/shows/nervous-records-30-jan\nhttps://edmtrain.com/miami-fl/d
+ j-minx-dj-holographic-553298
+URL:https://buy.tablelist.com/e/a563fcfb47b96d46
 STATUS:CONFIRMED
 CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
-UID:zeyzey-bianconero-30-jan@zeyzey.miami-calendars
-DTSTAMP:20261222T161742Z
-LAST-MODIFIED:20261222T161742Z
-SEQUENCE:1
-DTSTART:20270131T020000Z
-DTEND:20270131T060000Z
-SUMMARY:Bianconero ft. Abraham\, Santelises & Karim b2b Jöshua Ritmö
-LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: dance/electronic\nhttps://calendar.zeyzeymiami.com/shows/
- bianconero-30-jan
-URL:https://calendar.zeyzeymiami.com/shows/bianconero-30-jan
-STATUS:CONFIRMED
-CATEGORIES:dance/electronic
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-zeyzey-juniors-31-jan@zeyzey.miami-calendars
-DTSTAMP:20261229T161804Z
-LAST-MODIFIED:20261229T161804Z
+UID:tablelist-5bab88385be50e52@zeyzey.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
-DTSTART:20270131T170000Z
-DTEND:20270201T060000Z
-SUMMARY:ZeyZey Juniors
-LOCATION:ZeyZey Miami
-DESCRIPTION:https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan
-URL:https://calendar.zeyzeymiami.com/shows/zeyzey-juniors-31-jan
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:zeyzey-puzzle-31-jan@zeyzey.miami-calendars
-DTSTAMP:20261127T161803Z
-LAST-MODIFIED:20261127T161803Z
-SEQUENCE:1
 DTSTART:20270201T000000Z
 DTEND:20270201T060000Z
 SUMMARY:Puzzle
 LOCATION:ZeyZey Miami
-DESCRIPTION:Tags: rock\nhttps://calendar.zeyzeymiami.com/shows/puzzle-31-ja
- n
-URL:https://calendar.zeyzeymiami.com/shows/puzzle-31-jan
+DESCRIPTION:Tags: rock\nhttps://buy.tablelist.com/e/5bab88385be50e52\nhttps
+ ://calendar.zeyzeymiami.com/shows/puzzle-31-jan\nhttps://calendar.zeyzeymi
+ ami.com/shows/zeyzey-juniors-31-jan
+URL:https://buy.tablelist.com/e/5bab88385be50e52
 STATUS:CONFIRMED
 CATEGORIES:rock
 END:VEVENT

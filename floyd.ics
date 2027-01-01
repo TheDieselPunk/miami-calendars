@@ -192,18 +192,18 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1994cb899a460001d13524@floyd.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:1
 DTSTART:20270125T040000Z
 DTEND:20270125T100000Z
 SUMMARY:RTA Sounds: Marian + Mellizos
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1994cb899
- a460001d13524
+DESCRIPTION:Tags: tech house\nAges: 21+\nhttps://dice.fm/event/6b1994cb899a
+ 460001d13524\nhttps://link.dice.fm/jan24rta
 URL:https://dice.fm/event/6b1994cb899a460001d13524
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:tech house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b180f889c4b82000191d137@floyd.miami-calendars
@@ -224,18 +224,18 @@ CATEGORIES:uk bass,uk garage
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1811b23a5c0600012b3ff9@floyd.miami-calendars
-DTSTAMP:20261209T221803Z
-LAST-MODIFIED:20261209T221803Z
-SEQUENCE:0
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:1
 DTSTART:20270131T040000Z
 DTEND:20270131T100000Z
 SUMMARY:Club Ratss: Gabss
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Tags (guess): house\, techno\nhttps://dice.fm/event/6b1811b23a5
- c0600012b3ff9
+DESCRIPTION:Tags: house\nAges: 21+\nhttps://dice.fm/event/6b1811b23a5c06000
+ 12b3ff9\nhttps://link.dice.fm/jan30clubrats
 URL:https://dice.fm/event/6b1811b23a5c0600012b3ff9
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:house
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1816d88bfcab0001f106bd@floyd.miami-calendars
@@ -396,19 +396,20 @@ CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b296d9ffbbfe400015b5d27@floyd.miami-calendars
-DTSTAMP:20261222T041745Z
-LAST-MODIFIED:20261222T041745Z
-SEQUENCE:0
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:1
 DTSTART:20270227T040000Z
 DTEND:20270227T100000Z
 SUMMARY:ODD: Donato Dozzy
 LOCATION:Floyd Miami\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Donato Dozzy\nTags (guess): house\, techno\nhttps://dic
- e.fm/event/6b296d9ffbbfe400015b5d27\nhttps://edmtrain.com/miami-fl/donato-
- dozzy-562912
-URL:https://dice.fm/event/6b296d9ffbbfe400015b5d27
+DESCRIPTION:Lineup: Donato Dozzy\nTags: techno\nAges: 21+\nhttps://dice.fm/
+ event/78dp97-odd-donato-dozzy-26th-feb-floyd-miami-miami-tickets\nhttps://
+ edmtrain.com/miami-fl/donato-dozzy-562912
+URL:https://dice.fm/event/78dp97-odd-donato-dozzy-26th-feb-floyd-miami-miam
+ i-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:techno
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b343c0e87889a0001c5c5e0@floyd.miami-calendars
@@ -471,20 +472,20 @@ STATUS:CONFIRMED
 CATEGORIES:house,techno
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-564603@floyd.miami-calendars
-DTSTAMP:20261230T221809Z
-LAST-MODIFIED:20261230T221809Z
+UID:19hz-4464763-erisdrewoctoocta@floyd.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270501T030000Z
 DTEND:20270501T090000Z
 SUMMARY:Eris Drew\, Octo Octa
-LOCATION:Floyd\, 34 NE 11th St\, Miami\, FL 33132\, USA
-DESCRIPTION:Lineup: Eris Drew\, Octo Octa\nTags (guess): house\, techno\nTi
- mes are an estimate from Floyd's usual hours - the listing has no start ti
- me yet. Check the link.\nhttps://dice.fm/event/r3ydpy?pid=d6342b83\nhttps:
- //edmtrain.com/miami-fl/eris-drew-octo-octa-564603
-URL:https://dice.fm/event/r3ydpy?pid=d6342b83
+LOCATION:Floyd Miami
+DESCRIPTION:Lineup: Eris Drew\, Octo Octa\nTags: breaks\, house\nAges: 21+
+ \nhttps://dice.fm/event/r3ydpy-odd-eris-drew-octo-octa-30th-apr-floyd-miam
+ i-miami-tickets\nhttps://edmtrain.com/miami-fl/eris-drew-octo-octa-564603
+URL:https://dice.fm/event/r3ydpy-odd-eris-drew-octo-octa-30th-apr-floyd-mia
+ mi-miami-tickets
 STATUS:CONFIRMED
-CATEGORIES:house,techno
+CATEGORIES:breaks,house
 END:VEVENT
 END:VCALENDAR

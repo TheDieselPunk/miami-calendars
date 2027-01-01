@@ -80,12 +80,12 @@ CATEGORIES:dubstep
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2aef9242f9ed00016db795@kemistry.miami-calendars
-DTSTAMP:20261223T041757Z
-LAST-MODIFIED:20261223T041757Z
-SEQUENCE:0
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
+SEQUENCE:1
 DTSTART:20270110T030000Z
 DTEND:20270110T080000Z
-SUMMARY:RAYBEN
+SUMMARY:RAYBEN: TECHNOMAMI
 LOCATION:Kemistry\, 307 Southwest 2nd Street\, Fort Lauderdale\, Florida 33
  312\, United States
 DESCRIPTION:Tags (guess): bass\, dubstep\nhttps://dice.fm/event/6b2aef9242f
@@ -304,21 +304,22 @@ STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-562928@kemistry.miami-calendars
-DTSTAMP:20261230T101807Z
-LAST-MODIFIED:20261230T101807Z
+UID:19hz-4458808-chusceballos@kemistry.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270228T030000Z
-DTEND:20270228T090000Z
+DTEND:20270228T080000Z
 SUMMARY:Chus & Ceballos
-LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
-DESCRIPTION:Lineup: Chus & Ceballos\nTags (guess): bass\, dubstep\nTimes ar
- e an estimate from Kemistry (Fort Lauderdale)'s usual hours - the listing 
- has no start time yet. Check the link.\nhttps://dice.fm/event/qn277y?pid=d
- 6342b83\nhttps://edmtrain.com/fort-lauderdale-fl/chus-and-ceballos-562928
-URL:https://dice.fm/event/qn277y?pid=d6342b83
+LOCATION:Kemistry\, Fort Lauderdale
+DESCRIPTION:Lineup: Chus & Ceballos\nTags: deep house\, tech house\, techno
+ \nAges: 18+\nhttps://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-
+ fort-lauderdale-tickets\nhttps://edmtrain.com/fort-lauderdale-fl/chus-and-
+ ceballos-562928
+URL:https://dice.fm/event/qn277y-chus-ceballos-27th-feb-kemistry-fort-laude
+ rdale-tickets
 STATUS:CONFIRMED
-CATEGORIES:bass,dubstep
+CATEGORIES:deep house,tech house,techno
 END:VEVENT
 BEGIN:VEVENT
 UID:edmtrain-556841@kemistry.miami-calendars
@@ -357,20 +358,20 @@ STATUS:CONFIRMED
 CATEGORIES:bass,dubstep
 END:VEVENT
 BEGIN:VEVENT
-UID:edmtrain-564828@kemistry.miami-calendars
-DTSTAMP:20261229T221816Z
-LAST-MODIFIED:20261229T221816Z
+UID:19hz-4462840-yosuf@kemistry.miami-calendars
+DTSTAMP:20270101T041807Z
+LAST-MODIFIED:20270101T041807Z
 SEQUENCE:0
 DTSTART:20270411T020000Z
-DTEND:20270411T080000Z
+DTEND:20270411T070000Z
 SUMMARY:Yosuf
-LOCATION:Kemistry\, 307 SW 2nd St\, Fort Lauderdale\, FL 33312\, USA
-DESCRIPTION:Lineup: Yosuf\nTags (guess): bass\, dubstep\nTimes are an estim
- ate from Kemistry (Fort Lauderdale)'s usual hours - the listing has no sta
- rt time yet. Check the link.\nhttps://dice.fm/event/vv3dyd?pid=d6342b83\nh
- ttps://edmtrain.com/fort-lauderdale-fl/yosuf-564828
-URL:https://dice.fm/event/vv3dyd?pid=d6342b83
+LOCATION:Kemistry\, Fort Lauderdale
+DESCRIPTION:Lineup: Yosuf\nTags: hardstyle\nAges: 18+\nhttps://dice.fm/even
+ t/vv3dyd-yosuf-10th-apr-kemistry-fort-lauderdale-tickets\nhttps://edmtrain
+ .com/fort-lauderdale-fl/yosuf-564828
+URL:https://dice.fm/event/vv3dyd-yosuf-10th-apr-kemistry-fort-lauderdale-ti
+ ckets
 STATUS:CONFIRMED
-CATEGORIES:bass,dubstep
+CATEGORIES:hardstyle
 END:VEVENT
 END:VCALENDAR
