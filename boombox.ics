@@ -28,6 +28,42 @@ CATEGORIES:jazz,hip hop,house
 GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
+UID:amen-2@shotgun.live
+DTSTAMP:20270101T221804Z
+LAST-MODIFIED:20270101T221804Z
+SEQUENCE:0
+DTSTART:20270103T040000Z
+DTEND:20270103T090000Z
+SUMMARY:Amen2
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:One break. Infinite chops 18+ // &10 21+ // Free\nTickets: RSVP
+  Free\nhttps://shotgun.live/en/events/amen-2
+URL:https://shotgun.live/en/events/amen-2
+STATUS:CONFIRMED
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:iliad-i-ll-be-fine-four-eyes-jovial-at-the-boombox-1-10@shotgun.live
+DTSTAMP:20270101T221804Z
+LAST-MODIFIED:20270101T221804Z
+SEQUENCE:0
+DTSTART:20270110T230000Z
+DTEND:20270111T030000Z
+SUMMARY:Iliad\, I’Ll Be Fine\, Four Eyes\, Jovial At The Boombox 1/10
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Equinox Booking Presents Iliad I’ll Be Fine Four Eyes Jovial 
+ $10 online / $15 day of 6 PM all ages\nTags: indie rock\nPresented by: Equ
+ inox Booking\nTickets: General Admission $10\nhttps://shotgun.live/en/even
+ ts/iliad-i-ll-be-fine-four-eyes-jovial-at-the-boombox-1-10
+URL:https://shotgun.live/en/events/iliad-i-ll-be-fine-four-eyes-jovial-at-t
+ he-boombox-1-10
+STATUS:CONFIRMED
+CATEGORIES:indie rock
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
 UID:caroline-s-collapse-oriena-more-the-boombox-1-23@shotgun.live
 DTSTAMP:20261224T041818Z
 LAST-MODIFIED:20261224T041818Z
@@ -44,6 +80,26 @@ DESCRIPTION:Twin Root x Equinox Presents Caroline’s Collapse Oriena The S
  s-collapse-oriena-more-the-boombox-1-23
 URL:https://shotgun.live/en/events/caroline-s-collapse-oriena-more-the-boom
  box-1-23
+STATUS:CONFIRMED
+CATEGORIES:metalcore
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:gun-to-god-s-head-retina-ninth-gate-niobe-at-boombox-1-26@shotgun.live
+DTSTAMP:20270101T221804Z
+LAST-MODIFIED:20270101T221804Z
+SEQUENCE:0
+DTSTART:20270127T000000Z
+DTEND:20270127T033000Z
+SUMMARY:Gun To God’S Head\, Retina\, Ninth Gate\, Niobe At Boombox 1/26
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Equinox Booking Presents Gun To God’s Head Retina Ninth Gate 
+ Niobe $10 presale / $15 day of 7 PM ALL AGES\nTags: metalcore\nPresented b
+ y: Equinox Booking\nTickets: General Admission $10\nhttps://shotgun.live/e
+ n/events/gun-to-god-s-head-retina-ninth-gate-niobe-at-boombox-1-26
+URL:https://shotgun.live/en/events/gun-to-god-s-head-retina-ninth-gate-niob
+ e-at-boombox-1-26
 STATUS:CONFIRMED
 CATEGORIES:metalcore
 GEO:25.7287781;-80.3169309

@@ -1,26 +1,6 @@
 {
  "events": [
   {
-   "id": "shotgun:lunasol-pres-sunrise-lesson-10",
-   "source": "shotgun",
-   "title": "Lunasol Pres. Lesson 10",
-   "artists": [],
-   "venue": "Lunasol",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": "2027-01-01T12:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$91.20",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/lunasol-pres-sunrise-lesson-10"
-  },
-  {
    "id": "edmtrain:523792",
    "source": "edmtrain",
    "title": "Dreamland New Years Festival",
@@ -1672,6 +1652,34 @@
    "alt_urls": [
     "https://link.dice.fm/jan2floyd"
    ]
+  },
+  {
+   "id": "shotgun:amen-2",
+   "source": "shotgun",
+   "title": "Amen2",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-01-02",
+   "start": "2027-01-03T04:00:00+00:00",
+   "end": "2027-01-03T09:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "Free",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "The Boombox Miami",
+   "description": "One break. Infinite chops 18+ // &10 21+ // Free",
+   "url": "https://shotgun.live/en/events/amen-2",
+   "tickets": "RSVP Free",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2027-01-01T20:00:09.000Z"
   },
   {
    "id": "19hz:4453438-alexwann",
@@ -3408,6 +3416,36 @@
    ]
   },
   {
+   "id": "shotgun:iliad-i-ll-be-fine-four-eyes-jovial-at-the-boombox-1-10",
+   "source": "shotgun",
+   "title": "Iliad, I’Ll Be Fine, Four Eyes, Jovial At The Boombox 1/10",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-01-10",
+   "start": "2027-01-10T23:00:00+00:00",
+   "end": "2027-01-11T03:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$11.35",
+   "genres": [
+    "indie rock"
+   ],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Equinox Booking Presents Iliad I’ll Be Fine Four Eyes Jovial $10 online / $15 day of 6 PM all ages",
+   "url": "https://shotgun.live/en/events/iliad-i-ll-be-fine-four-eyes-jovial-at-the-boombox-1-10",
+   "tickets": "General Admission $10",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2027-01-01T22:06:33.000Z"
+  },
+  {
    "id": "19hz:4454191-sparrow",
    "source": "19hz+edmtrain",
    "title": "Sparrow",
@@ -4350,7 +4388,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$18.04",
+   "price": "$23.54",
    "genres": [
     "alternative",
     "dark wave",
@@ -6468,6 +6506,36 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/mister-gray-561706"
    ]
+  },
+  {
+   "id": "shotgun:gun-to-god-s-head-retina-ninth-gate-niobe-at-boombox-1-26",
+   "source": "shotgun",
+   "title": "Gun To God’S Head, Retina, Ninth Gate, Niobe At Boombox 1/26",
+   "artists": [],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-01-26",
+   "start": "2027-01-27T00:00:00+00:00",
+   "end": "2027-01-27T03:30:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$11.35",
+   "genres": [
+    "metalcore"
+   ],
+   "genres_inferred": false,
+   "organizer": "Equinox Booking",
+   "description": "Equinox Booking Presents Gun To God’s Head Retina Ninth Gate Niobe $10 presale / $15 day of 7 PM ALL AGES",
+   "url": "https://shotgun.live/en/events/gun-to-god-s-head-retina-ninth-gate-niobe-at-boombox-1-26",
+   "tickets": "General Admission $10",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2027-01-01T18:58:43.000Z"
   },
   {
    "id": "edmtrain:557132",
