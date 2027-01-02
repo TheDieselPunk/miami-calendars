@@ -24,6 +24,28 @@
    ]
   },
   {
+   "id": "shotgun:tereso-live-churchill-s-with-joaquin-berrios",
+   "source": "shotgun",
+   "title": "Tereso Live @ Churchill’S With Joaquin Berrios",
+   "artists": [],
+   "venue": "Churchill's Pub",
+   "venue_slug": null,
+   "date": "2027-01-01",
+   "start": "2027-01-02T01:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$11.35",
+   "genres": [
+    "alternative"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/tereso-live-churchill-s-with-joaquin-berrios"
+  },
+  {
    "id": "19hz:4453327-afrojack",
    "source": "19hz+edmtrain",
    "title": "Afrojack",
@@ -130,7 +152,7 @@
    "time_estimated": false,
    "address": "353 Northeast 61st Street, Miami, Florida 33137, United States",
    "ages": "18+",
-   "price": "Free",
+   "price": " (sold out)",
    "genres": [
     "deep house",
     "progressive house"
@@ -160,7 +182,7 @@
    "time_estimated": false,
    "address": "",
    "ages": "",
-   "price": "$22.70",
+   "price": "",
    "genres": [
     "afro house"
    ],
@@ -442,7 +464,7 @@
    "time_estimated": false,
    "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
    "ages": "18+",
-   "price": "From $80",
+   "price": "From $90",
    "genres": [
     "bass music",
     "dubstep"
@@ -503,7 +525,7 @@
    "time_estimated": false,
    "address": "200 East Flagler Street, Miami, Florida 33131, United States",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10+",
    "genres": [
     "minimal",
     "techno"
@@ -1655,7 +1677,7 @@
   },
   {
    "id": "shotgun:amen-2",
-   "source": "shotgun",
+   "source": "edmtrain+shotgun",
    "title": "Amen2",
    "artists": [],
    "venue": "The Boombox Miami",
@@ -1679,7 +1701,10 @@
     "latitude": 25.7287781,
     "longitude": -80.3169309
    },
-   "created": "2027-01-01T20:00:09.000Z"
+   "created": "2027-01-01T20:00:09.000Z",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/amen2-565371"
+   ]
   },
   {
    "id": "19hz:4453438-alexwann",
@@ -2944,6 +2969,30 @@
    "url": "https://ra.co/events/2618346"
   },
   {
+   "id": "shotgun:hyper-soiree",
+   "source": "shotgun",
+   "title": "Hypersoiree",
+   "artists": [],
+   "venue": "Club M2 Miami",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": "2027-01-10T03:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$15.24",
+   "genres": [
+    "jersey club",
+    "reggaeton",
+    "neorave"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/hyper-soiree"
+  },
+  {
    "id": "hardrock:212394",
    "source": "venue",
    "title": "DAER Nightclub",
@@ -3364,6 +3413,37 @@
    "url": "https://dice.fm/event/6dg2o3?pid=d6342b83",
    "alt_urls": [
     "https://edmtrain.com/miami-fl/unkommon-539079"
+   ]
+  },
+  {
+   "id": "edmtrain:565391",
+   "source": "edmtrain",
+   "title": "DJ SABI, Foreseer, Grue5ome, Aileen, XYBERSEX",
+   "artists": [
+    "DJ SABI",
+    "Foreseer",
+    "Grue5ome",
+    "Aileen",
+    "XYBERSEX"
+   ],
+   "venue": "M2 Nightclub",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "time_estimated": false,
+   "address": "1235 Washington Ave, Miami Beach, FL 33139, USA",
+   "ages": "",
+   "price": "",
+   "genres": [
+    "open-format"
+   ],
+   "genres_inferred": true,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/events/hyper-soiree?utm_source=edmtrain",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/dj-sabi-foreseer-565391"
    ]
   },
   {
@@ -6289,7 +6369,7 @@
    "start": null,
    "end": null,
    "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "address": "1435 Brickell Ave, Miami, FL 33131, USA",
    "ages": "",
    "price": "",
    "genres": [],
@@ -10711,7 +10791,7 @@
    "start": null,
    "end": null,
    "time_estimated": false,
-   "address": "114 NE 20th Terrace, Miami, FL 33137, USA",
+   "address": "1435 Brickell Ave, Miami, FL 33131, USA",
    "ages": "",
    "price": "",
    "genres": [],
@@ -12045,6 +12125,39 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/cosmic-gate-563516"
    ]
+  },
+  {
+   "id": "shotgun:autumn-live-in-miami-2027",
+   "source": "shotgun",
+   "title": "Autumn! Live In Miami 2027",
+   "artists": [
+    "Autumn!"
+   ],
+   "venue": "The Boombox Miami",
+   "venue_slug": "boombox",
+   "date": "2027-03-26",
+   "start": "2027-03-26T22:00:00+00:00",
+   "end": "2027-03-27T03:00:00+00:00",
+   "time_estimated": false,
+   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
+   "ages": "",
+   "price": "$24.99",
+   "genres": [
+    "rap",
+    "hip hop"
+   ],
+   "genres_inferred": false,
+   "organizer": "Vice City World",
+   "description": "Vice City World presents AUTUMN! LIVE in Miami on Friday, March 26th. 📍 4447 SW 75th Ave, Miami, FL 33155 📅 Friday, March 26, 2027 ⏰ 6 PM – 11 PM 🔞 18+ Event 🎟️ $30 with artist code | $35 at the door NO OUTSIDE DRINKS ALLOWED! Use promo code AUTUMN for $5 off your ticket.",
+   "url": "https://shotgun.live/en/events/autumn-live-in-miami-2027",
+   "tickets": "Early Bird Tickets $22.02",
+   "cancelled": false,
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 25.7287781,
+    "longitude": -80.3169309
+   },
+   "created": "2027-01-01T22:47:05.000Z"
   },
   {
    "id": "shotgun:aire-mmw2027-friday",

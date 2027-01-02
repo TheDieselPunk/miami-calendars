@@ -29,16 +29,17 @@ GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:amen-2@shotgun.live
-DTSTAMP:20270101T221804Z
-LAST-MODIFIED:20270101T221804Z
-SEQUENCE:0
+DTSTAMP:20270102T041804Z
+LAST-MODIFIED:20270102T041804Z
+SEQUENCE:1
 DTSTART:20270103T040000Z
 DTEND:20270103T090000Z
 SUMMARY:Amen2
 LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
  \, USA
 DESCRIPTION:One break. Infinite chops 18+ // &10 21+ // Free\nTickets: RSVP
-  Free\nhttps://shotgun.live/en/events/amen-2
+  Free\nhttps://shotgun.live/en/events/amen-2\nhttps://edmtrain.com/miami-f
+ l/amen2-565371
 URL:https://shotgun.live/en/events/amen-2
 STATUS:CONFIRMED
 GEO:25.7287781;-80.3169309
@@ -141,6 +142,28 @@ URL:https://shotgun.live/en/events/chamber-rosasharin-dream-fatigue-niobe-t
  he-boombox-2-21
 STATUS:CONFIRMED
 CATEGORIES:hardcore,metalcore
+GEO:25.7287781;-80.3169309
+END:VEVENT
+BEGIN:VEVENT
+UID:autumn-live-in-miami-2027@shotgun.live
+DTSTAMP:20270102T041804Z
+LAST-MODIFIED:20270102T041804Z
+SEQUENCE:0
+DTSTART:20270326T220000Z
+DTEND:20270327T030000Z
+SUMMARY:Autumn! Live In Miami 2027
+LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
+ \, USA
+DESCRIPTION:Vice City World presents AUTUMN! LIVE in Miami on Friday\, Marc
+ h 26th. 📍 4447 SW 75th Ave\, Miami\, FL 33155 📅 Friday\, March 26\, 
+ 2027 ⏰ 6 PM – 11 PM 🔞 18+ Event 🎟️ $30 with artist code | $35 
+ at the door NO OUTSIDE DRINKS ALLOWED! Use promo code AUTUMN for $5 off yo
+ ur ticket.\nLineup: Autumn!\nTags: rap\, hip hop\nPresented by: Vice City 
+ World\nTickets: Early Bird Tickets $22.02\nhttps://shotgun.live/en/events/
+ autumn-live-in-miami-2027
+URL:https://shotgun.live/en/events/autumn-live-in-miami-2027
+STATUS:CONFIRMED
+CATEGORIES:rap,hip hop
 GEO:25.7287781;-80.3169309
 END:VEVENT
 END:VCALENDAR
