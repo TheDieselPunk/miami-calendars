@@ -24,28 +24,6 @@
    ]
   },
   {
-   "id": "shotgun:tereso-live-churchill-s-with-joaquin-berrios",
-   "source": "shotgun",
-   "title": "Tereso Live @ Churchill’S With Joaquin Berrios",
-   "artists": [],
-   "venue": "Churchill's Pub",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": "2027-01-02T01:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$11.35",
-   "genres": [
-    "alternative"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/tereso-live-churchill-s-with-joaquin-berrios"
-  },
-  {
    "id": "19hz:4453327-afrojack",
    "source": "19hz+edmtrain",
    "title": "Afrojack",
@@ -102,42 +80,8 @@
    ]
   },
   {
-   "id": "shotgun:day-one-the-box",
-   "source": "shotgun",
-   "title": "Day One @ The Box",
-   "artists": [
-    "Foom!"
-   ],
-   "venue": "The Boombox Miami",
-   "venue_slug": "boombox",
-   "date": "2027-01-01",
-   "start": "2027-01-02T01:00:00+00:00",
-   "end": "2027-01-02T07:00:00+00:00",
-   "time_estimated": false,
-   "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
-   "ages": "",
-   "price": "Free",
-   "genres": [
-    "jazz",
-    "hip hop",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "The Boombox Miami",
-   "description": "JANUARY 1st 8pm til Close Start the new year off right! Live sets Black Nimbus & FOOM! + friends / Boombox All Stars 21+ | Free 18+ | $10 Cover Must bring physical ID for entry, No photos of IDs will be accepted.",
-   "url": "https://shotgun.live/en/events/day-one-the-box",
-   "tickets": "RSVP Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.7287781,
-    "longitude": -80.3169309
-   },
-   "created": "2026-12-29T18:00:09.000Z"
-  },
-  {
    "id": "dice:6b218c4089ab2100012975ec",
-   "source": "19hz+dice+edmtrain+tablelist+venue",
+   "source": "19hz+dice+edmtrain+tablelist",
    "title": "Dance Therapy Presents: Armen Miran @ ZeyZey",
    "artists": [
     "Armen Miran",
@@ -164,65 +108,31 @@
    "cancelled": false,
    "alt_urls": [
     "https://buy.tablelist.com/e/cf708f34d3e79458",
-    "https://calendar.zeyzeymiami.com/shows/armen-miran-01-jan",
     "https://partiful.com/e/phtFW9CGENiYrKFNBxSM",
     "https://edmtrain.com/miami-fl/dance-therapy-armen-miran-561540"
    ]
   },
   {
-   "id": "shotgun:gaeb-fulltime",
-   "source": "shotgun",
-   "title": "Gaeb, Mr. Fulltime, And More",
-   "artists": [],
-   "venue": "AIRE Miami",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": "2027-01-02T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "",
-   "genres": [
-    "afro house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/gaeb-fulltime"
-  },
-  {
-   "id": "shotgun:madradiomiami010127",
-   "source": "19hz+shotgun",
+   "id": "19hz:4453332-peopleplayingtun",
+   "source": "19hz",
    "title": "People Playing Tunes: Salinas / Slon / Dantescu / Deoca",
    "artists": [],
-   "venue": "Mad Radio Miami",
+   "venue": "Mad Radio",
    "venue_slug": "mad-radio",
    "date": "2027-01-01",
    "start": "2027-01-02T02:00:00+00:00",
    "end": "2027-01-02T08:00:00+00:00",
    "time_estimated": false,
-   "address": "7700 Biscayne Boulevard, Miami, FL 33138, USA",
+   "address": "",
    "ages": "25+",
-   "price": "$21.80",
+   "price": "free w/rsvp b4 midnight ladies / $22",
    "genres": [
     "tech house"
    ],
    "genres_inferred": false,
-   "organizer": "Mad Radio Miami",
-   "description": "\"The river venue sets the stage for a stylish yet chill night out. Whether you´re a party pro or just vibing, this is the spot. Tune in our slick radio show serving up the latest tracks. Save the date and cath the urban-chic experience at Mad Radio Miami. See you on the dance floor! Come early, stay late, and let the night unfold FREE ENTRY BEFORE 10 PM / FREE ENTRY LADIES UNTIL MIDNIGHT +25 YEARS OLD HAPPY HOUR 5 PM - 9 PM\"",
-   "url": "https://shotgun.live/en/events/madradiomiami010127",
-   "tickets": "AFTER 10 PM $20, FREE LADIES RSVP BEFORE 12 AM Free",
-   "cancelled": false,
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.8462027,
-    "longitude": -80.1851332
-   },
-   "created": "2026-12-21T16:02:41.000Z",
-   "alt_urls": [
-    "https://shotgun.live/en/events/madradiomiami010127"
-   ]
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/madradiomiami010127"
   },
   {
    "id": "19hz:4453332-alzacrespoh4llp4",
@@ -246,30 +156,6 @@
    "organizer": "Dub Miami",
    "description": "",
    "url": "https://dubmiami.com/e/20"
-  },
-  {
-   "id": "shotgun:subculture-capricorn-solar-return-show",
-   "source": "shotgun",
-   "title": "Subculture Capricorn Solar Return Show",
-   "artists": [],
-   "venue": "Respectable Street",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": "2027-01-02T02:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$20.00",
-   "genres": [
-    "punk",
-    "post-punk",
-    "hard rock"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/subculture-capricorn-solar-return-show"
   },
   {
    "id": "19hz:4453332-fahlbergericlutt",
@@ -298,27 +184,6 @@
    "alt_urls": [
     "https://edmtrain.com/miami-fl/fahlberg-eric-luttrell-556784"
    ]
-  },
-  {
-   "id": "hardrock:208378",
-   "source": "venue",
-   "title": "Lil Baby",
-   "artists": [],
-   "venue": "DAER Nightclub",
-   "venue_slug": "daer",
-   "date": "2027-01-01",
-   "start": "2027-01-02T03:00:00+00:00",
-   "end": "2027-01-02T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "1 Seminole Way, Hollywood, FL 33314",
-   "ages": "",
-   "price": "",
-   "genres": [],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://tixr.com/e/208378",
-   "generic_title": false
   },
   {
    "id": "19hz:4453336-nicomorano",
@@ -369,30 +234,6 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6b2306d91ef9260001385eb6"
-  },
-  {
-   "id": "shotgun:soniqe-frqnc",
-   "source": "shotgun",
-   "title": "Soniqe × Frqnc",
-   "artists": [],
-   "venue": "EDGE Miami",
-   "venue_slug": null,
-   "date": "2027-01-01",
-   "start": "2027-01-02T03:00:00+00:00",
-   "end": null,
-   "time_estimated": false,
-   "address": "",
-   "ages": "",
-   "price": "$17.03",
-   "genres": [
-    "melodic house & techno",
-    "indie dance",
-    "house"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://shotgun.live/en/events/soniqe-frqnc"
   },
   {
    "id": "19hz:4453336-genesisbarker",
@@ -448,41 +289,9 @@
    ]
   },
   {
-   "id": "dice:6afb73773dae3000018cf76d",
-   "source": "19hz+dice+edmtrain",
-   "title": "TAPE B AT FACTORY TOWN",
-   "artists": [
-    "Tape B",
-    "Daily Bread",
-    "Seth David"
-   ],
-   "venue": "Factory Town",
-   "venue_slug": "factory-town",
-   "date": "2027-01-01",
-   "start": "2027-01-02T03:00:00+00:00",
-   "end": "2027-01-02T09:00:00+00:00",
-   "time_estimated": false,
-   "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
-   "ages": "18+",
-   "price": "From $90",
-   "genres": [
-    "bass music",
-    "dubstep"
-   ],
-   "genres_inferred": false,
-   "organizer": "",
-   "description": "",
-   "url": "https://dice.fm/event/aabebd-tape-b-at-factory-town-1st-jan-factory-town-miami-tickets",
-   "cancelled": false,
-   "alt_urls": [
-    "https://dice.fm/event/aabebd-tape-b-at-factory-town-1st-jan-factory-town-miami-tickets",
-    "https://edmtrain.com/miami-fl/tape-b-daily-bread-553432"
-   ]
-  },
-  {
-   "id": "dice:6afc8ddf969e980001653623",
-   "source": "19hz+dice+edmtrain",
-   "title": "horsegiirL",
+   "id": "19hz:4453336-horsegiirlalirq",
+   "source": "19hz+edmtrain",
+   "title": "Horsegiirl, ali rq",
    "artists": [
     "horsegiirL",
     "Ali RQ"
@@ -493,9 +302,9 @@
    "start": "2027-01-02T03:00:00+00:00",
    "end": "2027-01-02T09:00:00+00:00",
    "time_estimated": false,
-   "address": "4800 NW 37th Ave, Miami, FL 33142, USA",
+   "address": "",
    "ages": "18+",
-   "price": " (sold out)",
+   "price": "$109+",
    "genres": [
     "hardcore"
    ],
@@ -503,10 +312,38 @@
    "organizer": "",
    "description": "",
    "url": "https://dice.fm/event/6afc8ddf969e980001653623",
-   "cancelled": false,
    "alt_urls": [
-    "https://dice.fm/event/6afc8ddf969e980001653623",
     "https://edmtrain.com/miami-fl/horsegiirl-ali-rq-554021"
+   ]
+  },
+  {
+   "id": "19hz:4453336-tapeb",
+   "source": "19hz+edmtrain",
+   "title": "Tape B",
+   "artists": [
+    "Tape B",
+    "Daily Bread",
+    "Seth David"
+   ],
+   "venue": "Factory Town",
+   "venue_slug": "factory-town",
+   "date": "2027-01-01",
+   "start": "2027-01-02T03:00:00+00:00",
+   "end": "2027-01-02T10:00:00+00:00",
+   "time_estimated": false,
+   "address": "",
+   "ages": "18+",
+   "price": "$53+",
+   "genres": [
+    "bass music",
+    "dubstep"
+   ],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://dice.fm/event/aabebd-tape-b-at-factory-town-1st-jan-factory-town-miami-tickets",
+   "alt_urls": [
+    "https://edmtrain.com/miami-fl/tape-b-daily-bread-553432"
    ]
   },
   {
@@ -656,19 +493,19 @@
    ]
   },
   {
-   "id": "dice:6b198970771ba700012eb4ba",
-   "source": "19hz+dice",
-   "title": "LAVACITY: DB Cooper, Kujo B2B Duvan Prieto, Caracol & More",
+   "id": "19hz:4453339-lavacity",
+   "source": "19hz",
+   "title": "Lavacity",
    "artists": [],
-   "venue": "Floyd Miami",
+   "venue": "Floyd",
    "venue_slug": "floyd",
    "date": "2027-01-01",
    "start": "2027-01-02T04:00:00+00:00",
-   "end": "2027-01-02T10:00:00+00:00",
+   "end": "2027-01-02T11:00:00+00:00",
    "time_estimated": false,
-   "address": "34 NE 11th St, Miami, FL 33132, USA",
+   "address": "",
    "ages": "21+",
-   "price": "From $10",
+   "price": "$10+",
    "genres": [
     "house",
     "reggaeton"
@@ -676,11 +513,7 @@
    "genres_inferred": false,
    "organizer": "",
    "description": "",
-   "url": "https://dice.fm/event/6b198970771ba700012eb4ba",
-   "cancelled": false,
-   "alt_urls": [
-    "https://link.dice.fm/jan1lavacity"
-   ]
+   "url": "https://link.dice.fm/jan1lavacity"
   },
   {
    "id": "19hz:4453339-romani",
@@ -1635,7 +1468,7 @@
    "time_estimated": false,
    "address": "34 NE 11th St, Miami, FL 33132, USA",
    "ages": "21+",
-   "price": "From $40",
+   "price": "From $50",
    "genres": [
     "tech house"
    ],
@@ -2887,6 +2720,26 @@
    ]
   },
   {
+   "id": "shotgun:dubpoolparty",
+   "source": "shotgun",
+   "title": "Dub Pool Party",
+   "artists": [],
+   "venue": "Miami Beach",
+   "venue_slug": null,
+   "date": "2027-01-09",
+   "start": "2027-01-09T17:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/dubpoolparty"
+  },
+  {
    "id": "shotgun:softspell-viloria-iiry-serviette-love",
    "source": "shotgun",
    "title": "Softspell, Viloria, Iiry, Serviette Love",
@@ -3494,6 +3347,26 @@
    "alt_urls": [
     "https://www.tixr.com/groups/daerdayclubsouthflorida/events/sunday-january-10th-daer-dayclub-212386"
    ]
+  },
+  {
+   "id": "shotgun:dntdpoolparty",
+   "source": "shotgun",
+   "title": "Dntd Pool Party",
+   "artists": [],
+   "venue": "Miami Beach",
+   "venue_slug": null,
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:00:00+00:00",
+   "end": null,
+   "time_estimated": false,
+   "address": "",
+   "ages": "",
+   "price": "$10.00",
+   "genres": [],
+   "genres_inferred": false,
+   "organizer": "",
+   "description": "",
+   "url": "https://shotgun.live/en/events/dntdpoolparty"
   },
   {
    "id": "shotgun:iliad-i-ll-be-fine-four-eyes-jovial-at-the-boombox-1-10",
@@ -12141,7 +12014,7 @@
    "time_estimated": false,
    "address": "4447 Southwest 75th Avenue, Miami, FL 33155, USA",
    "ages": "",
-   "price": "$24.99",
+   "price": "$34.99",
    "genres": [
     "rap",
     "hip hop"
@@ -12150,7 +12023,7 @@
    "organizer": "Vice City World",
    "description": "Vice City World presents AUTUMN! LIVE in Miami on Friday, March 26th. 📍 4447 SW 75th Ave, Miami, FL 33155 📅 Friday, March 26, 2027 ⏰ 6 PM – 11 PM 🔞 18+ Event 🎟️ $30 with artist code | $35 at the door NO OUTSIDE DRINKS ALLOWED! Use promo code AUTUMN for $5 off your ticket.",
    "url": "https://shotgun.live/en/events/autumn-live-in-miami-2027",
-   "tickets": "Early Bird Tickets $22.02",
+   "tickets": "Early Bird Tickets $22.02 (sold out), General Admission $30.83",
    "cancelled": false,
    "geo": {
     "@type": "GeoCoordinates",

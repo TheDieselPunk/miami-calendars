@@ -8,26 +8,6 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:day-one-the-box@shotgun.live
-DTSTAMP:20261229T221816Z
-LAST-MODIFIED:20261229T221816Z
-SEQUENCE:0
-DTSTART:20270102T010000Z
-DTEND:20270102T070000Z
-SUMMARY:Day One @ The Box
-LOCATION:The Boombox Miami\, 4447 Southwest 75th Avenue\, Miami\, FL 33155
- \, USA
-DESCRIPTION:JANUARY 1st 8pm til Close Start the new year off right! Live se
- ts Black Nimbus & FOOM! + friends / Boombox All Stars 21+ | Free 18+ | $10
-  Cover Must bring physical ID for entry\, No photos of IDs will be accepte
- d.\nLineup: Foom!\nTags: jazz\, hip hop\, house\nTickets: RSVP Free\nhttps
- ://shotgun.live/en/events/day-one-the-box
-URL:https://shotgun.live/en/events/day-one-the-box
-STATUS:CONFIRMED
-CATEGORIES:jazz,hip hop,house
-GEO:25.7287781;-80.3169309
-END:VEVENT
-BEGIN:VEVENT
 UID:amen-2@shotgun.live
 DTSTAMP:20270102T041804Z
 LAST-MODIFIED:20270102T041804Z
@@ -146,9 +126,9 @@ GEO:25.7287781;-80.3169309
 END:VEVENT
 BEGIN:VEVENT
 UID:autumn-live-in-miami-2027@shotgun.live
-DTSTAMP:20270102T041804Z
-LAST-MODIFIED:20270102T041804Z
-SEQUENCE:0
+DTSTAMP:20270102T101800Z
+LAST-MODIFIED:20270102T101800Z
+SEQUENCE:1
 DTSTART:20270326T220000Z
 DTEND:20270327T030000Z
 SUMMARY:Autumn! Live In Miami 2027
@@ -159,8 +139,8 @@ DESCRIPTION:Vice City World presents AUTUMN! LIVE in Miami on Friday\, Marc
  2027 ⏰ 6 PM – 11 PM 🔞 18+ Event 🎟️ $30 with artist code | $35 
  at the door NO OUTSIDE DRINKS ALLOWED! Use promo code AUTUMN for $5 off yo
  ur ticket.\nLineup: Autumn!\nTags: rap\, hip hop\nPresented by: Vice City 
- World\nTickets: Early Bird Tickets $22.02\nhttps://shotgun.live/en/events/
- autumn-live-in-miami-2027
+ World\nTickets: Early Bird Tickets $22.02 (sold out)\, General Admission $
+ 30.83\nhttps://shotgun.live/en/events/autumn-live-in-miami-2027
 URL:https://shotgun.live/en/events/autumn-live-in-miami-2027
 STATUS:CONFIRMED
 CATEGORIES:rap,hip hop
